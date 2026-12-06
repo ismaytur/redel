@@ -1,0 +1,1402 @@
+{
+  "id": "u01-l02",
+  "sentences": [
+    {
+      "id": "u01-l02-s01",
+      "et": "See on minu perekond: ema ja isa.",
+      "en": "This is my family: mother and father.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "perekond",
+          "base": "perekond",
+          "parts": [
+            {
+              "text": "perekond",
+              "meaning": "family"
+            }
+          ]
+        },
+        {
+          "text": "ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "isa",
+              "meaning": "father"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "conj-basic"
+      ],
+      "notes": [
+        {
+          "pattern": "conj-basic",
+          "text": "ja = and."
+        }
+      ]
+    },
+    {
+      "id": "u01-l02-s02",
+      "et": "Minu ema nimi on Tiina.",
+      "en": "My mother's name is Tiina.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother's",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "nimi",
+          "base": "nimi",
+          "parts": [
+            {
+              "text": "nimi",
+              "meaning": "name"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Tiina",
+          "base": "Tiina",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tiina",
+              "meaning": "Tiina"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "genitive"
+      ],
+      "notes": [
+        {
+          "pattern": "genitive",
+          "text": "ema nimi = mother's name: the first noun is in the genitive, the dictionary's second form."
+        }
+      ]
+    },
+    {
+      "id": "u01-l02-s03",
+      "et": "Mis su isa eesnimi on?",
+      "en": "What is your father's first name?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "su",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "your",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "isa",
+              "meaning": "father's",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "eesnimi",
+          "base": "eesnimi",
+          "parts": [
+            {
+              "text": "eesnimi",
+              "meaning": "first name"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "genitive-pron",
+        "genitive",
+        "compounds"
+      ],
+      "notes": [
+        {
+          "pattern": "compounds",
+          "text": "ees-nimi = front + name: first name. The last word says what it is, the first what kind."
+        }
+      ]
+    },
+    {
+      "id": "u01-l02-s04",
+      "et": "Minu isa eesnimi on Jaan.",
+      "en": "My father's first name is Jaan.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "isa",
+              "meaning": "father's",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "eesnimi",
+          "base": "eesnimi",
+          "parts": [
+            {
+              "text": "eesnimi",
+              "meaning": "first name"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Jaan",
+          "base": "Jaan",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jaan",
+              "meaning": "Jaan"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "genitive",
+        "compounds"
+      ]
+    },
+    {
+      "id": "u01-l02-s05",
+      "et": "Ja tema perekonnanimi?",
+      "en": "And his surname?",
+      "words": [
+        {
+          "text": "Ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "Ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tema",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "tema",
+              "meaning": "his, her",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "perekonnanimi",
+          "base": "perekonnanimi",
+          "parts": [
+            {
+              "text": "perekonnanimi",
+              "meaning": "surname"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "questions",
+        "genitive-pron",
+        "compounds",
+        "conj-basic"
+      ]
+    },
+    {
+      "id": "u01-l02-s06",
+      "et": "Tema perekonnanimi on Saar.",
+      "en": "His surname is Saar.",
+      "words": [
+        {
+          "text": "Tema",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Tema",
+              "meaning": "his, her",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "perekonnanimi",
+          "base": "perekonnanimi",
+          "parts": [
+            {
+              "text": "perekonnanimi",
+              "meaning": "surname"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Saar",
+          "base": "Saar",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saar",
+              "meaning": "Saar"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "compounds"
+      ]
+    },
+    {
+      "id": "u01-l02-s07",
+      "et": "Kui vana on vanaisa? Väga vana!",
+      "en": "How old is grandfather? Very old!",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "Väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "Väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "compounds"
+      ]
+    },
+    {
+      "id": "u01-l02-s08",
+      "et": "Vanaisa on vana, aga vanaema veel noor.",
+      "en": "Grandfather is old, but grandmother still young.",
+      "words": [
+        {
+          "text": "Vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "Vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "noor",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noor",
+              "meaning": "young"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "compounds",
+        "conj-basic"
+      ]
+    },
+    {
+      "id": "u01-l02-s09",
+      "et": "Kas see on poiss või tüdruk?",
+      "en": "Is this a boy or a girl?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poiss",
+          "base": "poiss",
+          "parts": [
+            {
+              "text": "poiss",
+              "meaning": "boy"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "tüdruk",
+          "base": "tüdruk",
+          "parts": [
+            {
+              "text": "tüdruk",
+              "meaning": "girl"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "conj-basic"
+      ]
+    },
+    {
+      "id": "u01-l02-s10",
+      "et": "See on poiss, minu poeg.",
+      "en": "It's a boy, my son.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poiss",
+          "base": "poiss",
+          "parts": [
+            {
+              "text": "poiss",
+              "meaning": "boy"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "poeg",
+          "base": "poeg",
+          "parts": [
+            {
+              "text": "poeg",
+              "meaning": "son"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron"
+      ]
+    },
+    {
+      "id": "u01-l02-s11",
+      "et": "Ja see tüdruk on minu tütar.",
+      "en": "And this girl is my daughter.",
+      "words": [
+        {
+          "text": "Ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "Ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "tüdruk",
+          "base": "tüdruk",
+          "parts": [
+            {
+              "text": "tüdruk",
+              "meaning": "girl"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "tütar",
+          "base": "tütar",
+          "parts": [
+            {
+              "text": "tütar",
+              "meaning": "daughter"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "conj-basic"
+      ]
+    },
+    {
+      "id": "u01-l02-s12",
+      "et": "Minu tütre nimi on Liis.",
+      "en": "My daughter's name is Liis.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "tütre",
+          "base": "tütar",
+          "parts": [
+            {
+              "text": "tütre",
+              "meaning": "daughter's",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "nimi",
+          "base": "nimi",
+          "parts": [
+            {
+              "text": "nimi",
+              "meaning": "name"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Liis",
+          "base": "Liis",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liis",
+              "meaning": "Liis"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "genitive"
+      ]
+    },
+    {
+      "id": "u01-l02-s13",
+      "et": "Liis on alles beebi.",
+      "en": "Liis is still a baby.",
+      "words": [
+        {
+          "text": "Liis",
+          "base": "Liis",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liis",
+              "meaning": "Liis"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "alles",
+          "base": "alles",
+          "parts": [
+            {
+              "text": "alles",
+              "meaning": "still, only"
+            }
+          ]
+        },
+        {
+          "text": "beebi",
+          "base": "beebi",
+          "parts": [
+            {
+              "text": "beebi",
+              "meaning": "baby"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema"
+      ]
+    },
+    {
+      "id": "u01-l02-s14",
+      "et": "Kas te olete Liisi vanem?",
+      "en": "Are you Liis's parent?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": [
+                "pl"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "olete",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": [
+                "2pl"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Liisi",
+          "base": "Liis",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisi",
+              "meaning": "Liis's",
+              "label": [
+                "gen"
+              ],
+              "note": "Liis, Liisi"
+            }
+          ]
+        },
+        {
+          "text": "vanem",
+          "base": "vanem",
+          "parts": [
+            {
+              "text": "vanem",
+              "meaning": "parent"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "questions",
+        "genitive"
+      ]
+    },
+    {
+      "id": "u01-l02-s15",
+      "et": "Jah, ma olen tema ema.",
+      "en": "Yes, I am her mother.",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": [
+                "1sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "tema",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "tema",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema"
+      ]
+    },
+    {
+      "id": "u01-l02-s16",
+      "et": "Minu õde Kadri on noor ja vallaline.",
+      "en": "My sister Kadri is young and single.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "Kadri",
+          "base": "Kadri",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kadri",
+              "meaning": "Kadri"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "noor",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noor",
+              "meaning": "young"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vallaline",
+          "base": "vallaline",
+          "parts": [
+            {
+              "text": "vallaline",
+              "meaning": "single, not married"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "conj-basic"
+      ]
+    },
+    {
+      "id": "u01-l02-s17",
+      "et": "See on minu onu ja tädi.",
+      "en": "This is my uncle and aunt.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "onu",
+          "base": "onu",
+          "parts": [
+            {
+              "text": "onu",
+              "meaning": "uncle"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tädi",
+          "base": "tädi",
+          "parts": [
+            {
+              "text": "tädi",
+              "meaning": "aunt"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "conj-basic"
+      ]
+    },
+    {
+      "id": "u01-l02-s18",
+      "et": "Minu sõber on väga lahke inimene.",
+      "en": "My friend is a very kind person.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "lahke",
+          "base": "lahke",
+          "parts": [
+            {
+              "text": "lahke",
+              "meaning": "kind"
+            }
+          ]
+        },
+        {
+          "text": "inimene",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimene",
+              "meaning": "person"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron"
+      ]
+    },
+    {
+      "id": "u01-l02-s19",
+      "et": "Minu perekond on suur.",
+      "en": "My family is big.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "perekond",
+          "base": "perekond",
+          "parts": [
+            {
+              "text": "perekond",
+              "meaning": "family"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron"
+      ]
+    }
+  ]
+}
