@@ -1,0 +1,1719 @@
+{
+  "id": "u01-l03",
+  "sentences": [
+    {
+      "id": "u01-l03-s01",
+      "et": "Kus sa elad?",
+      "en": "Where do you live?",
+      "words": [
+        {
+          "text": "Kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "Kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "elad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present"],
+      "notes": [
+        {
+          "pattern": "present",
+          "text": "ela-d = you live: the stem, then the ending for the person."
+        }
+      ],
+      "audio": "cba5cfb40f54a011.mp3"
+    },
+    {
+      "id": "u01-l03-s02",
+      "et": "Ma elan Tallinnas, see on kena linn.",
+      "en": "I live in Tallinn, it's a nice town.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "elan",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kena",
+          "base": "kena",
+          "parts": [
+            {
+              "text": "kena",
+              "meaning": "nice"
+            }
+          ]
+        },
+        {
+          "text": "linn",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linn",
+              "meaning": "town, city"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "case-where"],
+      "notes": [
+        {
+          "pattern": "case-where",
+          "text": "Tallinna-s = in Tallinn: -s on the genitive stem means in."
+        }
+      ],
+      "audio": "b8ad9d2430d2793e.mp3"
+    },
+    {
+      "id": "u01-l03-s03",
+      "et": "Ma elan linnas, mitte maal.",
+      "en": "I live in town, not in the country.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "elan",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "maal",
+          "base": "maa",
+          "parts": [
+            {
+              "text": "maa",
+              "meaning": "country(side)"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where"],
+      "audio": "73835cb07584a774.mp3"
+    },
+    {
+      "id": "u01-l03-s04",
+      "et": "Minu elukoht on Tallinnas.",
+      "en": "My place of residence is in Tallinn.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "elukoht",
+          "base": "elukoht",
+          "parts": [
+            {
+              "text": "elukoht",
+              "meaning": "place of residence"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "compounds", "case-where"],
+      "audio": "da4b988f4b5ec931.mp3"
+    },
+    {
+      "id": "u01-l03-s05",
+      "et": "Kus sinu isa elab?",
+      "en": "Where does your father live?",
+      "words": [
+        {
+          "text": "Kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "Kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "isa",
+              "meaning": "father"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "genitive-pron", "present"],
+      "audio": "6fe79aec47406b2b.mp3"
+    },
+    {
+      "id": "u01-l03-s06",
+      "et": "Minu isa on pensionär, ta elab maal.",
+      "en": "My father is retired, he lives in the country.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "isa",
+              "meaning": "father"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pensionär",
+          "base": "pensionär",
+          "parts": [
+            {
+              "text": "pensionär",
+              "meaning": "pensioner, retired person"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "maal",
+          "base": "maa",
+          "parts": [
+            {
+              "text": "maa",
+              "meaning": "country(side)"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron", "present", "case-where"],
+      "audio": "f3f20f99e2688c8c.mp3"
+    },
+    {
+      "id": "u01-l03-s07",
+      "et": "Vanaema ja vanaisa? Nad elavad talus.",
+      "en": "Grandmother and grandfather? They live on a farm.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "Nad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Nad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of ta"
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "talus",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "talu",
+              "meaning": "farm"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "talus = on a farm (literally: in a farm)"
+        }
+      ],
+      "patterns": ["pronouns", "compounds", "conj-basic", "present", "case-where"],
+      "audio": "1ae7f6b11afe80bc.mp3"
+    },
+    {
+      "id": "u01-l03-s08",
+      "et": "Kus te praegu elate?",
+      "en": "Where do you live now?",
+      "words": [
+        {
+          "text": "Kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "Kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "praegu",
+          "base": "praegu",
+          "parts": [
+            {
+              "text": "praegu",
+              "meaning": "now, at the moment"
+            }
+          ]
+        },
+        {
+          "text": "elate",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present"],
+      "audio": "543f3adbe44c779c.mp3"
+    },
+    {
+      "id": "u01-l03-s09",
+      "et": "Me elame Tartus. Kena koht!",
+      "en": "We live in Tartu. A nice place!",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "elame",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Kena",
+          "base": "kena",
+          "parts": [
+            {
+              "text": "Kena",
+              "meaning": "nice"
+            }
+          ]
+        },
+        {
+          "text": "koht",
+          "base": "koht",
+          "parts": [
+            {
+              "text": "koht",
+              "meaning": "place"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where"],
+      "audio": "f37c0ff953eea5d4.mp3"
+    },
+    {
+      "id": "u01-l03-s10",
+      "et": "Minu sõber ja tema pere elavad Pärnus.",
+      "en": "My friend and his family live in Pärnu.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tema",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "tema",
+              "meaning": "his, her",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pere",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "Pärnus",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "conj-basic", "present", "case-where"],
+      "audio": "e7db82c67cc7706b.mp3"
+    },
+    {
+      "id": "u01-l03-s11",
+      "et": "Pärnu on väga ilus koht.",
+      "en": "Pärnu is a very beautiful place.",
+      "words": [
+        {
+          "text": "Pärnu",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "koht",
+          "base": "koht",
+          "parts": [
+            {
+              "text": "koht",
+              "meaning": "place"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"],
+      "audio": "612e121611ae53cb.mp3"
+    },
+    {
+      "id": "u01-l03-s12",
+      "et": "Kas nende perekond elab ka Eestis?",
+      "en": "Does their family live in Estonia too?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "nende",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nende",
+              "meaning": "their",
+              "label": ["pl", "gen"],
+              "note": "plural of tema"
+            }
+          ]
+        },
+        {
+          "text": "perekond",
+          "base": "perekond",
+          "parts": [
+            {
+              "text": "perekond",
+              "meaning": "family"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "genitive-pron", "conj-basic", "present", "case-where"],
+      "audio": "8889d29bd49e4479.mp3"
+    },
+    {
+      "id": "u01-l03-s13",
+      "et": "Kas te töötate? Ei, ma olen pensionär.",
+      "en": "Do you work? No, I'm retired.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "töötate",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pensionär",
+          "base": "pensionär",
+          "parts": [
+            {
+              "text": "pensionär",
+              "meaning": "pensioner, retired person"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present"],
+      "audio": "a70c7e992e9fd320.mp3"
+    },
+    {
+      "id": "u01-l03-s14",
+      "et": "Ma töötan kodus, mees töötab linnas.",
+      "en": "I work at home, my husband works in town.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "töötan",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mees",
+          "base": "mees",
+          "parts": [
+            {
+              "text": "mees",
+              "meaning": "man, husband"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where"],
+      "audio": "3c534a7065cf71f4.mp3"
+    },
+    {
+      "id": "u01-l03-s15",
+      "et": "Kus sina praegu oled? On juba öö!",
+      "en": "Where are you now? It's already night!",
+      "words": [
+        {
+          "text": "Kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "Kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "sina",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sina",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "praegu",
+          "base": "praegu",
+          "parts": [
+            {
+              "text": "praegu",
+              "meaning": "now, at the moment"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "On",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "On",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "öö",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema"],
+      "audio": "765987a4c1308826.mp3"
+    },
+    {
+      "id": "u01-l03-s16",
+      "et": "Me oleme peaaegu kodus.",
+      "en": "We're almost home.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "oleme",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "peaaegu",
+          "base": "peaaegu",
+          "parts": [
+            {
+              "text": "peaaegu",
+              "meaning": "almost"
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where"],
+      "audio": "4220886c0205e4a6.mp3"
+    },
+    {
+      "id": "u01-l03-s17",
+      "et": "Mari on noor, aga juba abielus.",
+      "en": "Mari is young, but already married.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "noor",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noor",
+              "meaning": "young"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "abielus",
+          "base": "abielu",
+          "parts": [
+            {
+              "text": "abielu",
+              "meaning": "marriage"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "abielus = married"
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"],
+      "audio": "1069bffb5b707181.mp3"
+    },
+    {
+      "id": "u01-l03-s18",
+      "et": "Kati on koolis, tema vanem on tööl.",
+      "en": "Kati is at school, her parent is at work.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tema",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "tema",
+              "meaning": "his, her",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vanem",
+          "base": "vanem",
+          "parts": [
+            {
+              "text": "vanem",
+              "meaning": "parent"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tööl",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where"],
+      "audio": "e10831861cd18a68.mp3"
+    },
+    {
+      "id": "u01-l03-s19",
+      "et": "Minu naine töötab poes, mitte koolis.",
+      "en": "My wife works in a shop, not at a school.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "naine",
+          "base": "naine",
+          "parts": [
+            {
+              "text": "naine",
+              "meaning": "woman, wife"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-where"],
+      "audio": "3331168c16332a67.mp3"
+    },
+    {
+      "id": "u01-l03-s20",
+      "et": "Me töötame linnas, aga elame maal.",
+      "en": "We work in town, but live in the country.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "töötame",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "elame",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "maal",
+          "base": "maa",
+          "parts": [
+            {
+              "text": "maa",
+              "meaning": "country(side)"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-where"],
+      "audio": "5eff2707ca1cf9a7.mp3"
+    },
+    {
+      "id": "u01-l03-s21",
+      "et": "Kus nemad elavad? Nende kodu on maal.",
+      "en": "Where do they live? Their home is in the country.",
+      "words": [
+        {
+          "text": "Kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "Kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "nemad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nemad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of tema"
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "Nende",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Nende",
+              "meaning": "their",
+              "label": ["pl", "gen"],
+              "note": "plural of tema"
+            }
+          ]
+        },
+        {
+          "text": "kodu",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "maal",
+          "base": "maa",
+          "parts": [
+            {
+              "text": "maa",
+              "meaning": "country(side)"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron", "present", "case-where"],
+      "audio": "031bb3a6f14ca990.mp3"
+    },
+    {
+      "id": "u01-l03-s22",
+      "et": "Kes nemad on? Kati ja Mart.",
+      "en": "Who are they? Kati and Mart.",
+      "words": [
+        {
+          "text": "Kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "nemad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nemad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of tema"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic"],
+      "audio": "f6c5e0296a49214a.mp3"
+    }
+  ]
+}

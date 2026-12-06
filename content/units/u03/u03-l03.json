@@ -1,0 +1,1677 @@
+{
+  "id": "u03-l03",
+  "sentences": [
+    {
+      "id": "u03-l03-s01",
+      "et": "Lähen bussiga tööle, kokk jalgrattaga.",
+      "en": "I go to work by bus, the cook by bike.",
+      "words": [
+        {
+          "text": "Lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "Lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "bussiga",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kokk",
+          "base": "kokk",
+          "parts": [
+            {
+              "text": "kokk",
+              "meaning": "cook"
+            }
+          ]
+        },
+        {
+          "text": "jalgrattaga",
+          "base": "jalgratas",
+          "parts": [
+            {
+              "text": "jalgratta",
+              "meaning": "bicycle"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-motion", "ga"],
+      "notes": [
+        {
+          "pattern": "ga",
+          "text": "bussi-ga = by bus: -ga on the genitive stem means with or by (Anna-ga = with Anna)."
+        }
+      ],
+      "audio": "fff3e3ef62dc6467.mp3"
+    },
+    {
+      "id": "u03-l03-s02",
+      "et": "Arst sõidab autoga, insener trammiga.",
+      "en": "The doctor goes by car, the engineer by tram.",
+      "words": [
+        {
+          "text": "Arst",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "Arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "autoga",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "insener",
+          "base": "insener",
+          "parts": [
+            {
+              "text": "insener",
+              "meaning": "engineer"
+            }
+          ]
+        },
+        {
+          "text": "trammiga",
+          "base": "tramm",
+          "parts": [
+            {
+              "text": "trammi",
+              "meaning": "tram"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "ga"],
+      "audio": "a47e3c9d71045df0.mp3"
+    },
+    {
+      "id": "u03-l03-s03",
+      "et": "Anna jääb hiljaks, rong on aeglane.",
+      "en": "Anna is late, the train is slow.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "jääb",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "stay"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hiljaks",
+          "base": "hiljaks",
+          "parts": [
+            {
+              "text": "hiljaks",
+              "meaning": "late (jääma hiljaks = be late)"
+            }
+          ]
+        },
+        {
+          "text": "rong",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rong",
+              "meaning": "train"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "aeglane",
+          "base": "aeglane",
+          "parts": [
+            {
+              "text": "aeglane",
+              "meaning": "slow"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present"],
+      "audio": "602fb4dc047edbdd.mp3"
+    },
+    {
+      "id": "u03-l03-s04",
+      "et": "Kati käib koolis jala, Mart jalgrattaga.",
+      "en": "Kati walks to school, Mart cycles.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "käib",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jala",
+          "base": "jala",
+          "parts": [
+            {
+              "text": "jala",
+              "meaning": "on foot"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "jalgrattaga",
+          "base": "jalgratas",
+          "parts": [
+            {
+              "text": "jalgratta",
+              "meaning": "bicycle"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where", "ga"],
+      "audio": "251af848ae7e32b3.mp3"
+    },
+    {
+      "id": "u03-l03-s05",
+      "et": "Kellega sa töötad? Firma juhiga.",
+      "en": "Who do you work with? With the head of the firm.",
+      "words": [
+        {
+          "text": "Kellega",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kelle",
+              "meaning": "who"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "töötad",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Firma",
+          "base": "firma",
+          "parts": [
+            {
+              "text": "Firma",
+              "meaning": "firm's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juhiga",
+          "base": "juht",
+          "parts": [
+            {
+              "text": "juhi",
+              "meaning": "manager, driver"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "q-cases", "ga"],
+      "audio": "7cfabd2534231ec1.mp3"
+    },
+    {
+      "id": "u03-l03-s06",
+      "et": "Mari kõnnib tööle ja kuulab raadiot.",
+      "en": "Mari walks to work and listens to the radio.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "kõnnib",
+          "base": "kõndima",
+          "parts": [
+            {
+              "text": "kõnni",
+              "meaning": "walk"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kuulab",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "raadiot",
+          "base": "raadio",
+          "parts": [
+            {
+              "text": "raadio",
+              "meaning": "radio"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "part-object"],
+      "audio": "c50f86ec56b834c5.mp3"
+    },
+    {
+      "id": "u03-l03-s07",
+      "et": "Täna sõidan jälle taksoga, buss ei tule.",
+      "en": "Today I take a taxi again, the bus isn't coming.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "sõidan",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "taksoga",
+          "base": "takso",
+          "parts": [
+            {
+              "text": "takso",
+              "meaning": "taxi"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "buss",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "buss",
+              "meaning": "bus"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tule",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "neg-verb", "ga"],
+      "audio": "b1f8d784a0906f50.mp3"
+    },
+    {
+      "id": "u03-l03-s08",
+      "et": "Foori juures ootan kaua, see on probleem.",
+      "en": "At the traffic light I wait a long time, that's a problem.",
+      "words": [
+        {
+          "text": "Foori",
+          "base": "foor",
+          "parts": [
+            {
+              "text": "Foori",
+              "meaning": "traffic light",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        },
+        {
+          "text": "ootan",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaua",
+          "base": "kaua",
+          "parts": [
+            {
+              "text": "kaua",
+              "meaning": "long, for a long time"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "probleem",
+          "base": "probleem",
+          "parts": [
+            {
+              "text": "probleem",
+              "meaning": "problem"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "postpositions"],
+      "audio": "abec93495cabac74.mp3"
+    },
+    {
+      "id": "u03-l03-s09",
+      "et": "Ettevõte asub kesklinnas, trammiga kümme minutit.",
+      "en": "The company is in the centre, ten minutes by tram.",
+      "words": [
+        {
+          "text": "Ettevõte",
+          "base": "ettevõte",
+          "parts": [
+            {
+              "text": "Ettevõte",
+              "meaning": "company"
+            }
+          ]
+        },
+        {
+          "text": "asub",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kesklinnas",
+          "base": "kesklinn",
+          "parts": [
+            {
+              "text": "kesklinna",
+              "meaning": "city centre"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "trammiga",
+          "base": "tramm",
+          "parts": [
+            {
+              "text": "trammi",
+              "meaning": "tram"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "minutit",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where", "numbers", "part-number", "ga"],
+      "audio": "28b75071062198ea.mp3"
+    },
+    {
+      "id": "u03-l03-s10",
+      "et": "Hommikune buss on kiire, õhtune tuleb harva.",
+      "en": "The morning bus is quick, the evening one comes rarely.",
+      "words": [
+        {
+          "text": "Hommikune",
+          "base": "hommikune",
+          "parts": [
+            {
+              "text": "Hommikune",
+              "meaning": "morning (adj)"
+            }
+          ]
+        },
+        {
+          "text": "buss",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "buss",
+              "meaning": "bus"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kiire",
+          "base": "kiire",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast, busy"
+            }
+          ]
+        },
+        {
+          "text": "õhtune",
+          "base": "õhtune",
+          "parts": [
+            {
+              "text": "õhtune",
+              "meaning": "evening (adj)"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "harva",
+          "base": "harva",
+          "parts": [
+            {
+              "text": "harva",
+              "meaning": "rarely"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present"],
+      "audio": "d4476712a44cbf7c.mp3"
+    },
+    {
+      "id": "u03-l03-s11",
+      "et": "Bussijuht ja trammijuht on sõbralikud, taksojuht ka.",
+      "en": "The bus driver and the tram driver are friendly, the taxi driver too.",
+      "words": [
+        {
+          "text": "Bussijuht",
+          "base": "bussijuht",
+          "parts": [
+            {
+              "text": "Bussijuht",
+              "meaning": "bus driver"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "trammijuht",
+          "base": "trammijuht",
+          "parts": [
+            {
+              "text": "trammijuht",
+              "meaning": "tram driver"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sõbralikud",
+          "base": "sõbralik",
+          "parts": [
+            {
+              "text": "sõbraliku",
+              "meaning": "friendly"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "taksojuht",
+          "base": "taksojuht",
+          "parts": [
+            {
+              "text": "taksojuht",
+              "meaning": "taxi driver"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"],
+      "audio": "dbbfdb781b668b08.mp3"
+    },
+    {
+      "id": "u03-l03-s12",
+      "et": "Millega sa sõidad? Mõnikord jalgrattaga, harva rongiga.",
+      "en": "How do you travel? Sometimes by bike, rarely by train.",
+      "words": [
+        {
+          "text": "Millega",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mille",
+              "meaning": "what"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "sõidad",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Mõnikord",
+          "base": "mõnikord",
+          "parts": [
+            {
+              "text": "Mõnikord",
+              "meaning": "sometimes"
+            }
+          ]
+        },
+        {
+          "text": "jalgrattaga",
+          "base": "jalgratas",
+          "parts": [
+            {
+              "text": "jalgratta",
+              "meaning": "bicycle"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "harva",
+          "base": "harva",
+          "parts": [
+            {
+              "text": "harva",
+              "meaning": "rarely"
+            }
+          ]
+        },
+        {
+          "text": "rongiga",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "compounds", "present", "q-cases", "ga"],
+      "audio": "e9a8719248364826.mp3"
+    },
+    {
+      "id": "u03-l03-s13",
+      "et": "Kas sul on sõidukaart? Ei, käin jalgsi.",
+      "en": "Do you have a travel card? No, I walk.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sõidukaart",
+          "base": "sõidukaart",
+          "parts": [
+            {
+              "text": "sõidukaart",
+              "meaning": "travel card"
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "käin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jalgsi",
+          "base": "jalgsi",
+          "parts": [
+            {
+              "text": "jalgsi",
+              "meaning": "on foot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "mul-on"],
+      "audio": "26215cd110adba61.mp3"
+    },
+    {
+      "id": "u03-l03-s14",
+      "et": "Ülemus sõidab tihti taksoga, taksojuht ootab.",
+      "en": "The boss often takes a taxi, the taxi driver waits.",
+      "words": [
+        {
+          "text": "Ülemus",
+          "base": "ülemus",
+          "parts": [
+            {
+              "text": "Ülemus",
+              "meaning": "boss"
+            }
+          ]
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tihti",
+          "base": "tihti",
+          "parts": [
+            {
+              "text": "tihti",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "taksoga",
+          "base": "takso",
+          "parts": [
+            {
+              "text": "takso",
+              "meaning": "taxi"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "taksojuht",
+          "base": "taksojuht",
+          "parts": [
+            {
+              "text": "taksojuht",
+              "meaning": "taxi driver"
+            }
+          ]
+        },
+        {
+          "text": "ootab",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "ga"],
+      "audio": "65fe1ae697a21291.mp3"
+    },
+    {
+      "id": "u03-l03-s15",
+      "et": "Trammijuht puhkab, tramm läheb varsti tagasi.",
+      "en": "The tram driver is resting, the tram goes back soon.",
+      "words": [
+        {
+          "text": "Trammijuht",
+          "base": "trammijuht",
+          "parts": [
+            {
+              "text": "Trammijuht",
+              "meaning": "tram driver"
+            }
+          ]
+        },
+        {
+          "text": "puhkab",
+          "base": "puhkama",
+          "parts": [
+            {
+              "text": "puhka",
+              "meaning": "rest"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tramm",
+          "base": "tramm",
+          "parts": [
+            {
+              "text": "tramm",
+              "meaning": "tram"
+            }
+          ]
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "varsti",
+          "base": "varsti",
+          "parts": [
+            {
+              "text": "varsti",
+              "meaning": "soon"
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "particle-verbs"],
+      "audio": "9d4e9bd1dd456a4e.mp3"
+    },
+    {
+      "id": "u03-l03-s16",
+      "et": "Kas sa käid tööl iga päev?",
+      "en": "Do you go to work every day?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "käid",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööl",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "case-where"],
+      "audio": "c9e924b0c0eabc48.mp3"
+    },
+    {
+      "id": "u03-l03-s17",
+      "et": "Trammis ja bussis kasutan sõidukaarti.",
+      "en": "On the tram and the bus I use a travel card.",
+      "words": [
+        {
+          "text": "Trammis",
+          "base": "tramm",
+          "parts": [
+            {
+              "text": "Trammi",
+              "meaning": "tram"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "bussis",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kasutan",
+          "base": "kasutama",
+          "parts": [
+            {
+              "text": "kasuta",
+              "meaning": "use"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sõidukaarti",
+          "base": "sõidukaart",
+          "parts": [
+            {
+              "text": "sõidukaarti",
+              "meaning": "travel card",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object"],
+      "audio": "deb6e7964905031d.mp3"
+    },
+    {
+      "id": "u03-l03-s18",
+      "et": "Autojuht ja bussijuht ootavad foori juures.",
+      "en": "The driver and the bus driver wait at the traffic light.",
+      "words": [
+        {
+          "text": "Autojuht",
+          "base": "autojuht",
+          "parts": [
+            {
+              "text": "Autojuht",
+              "meaning": "driver"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "bussijuht",
+          "base": "bussijuht",
+          "parts": [
+            {
+              "text": "bussijuht",
+              "meaning": "bus driver"
+            }
+          ]
+        },
+        {
+          "text": "ootavad",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "foori",
+          "base": "foor",
+          "parts": [
+            {
+              "text": "foori",
+              "meaning": "traffic light",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "postpositions"],
+      "audio": "988da1ee3c4a0c10.mp3"
+    },
+    {
+      "id": "u03-l03-s19",
+      "et": "Sageli sõidan jalgrattaga, mõnikord kõnnin jalgsi.",
+      "en": "I often cycle, sometimes I walk.",
+      "words": [
+        {
+          "text": "Sageli",
+          "base": "sageli",
+          "parts": [
+            {
+              "text": "Sageli",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "sõidan",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jalgrattaga",
+          "base": "jalgratas",
+          "parts": [
+            {
+              "text": "jalgratta",
+              "meaning": "bicycle"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "mõnikord",
+          "base": "mõnikord",
+          "parts": [
+            {
+              "text": "mõnikord",
+              "meaning": "sometimes"
+            }
+          ]
+        },
+        {
+          "text": "kõnnin",
+          "base": "kõndima",
+          "parts": [
+            {
+              "text": "kõnni",
+              "meaning": "walk"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jalgsi",
+          "base": "jalgsi",
+          "parts": [
+            {
+              "text": "jalgsi",
+              "meaning": "on foot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "ga"],
+      "audio": "e42d895bbea676aa.mp3"
+    },
+    {
+      "id": "u03-l03-s20",
+      "et": "Kellega sa lõunatad? Kolleegiga, töökaaslasega.",
+      "en": "Who do you have lunch with? With a colleague, a co-worker.",
+      "words": [
+        {
+          "text": "Kellega",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kelle",
+              "meaning": "who"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "lõunatad",
+          "base": "lõunatama",
+          "parts": [
+            {
+              "text": "lõunata",
+              "meaning": "have lunch"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Kolleegiga",
+          "base": "kolleeg",
+          "parts": [
+            {
+              "text": "Kolleegi",
+              "meaning": "colleague"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "töökaaslasega",
+          "base": "töökaaslane",
+          "parts": [
+            {
+              "text": "töökaaslase",
+              "meaning": "co-worker"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "compounds", "present", "q-cases", "ga"],
+      "audio": "990724b6aba60cc8.mp3"
+    }
+  ]
+}

@@ -1,0 +1,1792 @@
+{
+  "id": "u02-l05",
+  "sentences": [
+    {
+      "id": "u02-l05-s01",
+      "et": "Meie maja asub vaikses rahulikus piirkonnas.",
+      "en": "Our house is in a quiet, calm area.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "maja",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house"
+            }
+          ]
+        },
+        {
+          "text": "asub",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vaikses",
+          "base": "vaikne",
+          "parts": [
+            {
+              "text": "vaikse",
+              "meaning": "quiet"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "rahulikus",
+          "base": "rahulik",
+          "parts": [
+            {
+              "text": "rahuliku",
+              "meaning": "calm"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "piirkonnas",
+          "base": "piirkond",
+          "parts": [
+            {
+              "text": "piirkonna",
+              "meaning": "area"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-where", "adj-agree"],
+      "notes": [
+        {
+          "pattern": "adj-agree",
+          "text": "vaikse-s rahuliku-s piirkonna-s = in a quiet, calm area: the adjective takes the same ending as its noun."
+        }
+      ],
+      "audio": "e0c25e33809f77bd.mp3"
+    },
+    {
+      "id": "u02-l05-s02",
+      "et": "Me kolime suurde moodsasse kortermajja.",
+      "en": "We are moving into a big modern block of flats.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kolime",
+          "base": "kolima",
+          "parts": [
+            {
+              "text": "koli",
+              "meaning": "move (house)"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "suurde",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "de",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "moodsasse",
+          "base": "moodne",
+          "parts": [
+            {
+              "text": "moodsa",
+              "meaning": "modern"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "kortermajja",
+          "base": "kortermaja",
+          "parts": [
+            {
+              "text": "kortermajja",
+              "meaning": "block of flats",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "short-illative", "adj-agree"],
+      "audio": "9825dfe33f77bbe5.mp3"
+    },
+    {
+      "id": "u02-l05-s03",
+      "et": "Selles majas on lift, kelder ja pööning.",
+      "en": "This house has a lift, a cellar and an attic.",
+      "words": [
+        {
+          "text": "Selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "majas",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lift",
+          "base": "lift",
+          "parts": [
+            {
+              "text": "lift",
+              "meaning": "lift"
+            }
+          ]
+        },
+        {
+          "text": "kelder",
+          "base": "kelder",
+          "parts": [
+            {
+              "text": "kelder",
+              "meaning": "cellar"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pööning",
+          "base": "pööning",
+          "parts": [
+            {
+              "text": "pööning",
+              "meaning": "attic"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential", "demonstratives"],
+      "notes": [
+        {
+          "pattern": "demonstratives",
+          "text": "selle-s majas = in this house: see takes the noun's ending (selles, sellel, sellest)."
+        }
+      ],
+      "audio": "f6e2305cc0c149c0.mp3"
+    },
+    {
+      "id": "u02-l05-s04",
+      "et": "Sellel tänaval on kirik, kool ja tehas.",
+      "en": "On this street there is a church, a school and a factory.",
+      "words": [
+        {
+          "text": "Sellel",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tänaval",
+          "base": "tänav",
+          "parts": [
+            {
+              "text": "tänava",
+              "meaning": "street"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kirik",
+          "base": "kirik",
+          "parts": [
+            {
+              "text": "kirik",
+              "meaning": "church"
+            }
+          ]
+        },
+        {
+          "text": "kool",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kool",
+              "meaning": "school"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tehas",
+          "base": "tehas",
+          "parts": [
+            {
+              "text": "tehas",
+              "meaning": "factory"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential", "demonstratives"],
+      "audio": "fb8e519cc332b265.mp3"
+    },
+    {
+      "id": "u02-l05-s05",
+      "et": "Meil on kolmetoaline korter, mitte kahetoaline.",
+      "en": "We have a three-room flat, not a two-room one.",
+      "words": [
+        {
+          "text": "Meil",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kolmetoaline",
+          "base": "kolmetoaline",
+          "parts": [
+            {
+              "text": "kolmetoaline",
+              "meaning": "three-room"
+            }
+          ]
+        },
+        {
+          "text": "korter",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korter",
+              "meaning": "flat"
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "kahetoaline",
+          "base": "kahetoaline",
+          "parts": [
+            {
+              "text": "kahetoaline",
+              "meaning": "two-room"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "adj-suffix"],
+      "notes": [
+        {
+          "pattern": "adj-suffix",
+          "text": "kolme-toa-line = three-room: -line makes an adjective from a noun; -lik does too (rahu-lik = calm)."
+        }
+      ],
+      "audio": "edc446fbad6afbc5.mp3"
+    },
+    {
+      "id": "u02-l05-s06",
+      "et": "Selles ühetoalises korteris on üsna soe.",
+      "en": "It's quite warm in this one-room flat.",
+      "words": [
+        {
+          "text": "Selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ühetoalises",
+          "base": "ühetoaline",
+          "parts": [
+            {
+              "text": "ühetoalise",
+              "meaning": "one-room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "korteris",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korteri",
+              "meaning": "flat"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "üsna",
+          "base": "üsna",
+          "parts": [
+            {
+              "text": "üsna",
+              "meaning": "quite"
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "adj-agree", "demonstratives", "adj-suffix"],
+      "audio": "2ea6210d293ecf6b.mp3"
+    },
+    {
+      "id": "u02-l05-s07",
+      "et": "Köök on üsna lai ja praktiline.",
+      "en": "The kitchen is quite wide and practical.",
+      "words": [
+        {
+          "text": "Köök",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "Köök",
+              "meaning": "kitchen"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "üsna",
+          "base": "üsna",
+          "parts": [
+            {
+              "text": "üsna",
+              "meaning": "quite"
+            }
+          ]
+        },
+        {
+          "text": "lai",
+          "base": "lai",
+          "parts": [
+            {
+              "text": "lai",
+              "meaning": "wide"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "praktiline",
+          "base": "praktiline",
+          "parts": [
+            {
+              "text": "praktiline",
+              "meaning": "practical"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"],
+      "audio": "8173870d18a81ab3.mp3"
+    },
+    {
+      "id": "u02-l05-s08",
+      "et": "Elutuba on päris avar ja ruumikas.",
+      "en": "The living room is really spacious and roomy.",
+      "words": [
+        {
+          "text": "Elutuba",
+          "base": "elutuba",
+          "parts": [
+            {
+              "text": "Elutuba",
+              "meaning": "living room"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "päris",
+          "base": "päris",
+          "parts": [
+            {
+              "text": "päris",
+              "meaning": "quite, really"
+            }
+          ]
+        },
+        {
+          "text": "avar",
+          "base": "avar",
+          "parts": [
+            {
+              "text": "avar",
+              "meaning": "spacious"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ruumikas",
+          "base": "ruumikas",
+          "parts": [
+            {
+              "text": "ruumikas",
+              "meaning": "roomy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic"],
+      "audio": "23807e4079400062.mp3"
+    },
+    {
+      "id": "u02-l05-s09",
+      "et": "Selline kaasaegne korter on liiga kallis.",
+      "en": "A modern flat like that is too expensive.",
+      "words": [
+        {
+          "text": "Selline",
+          "base": "selline",
+          "parts": [
+            {
+              "text": "Selline",
+              "meaning": "such, like this"
+            }
+          ]
+        },
+        {
+          "text": "kaasaegne",
+          "base": "kaasaegne",
+          "parts": [
+            {
+              "text": "kaasaegne",
+              "meaning": "modern, up to date"
+            }
+          ]
+        },
+        {
+          "text": "korter",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korter",
+              "meaning": "flat"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "kallis",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "kallis",
+              "meaning": "expensive"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "demonstratives"],
+      "audio": "ea66d237d61b4440.mp3"
+    },
+    {
+      "id": "u02-l05-s10",
+      "et": "Ma tahan sellist hubast kolmetoalist korterit.",
+      "en": "I want a cosy three-room flat like that.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sellist",
+          "base": "selline",
+          "parts": [
+            {
+              "text": "sellis",
+              "meaning": "such, like this"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "hubast",
+          "base": "hubane",
+          "parts": [
+            {
+              "text": "hubas",
+              "meaning": "cosy"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kolmetoalist",
+          "base": "kolmetoaline",
+          "parts": [
+            {
+              "text": "kolmetoalis",
+              "meaning": "three-room"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "korterit",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korteri",
+              "meaning": "flat"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "adj-agree", "demonstratives"],
+      "audio": "001620c85bbd1ea0.mp3"
+    },
+    {
+      "id": "u02-l05-s11",
+      "et": "Maantee on lai ja lärmakas, aga turvaline.",
+      "en": "The road is wide and noisy, but safe.",
+      "words": [
+        {
+          "text": "Maantee",
+          "base": "maantee",
+          "parts": [
+            {
+              "text": "Maantee",
+              "meaning": "road, highway"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lai",
+          "base": "lai",
+          "parts": [
+            {
+              "text": "lai",
+              "meaning": "wide"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lärmakas",
+          "base": "lärmakas",
+          "parts": [
+            {
+              "text": "lärmakas",
+              "meaning": "noisy"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "turvaline",
+          "base": "turvaline",
+          "parts": [
+            {
+              "text": "turvaline",
+              "meaning": "safe"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"],
+      "audio": "03ee1d28fe239bb4.mp3"
+    },
+    {
+      "id": "u02-l05-s12",
+      "et": "Vannituba on puhas, kraanikauss on räpane.",
+      "en": "The bathroom is clean, the sink is dirty.",
+      "words": [
+        {
+          "text": "Vannituba",
+          "base": "vannituba",
+          "parts": [
+            {
+              "text": "Vannituba",
+              "meaning": "bathroom"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "puhas",
+          "base": "puhas",
+          "parts": [
+            {
+              "text": "puhas",
+              "meaning": "clean"
+            }
+          ]
+        },
+        {
+          "text": "kraanikauss",
+          "base": "kraanikauss",
+          "parts": [
+            {
+              "text": "kraanikauss",
+              "meaning": "sink"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "räpane",
+          "base": "räpane",
+          "parts": [
+            {
+              "text": "räpane",
+              "meaning": "dirty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds"],
+      "audio": "bcfd4c0629b17661.mp3"
+    },
+    {
+      "id": "u02-l05-s13",
+      "et": "Selles kitsas esikus on nagi ja kingakapp.",
+      "en": "In this narrow hall there is a coat rack and a shoe cupboard.",
+      "words": [
+        {
+          "text": "Selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kitsas",
+          "base": "kitsas",
+          "parts": [
+            {
+              "text": "kitsa",
+              "meaning": "narrow"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "esikus",
+          "base": "esik",
+          "parts": [
+            {
+              "text": "esiku",
+              "meaning": "hall"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "nagi",
+          "base": "nagi",
+          "parts": [
+            {
+              "text": "nagi",
+              "meaning": "coat rack"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kingakapp",
+          "base": "kingakapp",
+          "parts": [
+            {
+              "text": "kingakapp",
+              "meaning": "shoe cupboard"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "existential",
+        "adj-agree",
+        "demonstratives"
+      ],
+      "audio": "fdef6b96efb98d50.mp3"
+    },
+    {
+      "id": "u02-l05-s14",
+      "et": "Selles toas on külm, küte ei tööta.",
+      "en": "It's cold in this room, the heating doesn't work.",
+      "words": [
+        {
+          "text": "Selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "toas",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "toa",
+              "meaning": "room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        },
+        {
+          "text": "küte",
+          "base": "küte",
+          "parts": [
+            {
+              "text": "küte",
+              "meaning": "heating"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tööta",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "neg-verb", "demonstratives"],
+      "audio": "e86940d731d3a953.mp3"
+    },
+    {
+      "id": "u02-l05-s15",
+      "et": "Toa keskel on pehme mugav diivan.",
+      "en": "In the middle of the room there is a soft comfortable sofa.",
+      "words": [
+        {
+          "text": "Toa",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "Toa",
+              "meaning": "room",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "keskel",
+          "base": "keskel",
+          "parts": [
+            {
+              "text": "keskel",
+              "meaning": "in the middle of"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pehme",
+          "base": "pehme",
+          "parts": [
+            {
+              "text": "pehme",
+              "meaning": "soft"
+            }
+          ]
+        },
+        {
+          "text": "mugav",
+          "base": "mugav",
+          "parts": [
+            {
+              "text": "mugav",
+              "meaning": "comfortable"
+            }
+          ]
+        },
+        {
+          "text": "diivan",
+          "base": "diivan",
+          "parts": [
+            {
+              "text": "diivan",
+              "meaning": "sofa"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "existential", "postpositions"],
+      "audio": "d78e6e1496693054.mp3"
+    },
+    {
+      "id": "u02-l05-s16",
+      "et": "Parkett on must, lagi on madal.",
+      "en": "The parquet is dirty, the ceiling is low.",
+      "words": [
+        {
+          "text": "Parkett",
+          "base": "parkett",
+          "parts": [
+            {
+              "text": "Parkett",
+              "meaning": "parquet"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "must",
+          "base": "must",
+          "parts": [
+            {
+              "text": "must",
+              "meaning": "dirty"
+            }
+          ]
+        },
+        {
+          "text": "lagi",
+          "base": "lagi",
+          "parts": [
+            {
+              "text": "lagi",
+              "meaning": "ceiling"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "madal",
+          "base": "madal",
+          "parts": [
+            {
+              "text": "madal",
+              "meaning": "low"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"],
+      "audio": "92fe84491c427e82.mp3"
+    },
+    {
+      "id": "u02-l05-s17",
+      "et": "Lastetuba on armas, hele ja ruumikas.",
+      "en": "The children's room is sweet, bright and roomy.",
+      "words": [
+        {
+          "text": "Lastetuba",
+          "base": "lastetuba",
+          "parts": [
+            {
+              "text": "Lastetuba",
+              "meaning": "children's room"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "armas",
+          "base": "armas",
+          "parts": [
+            {
+              "text": "armas",
+              "meaning": "sweet, lovely"
+            }
+          ]
+        },
+        {
+          "text": "hele",
+          "base": "hele",
+          "parts": [
+            {
+              "text": "hele",
+              "meaning": "bright, light"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ruumikas",
+          "base": "ruumikas",
+          "parts": [
+            {
+              "text": "ruumikas",
+              "meaning": "roomy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"],
+      "audio": "5efbf7e5c884bc1d.mp3"
+    },
+    {
+      "id": "u02-l05-s18",
+      "et": "Köök on moodne, nõudepesumasin on kaasaegne.",
+      "en": "The kitchen is modern, the dishwasher is up to date.",
+      "words": [
+        {
+          "text": "Köök",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "Köök",
+              "meaning": "kitchen"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "moodne",
+          "base": "moodne",
+          "parts": [
+            {
+              "text": "moodne",
+              "meaning": "modern"
+            }
+          ]
+        },
+        {
+          "text": "nõudepesumasin",
+          "base": "nõudepesumasin",
+          "parts": [
+            {
+              "text": "nõudepesumasin",
+              "meaning": "dishwasher"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kaasaegne",
+          "base": "kaasaegne",
+          "parts": [
+            {
+              "text": "kaasaegne",
+              "meaning": "modern, up to date"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"],
+      "audio": "42f21ccffbb4f6fa.mp3"
+    },
+    {
+      "id": "u02-l05-s19",
+      "et": "Nii lai aknalaud ja nii kaasaegne köök!",
+      "en": "Such a wide windowsill and such a modern kitchen!",
+      "words": [
+        {
+          "text": "Nii",
+          "base": "nii",
+          "parts": [
+            {
+              "text": "Nii",
+              "meaning": "so, such"
+            }
+          ]
+        },
+        {
+          "text": "lai",
+          "base": "lai",
+          "parts": [
+            {
+              "text": "lai",
+              "meaning": "wide"
+            }
+          ]
+        },
+        {
+          "text": "aknalaud",
+          "base": "aknalaud",
+          "parts": [
+            {
+              "text": "aknalaud",
+              "meaning": "windowsill"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nii",
+          "base": "nii",
+          "parts": [
+            {
+              "text": "nii",
+              "meaning": "so, such"
+            }
+          ]
+        },
+        {
+          "text": "kaasaegne",
+          "base": "kaasaegne",
+          "parts": [
+            {
+              "text": "kaasaegne",
+              "meaning": "modern, up to date"
+            }
+          ]
+        },
+        {
+          "text": "köök",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "köök",
+              "meaning": "kitchen"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic"],
+      "audio": "3a5492737c722f04.mp3"
+    },
+    {
+      "id": "u02-l05-s20",
+      "et": "Räpane köök on nii kole!",
+      "en": "A dirty kitchen is so ugly!",
+      "words": [
+        {
+          "text": "Räpane",
+          "base": "räpane",
+          "parts": [
+            {
+              "text": "Räpane",
+              "meaning": "dirty"
+            }
+          ]
+        },
+        {
+          "text": "köök",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "köök",
+              "meaning": "kitchen"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "nii",
+          "base": "nii",
+          "parts": [
+            {
+              "text": "nii",
+              "meaning": "so, such"
+            }
+          ]
+        },
+        {
+          "text": "kole",
+          "base": "kole",
+          "parts": [
+            {
+              "text": "kole",
+              "meaning": "ugly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"],
+      "audio": "a4e1b5834603f971.mp3"
+    },
+    {
+      "id": "u02-l05-s21",
+      "et": "Vasakul on avar esik, paremal pisike kabinet.",
+      "en": "On the left is a spacious hall, on the right a tiny study.",
+      "words": [
+        {
+          "text": "Vasakul",
+          "base": "vasakul",
+          "parts": [
+            {
+              "text": "Vasakul",
+              "meaning": "on the left"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "avar",
+          "base": "avar",
+          "parts": [
+            {
+              "text": "avar",
+              "meaning": "spacious"
+            }
+          ]
+        },
+        {
+          "text": "esik",
+          "base": "esik",
+          "parts": [
+            {
+              "text": "esik",
+              "meaning": "hall"
+            }
+          ]
+        },
+        {
+          "text": "paremal",
+          "base": "paremal",
+          "parts": [
+            {
+              "text": "paremal",
+              "meaning": "on the right"
+            }
+          ]
+        },
+        {
+          "text": "pisike",
+          "base": "pisike",
+          "parts": [
+            {
+              "text": "pisike",
+              "meaning": "tiny"
+            }
+          ]
+        },
+        {
+          "text": "kabinet",
+          "base": "kabinet",
+          "parts": [
+            {
+              "text": "kabinet",
+              "meaning": "study"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"],
+      "audio": "ab1cd19d7890d020.mp3"
+    },
+    {
+      "id": "u02-l05-s22",
+      "et": "Kass tuleb kapi alt, läheb diivani taha.",
+      "en": "The cat comes from under the cupboard, goes behind the sofa.",
+      "words": [
+        {
+          "text": "Kass",
+          "base": "kass",
+          "parts": [
+            {
+              "text": "Kass",
+              "meaning": "cat"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kapi",
+          "base": "kapp",
+          "parts": [
+            {
+              "text": "kapi",
+              "meaning": "cupboard",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "alt",
+          "base": "alt",
+          "parts": [
+            {
+              "text": "alt",
+              "meaning": "from under"
+            }
+          ]
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "diivani",
+          "base": "diivan",
+          "parts": [
+            {
+              "text": "diivani",
+              "meaning": "sofa",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "taha",
+          "base": "taha",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "behind (to)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "postpositions"],
+      "audio": "a745fc1ec0c4f916.mp3"
+    }
+  ]
+}

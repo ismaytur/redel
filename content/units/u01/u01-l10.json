@@ -1,0 +1,1609 @@
+{
+  "id": "u01-l10",
+  "sentences": [
+    {
+      "id": "u01-l10-s01",
+      "et": "Tere õhtust! Minu nimi on Elena Novak.",
+      "en": "Good evening! My name is Elena Novak.",
+      "words": [
+        {
+          "text": "Tere",
+          "base": "tere",
+          "parts": [
+            {
+              "text": "Tere",
+              "meaning": "hello"
+            }
+          ],
+          "phrase": "tere õhtust"
+        },
+        {
+          "text": "õhtust",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ],
+          "phrase": "tere õhtust"
+        },
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nimi",
+          "base": "nimi",
+          "parts": [
+            {
+              "text": "nimi",
+              "meaning": "name"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Elena",
+          "base": "Elena",
+          "name": true,
+          "parts": [
+            {
+              "text": "Elena",
+              "meaning": "Elena"
+            }
+          ]
+        },
+        {
+          "text": "Novak",
+          "base": "Novak",
+          "name": true,
+          "parts": [
+            {
+              "text": "Novak",
+              "meaning": "Novak"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron"],
+      "audio": "fc8e1a2d4894a378.mp3"
+    },
+    {
+      "id": "u01-l10-s02",
+      "et": "Ma olen pärit Poolast, poola rahvusest.",
+      "en": "I am from Poland, of Polish nationality.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pärit",
+          "base": "pärit",
+          "parts": [
+            {
+              "text": "pärit",
+              "meaning": "from (by origin)"
+            }
+          ]
+        },
+        {
+          "text": "Poolast",
+          "base": "Poola",
+          "name": true,
+          "parts": [
+            {
+              "text": "Poola",
+              "meaning": "Poland"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "poola",
+          "base": "poola",
+          "parts": [
+            {
+              "text": "poola",
+              "meaning": "Polish"
+            }
+          ]
+        },
+        {
+          "text": "rahvusest",
+          "base": "rahvus",
+          "parts": [
+            {
+              "text": "rahvuse",
+              "meaning": "nationality"
+            },
+            {
+              "text": "st",
+              "meaning": "of, from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion"],
+      "audio": "540904375610c424.mp3"
+    },
+    {
+      "id": "u01-l10-s03",
+      "et": "Minu emakeel on poola keel.",
+      "en": "My mother tongue is Polish.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "emakeel",
+          "base": "emakeel",
+          "parts": [
+            {
+              "text": "emakeel",
+              "meaning": "mother tongue"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poola",
+          "base": "poola",
+          "parts": [
+            {
+              "text": "poola",
+              "meaning": "Polish"
+            }
+          ]
+        },
+        {
+          "text": "keel",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "compounds"],
+      "audio": "6b277e629c73bd53.mp3"
+    },
+    {
+      "id": "u01-l10-s04",
+      "et": "Ma olen kolmkümmend kaks aastat vana.",
+      "en": "I am thirty-two years old.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kolmkümmend",
+          "base": "kolmkümmend",
+          "parts": [
+            {
+              "text": "kolmkümmend",
+              "meaning": "thirty"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "numbers", "part-number"],
+      "audio": "ae821dfc801268ae.mp3"
+    },
+    {
+      "id": "u01-l10-s05",
+      "et": "Ma elan Eestis alles kolm kuud.",
+      "en": "I have only lived in Estonia for three months.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "elan",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "alles",
+          "base": "alles",
+          "parts": [
+            {
+              "text": "alles",
+              "meaning": "still, only"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "kuud",
+          "base": "kuu",
+          "parts": [
+            {
+              "text": "kuu",
+              "meaning": "month"
+            },
+            {
+              "text": "d",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "numbers", "part-number"],
+      "audio": "7f2ca1658410b9d9.mp3"
+    },
+    {
+      "id": "u01-l10-s06",
+      "et": "Minu uus elukoht on Tallinn.",
+      "en": "My new place of residence is Tallinn.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "elukoht",
+          "base": "elukoht",
+          "parts": [
+            {
+              "text": "elukoht",
+              "meaning": "place of residence"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Tallinn",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinn",
+              "meaning": "Tallinn"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "compounds"],
+      "audio": "e5579f54f094b56a.mp3"
+    },
+    {
+      "id": "u01-l10-s07",
+      "et": "Tallinn on ilus ja hea koht.",
+      "en": "Tallinn is a beautiful and good place.",
+      "words": [
+        {
+          "text": "Tallinn",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinn",
+              "meaning": "Tallinn"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "koht",
+          "base": "koht",
+          "parts": [
+            {
+              "text": "koht",
+              "meaning": "place"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"],
+      "audio": "94bbf80c7c24027e.mp3"
+    },
+    {
+      "id": "u01-l10-s08",
+      "et": "Minu mehe nimi on Marek.",
+      "en": "My husband's name is Marek.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "mehe",
+          "base": "mees",
+          "parts": [
+            {
+              "text": "mehe",
+              "meaning": "husband's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nimi",
+          "base": "nimi",
+          "parts": [
+            {
+              "text": "nimi",
+              "meaning": "name"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Marek",
+          "base": "Marek",
+          "name": true,
+          "parts": [
+            {
+              "text": "Marek",
+              "meaning": "Marek"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "genitive"],
+      "audio": "c6c3d638412bd2d6.mp3"
+    },
+    {
+      "id": "u01-l10-s09",
+      "et": "Marek on lahke inimene, ta töötab palju.",
+      "en": "Marek is a kind person, he works a lot.",
+      "words": [
+        {
+          "text": "Marek",
+          "base": "Marek",
+          "name": true,
+          "parts": [
+            {
+              "text": "Marek",
+              "meaning": "Marek"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lahke",
+          "base": "lahke",
+          "parts": [
+            {
+              "text": "lahke",
+              "meaning": "kind"
+            }
+          ]
+        },
+        {
+          "text": "inimene",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimene",
+              "meaning": "person"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present"],
+      "audio": "c988de5d37ecf34f.mp3"
+    },
+    {
+      "id": "u01-l10-s10",
+      "et": "Meie pere: mina, mees ja kaks last.",
+      "en": "Our family: me, my husband and two children.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "pere",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            }
+          ]
+        },
+        {
+          "text": "mina",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mina",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mees",
+          "base": "mees",
+          "parts": [
+            {
+              "text": "mees",
+              "meaning": "man, husband"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "last",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "last",
+              "meaning": "child",
+              "label": ["part"],
+              "note": "irregular: laps, last"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "conj-basic", "numbers", "part-number"],
+      "audio": "64dc7b8b30664b1f.mp3"
+    },
+    {
+      "id": "u01-l10-s11",
+      "et": "Poeg on kümme ja tütar peaaegu neli.",
+      "en": "Our son is ten and our daughter almost four.",
+      "words": [
+        {
+          "text": "Poeg",
+          "base": "poeg",
+          "parts": [
+            {
+              "text": "Poeg",
+              "meaning": "son"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tütar",
+          "base": "tütar",
+          "parts": [
+            {
+              "text": "tütar",
+              "meaning": "daughter"
+            }
+          ]
+        },
+        {
+          "text": "peaaegu",
+          "base": "peaaegu",
+          "parts": [
+            {
+              "text": "peaaegu",
+              "meaning": "almost"
+            }
+          ]
+        },
+        {
+          "text": "neli",
+          "base": "neli",
+          "parts": [
+            {
+              "text": "neli",
+              "meaning": "four"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "numbers"],
+      "audio": "542a3b86520eb5df.mp3"
+    },
+    {
+      "id": "u01-l10-s12",
+      "et": "Hommikul tõusen ma kell veerand seitse.",
+      "en": "In the morning I get up at a quarter past six.",
+      "words": [
+        {
+          "text": "Hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "Hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tõusen",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõuse",
+              "meaning": "get up"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "veerand",
+          "base": "veerand",
+          "parts": [
+            {
+              "text": "veerand",
+              "meaning": "quarter"
+            }
+          ]
+        },
+        {
+          "text": "seitse",
+          "base": "seitse",
+          "parts": [
+            {
+              "text": "seitse",
+              "meaning": "seven"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "numbers", "clock", "time-l", "word-order"],
+      "audio": "447130b010f489cd.mp3"
+    },
+    {
+      "id": "u01-l10-s13",
+      "et": "Ma töötan umbes kakskümmend tundi nädalas.",
+      "en": "I work about twenty hours a week.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "töötan",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "kakskümmend",
+          "base": "kakskümmend",
+          "parts": [
+            {
+              "text": "kakskümmend",
+              "meaning": "twenty"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "nädalas",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "nädalas = a week (literally: in a week)"
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "numbers", "part-number"],
+      "audio": "c173487663379aa4.mp3"
+    },
+    {
+      "id": "u01-l10-s14",
+      "et": "Meil on koer, poeg tahab ka kassi.",
+      "en": "We have a dog, our son wants a cat too.",
+      "words": [
+        {
+          "text": "Meil",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "koer",
+          "base": "koer",
+          "parts": [
+            {
+              "text": "koer",
+              "meaning": "dog"
+            }
+          ]
+        },
+        {
+          "text": "poeg",
+          "base": "poeg",
+          "parts": [
+            {
+              "text": "poeg",
+              "meaning": "son"
+            }
+          ]
+        },
+        {
+          "text": "tahab",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "kassi",
+          "base": "kass",
+          "parts": [
+            {
+              "text": "kassi",
+              "meaning": "cat",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "part-object", "mul-on"],
+      "audio": "2c3395a96faaffd8.mp3"
+    },
+    {
+      "id": "u01-l10-s15",
+      "et": "Ma räägin poola ja natuke saksa keelt.",
+      "en": "I speak Polish and a little German.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "räägin",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poola",
+          "base": "poola",
+          "parts": [
+            {
+              "text": "poola",
+              "meaning": "Polish"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "saksa",
+          "base": "saksa",
+          "parts": [
+            {
+              "text": "saksa",
+              "meaning": "German"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object"],
+      "audio": "1b4b4abc8bc84748.mp3"
+    },
+    {
+      "id": "u01-l10-s16",
+      "et": "Ma õpin nüüd ka eesti keelt.",
+      "en": "Now I'm also learning Estonian.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "õpin",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õpi",
+              "meaning": "learn, study"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "nüüd",
+          "base": "nüüd",
+          "parts": [
+            {
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object"],
+      "audio": "a48b2b121cd699e9.mp3"
+    },
+    {
+      "id": "u01-l10-s17",
+      "et": "Ma tean juba umbes tuhat sõna.",
+      "en": "I already know about a thousand words.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tean",
+          "base": "teadma",
+          "parts": [
+            {
+              "text": "tea",
+              "meaning": "know"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "tuhat",
+          "base": "tuhat",
+          "parts": [
+            {
+              "text": "tuhat",
+              "meaning": "thousand"
+            }
+          ]
+        },
+        {
+          "text": "sõna",
+          "base": "sõna",
+          "parts": [
+            {
+              "text": "sõna",
+              "meaning": "word"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "numbers"],
+      "audio": "61f0a94a9d47097e.mp3"
+    },
+    {
+      "id": "u01-l10-s18",
+      "et": "Minu eesti keel on veel halb.",
+      "en": "My Estonian is still bad.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keel",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron"],
+      "audio": "d529ec269d6f44c3.mp3"
+    },
+    {
+      "id": "u01-l10-s19",
+      "et": "Ma ei ole vallaline, ma olen abielus.",
+      "en": "I am not single, I am married.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "vallaline",
+          "base": "vallaline",
+          "parts": [
+            {
+              "text": "vallaline",
+              "meaning": "single, not married"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "abielus",
+          "base": "abielu",
+          "parts": [
+            {
+              "text": "abielu",
+              "meaning": "marriage"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "abielus = married"
+        }
+      ],
+      "patterns": ["pronouns", "olema", "ei-ole", "case-where"],
+      "audio": "9c6e9aa1c8b5994a.mp3"
+    },
+    {
+      "id": "u01-l10-s20",
+      "et": "Teisipäeval ja neljapäeval on mul eesti keel.",
+      "en": "On Tuesday and Thursday I have Estonian.",
+      "words": [
+        {
+          "text": "Teisipäeval",
+          "base": "teisipäev",
+          "parts": [
+            {
+              "text": "Teisipäeva",
+              "meaning": "Tuesday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "neljapäeval",
+          "base": "neljapäev",
+          "parts": [
+            {
+              "text": "neljapäeva",
+              "meaning": "Thursday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keel",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on", "time-l", "word-order"],
+      "audio": "738a5fb63deca5fb.mp3"
+    }
+  ]
+}

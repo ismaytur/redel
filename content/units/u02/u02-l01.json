@@ -1,0 +1,1428 @@
+{
+  "id": "u02-l01",
+  "sentences": [
+    {
+      "id": "u02-l01-s01",
+      "et": "Ma elan üürikorteris, mitte eramajas.",
+      "en": "I live in a rented flat, not in a detached house.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "elan",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "üürikorteris",
+          "base": "üürikorter",
+          "parts": [
+            {
+              "text": "üürikorteri",
+              "meaning": "rented flat"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "eramajas",
+          "base": "eramaja",
+          "parts": [
+            {
+              "text": "eramaja",
+              "meaning": "detached house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where"],
+      "audio": "e7781f6cd21cfedf.mp3"
+    },
+    {
+      "id": "u02-l01-s02",
+      "et": "Minu üürikorter asub kesklinnas, vanalinnas.",
+      "en": "My rented flat is in the centre, in the old town.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "üürikorter",
+          "base": "üürikorter",
+          "parts": [
+            {
+              "text": "üürikorter",
+              "meaning": "rented flat"
+            }
+          ]
+        },
+        {
+          "text": "asub",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kesklinnas",
+          "base": "kesklinn",
+          "parts": [
+            {
+              "text": "kesklinna",
+              "meaning": "city centre"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vanalinnas",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "vanalinna",
+              "meaning": "old town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "compounds", "present", "case-where"],
+      "audio": "2ebcf3d192a4ec59.mp3"
+    },
+    {
+      "id": "u02-l01-s03",
+      "et": "Tallinn on Eesti pealinn ja suur linn.",
+      "en": "Tallinn is the capital of Estonia and a big city.",
+      "words": [
+        {
+          "text": "Tallinn",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinn",
+              "meaning": "Tallinn"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pealinn",
+          "base": "pealinn",
+          "parts": [
+            {
+              "text": "pealinn",
+              "meaning": "capital"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "linn",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linn",
+              "meaning": "town, city"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic"],
+      "audio": "1bf94d6abf4e8b8f.mp3"
+    },
+    {
+      "id": "u02-l01-s04",
+      "et": "Kesklinnas on üür ja küte liiga kallis.",
+      "en": "In the centre the rent and the heating are too expensive.",
+      "words": [
+        {
+          "text": "Kesklinnas",
+          "base": "kesklinn",
+          "parts": [
+            {
+              "text": "Kesklinna",
+              "meaning": "city centre"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "üür",
+          "base": "üür",
+          "parts": [
+            {
+              "text": "üür",
+              "meaning": "rent"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "küte",
+          "base": "küte",
+          "parts": [
+            {
+              "text": "küte",
+              "meaning": "heating"
+            }
+          ]
+        },
+        {
+          "text": "liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "kallis",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "kallis",
+              "meaning": "expensive"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "case-where"],
+      "audio": "e685442e941ebba4.mp3"
+    },
+    {
+      "id": "u02-l01-s05",
+      "et": "Ma üürin korterit, omanik elab eramajas.",
+      "en": "I rent a flat, the owner lives in a detached house.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "üürin",
+          "base": "üürima",
+          "parts": [
+            {
+              "text": "üüri",
+              "meaning": "rent"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "korterit",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korteri",
+              "meaning": "flat"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "omanik",
+          "base": "omanik",
+          "parts": [
+            {
+              "text": "omanik",
+              "meaning": "owner"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "eramajas",
+          "base": "eramaja",
+          "parts": [
+            {
+              "text": "eramaja",
+              "meaning": "detached house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "part-object"],
+      "audio": "0da8e9ae8d58cdc1.mp3"
+    },
+    {
+      "id": "u02-l01-s06",
+      "et": "Korteri omanik on armas, korter hubane.",
+      "en": "The owner of the flat is sweet, the flat cosy.",
+      "words": [
+        {
+          "text": "Korteri",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "Korteri",
+              "meaning": "flat",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "omanik",
+          "base": "omanik",
+          "parts": [
+            {
+              "text": "omanik",
+              "meaning": "owner"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "armas",
+          "base": "armas",
+          "parts": [
+            {
+              "text": "armas",
+              "meaning": "sweet, lovely"
+            }
+          ]
+        },
+        {
+          "text": "korter",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korter",
+              "meaning": "flat"
+            }
+          ]
+        },
+        {
+          "text": "hubane",
+          "base": "hubane",
+          "parts": [
+            {
+              "text": "hubane",
+              "meaning": "cosy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive"],
+      "audio": "b4c7ef0578379df8.mp3"
+    },
+    {
+      "id": "u02-l01-s07",
+      "et": "Anna elab naabermajas, puumajas.",
+      "en": "Anna lives in the house next door, a wooden house.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "naabermajas",
+          "base": "naabermaja",
+          "parts": [
+            {
+              "text": "naabermaja",
+              "meaning": "neighbouring house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "puumajas",
+          "base": "puumaja",
+          "parts": [
+            {
+              "text": "puumaja",
+              "meaning": "wooden house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where"],
+      "audio": "8140389022490957.mp3"
+    },
+    {
+      "id": "u02-l01-s08",
+      "et": "Mari elab kortermajas, Nõmme linnaosas.",
+      "en": "Mari lives in a block of flats, in the Nõmme district.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kortermajas",
+          "base": "kortermaja",
+          "parts": [
+            {
+              "text": "kortermaja",
+              "meaning": "block of flats"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Nõmme",
+          "base": "Nõmme",
+          "name": true,
+          "parts": [
+            {
+              "text": "Nõmme",
+              "meaning": "Nõmme",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "linnaosas",
+          "base": "linnaosa",
+          "parts": [
+            {
+              "text": "linnaosa",
+              "meaning": "district"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where"],
+      "audio": "438f189f790b715f.mp3"
+    },
+    {
+      "id": "u02-l01-s09",
+      "et": "Nõmme on vaikne, rahulik ja turvaline piirkond.",
+      "en": "Nõmme is a quiet, calm and safe area.",
+      "words": [
+        {
+          "text": "Nõmme",
+          "base": "Nõmme",
+          "name": true,
+          "parts": [
+            {
+              "text": "Nõmme",
+              "meaning": "Nõmme"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaikne",
+          "base": "vaikne",
+          "parts": [
+            {
+              "text": "vaikne",
+              "meaning": "quiet"
+            }
+          ]
+        },
+        {
+          "text": "rahulik",
+          "base": "rahulik",
+          "parts": [
+            {
+              "text": "rahulik",
+              "meaning": "calm"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "turvaline",
+          "base": "turvaline",
+          "parts": [
+            {
+              "text": "turvaline",
+              "meaning": "safe"
+            }
+          ]
+        },
+        {
+          "text": "piirkond",
+          "base": "piirkond",
+          "parts": [
+            {
+              "text": "piirkond",
+              "meaning": "area"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"],
+      "audio": "167ade5ffe6c543e.mp3"
+    },
+    {
+      "id": "u02-l01-s10",
+      "et": "Ma elan Tartu maanteel, kortermajas.",
+      "en": "I live on Tartu Road, in a block of flats.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "elan",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tartu",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "maanteel",
+          "base": "maantee",
+          "parts": [
+            {
+              "text": "maantee",
+              "meaning": "road, highway"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kortermajas",
+          "base": "kortermaja",
+          "parts": [
+            {
+              "text": "kortermaja",
+              "meaning": "block of flats"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where"],
+      "audio": "756844ce27abc193.mp3"
+    },
+    {
+      "id": "u02-l01-s11",
+      "et": "Peeter töötab tehases, pealinnas.",
+      "en": "Peeter works in a factory, in the capital.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tehases",
+          "base": "tehas",
+          "parts": [
+            {
+              "text": "tehase",
+              "meaning": "factory"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "pealinnas",
+          "base": "pealinn",
+          "parts": [
+            {
+              "text": "pealinna",
+              "meaning": "capital"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where"],
+      "audio": "fceeff9dec0842cb.mp3"
+    },
+    {
+      "id": "u02-l01-s12",
+      "et": "Me kolime homme maale, külasse.",
+      "en": "Tomorrow we are moving to the country, to a village.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kolime",
+          "base": "kolima",
+          "parts": [
+            {
+              "text": "koli",
+              "meaning": "move (house)"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "maale",
+          "base": "maa",
+          "parts": [
+            {
+              "text": "maa",
+              "meaning": "country(side)"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "külasse",
+          "base": "küla",
+          "parts": [
+            {
+              "text": "küla",
+              "meaning": "village"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion"],
+      "audio": "901501f8b261093c.mp3"
+    },
+    {
+      "id": "u02-l01-s13",
+      "et": "Vanaema elab külas, puumajas.",
+      "en": "Grandmother lives in a village, in a wooden house.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "külas",
+          "base": "küla",
+          "parts": [
+            {
+              "text": "küla",
+              "meaning": "village"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "puumajas",
+          "base": "puumaja",
+          "parts": [
+            {
+              "text": "puumaja",
+              "meaning": "wooden house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where"],
+      "audio": "07e771d8b896950b.mp3"
+    },
+    {
+      "id": "u02-l01-s14",
+      "et": "Küla on pisike, vaikne ja kodune.",
+      "en": "The village is tiny, quiet and homely.",
+      "words": [
+        {
+          "text": "Küla",
+          "base": "küla",
+          "parts": [
+            {
+              "text": "Küla",
+              "meaning": "village"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pisike",
+          "base": "pisike",
+          "parts": [
+            {
+              "text": "pisike",
+              "meaning": "tiny"
+            }
+          ]
+        },
+        {
+          "text": "vaikne",
+          "base": "vaikne",
+          "parts": [
+            {
+              "text": "vaikne",
+              "meaning": "quiet"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kodune",
+          "base": "kodune",
+          "parts": [
+            {
+              "text": "kodune",
+              "meaning": "homely"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"],
+      "audio": "70bcfd8ec7eb1937.mp3"
+    },
+    {
+      "id": "u02-l01-s15",
+      "et": "Mis on sinu kodukoht? Pärnu.",
+      "en": "What is your home town? Pärnu.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kodukoht",
+          "base": "kodukoht",
+          "parts": [
+            {
+              "text": "kodukoht",
+              "meaning": "home town"
+            }
+          ]
+        },
+        {
+          "text": "Pärnu",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "compounds"],
+      "audio": "59ad047a9fd1b065.mp3"
+    },
+    {
+      "id": "u02-l01-s16",
+      "et": "Jüri elab ühiselamus, mina eramajas.",
+      "en": "Jüri lives in a dormitory, I in a detached house.",
+      "words": [
+        {
+          "text": "Jüri",
+          "base": "Jüri",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jüri",
+              "meaning": "Jüri"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ühiselamus",
+          "base": "ühiselamu",
+          "parts": [
+            {
+              "text": "ühiselamu",
+              "meaning": "dormitory"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mina",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mina",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "eramajas",
+          "base": "eramaja",
+          "parts": [
+            {
+              "text": "eramaja",
+              "meaning": "detached house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where"],
+      "audio": "4c7f9cf21c732085.mp3"
+    },
+    {
+      "id": "u02-l01-s17",
+      "et": "Mart on hoovis, auto seisab parklas.",
+      "en": "Mart is in the yard, the car stands in the car park.",
+      "words": [
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hoovis",
+          "base": "hoov",
+          "parts": [
+            {
+              "text": "hoovi",
+              "meaning": "yard"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "auto",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            }
+          ]
+        },
+        {
+          "text": "seisab",
+          "base": "seisma",
+          "parts": [
+            {
+              "text": "seisa",
+              "meaning": "stand"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "parklas",
+          "base": "parkla",
+          "parts": [
+            {
+              "text": "parkla",
+              "meaning": "car park"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where"],
+      "audio": "ee42fc914bebd21f.mp3"
+    },
+    {
+      "id": "u02-l01-s18",
+      "et": "Meie köök on pisike, praktiline ja hubane.",
+      "en": "Our kitchen is tiny, practical and cosy.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "köök",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "köök",
+              "meaning": "kitchen"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pisike",
+          "base": "pisike",
+          "parts": [
+            {
+              "text": "pisike",
+              "meaning": "tiny"
+            }
+          ]
+        },
+        {
+          "text": "praktiline",
+          "base": "praktiline",
+          "parts": [
+            {
+              "text": "praktiline",
+              "meaning": "practical"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hubane",
+          "base": "hubane",
+          "parts": [
+            {
+              "text": "hubane",
+              "meaning": "cosy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic"],
+      "audio": "28f3fd1117864845.mp3"
+    },
+    {
+      "id": "u02-l01-s19",
+      "et": "Ühiselamu on odav, aga lärmakas.",
+      "en": "The dormitory is cheap but noisy.",
+      "words": [
+        {
+          "text": "Ühiselamu",
+          "base": "ühiselamu",
+          "parts": [
+            {
+              "text": "Ühiselamu",
+              "meaning": "dormitory"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odav",
+          "base": "odav",
+          "parts": [
+            {
+              "text": "odav",
+              "meaning": "cheap"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "lärmakas",
+          "base": "lärmakas",
+          "parts": [
+            {
+              "text": "lärmakas",
+              "meaning": "noisy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"],
+      "audio": "f017b35accdc2900.mp3"
+    }
+  ]
+}

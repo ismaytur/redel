@@ -1,0 +1,1742 @@
+{
+  "id": "u03-l04",
+  "sentences": [
+    {
+      "id": "u03-l04-s01",
+      "et": "Tahan välja minna, olen väsinud.",
+      "en": "I want to go out, I'm tired.",
+      "words": [
+        {
+          "text": "Tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "Taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "välja",
+          "base": "välja",
+          "parts": [
+            {
+              "text": "välja",
+              "meaning": "out"
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "väsinud",
+          "base": "väsinud",
+          "parts": [
+            {
+              "text": "väsinud",
+              "meaning": "tired"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "particle-verbs", "da-inf"],
+      "notes": [
+        {
+          "pattern": "da-inf",
+          "text": "tahan minna = I want to go: after tahtma, oskama, võima, saama the second verb takes the da-form (minna, teha: learn it with the verb)."
+        }
+      ],
+      "audio": "eebc434fa786f4c5.mp3"
+    },
+    {
+      "id": "u03-l04-s02",
+      "et": "Kas ma võin kohvi lauale panna?",
+      "en": "May I put coffee on the table?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "võin",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "may"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "lauale",
+          "base": "laud",
+          "parts": [
+            {
+              "text": "laua",
+              "meaning": "table"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "panna",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "panna",
+              "meaning": "put",
+              "label": ["da"],
+              "note": "irregular: the da-form of panema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "case-motion", "part-object", "da-inf"],
+      "audio": "6a2cf1c96e206798.mp3"
+    },
+    {
+      "id": "u03-l04-s03",
+      "et": "Oskan arvutit, printerit ja kalendrit kasutada.",
+      "en": "I can use a computer, a printer and a calendar.",
+      "words": [
+        {
+          "text": "Oskan",
+          "base": "oskama",
+          "parts": [
+            {
+              "text": "Oska",
+              "meaning": "know how, can"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "arvutit",
+          "base": "arvuti",
+          "parts": [
+            {
+              "text": "arvuti",
+              "meaning": "computer"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "printerit",
+          "base": "printer",
+          "parts": [
+            {
+              "text": "printeri",
+              "meaning": "printer"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kalendrit",
+          "base": "kalender",
+          "parts": [
+            {
+              "text": "kalendri",
+              "meaning": "calendar"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kasutada",
+          "base": "kasutama",
+          "parts": [
+            {
+              "text": "kasuta",
+              "meaning": "use"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "da-inf"],
+      "audio": "866baf2c9efc3998.mp3"
+    },
+    {
+      "id": "u03-l04-s04",
+      "et": "Töönädal on pikk, tahan puhata.",
+      "en": "The working week is long, I want to rest.",
+      "words": [
+        {
+          "text": "Töönädal",
+          "base": "töönädal",
+          "parts": [
+            {
+              "text": "Töönädal",
+              "meaning": "working week"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "puhata",
+          "base": "puhkama",
+          "parts": [
+            {
+              "text": "puha",
+              "meaning": "rest"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "da-inf"],
+      "audio": "ed2fd9e83dc81ec5.mp3"
+    },
+    {
+      "id": "u03-l04-s05",
+      "et": "Kas ma saan aidata?",
+      "en": "Can I help?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "saan",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "aidata",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aida",
+              "meaning": "help"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "da-inf"],
+      "audio": "92f0feffcc9fd346.mp3"
+    },
+    {
+      "id": "u03-l04-s06",
+      "et": "Jah, olen töötu, otsin tööd.",
+      "en": "Yes, I'm unemployed, I'm looking for work.",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "töötu",
+          "base": "töötu",
+          "parts": [
+            {
+              "text": "töötu",
+              "meaning": "unemployed"
+            }
+          ]
+        },
+        {
+          "text": "otsin",
+          "base": "otsima",
+          "parts": [
+            {
+              "text": "otsi",
+              "meaning": "look for"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööd",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "part-object"],
+      "audio": "0ac0219882f0b9cd.mp3"
+    },
+    {
+      "id": "u03-l04-s07",
+      "et": "Täna olen hõivatud, ei saa telerit vaadata.",
+      "en": "Today I'm busy, I can't watch TV.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hõivatud",
+          "base": "hõivatud",
+          "parts": [
+            {
+              "text": "hõivatud",
+              "meaning": "busy"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "telerit",
+          "base": "teler",
+          "parts": [
+            {
+              "text": "teleri",
+              "meaning": "TV"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vaadata",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaada",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "neg-verb", "part-neg", "da-inf"],
+      "audio": "6bb4e6bda250c9cc.mp3"
+    },
+    {
+      "id": "u03-l04-s08",
+      "et": "Kati tahab õhtusööki teha, Mart raadiot kuulata.",
+      "en": "Kati wants to make dinner, Mart to listen to the radio.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "tahab",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtusööki",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "õhtusööki",
+              "meaning": "dinner",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "teha",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teha",
+              "meaning": "do",
+              "label": ["da"],
+              "note": "irregular: the da-form of tegema"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "raadiot",
+          "base": "raadio",
+          "parts": [
+            {
+              "text": "raadio",
+              "meaning": "radio"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kuulata",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "part-object", "da-inf"],
+      "audio": "abc2310558a2f4c2.mp3"
+    },
+    {
+      "id": "u03-l04-s09",
+      "et": "Tabeli teist osa ma ei taha teha.",
+      "en": "I don't want to do the second part of the spreadsheet.",
+      "words": [
+        {
+          "text": "Tabeli",
+          "base": "tabel",
+          "parts": [
+            {
+              "text": "Tabeli",
+              "meaning": "table, spreadsheet",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "teist",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teis",
+              "meaning": "second"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "osa",
+          "base": "osa",
+          "parts": [
+            {
+              "text": "osa",
+              "meaning": "part"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "taha",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "teha",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teha",
+              "meaning": "do",
+              "label": ["da"],
+              "note": "irregular: the da-form of tegema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "part-neg", "ordinals", "da-inf"],
+      "audio": "4768c58ead0d45fe.mp3"
+    },
+    {
+      "id": "u03-l04-s10",
+      "et": "Ajakirjanik tahab kirjale kohe vastata.",
+      "en": "The journalist wants to answer the letter straight away.",
+      "words": [
+        {
+          "text": "Ajakirjanik",
+          "base": "ajakirjanik",
+          "parts": [
+            {
+              "text": "Ajakirjanik",
+              "meaning": "journalist"
+            }
+          ]
+        },
+        {
+          "text": "tahab",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kirjale",
+          "base": "kiri",
+          "parts": [
+            {
+              "text": "kirja",
+              "meaning": "letter"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        },
+        {
+          "text": "vastata",
+          "base": "vastama",
+          "parts": [
+            {
+              "text": "vasta",
+              "meaning": "answer"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "da-inf"],
+      "audio": "c75a4e2cafca61b9.mp3"
+    },
+    {
+      "id": "u03-l04-s11",
+      "et": "Kas sa oskad dokumenti ja tabelit printida?",
+      "en": "Can you print the document and the spreadsheet?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oskad",
+          "base": "oskama",
+          "parts": [
+            {
+              "text": "oska",
+              "meaning": "know how, can"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "dokumenti",
+          "base": "dokument",
+          "parts": [
+            {
+              "text": "dokumenti",
+              "meaning": "document",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tabelit",
+          "base": "tabel",
+          "parts": [
+            {
+              "text": "tabeli",
+              "meaning": "table, spreadsheet"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "printida",
+          "base": "printima",
+          "parts": [
+            {
+              "text": "printi",
+              "meaning": "print"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "conj-basic", "present", "part-object", "da-inf"],
+      "audio": "1e12e4e55c54501e.mp3"
+    },
+    {
+      "id": "u03-l04-s12",
+      "et": "Tahan täna vara lõpetada ja ära minna.",
+      "en": "Today I want to finish early and leave.",
+      "words": [
+        {
+          "text": "Tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "Taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "vara",
+          "base": "vara",
+          "parts": [
+            {
+              "text": "vara",
+              "meaning": "early"
+            }
+          ]
+        },
+        {
+          "text": "lõpetada",
+          "base": "lõpetama",
+          "parts": [
+            {
+              "text": "lõpeta",
+              "meaning": "finish"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "away"
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "particle-verbs", "da-inf"],
+      "audio": "651c021142703dcf.mp3"
+    },
+    {
+      "id": "u03-l04-s13",
+      "et": "Kas võin sinu töölauda ja printerit kasutada?",
+      "en": "May I use your desk and your printer?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "võin",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "may"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "töölauda",
+          "base": "töölaud",
+          "parts": [
+            {
+              "text": "töölauda",
+              "meaning": "desk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "printerit",
+          "base": "printer",
+          "parts": [
+            {
+              "text": "printeri",
+              "meaning": "printer"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kasutada",
+          "base": "kasutama",
+          "parts": [
+            {
+              "text": "kasuta",
+              "meaning": "use"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "genitive-pron", "conj-basic", "present", "part-object", "da-inf"],
+      "audio": "c47ddc9cfabdb343.mp3"
+    },
+    {
+      "id": "u03-l04-s14",
+      "et": "Tahan kohvipausil kohvimasinast kohvi juua.",
+      "en": "At the coffee break I want to drink coffee from the coffee machine.",
+      "words": [
+        {
+          "text": "Tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "Taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohvipausil",
+          "base": "kohvipaus",
+          "parts": [
+            {
+              "text": "kohvipausi",
+              "meaning": "coffee break"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kohvimasinast",
+          "base": "kohvimasin",
+          "parts": [
+            {
+              "text": "kohvimasina",
+              "meaning": "coffee machine"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juua",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "juu",
+              "meaning": "drink"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "case-motion", "part-object", "da-inf"],
+      "audio": "a088f54e25ca36ef.mp3"
+    },
+    {
+      "id": "u03-l04-s15",
+      "et": "Mõnikord tahan kodukontoris töötada.",
+      "en": "Sometimes I want to work in my home office.",
+      "words": [
+        {
+          "text": "Mõnikord",
+          "base": "mõnikord",
+          "parts": [
+            {
+              "text": "Mõnikord",
+              "meaning": "sometimes"
+            }
+          ]
+        },
+        {
+          "text": "tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kodukontoris",
+          "base": "kodukontor",
+          "parts": [
+            {
+              "text": "kodukontori",
+              "meaning": "home office"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "töötada",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "da-inf"],
+      "audio": "9656b796fba4af80.mp3"
+    },
+    {
+      "id": "u03-l04-s16",
+      "et": "Uus arvuti on lihtne, ekraan suur.",
+      "en": "The new computer is simple, the screen big.",
+      "words": [
+        {
+          "text": "Uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "Uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "arvuti",
+          "base": "arvuti",
+          "parts": [
+            {
+              "text": "arvuti",
+              "meaning": "computer"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lihtne",
+          "base": "lihtne",
+          "parts": [
+            {
+              "text": "lihtne",
+              "meaning": "simple, easy"
+            }
+          ]
+        },
+        {
+          "text": "ekraan",
+          "base": "ekraan",
+          "parts": [
+            {
+              "text": "ekraan",
+              "meaning": "screen"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"],
+      "audio": "7985d010bbce6dde.mp3"
+    },
+    {
+      "id": "u03-l04-s17",
+      "et": "Tahan kalendrit ja märkmikku vaadata.",
+      "en": "I want to look at the calendar and my notebook.",
+      "words": [
+        {
+          "text": "Tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "Taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kalendrit",
+          "base": "kalender",
+          "parts": [
+            {
+              "text": "kalendri",
+              "meaning": "calendar"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "märkmikku",
+          "base": "märkmik",
+          "parts": [
+            {
+              "text": "märkmikku",
+              "meaning": "notebook",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vaadata",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaada",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "da-inf"],
+      "audio": "d299278ce84f94d9.mp3"
+    },
+    {
+      "id": "u03-l04-s18",
+      "et": "Kas sa oskad tabelit ja aruannet teha?",
+      "en": "Can you make a spreadsheet and a report?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oskad",
+          "base": "oskama",
+          "parts": [
+            {
+              "text": "oska",
+              "meaning": "know how, can"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "tabelit",
+          "base": "tabel",
+          "parts": [
+            {
+              "text": "tabeli",
+              "meaning": "table, spreadsheet"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "aruannet",
+          "base": "aruanne",
+          "parts": [
+            {
+              "text": "aruanne",
+              "meaning": "report"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "teha",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teha",
+              "meaning": "do",
+              "label": ["da"],
+              "note": "irregular: the da-form of tegema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "conj-basic", "present", "part-object", "da-inf"],
+      "audio": "2901dd16689ba886.mp3"
+    },
+    {
+      "id": "u03-l04-s19",
+      "et": "Võin hiljem helistada, praegu olen hõivatud.",
+      "en": "I can call later, right now I'm busy.",
+      "words": [
+        {
+          "text": "Võin",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "Või",
+              "meaning": "may"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hiljem",
+          "base": "hiljem",
+          "parts": [
+            {
+              "text": "hiljem",
+              "meaning": "later"
+            }
+          ]
+        },
+        {
+          "text": "helistada",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "helista",
+              "meaning": "call, phone"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "praegu",
+          "base": "praegu",
+          "parts": [
+            {
+              "text": "praegu",
+              "meaning": "now, at the moment"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hõivatud",
+          "base": "hõivatud",
+          "parts": [
+            {
+              "text": "hõivatud",
+              "meaning": "busy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "da-inf"],
+      "audio": "7efafd5452021318.mp3"
+    },
+    {
+      "id": "u03-l04-s20",
+      "et": "Ekraan on väike, ei saa faili lugeda.",
+      "en": "The screen is small, I can't read the file.",
+      "words": [
+        {
+          "text": "Ekraan",
+          "base": "ekraan",
+          "parts": [
+            {
+              "text": "Ekraan",
+              "meaning": "screen"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "faili",
+          "base": "fail",
+          "parts": [
+            {
+              "text": "faili",
+              "meaning": "file",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "lugeda",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "luge",
+              "meaning": "read"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "neg-verb", "part-neg", "da-inf"],
+      "audio": "d0272ebccfbe7197.mp3"
+    },
+    {
+      "id": "u03-l04-s21",
+      "et": "Töötu naaber tahab ikka tööd otsida.",
+      "en": "My unemployed neighbour still wants to look for work.",
+      "words": [
+        {
+          "text": "Töötu",
+          "base": "töötu",
+          "parts": [
+            {
+              "text": "Töötu",
+              "meaning": "unemployed"
+            }
+          ]
+        },
+        {
+          "text": "naaber",
+          "base": "naaber",
+          "parts": [
+            {
+              "text": "naaber",
+              "meaning": "neighbour"
+            }
+          ]
+        },
+        {
+          "text": "tahab",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ikka",
+          "base": "ikka",
+          "parts": [
+            {
+              "text": "ikka",
+              "meaning": "still"
+            }
+          ]
+        },
+        {
+          "text": "tööd",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "otsida",
+          "base": "otsima",
+          "parts": [
+            {
+              "text": "otsi",
+              "meaning": "look for"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "da-inf"],
+      "audio": "c312ccc1406dd3a6.mp3"
+    }
+  ]
+}

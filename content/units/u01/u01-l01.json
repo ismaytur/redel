@@ -1,0 +1,1230 @@
+{
+  "id": "u01-l01",
+  "sentences": [
+    {
+      "id": "u01-l01-s01",
+      "et": "Tere hommikust, Anna!",
+      "en": "Good morning, Anna!",
+      "words": [
+        {
+          "text": "Tere",
+          "base": "tere",
+          "parts": [
+            {
+              "text": "Tere",
+              "meaning": "hello"
+            }
+          ],
+          "phrase": "tere hommikust"
+        },
+        {
+          "text": "hommikust",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ],
+          "phrase": "tere hommikust"
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        }
+      ],
+      "patterns": ["sounds"],
+      "notes": [
+        {
+          "pattern": "sounds",
+          "text": "Read every letter as written; stress the first syllable: TE-re."
+        }
+      ],
+      "audio": "0db719361e410850.mp3"
+    },
+    {
+      "id": "u01-l01-s02",
+      "et": "Tere õhtust! Mina olen Mari.",
+      "en": "Good evening! I am Mari.",
+      "words": [
+        {
+          "text": "Tere",
+          "base": "tere",
+          "parts": [
+            {
+              "text": "Tere",
+              "meaning": "hello"
+            }
+          ],
+          "phrase": "tere õhtust"
+        },
+        {
+          "text": "õhtust",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ],
+          "phrase": "tere õhtust"
+        },
+        {
+          "text": "Mina",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mina",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema"],
+      "notes": [
+        {
+          "pattern": "olema",
+          "text": "olen = I am: the ending -n says who. ta on, nad on: one form."
+        },
+        {
+          "pattern": "pronouns",
+          "text": "ma, sa, ta are the everyday short forms of mina, sina, tema; ta is both he and she."
+        }
+      ],
+      "audio": "dba1accdf488df3c.mp3"
+    },
+    {
+      "id": "u01-l01-s03",
+      "et": "Mis su nimi on?",
+      "en": "What's your name?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "su",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nimi",
+          "base": "nimi",
+          "parts": [
+            {
+              "text": "nimi",
+              "meaning": "name"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "genitive-pron"],
+      "notes": [
+        {
+          "pattern": "genitive-pron",
+          "text": "minu (mu) = my, sinu (su) = your: they stand before the noun."
+        },
+        {
+          "pattern": "questions",
+          "text": "kas makes a yes/no question; mis, kes, kus and the other question words need no kas."
+        }
+      ],
+      "audio": "5cb8224e6f735919.mp3"
+    },
+    {
+      "id": "u01-l01-s04",
+      "et": "Mu nimi on Anna. Väga meeldiv!",
+      "en": "My name's Anna. Nice to meet you!",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nimi",
+          "base": "nimi",
+          "parts": [
+            {
+              "text": "nimi",
+              "meaning": "name"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "Väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "Väga",
+              "meaning": "very"
+            }
+          ],
+          "phrase": "väga meeldiv"
+        },
+        {
+          "text": "meeldiv",
+          "base": "meeldiv",
+          "parts": [
+            {
+              "text": "meeldiv",
+              "meaning": "pleasant"
+            }
+          ],
+          "phrase": "väga meeldiv"
+        }
+      ],
+      "patterns": ["olema", "genitive-pron"],
+      "audio": "5e855a169accf79e.mp3"
+    },
+    {
+      "id": "u01-l01-s05",
+      "et": "Kes see on?",
+      "en": "Who is this?",
+      "words": [
+        {
+          "text": "Kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions"],
+      "audio": "e2330a11486fd1f0.mp3"
+    },
+    {
+      "id": "u01-l01-s06",
+      "et": "See on Mart. Ta on minu poeg.",
+      "en": "This is Mart. He is my son.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "Ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "poeg",
+          "base": "poeg",
+          "parts": [
+            {
+              "text": "poeg",
+              "meaning": "son"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron"],
+      "audio": "2b5fad2356aabec7.mp3"
+    },
+    {
+      "id": "u01-l01-s07",
+      "et": "Kas Mart on väike?",
+      "en": "Is Mart little?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions"],
+      "audio": "a6aa83fa5454ae2a.mp3"
+    },
+    {
+      "id": "u01-l01-s08",
+      "et": "Ei, Mart ei ole väike.",
+      "en": "No, Mart is not little.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole"],
+      "notes": [
+        {
+          "pattern": "ei-ole",
+          "text": "ei ole = is not, the same for every person; pole is its short form."
+        }
+      ],
+      "audio": "045f0917b57b2c24.mp3"
+    },
+    {
+      "id": "u01-l01-s09",
+      "et": "Ta pole väike, ta on suur poiss.",
+      "en": "He isn't little, he is a big boy.",
+      "words": [
+        {
+          "text": "Ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "poiss",
+          "base": "poiss",
+          "parts": [
+            {
+              "text": "poiss",
+              "meaning": "boy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "ei-ole"],
+      "audio": "5530ed0bc51d7a02.mp3"
+    },
+    {
+      "id": "u01-l01-s10",
+      "et": "Kes see noor tüdruk on?",
+      "en": "Who is this young girl?",
+      "words": [
+        {
+          "text": "Kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "noor",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noor",
+              "meaning": "young"
+            }
+          ]
+        },
+        {
+          "text": "tüdruk",
+          "base": "tüdruk",
+          "parts": [
+            {
+              "text": "tüdruk",
+              "meaning": "girl"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions"],
+      "audio": "3d064a64be5b396c.mp3"
+    },
+    {
+      "id": "u01-l01-s11",
+      "et": "See on Kati, minu tütar.",
+      "en": "This is Kati, my daughter.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tütar",
+          "base": "tütar",
+          "parts": [
+            {
+              "text": "tütar",
+              "meaning": "daughter"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron"],
+      "audio": "9ee55a59f33aca1f.mp3"
+    },
+    {
+      "id": "u01-l01-s12",
+      "et": "Ta on väga kena tüdruk.",
+      "en": "She is a very nice girl.",
+      "words": [
+        {
+          "text": "Ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "kena",
+          "base": "kena",
+          "parts": [
+            {
+              "text": "kena",
+              "meaning": "nice"
+            }
+          ]
+        },
+        {
+          "text": "tüdruk",
+          "base": "tüdruk",
+          "parts": [
+            {
+              "text": "tüdruk",
+              "meaning": "girl"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema"],
+      "audio": "b30846b411874848.mp3"
+    },
+    {
+      "id": "u01-l01-s13",
+      "et": "Kas see on sinu uus sõber?",
+      "en": "Is this your new friend?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõber",
+              "meaning": "friend"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "genitive-pron"],
+      "audio": "92909e266a39fd66.mp3"
+    },
+    {
+      "id": "u01-l01-s14",
+      "et": "Jah, ta on väga lahke inimene.",
+      "en": "Yes, he is a very kind person.",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "lahke",
+          "base": "lahke",
+          "parts": [
+            {
+              "text": "lahke",
+              "meaning": "kind"
+            }
+          ]
+        },
+        {
+          "text": "inimene",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimene",
+              "meaning": "person"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema"],
+      "audio": "98d24b1f5a72d6e3.mp3"
+    },
+    {
+      "id": "u01-l01-s15",
+      "et": "Tšau, Mart! Kuidas sul läheb?",
+      "en": "Hi, Mart! How are you?",
+      "words": [
+        {
+          "text": "Tšau",
+          "base": "tšau",
+          "parts": [
+            {
+              "text": "Tšau",
+              "meaning": "hi, bye (casual)"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "Kuidas",
+          "base": "kuidas",
+          "parts": [
+            {
+              "text": "Kuidas",
+              "meaning": "how"
+            }
+          ],
+          "phrase": "kuidas sul läheb"
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ],
+          "phrase": "kuidas sul läheb"
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ],
+          "phrase": "kuidas sul läheb"
+        }
+      ],
+      "patterns": ["questions"],
+      "audio": "3615097d5790d8ef.mp3"
+    },
+    {
+      "id": "u01-l01-s16",
+      "et": "Hästi, aitäh! Kuidas sul läheb?",
+      "en": "Fine, thanks! How are you?",
+      "words": [
+        {
+          "text": "Hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "Hästi",
+              "meaning": "well"
+            }
+          ]
+        },
+        {
+          "text": "aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        },
+        {
+          "text": "Kuidas",
+          "base": "kuidas",
+          "parts": [
+            {
+              "text": "Kuidas",
+              "meaning": "how"
+            }
+          ],
+          "phrase": "kuidas sul läheb"
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ],
+          "phrase": "kuidas sul läheb"
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ],
+          "phrase": "kuidas sul läheb"
+        }
+      ],
+      "patterns": ["questions"],
+      "audio": "58126fdee699c4d5.mp3"
+    },
+    {
+      "id": "u01-l01-s17",
+      "et": "Pole halb, aitäh!",
+      "en": "Not bad, thanks!",
+      "words": [
+        {
+          "text": "Pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "Pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        },
+        {
+          "text": "aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole"],
+      "audio": "bedd95bc78b0b4ea.mp3"
+    },
+    {
+      "id": "u01-l01-s18",
+      "et": "Head aega! Nägemist!",
+      "en": "Goodbye! See you!",
+      "words": [
+        {
+          "text": "Head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "Hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head aega"
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head aega"
+        },
+        {
+          "text": "Nägemist",
+          "base": "nägemist",
+          "parts": [
+            {
+              "text": "Nägemist",
+              "meaning": "see you, goodbye"
+            }
+          ]
+        }
+      ],
+      "patterns": [],
+      "audio": "1b01e2f32d5224ed.mp3"
+    },
+    {
+      "id": "u01-l01-s19",
+      "et": "Head ööd, Kati! Nägemist!",
+      "en": "Good night, Kati! See you!",
+      "words": [
+        {
+          "text": "Head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "Hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head ööd"
+        },
+        {
+          "text": "ööd",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head ööd"
+        },
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "Nägemist",
+          "base": "nägemist",
+          "parts": [
+            {
+              "text": "Nägemist",
+              "meaning": "see you, goodbye"
+            }
+          ]
+        }
+      ],
+      "patterns": [],
+      "audio": "8e5c28483e18a303.mp3"
+    }
+  ]
+}

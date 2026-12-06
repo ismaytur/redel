@@ -1,0 +1,1501 @@
+{
+  "id": "u01-l04",
+  "sentences": [
+    {
+      "id": "u01-l04-s01",
+      "et": "Kust sa pärit oled?",
+      "en": "Where are you from?",
+      "words": [
+        {
+          "text": "Kust",
+          "base": "kust",
+          "parts": [
+            {
+              "text": "Kust",
+              "meaning": "where from"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "pärit",
+          "base": "pärit",
+          "parts": [
+            {
+              "text": "pärit",
+              "meaning": "from (by origin)"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions"],
+      "audio": "9eac90b0652af484.mp3"
+    },
+    {
+      "id": "u01-l04-s02",
+      "et": "Anna on vist pärit Lätist.",
+      "en": "Anna is probably from Latvia.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vist",
+          "base": "vist",
+          "parts": [
+            {
+              "text": "vist",
+              "meaning": "probably"
+            }
+          ]
+        },
+        {
+          "text": "pärit",
+          "base": "pärit",
+          "parts": [
+            {
+              "text": "pärit",
+              "meaning": "from (by origin)"
+            }
+          ]
+        },
+        {
+          "text": "Lätist",
+          "base": "Läti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Läti",
+              "meaning": "Latvia"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion"],
+      "notes": [
+        {
+          "pattern": "case-motion",
+          "text": "Läti-st = from Latvia: -st means out of, from."
+        }
+      ],
+      "audio": "bd6e801ac026b575.mp3"
+    },
+    {
+      "id": "u01-l04-s03",
+      "et": "Minu sõber on läti rahvusest.",
+      "en": "My friend is of Latvian nationality.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "läti",
+          "base": "läti",
+          "parts": [
+            {
+              "text": "läti",
+              "meaning": "Latvian"
+            }
+          ]
+        },
+        {
+          "text": "rahvusest",
+          "base": "rahvus",
+          "parts": [
+            {
+              "text": "rahvuse",
+              "meaning": "nationality"
+            },
+            {
+              "text": "st",
+              "meaning": "of, from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-motion"],
+      "audio": "ae167cebe2692083.mp3"
+    },
+    {
+      "id": "u01-l04-s04",
+      "et": "Vabandust, kust te pärit olete? Saksamaalt.",
+      "en": "Excuse me, where are you from? From Germany.",
+      "words": [
+        {
+          "text": "Vabandust",
+          "base": "vabandust",
+          "parts": [
+            {
+              "text": "Vabandust",
+              "meaning": "sorry, excuse me"
+            }
+          ]
+        },
+        {
+          "text": "kust",
+          "base": "kust",
+          "parts": [
+            {
+              "text": "kust",
+              "meaning": "where from"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "pärit",
+          "base": "pärit",
+          "parts": [
+            {
+              "text": "pärit",
+              "meaning": "from (by origin)"
+            }
+          ]
+        },
+        {
+          "text": "olete",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "Saksamaalt",
+          "base": "Saksamaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saksamaa",
+              "meaning": "Germany"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion"],
+      "audio": "27c3d89d3747c2a5.mp3"
+    },
+    {
+      "id": "u01-l04-s05",
+      "et": "Mis riigist sa pärit oled?",
+      "en": "Which country are you from?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "riigist",
+          "base": "riik",
+          "parts": [
+            {
+              "text": "riigi",
+              "meaning": "country"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "pärit",
+          "base": "pärit",
+          "parts": [
+            {
+              "text": "pärit",
+              "meaning": "from (by origin)"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "case-motion"],
+      "audio": "087bc61a607fb48b.mp3"
+    },
+    {
+      "id": "u01-l04-s06",
+      "et": "Eesti on väike, aga ilus riik.",
+      "en": "Estonia is a small but beautiful country.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "riik",
+          "base": "riik",
+          "parts": [
+            {
+              "text": "riik",
+              "meaning": "country"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"],
+      "audio": "9496f29094da8521.mp3"
+    },
+    {
+      "id": "u01-l04-s07",
+      "et": "Mis rahvusest sa oled?",
+      "en": "What nationality are you?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "rahvusest",
+          "base": "rahvus",
+          "parts": [
+            {
+              "text": "rahvuse",
+              "meaning": "nationality"
+            },
+            {
+              "text": "st",
+              "meaning": "of, from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "case-motion"],
+      "audio": "1ecda8742660cb6c.mp3"
+    },
+    {
+      "id": "u01-l04-s08",
+      "et": "Ma olen soome rahvusest.",
+      "en": "I am of Finnish nationality.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "soome",
+          "base": "soome",
+          "parts": [
+            {
+              "text": "soome",
+              "meaning": "Finnish"
+            }
+          ]
+        },
+        {
+          "text": "rahvusest",
+          "base": "rahvus",
+          "parts": [
+            {
+              "text": "rahvuse",
+              "meaning": "nationality"
+            },
+            {
+              "text": "st",
+              "meaning": "of, from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion"],
+      "audio": "268baa4fbfd7781b.mp3"
+    },
+    {
+      "id": "u01-l04-s09",
+      "et": "Teie sünniaeg ja emakeel, palun?",
+      "en": "Your date of birth and mother tongue, please?",
+      "words": [
+        {
+          "text": "Teie",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "Teie",
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "sünniaeg",
+          "base": "sünniaeg",
+          "parts": [
+            {
+              "text": "sünniaeg",
+              "meaning": "date of birth"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "emakeel",
+          "base": "emakeel",
+          "parts": [
+            {
+              "text": "emakeel",
+              "meaning": "mother tongue"
+            }
+          ]
+        },
+        {
+          "text": "palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        }
+      ],
+      "patterns": ["questions", "genitive-pron", "compounds", "conj-basic", "present"],
+      "audio": "a0f81cb7e2205899.mp3"
+    },
+    {
+      "id": "u01-l04-s10",
+      "et": "Minu emakeel on soome keel.",
+      "en": "My mother tongue is Finnish.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "emakeel",
+          "base": "emakeel",
+          "parts": [
+            {
+              "text": "emakeel",
+              "meaning": "mother tongue"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "soome",
+          "base": "soome",
+          "parts": [
+            {
+              "text": "soome",
+              "meaning": "Finnish"
+            }
+          ]
+        },
+        {
+          "text": "keel",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "compounds"],
+      "audio": "778787d6e6926480.mp3"
+    },
+    {
+      "id": "u01-l04-s11",
+      "et": "Anna emakeel on läti keel.",
+      "en": "Anna's mother tongue is Latvian.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "emakeel",
+          "base": "emakeel",
+          "parts": [
+            {
+              "text": "emakeel",
+              "meaning": "mother tongue"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "läti",
+          "base": "läti",
+          "parts": [
+            {
+              "text": "läti",
+              "meaning": "Latvian"
+            }
+          ]
+        },
+        {
+          "text": "keel",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive", "compounds"],
+      "audio": "dac007fece28820c.mp3"
+    },
+    {
+      "id": "u01-l04-s12",
+      "et": "Kuhu sa lähed?",
+      "en": "Where are you going?",
+      "words": [
+        {
+          "text": "Kuhu",
+          "base": "kuhu",
+          "parts": [
+            {
+              "text": "Kuhu",
+              "meaning": "where to"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "lähed",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present"],
+      "audio": "e9d0a943b058bc22.mp3"
+    },
+    {
+      "id": "u01-l04-s13",
+      "et": "Kuhu Anna läheb? Ta ütleb: tööle.",
+      "en": "Where is Anna going? She says: to work.",
+      "words": [
+        {
+          "text": "Kuhu",
+          "base": "kuhu",
+          "parts": [
+            {
+              "text": "Kuhu",
+              "meaning": "where to"
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "ütleb",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion"],
+      "audio": "c3683f2b554c0412.mp3"
+    },
+    {
+      "id": "u01-l04-s14",
+      "et": "Kas sa lähed homme Tartusse? Muidugi!",
+      "en": "Are you going to Tartu tomorrow? Of course!",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "lähed",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "Tartusse",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "Muidugi",
+          "base": "muidugi",
+          "parts": [
+            {
+              "text": "Muidugi",
+              "meaning": "of course"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion"],
+      "audio": "dabe1f325b5c4d8a.mp3"
+    },
+    {
+      "id": "u01-l04-s15",
+      "et": "Kuhu te ülehomme lähete?",
+      "en": "Where are you going the day after tomorrow?",
+      "words": [
+        {
+          "text": "Kuhu",
+          "base": "kuhu",
+          "parts": [
+            {
+              "text": "Kuhu",
+              "meaning": "where to"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ülehomme",
+          "base": "ülehomme",
+          "parts": [
+            {
+              "text": "ülehomme",
+              "meaning": "the day after tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "lähete",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present"],
+      "audio": "3917d0b6cccce377.mp3"
+    },
+    {
+      "id": "u01-l04-s16",
+      "et": "Me läheme ülehomme talusse.",
+      "en": "We're going to the farm the day after tomorrow.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "läheme",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "ülehomme",
+          "base": "ülehomme",
+          "parts": [
+            {
+              "text": "ülehomme",
+              "meaning": "the day after tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "talusse",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "talu",
+              "meaning": "farm"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ],
+          "note": "talusse = to the farm"
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion"],
+      "audio": "1e2f18b2cca3c318.mp3"
+    },
+    {
+      "id": "u01-l04-s17",
+      "et": "Tšau! Kust sa tuled? Töölt.",
+      "en": "Hi! Where are you coming from? From work.",
+      "words": [
+        {
+          "text": "Tšau",
+          "base": "tšau",
+          "parts": [
+            {
+              "text": "Tšau",
+              "meaning": "hi, bye (casual)"
+            }
+          ]
+        },
+        {
+          "text": "Kust",
+          "base": "kust",
+          "parts": [
+            {
+              "text": "Kust",
+              "meaning": "where from"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tuled",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Töölt",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "Töö",
+              "meaning": "work"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion"],
+      "audio": "dcee7493ab6d57bf.mp3"
+    },
+    {
+      "id": "u01-l04-s18",
+      "et": "Minu ema tuleb homme Soomest.",
+      "en": "My mother is coming from Finland tomorrow.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "Soomest",
+          "base": "Soome",
+          "name": true,
+          "parts": [
+            {
+              "text": "Soome",
+              "meaning": "Finland"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-motion"],
+      "audio": "8f2e23fefe826dea.mp3"
+    },
+    {
+      "id": "u01-l04-s19",
+      "et": "Soome on suur riik, Eesti on väike.",
+      "en": "Finland is a big country, Estonia is small.",
+      "words": [
+        {
+          "text": "Soome",
+          "base": "Soome",
+          "name": true,
+          "parts": [
+            {
+              "text": "Soome",
+              "meaning": "Finland"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "riik",
+          "base": "riik",
+          "parts": [
+            {
+              "text": "riik",
+              "meaning": "country"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"],
+      "audio": "001e5f3016bd7ede.mp3"
+    },
+    {
+      "id": "u01-l04-s20",
+      "et": "Meie oleme Eestist. Ja sina?",
+      "en": "We are from Estonia. And you?",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "oleme",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "Eestist",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "Ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "Ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sina",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sina",
+              "meaning": "you"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "conj-basic", "case-motion"],
+      "audio": "022e9d13d1c69c6a.mp3"
+    },
+    {
+      "id": "u01-l04-s21",
+      "et": "Kust sina pärit oled?",
+      "en": "Where are you from?",
+      "words": [
+        {
+          "text": "Kust",
+          "base": "kust",
+          "parts": [
+            {
+              "text": "Kust",
+              "meaning": "where from"
+            }
+          ]
+        },
+        {
+          "text": "sina",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sina",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "pärit",
+          "base": "pärit",
+          "parts": [
+            {
+              "text": "pärit",
+              "meaning": "from (by origin)"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions"],
+      "audio": "bbfa59cd47757b5f.mp3"
+    },
+    {
+      "id": "u01-l04-s22",
+      "et": "Me oleme Tartust, nad on Pärnust.",
+      "en": "We are from Tartu, they are from Pärnu.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "oleme",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "Tartust",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "nad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of ta"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Pärnust",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion"],
+      "audio": "76f072437a9b8de8.mp3"
+    }
+  ]
+}

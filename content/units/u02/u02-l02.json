@@ -1,0 +1,1664 @@
+{
+  "id": "u02-l02",
+  "sentences": [
+    {
+      "id": "u02-l02-s01",
+      "et": "Köögis on köögilaud ja neli tooli.",
+      "en": "In the kitchen there is a kitchen table and four chairs.",
+      "words": [
+        {
+          "text": "Köögis",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "Köögi",
+              "meaning": "kitchen"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "köögilaud",
+          "base": "köögilaud",
+          "parts": [
+            {
+              "text": "köögilaud",
+              "meaning": "kitchen table"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "neli",
+          "base": "neli",
+          "parts": [
+            {
+              "text": "neli",
+              "meaning": "four"
+            }
+          ]
+        },
+        {
+          "text": "tooli",
+          "base": "tool",
+          "parts": [
+            {
+              "text": "tooli",
+              "meaning": "chair",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "numbers", "part-number", "existential"],
+      "notes": [
+        {
+          "pattern": "existential",
+          "text": "Köögis on köögilaud = there is a kitchen table in the kitchen: the place comes first, then on, then what is there."
+        }
+      ],
+      "audio": "011c601846f409ce.mp3"
+    },
+    {
+      "id": "u02-l02-s02",
+      "et": "Köögis on pliit, ahi ja kraanikauss.",
+      "en": "In the kitchen there is a stove, an oven and a sink.",
+      "words": [
+        {
+          "text": "Köögis",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "Köögi",
+              "meaning": "kitchen"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pliit",
+          "base": "pliit",
+          "parts": [
+            {
+              "text": "pliit",
+              "meaning": "stove"
+            }
+          ]
+        },
+        {
+          "text": "ahi",
+          "base": "ahi",
+          "parts": [
+            {
+              "text": "ahi",
+              "meaning": "oven"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kraanikauss",
+          "base": "kraanikauss",
+          "parts": [
+            {
+              "text": "kraanikauss",
+              "meaning": "sink"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential"],
+      "audio": "1544d8f8631342b0.mp3"
+    },
+    {
+      "id": "u02-l02-s03",
+      "et": "Kas köögis on nõudepesumasin ja mikrolaineahi?",
+      "en": "Is there a dishwasher and a microwave in the kitchen?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "köögis",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "köögi",
+              "meaning": "kitchen"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "nõudepesumasin",
+          "base": "nõudepesumasin",
+          "parts": [
+            {
+              "text": "nõudepesumasin",
+              "meaning": "dishwasher"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mikrolaineahi",
+          "base": "mikrolaineahi",
+          "parts": [
+            {
+              "text": "mikrolaineahi",
+              "meaning": "microwave"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "conj-basic", "case-where", "existential"],
+      "audio": "b72bbdfa23b16f0c.mp3"
+    },
+    {
+      "id": "u02-l02-s04",
+      "et": "Ei, aga köögis on ahi ja pliit.",
+      "en": "No, but there is an oven and a stove in the kitchen.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "köögis",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "köögi",
+              "meaning": "kitchen"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ahi",
+          "base": "ahi",
+          "parts": [
+            {
+              "text": "ahi",
+              "meaning": "oven"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pliit",
+          "base": "pliit",
+          "parts": [
+            {
+              "text": "pliit",
+              "meaning": "stove"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential"],
+      "audio": "0ae5b8fb32f09a4b.mp3"
+    },
+    {
+      "id": "u02-l02-s05",
+      "et": "Vannitoas on dušš, tualett ja vann.",
+      "en": "In the bathroom there is a shower, a toilet and a bath.",
+      "words": [
+        {
+          "text": "Vannitoas",
+          "base": "vannituba",
+          "parts": [
+            {
+              "text": "Vannitoa",
+              "meaning": "bathroom"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "dušš",
+          "base": "dušš",
+          "parts": [
+            {
+              "text": "dušš",
+              "meaning": "shower"
+            }
+          ]
+        },
+        {
+          "text": "tualett",
+          "base": "tualett",
+          "parts": [
+            {
+              "text": "tualett",
+              "meaning": "toilet"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vann",
+          "base": "vann",
+          "parts": [
+            {
+              "text": "vann",
+              "meaning": "bath"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "case-where", "existential"],
+      "audio": "45ed920ee3dc8b5f.mp3"
+    },
+    {
+      "id": "u02-l02-s06",
+      "et": "Vannitoas on pesumasin, peegel ja vaip.",
+      "en": "In the bathroom there is a washing machine, a mirror and a rug.",
+      "words": [
+        {
+          "text": "Vannitoas",
+          "base": "vannituba",
+          "parts": [
+            {
+              "text": "Vannitoa",
+              "meaning": "bathroom"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pesumasin",
+          "base": "pesumasin",
+          "parts": [
+            {
+              "text": "pesumasin",
+              "meaning": "washing machine"
+            }
+          ]
+        },
+        {
+          "text": "peegel",
+          "base": "peegel",
+          "parts": [
+            {
+              "text": "peegel",
+              "meaning": "mirror"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vaip",
+          "base": "vaip",
+          "parts": [
+            {
+              "text": "vaip",
+              "meaning": "rug"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "case-where", "existential"],
+      "audio": "57bda9722483cda6.mp3"
+    },
+    {
+      "id": "u02-l02-s07",
+      "et": "Elutoas on diivan ja tugitool, kamin põleb.",
+      "en": "In the living room there is a sofa and an armchair, the fireplace is burning.",
+      "words": [
+        {
+          "text": "Elutoas",
+          "base": "elutuba",
+          "parts": [
+            {
+              "text": "Elutoa",
+              "meaning": "living room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "diivan",
+          "base": "diivan",
+          "parts": [
+            {
+              "text": "diivan",
+              "meaning": "sofa"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tugitool",
+          "base": "tugitool",
+          "parts": [
+            {
+              "text": "tugitool",
+              "meaning": "armchair"
+            }
+          ]
+        },
+        {
+          "text": "kamin",
+          "base": "kamin",
+          "parts": [
+            {
+              "text": "kamin",
+              "meaning": "fireplace"
+            }
+          ]
+        },
+        {
+          "text": "põleb",
+          "base": "põlema",
+          "parts": [
+            {
+              "text": "põle",
+              "meaning": "burn, be on (a light)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "present", "case-where", "existential"],
+      "audio": "6f34b02a1d572a1f.mp3"
+    },
+    {
+      "id": "u02-l02-s08",
+      "et": "Elutoas on ka televiisor ja diivanilaud.",
+      "en": "In the living room there is also a TV and a coffee table.",
+      "words": [
+        {
+          "text": "Elutoas",
+          "base": "elutuba",
+          "parts": [
+            {
+              "text": "Elutoa",
+              "meaning": "living room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "televiisor",
+          "base": "televiisor",
+          "parts": [
+            {
+              "text": "televiisor",
+              "meaning": "TV"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "diivanilaud",
+          "base": "diivanilaud",
+          "parts": [
+            {
+              "text": "diivanilaud",
+              "meaning": "coffee table"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "case-where", "existential"],
+      "audio": "9b52b5e67344c782.mp3"
+    },
+    {
+      "id": "u02-l02-s09",
+      "et": "Magamistoas on voodi, öökapp ja kummut.",
+      "en": "In the bedroom there is a bed, a bedside table and a chest of drawers.",
+      "words": [
+        {
+          "text": "Magamistoas",
+          "base": "magamistuba",
+          "parts": [
+            {
+              "text": "Magamistoa",
+              "meaning": "bedroom"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "voodi",
+          "base": "voodi",
+          "parts": [
+            {
+              "text": "voodi",
+              "meaning": "bed"
+            }
+          ]
+        },
+        {
+          "text": "öökapp",
+          "base": "öökapp",
+          "parts": [
+            {
+              "text": "öökapp",
+              "meaning": "bedside table"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kummut",
+          "base": "kummut",
+          "parts": [
+            {
+              "text": "kummut",
+              "meaning": "chest of drawers"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "case-where", "existential"],
+      "audio": "99d122f8dc09dd35.mp3"
+    },
+    {
+      "id": "u02-l02-s10",
+      "et": "Öökapil on lamp, voodil padi ja tekk.",
+      "en": "On the bedside table there is a lamp, on the bed a pillow and a blanket.",
+      "words": [
+        {
+          "text": "Öökapil",
+          "base": "öökapp",
+          "parts": [
+            {
+              "text": "Öökapi",
+              "meaning": "bedside table"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lamp",
+          "base": "lamp",
+          "parts": [
+            {
+              "text": "lamp",
+              "meaning": "lamp"
+            }
+          ]
+        },
+        {
+          "text": "voodil",
+          "base": "voodi",
+          "parts": [
+            {
+              "text": "voodi",
+              "meaning": "bed"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "padi",
+          "base": "padi",
+          "parts": [
+            {
+              "text": "padi",
+              "meaning": "pillow"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tekk",
+          "base": "tekk",
+          "parts": [
+            {
+              "text": "tekk",
+              "meaning": "blanket"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential"],
+      "audio": "7cc9309ae73f85bf.mp3"
+    },
+    {
+      "id": "u02-l02-s11",
+      "et": "Lastetoas on kirjutuslaud, kummut ja riiul.",
+      "en": "In the children's room there is a desk, a chest of drawers and a shelf.",
+      "words": [
+        {
+          "text": "Lastetoas",
+          "base": "lastetuba",
+          "parts": [
+            {
+              "text": "Lastetoa",
+              "meaning": "children's room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kirjutuslaud",
+          "base": "kirjutuslaud",
+          "parts": [
+            {
+              "text": "kirjutuslaud",
+              "meaning": "desk"
+            }
+          ]
+        },
+        {
+          "text": "kummut",
+          "base": "kummut",
+          "parts": [
+            {
+              "text": "kummut",
+              "meaning": "chest of drawers"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "riiul",
+          "base": "riiul",
+          "parts": [
+            {
+              "text": "riiul",
+              "meaning": "shelf"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential"],
+      "audio": "c494793f0436c51b.mp3"
+    },
+    {
+      "id": "u02-l02-s12",
+      "et": "Esikus on nagi, kingakapp ja lamp.",
+      "en": "In the hall there is a coat rack, a shoe cupboard and a lamp.",
+      "words": [
+        {
+          "text": "Esikus",
+          "base": "esik",
+          "parts": [
+            {
+              "text": "Esiku",
+              "meaning": "hall"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "nagi",
+          "base": "nagi",
+          "parts": [
+            {
+              "text": "nagi",
+              "meaning": "coat rack"
+            }
+          ]
+        },
+        {
+          "text": "kingakapp",
+          "base": "kingakapp",
+          "parts": [
+            {
+              "text": "kingakapp",
+              "meaning": "shoe cupboard"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lamp",
+          "base": "lamp",
+          "parts": [
+            {
+              "text": "lamp",
+              "meaning": "lamp"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential"],
+      "audio": "e3d3086ff923e566.mp3"
+    },
+    {
+      "id": "u02-l02-s13",
+      "et": "Seinal ripub pilt, põrandal on vaip.",
+      "en": "A picture hangs on the wall, there is a rug on the floor.",
+      "words": [
+        {
+          "text": "Seinal",
+          "base": "sein",
+          "parts": [
+            {
+              "text": "Seina",
+              "meaning": "wall"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ripub",
+          "base": "rippuma",
+          "parts": [
+            {
+              "text": "ripu",
+              "meaning": "hang"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pilt",
+          "base": "pilt",
+          "parts": [
+            {
+              "text": "pilt",
+              "meaning": "picture"
+            }
+          ]
+        },
+        {
+          "text": "põrandal",
+          "base": "põrand",
+          "parts": [
+            {
+              "text": "põranda",
+              "meaning": "floor"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaip",
+          "base": "vaip",
+          "parts": [
+            {
+              "text": "vaip",
+              "meaning": "rug"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "existential"],
+      "audio": "11ead23a0db9220e.mp3"
+    },
+    {
+      "id": "u02-l02-s14",
+      "et": "Aknal on kardin, aknalaual vaas.",
+      "en": "There is a curtain on the window, a vase on the windowsill.",
+      "words": [
+        {
+          "text": "Aknal",
+          "base": "aken",
+          "parts": [
+            {
+              "text": "Akna",
+              "meaning": "window"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kardin",
+          "base": "kardin",
+          "parts": [
+            {
+              "text": "kardin",
+              "meaning": "curtain"
+            }
+          ]
+        },
+        {
+          "text": "aknalaual",
+          "base": "aknalaud",
+          "parts": [
+            {
+              "text": "aknalaua",
+              "meaning": "windowsill"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "vaas",
+          "base": "vaas",
+          "parts": [
+            {
+              "text": "vaas",
+              "meaning": "vase"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "existential"],
+      "audio": "17db6fcf002446ab.mp3"
+    },
+    {
+      "id": "u02-l02-s15",
+      "et": "Meil pole söögilauda, ainult köögilaud.",
+      "en": "We have no dining table, only a kitchen table.",
+      "words": [
+        {
+          "text": "Meil",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "söögilauda",
+          "base": "söögilaud",
+          "parts": [
+            {
+              "text": "söögilauda",
+              "meaning": "dining table",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "köögilaud",
+          "base": "köögilaud",
+          "parts": [
+            {
+              "text": "köögilaud",
+              "meaning": "kitchen table"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "mul-on", "part-neg"],
+      "audio": "6bede7d8c11be568.mp3"
+    },
+    {
+      "id": "u02-l02-s16",
+      "et": "Korteris pole veel mööblit, ainult voodi.",
+      "en": "There is no furniture in the flat yet, only a bed.",
+      "words": [
+        {
+          "text": "Korteris",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "Korteri",
+              "meaning": "flat"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "mööblit",
+          "base": "mööbel",
+          "parts": [
+            {
+              "text": "mööbli",
+              "meaning": "furniture"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "voodi",
+          "base": "voodi",
+          "parts": [
+            {
+              "text": "voodi",
+              "meaning": "bed"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "case-where", "part-neg"],
+      "audio": "785e345851d6e719.mp3"
+    },
+    {
+      "id": "u02-l02-s17",
+      "et": "Põrandal on tume parkett, seinal valge tapeet.",
+      "en": "There is dark parquet on the floor, white wallpaper on the wall.",
+      "words": [
+        {
+          "text": "Põrandal",
+          "base": "põrand",
+          "parts": [
+            {
+              "text": "Põranda",
+              "meaning": "floor"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tume",
+          "base": "tume",
+          "parts": [
+            {
+              "text": "tume",
+              "meaning": "dark"
+            }
+          ]
+        },
+        {
+          "text": "parkett",
+          "base": "parkett",
+          "parts": [
+            {
+              "text": "parkett",
+              "meaning": "parquet"
+            }
+          ]
+        },
+        {
+          "text": "seinal",
+          "base": "sein",
+          "parts": [
+            {
+              "text": "seina",
+              "meaning": "wall"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "valge",
+          "base": "valge",
+          "parts": [
+            {
+              "text": "valge",
+              "meaning": "white"
+            }
+          ]
+        },
+        {
+          "text": "tapeet",
+          "base": "tapeet",
+          "parts": [
+            {
+              "text": "tapeet",
+              "meaning": "wallpaper"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "existential"],
+      "audio": "a794251ceac0614c.mp3"
+    },
+    {
+      "id": "u02-l02-s18",
+      "et": "Keldris on pesumasin ja vana mööbel.",
+      "en": "In the cellar there is a washing machine and old furniture.",
+      "words": [
+        {
+          "text": "Keldris",
+          "base": "kelder",
+          "parts": [
+            {
+              "text": "Keldri",
+              "meaning": "cellar"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pesumasin",
+          "base": "pesumasin",
+          "parts": [
+            {
+              "text": "pesumasin",
+              "meaning": "washing machine"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "mööbel",
+          "base": "mööbel",
+          "parts": [
+            {
+              "text": "mööbel",
+              "meaning": "furniture"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential"],
+      "audio": "ea552da647e617cb.mp3"
+    },
+    {
+      "id": "u02-l02-s19",
+      "et": "Majas on kelder, pööning ja garaaž.",
+      "en": "The house has a cellar, an attic and a garage.",
+      "words": [
+        {
+          "text": "Majas",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "Maja",
+              "meaning": "house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kelder",
+          "base": "kelder",
+          "parts": [
+            {
+              "text": "kelder",
+              "meaning": "cellar"
+            }
+          ]
+        },
+        {
+          "text": "pööning",
+          "base": "pööning",
+          "parts": [
+            {
+              "text": "pööning",
+              "meaning": "attic"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "garaaž",
+          "base": "garaaž",
+          "parts": [
+            {
+              "text": "garaaž",
+              "meaning": "garage"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential"],
+      "audio": "e382466a3447da0f.mp3"
+    },
+    {
+      "id": "u02-l02-s20",
+      "et": "Aias on aiamaja, kasvuhoone ja terrass.",
+      "en": "In the garden there is a garden shed, a greenhouse and a terrace.",
+      "words": [
+        {
+          "text": "Aias",
+          "base": "aed",
+          "parts": [
+            {
+              "text": "Aia",
+              "meaning": "garden"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "aiamaja",
+          "base": "aiamaja",
+          "parts": [
+            {
+              "text": "aiamaja",
+              "meaning": "garden shed"
+            }
+          ]
+        },
+        {
+          "text": "kasvuhoone",
+          "base": "kasvuhoone",
+          "parts": [
+            {
+              "text": "kasvuhoone",
+              "meaning": "greenhouse"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "terrass",
+          "base": "terrass",
+          "parts": [
+            {
+              "text": "terrass",
+              "meaning": "terrace"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential"],
+      "audio": "b9860b40260e0c4f.mp3"
+    },
+    {
+      "id": "u02-l02-s21",
+      "et": "Hoovis on mänguväljak, liivakast ja kiik.",
+      "en": "In the yard there is a playground, a sandbox and a swing.",
+      "words": [
+        {
+          "text": "Hoovis",
+          "base": "hoov",
+          "parts": [
+            {
+              "text": "Hoovi",
+              "meaning": "yard"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mänguväljak",
+          "base": "mänguväljak",
+          "parts": [
+            {
+              "text": "mänguväljak",
+              "meaning": "playground"
+            }
+          ]
+        },
+        {
+          "text": "liivakast",
+          "base": "liivakast",
+          "parts": [
+            {
+              "text": "liivakast",
+              "meaning": "sandbox"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kiik",
+          "base": "kiik",
+          "parts": [
+            {
+              "text": "kiik",
+              "meaning": "swing"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "case-where", "existential"],
+      "audio": "7cc5206797650d25.mp3"
+    }
+  ]
+}

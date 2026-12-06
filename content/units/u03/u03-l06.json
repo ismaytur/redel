@@ -1,0 +1,1684 @@
+{
+  "id": "u03-l06",
+  "sentences": [
+    {
+      "id": "u03-l06-s01",
+      "et": "Mari on eestlane, ta töötab õpetajana.",
+      "en": "Mari is Estonian, she works as a teacher.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "eestlane",
+          "base": "eestlane",
+          "parts": [
+            {
+              "text": "eestlane",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õpetajana",
+          "base": "õpetaja",
+          "parts": [
+            {
+              "text": "õpetaja",
+              "meaning": "teacher"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "na", "person-words"],
+      "notes": [
+        {
+          "pattern": "person-words",
+          "text": "õpeta-ja = teacher: -ja makes one who does; -lane makes one from (eest-lane = Estonian)."
+        },
+        {
+          "pattern": "na",
+          "text": "õpetaja-na = as a teacher: -na means in the role of."
+        }
+      ],
+      "audio": "54bff16ba60c8c14.mp3"
+    },
+    {
+      "id": "u03-l06-s02",
+      "et": "Kellena te töötate? Mis on teie amet?",
+      "en": "What do you work as? What is your job?",
+      "words": [
+        {
+          "text": "Kellena",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kelle",
+              "meaning": "who"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "töötate",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "teie",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "teie",
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "amet",
+          "base": "amet",
+          "parts": [
+            {
+              "text": "amet",
+              "meaning": "job, profession"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "genitive-pron", "present", "q-cases", "na"],
+      "audio": "7063763fcb973de6.mp3"
+    },
+    {
+      "id": "u03-l06-s03",
+      "et": "Soomlane töötab ettevõttes programmeerijana.",
+      "en": "The Finn works in a company as a programmer.",
+      "words": [
+        {
+          "text": "Soomlane",
+          "base": "soomlane",
+          "parts": [
+            {
+              "text": "Soomlane",
+              "meaning": "Finn"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ettevõttes",
+          "base": "ettevõte",
+          "parts": [
+            {
+              "text": "ettevõtte",
+              "meaning": "company"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "programmeerijana",
+          "base": "programmeerija",
+          "parts": [
+            {
+              "text": "programmeerija",
+              "meaning": "programmer"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "na", "person-words"],
+      "audio": "6bbab90e6bac3ea9.mp3"
+    },
+    {
+      "id": "u03-l06-s04",
+      "et": "Peeter on insener, tema amet on meeldiv.",
+      "en": "Peeter is an engineer, his job is pleasant.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "insener",
+          "base": "insener",
+          "parts": [
+            {
+              "text": "insener",
+              "meaning": "engineer"
+            }
+          ]
+        },
+        {
+          "text": "tema",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "tema",
+              "meaning": "his, her",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "amet",
+          "base": "amet",
+          "parts": [
+            {
+              "text": "amet",
+              "meaning": "job, profession"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meeldiv",
+          "base": "meeldiv",
+          "parts": [
+            {
+              "text": "meeldiv",
+              "meaning": "pleasant"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron"],
+      "audio": "f7056d108d08ba78.mp3"
+    },
+    {
+      "id": "u03-l06-s05",
+      "et": "Kask on arst, töönädal on raske.",
+      "en": "Kask is a doctor, her working week is hard.",
+      "words": [
+        {
+          "text": "Kask",
+          "base": "Kask",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kask",
+              "meaning": "Kask"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "arst",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "töönädal",
+          "base": "töönädal",
+          "parts": [
+            {
+              "text": "töönädal",
+              "meaning": "working week"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"],
+      "audio": "1b0826bde7beed83.mp3"
+    },
+    {
+      "id": "u03-l06-s06",
+      "et": "Anna on lätlane, ta töötab ajakirjanikuna.",
+      "en": "Anna is Latvian, she works as a journalist.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lätlane",
+          "base": "lätlane",
+          "parts": [
+            {
+              "text": "lätlane",
+              "meaning": "Latvian"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ajakirjanikuna",
+          "base": "ajakirjanik",
+          "parts": [
+            {
+              "text": "ajakirjaniku",
+              "meaning": "journalist"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "na", "person-words"],
+      "audio": "179efe53d8793182.mp3"
+    },
+    {
+      "id": "u03-l06-s07",
+      "et": "Olen eestlane, kolleeg lätlane, ülemus venelane.",
+      "en": "I'm Estonian, my colleague Latvian, the boss Russian.",
+      "words": [
+        {
+          "text": "Olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "Ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eestlane",
+          "base": "eestlane",
+          "parts": [
+            {
+              "text": "eestlane",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "kolleeg",
+          "base": "kolleeg",
+          "parts": [
+            {
+              "text": "kolleeg",
+              "meaning": "colleague"
+            }
+          ]
+        },
+        {
+          "text": "lätlane",
+          "base": "lätlane",
+          "parts": [
+            {
+              "text": "lätlane",
+              "meaning": "Latvian"
+            }
+          ]
+        },
+        {
+          "text": "ülemus",
+          "base": "ülemus",
+          "parts": [
+            {
+              "text": "ülemus",
+              "meaning": "boss"
+            }
+          ]
+        },
+        {
+          "text": "venelane",
+          "base": "venelane",
+          "parts": [
+            {
+              "text": "venelane",
+              "meaning": "Russian"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "person-words"],
+      "audio": "c1b5361a224d5073.mp3"
+    },
+    {
+      "id": "u03-l06-s08",
+      "et": "Ülemus on sakslane, firma juht.",
+      "en": "The boss is German, the head of the firm.",
+      "words": [
+        {
+          "text": "Ülemus",
+          "base": "ülemus",
+          "parts": [
+            {
+              "text": "Ülemus",
+              "meaning": "boss"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sakslane",
+          "base": "sakslane",
+          "parts": [
+            {
+              "text": "sakslane",
+              "meaning": "German (person)"
+            }
+          ]
+        },
+        {
+          "text": "firma",
+          "base": "firma",
+          "parts": [
+            {
+              "text": "firma",
+              "meaning": "firm's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juht",
+          "base": "juht",
+          "parts": [
+            {
+              "text": "juht",
+              "meaning": "manager, driver"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "person-words"],
+      "audio": "fe3e4a293d6f88e3.mp3"
+    },
+    {
+      "id": "u03-l06-s09",
+      "et": "Taksojuht on venelane, ta töötab öösel.",
+      "en": "The taxi driver is Russian, he works at night.",
+      "words": [
+        {
+          "text": "Taksojuht",
+          "base": "taksojuht",
+          "parts": [
+            {
+              "text": "Taksojuht",
+              "meaning": "taxi driver"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "venelane",
+          "base": "venelane",
+          "parts": [
+            {
+              "text": "venelane",
+              "meaning": "Russian"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "person-words"],
+      "audio": "2b009947eff35fe5.mp3"
+    },
+    {
+      "id": "u03-l06-s10",
+      "et": "Valvur töötab öösel, vahetus algab hilja.",
+      "en": "The guard works at night, the shift starts late.",
+      "words": [
+        {
+          "text": "Valvur",
+          "base": "valvur",
+          "parts": [
+            {
+              "text": "Valvur",
+              "meaning": "security guard"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "vahetus",
+          "base": "vahetus",
+          "parts": [
+            {
+              "text": "vahetus",
+              "meaning": "shift"
+            }
+          ]
+        },
+        {
+          "text": "algab",
+          "base": "algama",
+          "parts": [
+            {
+              "text": "alga",
+              "meaning": "begin"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hilja",
+          "base": "hilja",
+          "parts": [
+            {
+              "text": "hilja",
+              "meaning": "late"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present"],
+      "audio": "9b10dfa5abd18ab3.mp3"
+    },
+    {
+      "id": "u03-l06-s11",
+      "et": "Koristaja koristab õhtul kontorit ja töölauda.",
+      "en": "The cleaner cleans the office and the desk in the evening.",
+      "words": [
+        {
+          "text": "Koristaja",
+          "base": "koristaja",
+          "parts": [
+            {
+              "text": "Koristaja",
+              "meaning": "cleaner"
+            }
+          ]
+        },
+        {
+          "text": "koristab",
+          "base": "koristama",
+          "parts": [
+            {
+              "text": "korista",
+              "meaning": "tidy, clean"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kontorit",
+          "base": "kontor",
+          "parts": [
+            {
+              "text": "kontori",
+              "meaning": "office"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "töölauda",
+          "base": "töölaud",
+          "parts": [
+            {
+              "text": "töölauda",
+              "meaning": "desk",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l", "person-words"],
+      "audio": "32813cbe5104f88c.mp3"
+    },
+    {
+      "id": "u03-l06-s12",
+      "et": "Kokk, müüja ning koristaja töötavad iga päev.",
+      "en": "The cook, the shop assistant and the cleaner work every day.",
+      "words": [
+        {
+          "text": "Kokk",
+          "base": "kokk",
+          "parts": [
+            {
+              "text": "Kokk",
+              "meaning": "cook"
+            }
+          ]
+        },
+        {
+          "text": "müüja",
+          "base": "müüja",
+          "parts": [
+            {
+              "text": "müüja",
+              "meaning": "shop assistant"
+            }
+          ]
+        },
+        {
+          "text": "ning",
+          "base": "ning",
+          "parts": [
+            {
+              "text": "ning",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "koristaja",
+          "base": "koristaja",
+          "parts": [
+            {
+              "text": "koristaja",
+              "meaning": "cleaner"
+            }
+          ]
+        },
+        {
+          "text": "töötavad",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "person-words"],
+      "audio": "4a53018117feef22.mp3"
+    },
+    {
+      "id": "u03-l06-s13",
+      "et": "Kellena töötab Joel? Bussijuhina, ta on tartlane.",
+      "en": "What does Joel work as? As a bus driver, he is from Tartu.",
+      "words": [
+        {
+          "text": "Kellena",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kelle",
+              "meaning": "who"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Joel",
+          "base": "Joel",
+          "name": true,
+          "parts": [
+            {
+              "text": "Joel",
+              "meaning": "Joel"
+            }
+          ]
+        },
+        {
+          "text": "Bussijuhina",
+          "base": "bussijuht",
+          "parts": [
+            {
+              "text": "Bussijuhi",
+              "meaning": "bus driver"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tartlane",
+          "base": "tartlane",
+          "parts": [
+            {
+              "text": "tartlane",
+              "meaning": "person from Tartu"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "q-cases", "na", "person-words"],
+      "audio": "2d86486fd3ba168e.mp3"
+    },
+    {
+      "id": "u03-l06-s14",
+      "et": "Autojuht ja trammijuht alustavad vara.",
+      "en": "The driver and the tram driver start early.",
+      "words": [
+        {
+          "text": "Autojuht",
+          "base": "autojuht",
+          "parts": [
+            {
+              "text": "Autojuht",
+              "meaning": "driver"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "trammijuht",
+          "base": "trammijuht",
+          "parts": [
+            {
+              "text": "trammijuht",
+              "meaning": "tram driver"
+            }
+          ]
+        },
+        {
+          "text": "alustavad",
+          "base": "alustama",
+          "parts": [
+            {
+              "text": "alusta",
+              "meaning": "start"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "vara",
+          "base": "vara",
+          "parts": [
+            {
+              "text": "vara",
+              "meaning": "early"
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present"],
+      "audio": "ffa2528071cc6ace.mp3"
+    },
+    {
+      "id": "u03-l06-s15",
+      "et": "Ametniku töökoht on osakonnas, kontoritöö on igav.",
+      "en": "The official's workplace is in a department, office work is boring.",
+      "words": [
+        {
+          "text": "Ametniku",
+          "base": "ametnik",
+          "parts": [
+            {
+              "text": "Ametniku",
+              "meaning": "official",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "töökoht",
+          "base": "töökoht",
+          "parts": [
+            {
+              "text": "töökoht",
+              "meaning": "workplace"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "osakonnas",
+          "base": "osakond",
+          "parts": [
+            {
+              "text": "osakonna",
+              "meaning": "department"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kontoritöö",
+          "base": "kontoritöö",
+          "parts": [
+            {
+              "text": "kontoritöö",
+              "meaning": "office work"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "igav",
+          "base": "igav",
+          "parts": [
+            {
+              "text": "igav",
+              "meaning": "boring"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "case-where"],
+      "audio": "8b974da652a0d398.mp3"
+    },
+    {
+      "id": "u03-l06-s16",
+      "et": "Liisa on tallinlane, ta töötab raamatupidajana.",
+      "en": "Liisa is from Tallinn, she works as an accountant.",
+      "words": [
+        {
+          "text": "Liisa",
+          "base": "Liisa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisa",
+              "meaning": "Liisa"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tallinlane",
+          "base": "tallinlane",
+          "parts": [
+            {
+              "text": "tallinlane",
+              "meaning": "person from Tallinn"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "raamatupidajana",
+          "base": "raamatupidaja",
+          "parts": [
+            {
+              "text": "raamatupidaja",
+              "meaning": "accountant"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "na", "person-words"],
+      "audio": "0ff427fecc5a4a21.mp3"
+    },
+    {
+      "id": "u03-l06-s17",
+      "et": "Muusik on sakslane, ta on töötu.",
+      "en": "The musician is German, he is unemployed.",
+      "words": [
+        {
+          "text": "Muusik",
+          "base": "muusik",
+          "parts": [
+            {
+              "text": "Muusik",
+              "meaning": "musician"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sakslane",
+          "base": "sakslane",
+          "parts": [
+            {
+              "text": "sakslane",
+              "meaning": "German (person)"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "töötu",
+          "base": "töötu",
+          "parts": [
+            {
+              "text": "töötu",
+              "meaning": "unemployed"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "person-words"],
+      "audio": "82aae455c3ef530e.mp3"
+    },
+    {
+      "id": "u03-l06-s18",
+      "et": "Toomas on tallinlane, müüja Tõnu tartlane.",
+      "en": "Toomas is from Tallinn, Tõnu the shop assistant from Tartu.",
+      "words": [
+        {
+          "text": "Toomas",
+          "base": "Toomas",
+          "name": true,
+          "parts": [
+            {
+              "text": "Toomas",
+              "meaning": "Toomas"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tallinlane",
+          "base": "tallinlane",
+          "parts": [
+            {
+              "text": "tallinlane",
+              "meaning": "person from Tallinn"
+            }
+          ]
+        },
+        {
+          "text": "müüja",
+          "base": "müüja",
+          "parts": [
+            {
+              "text": "müüja",
+              "meaning": "shop assistant"
+            }
+          ]
+        },
+        {
+          "text": "Tõnu",
+          "base": "Tõnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tõnu",
+              "meaning": "Tõnu"
+            }
+          ]
+        },
+        {
+          "text": "tartlane",
+          "base": "tartlane",
+          "parts": [
+            {
+              "text": "tartlane",
+              "meaning": "person from Tartu"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "person-words"],
+      "audio": "f601d80784a373a4.mp3"
+    },
+    {
+      "id": "u03-l06-s19",
+      "et": "Ehitaja, valvur ja politseinik alustavad hommikul.",
+      "en": "The builder, the guard and the police officer start in the morning.",
+      "words": [
+        {
+          "text": "Ehitaja",
+          "base": "ehitaja",
+          "parts": [
+            {
+              "text": "Ehitaja",
+              "meaning": "builder"
+            }
+          ]
+        },
+        {
+          "text": "valvur",
+          "base": "valvur",
+          "parts": [
+            {
+              "text": "valvur",
+              "meaning": "security guard"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "politseinik",
+          "base": "politseinik",
+          "parts": [
+            {
+              "text": "politseinik",
+              "meaning": "police officer"
+            }
+          ]
+        },
+        {
+          "text": "alustavad",
+          "base": "alustama",
+          "parts": [
+            {
+              "text": "alusta",
+              "meaning": "start"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "time-l", "person-words"],
+      "audio": "e97b5ae7d8bf5069.mp3"
+    },
+    {
+      "id": "u03-l06-s20",
+      "et": "Muusik töötab õhtul, tal on õhtune vahetus.",
+      "en": "The musician works in the evening, he has the evening shift.",
+      "words": [
+        {
+          "text": "Muusik",
+          "base": "muusik",
+          "parts": [
+            {
+              "text": "Muusik",
+              "meaning": "musician"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "õhtune",
+          "base": "õhtune",
+          "parts": [
+            {
+              "text": "õhtune",
+              "meaning": "evening (adj)"
+            }
+          ]
+        },
+        {
+          "text": "vahetus",
+          "base": "vahetus",
+          "parts": [
+            {
+              "text": "vahetus",
+              "meaning": "shift"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "mul-on", "time-l"],
+      "audio": "ca5391ba1d1835ed.mp3"
+    },
+    {
+      "id": "u03-l06-s21",
+      "et": "Sekretär ei leia faili, juhataja ootab.",
+      "en": "The secretary can't find the file, the manager is waiting.",
+      "words": [
+        {
+          "text": "Sekretär",
+          "base": "sekretär",
+          "parts": [
+            {
+              "text": "Sekretär",
+              "meaning": "secretary"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "leia",
+          "base": "leidma",
+          "parts": [
+            {
+              "text": "leia",
+              "meaning": "find",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "faili",
+          "base": "fail",
+          "parts": [
+            {
+              "text": "faili",
+              "meaning": "file",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juhataja",
+          "base": "juhataja",
+          "parts": [
+            {
+              "text": "juhataja",
+              "meaning": "manager"
+            }
+          ]
+        },
+        {
+          "text": "ootab",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "neg-verb", "part-neg", "person-words"],
+      "audio": "c52ef282bb28d266.mp3"
+    }
+  ]
+}
