@@ -1,0 +1,1785 @@
+{
+  "id": "u01-l06",
+  "sentences": [
+    {
+      "id": "u01-l06-s01",
+      "et": "Kas sul on vend või õde?",
+      "en": "Do you have a brother or a sister?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vend",
+          "base": "vend",
+          "parts": [
+            {
+              "text": "vend",
+              "meaning": "brother"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õde",
+              "meaning": "sister"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "conj-basic",
+        "mul-on"
+      ],
+      "notes": [
+        {
+          "pattern": "mul-on",
+          "text": "mul on = I have: at me is."
+        }
+      ]
+    },
+    {
+      "id": "u01-l06-s02",
+      "et": "Mul on õde, aga venda ei ole.",
+      "en": "I have a sister, but no brother.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "venda",
+          "base": "vend",
+          "parts": [
+            {
+              "text": "venda",
+              "meaning": "brother",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": [
+                "neg"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "ei-ole",
+        "conj-basic",
+        "mul-on",
+        "part-neg"
+      ],
+      "notes": [
+        {
+          "pattern": "part-neg",
+          "text": "venda: what you don't have goes into the partitive."
+        }
+      ]
+    },
+    {
+      "id": "u01-l06-s03",
+      "et": "Kas sul on onu või tädi?",
+      "en": "Do you have an uncle or an aunt?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "onu",
+          "base": "onu",
+          "parts": [
+            {
+              "text": "onu",
+              "meaning": "uncle"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "tädi",
+          "base": "tädi",
+          "parts": [
+            {
+              "text": "tädi",
+              "meaning": "aunt"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "conj-basic",
+        "mul-on"
+      ]
+    },
+    {
+      "id": "u01-l06-s04",
+      "et": "Mul on tädi, aga onu pole.",
+      "en": "I have an aunt, but no uncle.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tädi",
+          "base": "tädi",
+          "parts": [
+            {
+              "text": "tädi",
+              "meaning": "aunt"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "onu",
+          "base": "onu",
+          "parts": [
+            {
+              "text": "onu",
+              "meaning": "uncle (after not)",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": [
+                "neg"
+              ],
+              "note": "short for ei ole"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "ei-ole",
+        "conj-basic",
+        "mul-on",
+        "part-neg"
+      ]
+    },
+    {
+      "id": "u01-l06-s05",
+      "et": "Peetril on vist suur talu.",
+      "en": "Peeter probably has a big farm.",
+      "words": [
+        {
+          "text": "Peetril",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peetri",
+              "meaning": "Peeter"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vist",
+          "base": "vist",
+          "parts": [
+            {
+              "text": "vist",
+              "meaning": "probably"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "talu",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "talu",
+              "meaning": "farm"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "mul-on"
+      ]
+    },
+    {
+      "id": "u01-l06-s06",
+      "et": "Kas tal on kass? Ei, ainult koer.",
+      "en": "Does he have a cat? No, only a dog.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kass",
+          "base": "kass",
+          "parts": [
+            {
+              "text": "kass",
+              "meaning": "cat"
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "koer",
+          "base": "koer",
+          "parts": [
+            {
+              "text": "koer",
+              "meaning": "dog"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "mul-on"
+      ]
+    },
+    {
+      "id": "u01-l06-s07",
+      "et": "Kati tahab kassi, aga Mart tahab koera.",
+      "en": "Kati wants a cat, but Mart wants a dog.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "tahab",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": [
+                "3sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "kassi",
+          "base": "kass",
+          "parts": [
+            {
+              "text": "kassi",
+              "meaning": "cat",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "tahab",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": [
+                "3sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "koera",
+          "base": "koer",
+          "parts": [
+            {
+              "text": "koera",
+              "meaning": "dog",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "part-object"
+      ]
+    },
+    {
+      "id": "u01-l06-s08",
+      "et": "Nende auto on vana ja halb.",
+      "en": "Their car is old and bad.",
+      "words": [
+        {
+          "text": "Nende",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Nende",
+              "meaning": "their",
+              "label": [
+                "pl",
+                "gen"
+              ],
+              "note": "plural of tema"
+            }
+          ]
+        },
+        {
+          "text": "auto",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "conj-basic"
+      ]
+    },
+    {
+      "id": "u01-l06-s09",
+      "et": "Nad tahavad autot, aga neil pole raha.",
+      "en": "They want a car, but they have no money.",
+      "words": [
+        {
+          "text": "Nad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Nad",
+              "meaning": "they",
+              "label": [
+                "pl"
+              ],
+              "note": "plural of ta"
+            }
+          ]
+        },
+        {
+          "text": "tahavad",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": [
+                "3pl"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "autot",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            },
+            {
+              "text": "t",
+              "meaning": "(after not)",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "neil",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nei",
+              "meaning": "they, them"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "pl",
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": [
+                "neg"
+              ],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "ei-ole",
+        "conj-basic",
+        "present",
+        "mul-on",
+        "part-neg"
+      ]
+    },
+    {
+      "id": "u01-l06-s10",
+      "et": "Kas sul on raha? Mul on natuke.",
+      "en": "Do you have money? I have a little.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money"
+            }
+          ]
+        },
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "mul-on"
+      ]
+    },
+    {
+      "id": "u01-l06-s11",
+      "et": "Kas te olete abielus või vallaline?",
+      "en": "Are you married or single?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": [
+                "pl"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "olete",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": [
+                "2pl"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "abielus",
+          "base": "abielu",
+          "parts": [
+            {
+              "text": "abielu",
+              "meaning": "marriage"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": [
+                "in"
+              ]
+            }
+          ],
+          "note": "abielus = married"
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "vallaline",
+          "base": "vallaline",
+          "parts": [
+            {
+              "text": "vallaline",
+              "meaning": "single, not married"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "questions",
+        "conj-basic",
+        "case-where"
+      ]
+    },
+    {
+      "id": "u01-l06-s12",
+      "et": "Mul on abikaasa ja beebi.",
+      "en": "I have a spouse and a baby.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "abikaasa",
+          "base": "abikaasa",
+          "parts": [
+            {
+              "text": "abikaasa",
+              "meaning": "spouse"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "beebi",
+          "base": "beebi",
+          "parts": [
+            {
+              "text": "beebi",
+              "meaning": "baby"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "mul-on"
+      ]
+    },
+    {
+      "id": "u01-l06-s13",
+      "et": "Ma küsin: mis tähendab \"abikaasa\"?",
+      "en": "I'm asking: what does \"abikaasa\" mean?",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "küsin",
+          "base": "küsima",
+          "parts": [
+            {
+              "text": "küsi",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": [
+                "1sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "tähendab",
+          "base": "tähendama",
+          "parts": [
+            {
+              "text": "tähenda",
+              "meaning": "mean"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": [
+                "3sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "abikaasa",
+          "base": "abikaasa",
+          "parts": [
+            {
+              "text": "abikaasa",
+              "meaning": "spouse"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "present"
+      ]
+    },
+    {
+      "id": "u01-l06-s14",
+      "et": "Ma ütlen: abikaasa on mees või naine.",
+      "en": "I'll tell you: a spouse is a husband or a wife.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ütlen",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": [
+                "1sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "abikaasa",
+          "base": "abikaasa",
+          "parts": [
+            {
+              "text": "abikaasa",
+              "meaning": "spouse"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mees",
+          "base": "mees",
+          "parts": [
+            {
+              "text": "mees",
+              "meaning": "man, husband"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "naine",
+          "base": "naine",
+          "parts": [
+            {
+              "text": "naine",
+              "meaning": "woman, wife"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-basic",
+        "present"
+      ]
+    },
+    {
+      "id": "u01-l06-s15",
+      "et": "Vabandust, mul ei ole aega. Nägemist!",
+      "en": "Sorry, I don't have time. See you!",
+      "words": [
+        {
+          "text": "Vabandust",
+          "base": "vabandust",
+          "parts": [
+            {
+              "text": "Vabandust",
+              "meaning": "sorry, excuse me"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": [
+                "neg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Nägemist",
+          "base": "nägemist",
+          "parts": [
+            {
+              "text": "Nägemist",
+              "meaning": "see you, goodbye"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "ei-ole",
+        "mul-on",
+        "part-neg"
+      ]
+    },
+    {
+      "id": "u01-l06-s16",
+      "et": "Mul on küsimus. Millal sul aega on?",
+      "en": "I have a question. When do you have time?",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "küsimus",
+          "base": "küsimus",
+          "parts": [
+            {
+              "text": "küsimus",
+              "meaning": "question"
+            }
+          ]
+        },
+        {
+          "text": "Millal",
+          "base": "millal",
+          "parts": [
+            {
+              "text": "Millal",
+              "meaning": "when"
+            }
+          ]
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "part-object",
+        "mul-on"
+      ]
+    },
+    {
+      "id": "u01-l06-s17",
+      "et": "Muidugi! Mis küsimus?",
+      "en": "Of course! What question?",
+      "words": [
+        {
+          "text": "Muidugi",
+          "base": "muidugi",
+          "parts": [
+            {
+              "text": "Muidugi",
+              "meaning": "of course"
+            }
+          ]
+        },
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "küsimus",
+          "base": "küsimus",
+          "parts": [
+            {
+              "text": "küsimus",
+              "meaning": "question"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "questions"
+      ]
+    },
+    {
+      "id": "u01-l06-s18",
+      "et": "Mis asi see on? Ma ei näe.",
+      "en": "What is that thing? I can't see.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "asi",
+          "base": "asi",
+          "parts": [
+            {
+              "text": "asi",
+              "meaning": "thing"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "näe",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näe",
+              "meaning": "see",
+              "label": [
+                "neg"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "neg-verb"
+      ]
+    },
+    {
+      "id": "u01-l06-s19",
+      "et": "Mul on uus aadress ja uus number.",
+      "en": "I have a new address and a new number.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "aadress",
+          "base": "aadress",
+          "parts": [
+            {
+              "text": "aadress",
+              "meaning": "address"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "number",
+          "base": "number",
+          "parts": [
+            {
+              "text": "number",
+              "meaning": "number"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "mul-on"
+      ]
+    },
+    {
+      "id": "u01-l06-s20",
+      "et": "Mul ei ole e-posti, ainult telefoninumber.",
+      "en": "I don't have e-mail, only a phone number.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": [
+                "neg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "e-posti",
+          "base": "e-post",
+          "parts": [
+            {
+              "text": "e-posti",
+              "meaning": "e-mail",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "telefoninumber",
+          "base": "telefoninumber",
+          "parts": [
+            {
+              "text": "telefoninumber",
+              "meaning": "phone number"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "ei-ole",
+        "compounds",
+        "mul-on",
+        "part-neg"
+      ]
+    }
+  ]
+}

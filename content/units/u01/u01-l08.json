@@ -1,0 +1,1764 @@
+{
+  "id": "u01-l08",
+  "sentences": [
+    {
+      "id": "u01-l08-s01",
+      "et": "Ma ei näe kella. Mis kell on?",
+      "en": "I can't see the clock. What time is it?",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "näe",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näe",
+              "meaning": "see",
+              "label": [
+                "neg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "kella",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kella",
+              "meaning": "o'clock",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "questions",
+        "neg-verb",
+        "clock"
+      ],
+      "notes": [
+        {
+          "pattern": "clock",
+          "text": "Mis kell on? Kell on kaks = it's two o'clock."
+        }
+      ]
+    },
+    {
+      "id": "u01-l08-s02",
+      "et": "Kell on täpselt kaks.",
+      "en": "It's exactly two o'clock.",
+      "words": [
+        {
+          "text": "Kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "Kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täpselt",
+          "base": "täpselt",
+          "parts": [
+            {
+              "text": "täpselt",
+              "meaning": "exactly"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "numbers",
+        "clock"
+      ]
+    },
+    {
+      "id": "u01-l08-s03",
+      "et": "Kell on pool kolm.",
+      "en": "It's half past two.",
+      "words": [
+        {
+          "text": "Kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "Kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pool",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "pool",
+              "meaning": "half"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "numbers",
+        "clock"
+      ]
+    },
+    {
+      "id": "u01-l08-s04",
+      "et": "Kell on täpselt veerand kolm.",
+      "en": "It's exactly a quarter past two.",
+      "words": [
+        {
+          "text": "Kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "Kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täpselt",
+          "base": "täpselt",
+          "parts": [
+            {
+              "text": "täpselt",
+              "meaning": "exactly"
+            }
+          ]
+        },
+        {
+          "text": "veerand",
+          "base": "veerand",
+          "parts": [
+            {
+              "text": "veerand",
+              "meaning": "quarter"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "numbers",
+        "clock"
+      ]
+    },
+    {
+      "id": "u01-l08-s05",
+      "et": "Kell on kolmveerand kolm.",
+      "en": "It's a quarter to three.",
+      "words": [
+        {
+          "text": "Kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "Kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kolmveerand",
+          "base": "kolmveerand",
+          "parts": [
+            {
+              "text": "kolmveerand",
+              "meaning": "three quarters"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "compounds",
+        "numbers",
+        "clock"
+      ]
+    },
+    {
+      "id": "u01-l08-s06",
+      "et": "Kas kell on juba kaksteist?",
+      "en": "Is it already twelve o'clock?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "kaksteist",
+          "base": "kaksteist",
+          "parts": [
+            {
+              "text": "kaksteist",
+              "meaning": "twelve"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "numbers",
+        "clock"
+      ]
+    },
+    {
+      "id": "u01-l08-s07",
+      "et": "Ei, kell on peaaegu kaksteist.",
+      "en": "No, it's almost twelve.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "peaaegu",
+          "base": "peaaegu",
+          "parts": [
+            {
+              "text": "peaaegu",
+              "meaning": "almost"
+            }
+          ]
+        },
+        {
+          "text": "kaksteist",
+          "base": "kaksteist",
+          "parts": [
+            {
+              "text": "kaksteist",
+              "meaning": "twelve"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "numbers",
+        "clock"
+      ]
+    },
+    {
+      "id": "u01-l08-s08",
+      "et": "Mitu minutit on pool tundi?",
+      "en": "How many minutes are in half an hour?",
+      "words": [
+        {
+          "text": "Mitu",
+          "base": "mitu",
+          "parts": [
+            {
+              "text": "Mitu",
+              "meaning": "how many"
+            }
+          ]
+        },
+        {
+          "text": "minutit",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pool",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "pool",
+              "meaning": "half"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "part-object",
+        "numbers",
+        "part-number"
+      ]
+    },
+    {
+      "id": "u01-l08-s09",
+      "et": "Üks asi veel: aeg on raha!",
+      "en": "One more thing: time is money!",
+      "words": [
+        {
+          "text": "Üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "Üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "asi",
+          "base": "asi",
+          "parts": [
+            {
+              "text": "asi",
+              "meaning": "thing"
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "aeg",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aeg",
+              "meaning": "time"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "numbers"
+      ]
+    },
+    {
+      "id": "u01-l08-s10",
+      "et": "Mul on ainult kümme minutit.",
+      "en": "I only have ten minutes.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "minutit",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "mul-on",
+        "numbers",
+        "part-number"
+      ]
+    },
+    {
+      "id": "u01-l08-s11",
+      "et": "Mis kell te tõusete?",
+      "en": "What time do you get up?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": [
+                "pl"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "tõusete",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõuse",
+              "meaning": "get up"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": [
+                "2pl"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "present",
+        "clock"
+      ]
+    },
+    {
+      "id": "u01-l08-s12",
+      "et": "Kolmapäeval ja neljapäeval tõusen ma kell seitse.",
+      "en": "On Wednesday and Thursday I get up at seven.",
+      "words": [
+        {
+          "text": "Kolmapäeval",
+          "base": "kolmapäev",
+          "parts": [
+            {
+              "text": "Kolmapäeva",
+              "meaning": "Wednesday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "neljapäeval",
+          "base": "neljapäev",
+          "parts": [
+            {
+              "text": "neljapäeva",
+              "meaning": "Thursday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "tõusen",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõuse",
+              "meaning": "get up"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": [
+                "1sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "seitse",
+          "base": "seitse",
+          "parts": [
+            {
+              "text": "seitse",
+              "meaning": "seven"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "numbers",
+        "clock",
+        "time-l",
+        "word-order"
+      ],
+      "notes": [
+        {
+          "pattern": "word-order",
+          "text": "Kolmapäeval tõusen ma: the verb stays second, so ma moves after it."
+        },
+        {
+          "pattern": "time-l",
+          "text": "kolmapäeva-l = on Wednesday, hommiku-l = in the morning: -l on a time word says when."
+        }
+      ]
+    },
+    {
+      "id": "u01-l08-s13",
+      "et": "Mari tõuseb umbes kell pool seitse.",
+      "en": "Mari gets up at about half past six.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "tõuseb",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõuse",
+              "meaning": "get up"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": [
+                "3sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "pool",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "pool",
+              "meaning": "half"
+            }
+          ]
+        },
+        {
+          "text": "seitse",
+          "base": "seitse",
+          "parts": [
+            {
+              "text": "seitse",
+              "meaning": "seven"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "present",
+        "numbers",
+        "clock"
+      ]
+    },
+    {
+      "id": "u01-l08-s14",
+      "et": "Millal sa tööle lähed?",
+      "en": "When do you go to work?",
+      "words": [
+        {
+          "text": "Millal",
+          "base": "millal",
+          "parts": [
+            {
+              "text": "Millal",
+              "meaning": "when"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": [
+                "all"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "lähed",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": [
+                "2sg"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "present",
+        "case-motion"
+      ]
+    },
+    {
+      "id": "u01-l08-s15",
+      "et": "Hommikul lähen ma tööle kell kolmveerand kaheksa.",
+      "en": "In the morning I go to work at a quarter to eight.",
+      "words": [
+        {
+          "text": "Hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "Hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": [
+                "1sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": [
+                "all"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kolmveerand",
+          "base": "kolmveerand",
+          "parts": [
+            {
+              "text": "kolmveerand",
+              "meaning": "three quarters"
+            }
+          ]
+        },
+        {
+          "text": "kaheksa",
+          "base": "kaheksa",
+          "parts": [
+            {
+              "text": "kaheksa",
+              "meaning": "eight"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "compounds",
+        "present",
+        "case-motion",
+        "numbers",
+        "clock",
+        "time-l",
+        "word-order"
+      ]
+    },
+    {
+      "id": "u01-l08-s16",
+      "et": "Mis kellast mis kellani te töötate?",
+      "en": "From what time to what time do you work?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "kellast",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kella",
+              "meaning": "o'clock"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": [
+                "el"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "kellani",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kella",
+              "meaning": "o'clock"
+            },
+            {
+              "text": "ni",
+              "meaning": "until",
+              "label": [
+                "ter"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": [
+                "pl"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "töötate",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": [
+                "2pl"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "present",
+        "case-motion",
+        "clock",
+        "ni"
+      ],
+      "notes": [
+        {
+          "pattern": "ni",
+          "text": "kella-ni = until o'clock: -ni means until, as far as."
+        }
+      ]
+    },
+    {
+      "id": "u01-l08-s17",
+      "et": "Ma töötan kella üheksast kella viieni.",
+      "en": "I work from nine o'clock to five o'clock.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "töötan",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": [
+                "1sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "kella",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kella",
+              "meaning": "o'clock",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "üheksast",
+          "base": "üheksa",
+          "parts": [
+            {
+              "text": "üheksa",
+              "meaning": "nine"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": [
+                "el"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "kella",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kella",
+              "meaning": "o'clock",
+              "label": [
+                "gen"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "viieni",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viie",
+              "meaning": "five"
+            },
+            {
+              "text": "ni",
+              "meaning": "until",
+              "label": [
+                "ter"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-motion",
+        "numbers",
+        "clock",
+        "ni"
+      ]
+    },
+    {
+      "id": "u01-l08-s18",
+      "et": "Ma töötan palju, kaheksa tundi päevas.",
+      "en": "I work a lot, eight hours a day.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "töötan",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": [
+                "1sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "kaheksa",
+          "base": "kaheksa",
+          "parts": [
+            {
+              "text": "kaheksa",
+              "meaning": "eight"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": [
+                "part"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "päevas",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": [
+                "in"
+              ]
+            }
+          ],
+          "note": "päevas = a day (literally: in a day)"
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-where",
+        "numbers",
+        "part-number"
+      ]
+    },
+    {
+      "id": "u01-l08-s19",
+      "et": "Reedel ja laupäeval olen ma õhtul kodus.",
+      "en": "On Friday and Saturday evenings I'm at home.",
+      "words": [
+        {
+          "text": "Reedel",
+          "base": "reede",
+          "parts": [
+            {
+              "text": "Reede",
+              "meaning": "Friday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": [
+                "1sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": [
+                "ad"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": [
+                "in"
+              ]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-basic",
+        "case-where",
+        "time-l",
+        "word-order"
+      ]
+    },
+    {
+      "id": "u01-l08-s20",
+      "et": "Ma tulen töölt täpselt kell kolmveerand kuus.",
+      "en": "I come from work at exactly a quarter to six.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tulen",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": [
+                "1sg"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "töölt",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": [
+                "abl"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "täpselt",
+          "base": "täpselt",
+          "parts": [
+            {
+              "text": "täpselt",
+              "meaning": "exactly"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kolmveerand",
+          "base": "kolmveerand",
+          "parts": [
+            {
+              "text": "kolmveerand",
+              "meaning": "three quarters"
+            }
+          ]
+        },
+        {
+          "text": "kuus",
+          "base": "kuus",
+          "parts": [
+            {
+              "text": "kuus",
+              "meaning": "six"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "compounds",
+        "present",
+        "case-motion",
+        "numbers",
+        "clock"
+      ]
+    },
+    {
+      "id": "u01-l08-s21",
+      "et": "Kell kaksteist on juba öö. Head ööd!",
+      "en": "At twelve it's already night. Good night!",
+      "words": [
+        {
+          "text": "Kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "Kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kaksteist",
+          "base": "kaksteist",
+          "parts": [
+            {
+              "text": "kaksteist",
+              "meaning": "twelve"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": [
+                "3sg"
+              ],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "öö",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            }
+          ]
+        },
+        {
+          "text": "Head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "Hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": [
+                "part"
+              ]
+            }
+          ],
+          "phrase": "head ööd"
+        },
+        {
+          "text": "ööd",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": [
+                "part"
+              ]
+            }
+          ],
+          "phrase": "head ööd"
+        }
+      ],
+      "patterns": [
+        "olema",
+        "numbers",
+        "clock"
+      ]
+    }
+  ]
+}
