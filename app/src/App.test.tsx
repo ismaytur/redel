@@ -25,6 +25,10 @@ describe("app shell", () => {
     for (const s of SCREENS) expect(screenFromHash(`#/${s.id}`)).toBe(s.id);
   });
 
+  it("a hash below a screen, like a pattern's page, opens that screen", () => {
+    expect(screenFromHash("#/patterns/case-where")).toBe("patterns");
+  });
+
   it("an unknown hash opens Today", () => {
     expect(screenFromHash("#/nowhere")).toBe("today");
   });

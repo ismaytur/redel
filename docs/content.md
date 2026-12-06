@@ -13,7 +13,7 @@ content/
   patterns.json            every grammar pattern (written from the curriculum)
   units/u01/unit.json      the unit's plan (written from the curriculum)
   units/u01/u01-l01.json   one ladder: its sentences
-  audio/                   one file per sentence (written by the audio generator)
+  audio/                   one file per sentence (written by the audio generator, docs/audio.md)
 ```
 
 `patterns.json` and the `unit.json` files are the curriculum's checkable parts. They are written
@@ -197,4 +197,5 @@ The rules are tested in `tools/tests/`: a 5-sentence fixture ladder that passes
    sentence.
 4. Run `./redel content:check` and fix what it names. Run `./redel format` (Prettier keeps the
    JSON in one style).
-5. Generate the audio, then check again: every sentence needs its file.
+5. Generate the audio with `./redel audio` (`docs/audio.md`; it writes each sentence's `audio`
+   field), then check again: every sentence needs its file.

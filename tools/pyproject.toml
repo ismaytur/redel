@@ -1,11 +1,12 @@
 [project]
 name = "redel-tools"
 version = "0.1.0"
-description = "Redel's content check (EstNLTK's Vabamorf)"
+description = "Redel's content check (EstNLTK's Vabamorf) and the audio generator"
 requires-python = "==3.12.*"
 dependencies = [
   "estnltk==1.7.4",
   "jsonschema==4.26.0",
+  "lameenc==1.9.0", # LAME, the MP3 encoder, as a wheel: pinned and hash-locked by uv.lock
 ]
 
 [dependency-groups]
