@@ -1,0 +1,185 @@
+# Content: the format, the labels, the check
+
+All content is data in `content/`, written by hand (by content sessions), checked by
+`./redel content:check`. Nothing ships that fails it. The format is defined once, in Zod
+(`app/src/content/schema.ts`); the app loads content with it and the check validates against the
+JSON Schema generated from it (`tools/content_check/content.schema.json`, `./redel content:schema`,
+kept in step by a test).
+
+## Layout
+
+```
+content/
+  patterns.json            every grammar pattern (written from the curriculum)
+  units/u01/unit.json      the unit's plan (written from the curriculum)
+  units/u01/u01-l01.json   one ladder: its sentences
+  audio/                   one file per sentence (written by the audio generator)
+```
+
+`patterns.json` and the `unit.json` files are the curriculum's checkable parts. They are written
+from `docs/curriculum.md` by `./redel content:curriculum` and the check refuses them if they drift
+from it: change the curriculum, then run that task. Don't edit them by hand.
+
+Ids are fixed once written: unit `u01`, ladder `u01-l01`, sentence `u01-l01-s01`. A sentence keeps
+its id when sentences around it change; a new sentence takes an unused number.
+
+## The files
+
+**`patterns.json`**: `{ "patterns": [...] }`, each pattern:
+
+| Field         | What                                                        |
+| ------------- | ----------------------------------------------------------- |
+| `id`          | Fixed id from the curriculum, `case-where`                  |
+| `title`       | `In, at`                                                    |
+| `explanation` | The rule, once, in plain English (Markdown backticks allowed) |
+| `kind`        | `P` produced (can be asked in Recall) or `R` recognised only |
+| `ladder`      | The ladder that introduces it                               |
+
+**`unit.json`**: `id`, `title` (Estonian), `english`, `wordTarget` (new words), `length` (`min`
+and `max` words per sentence), `phrases` (the unit's fixed phrases), `anchors` (`field` and
+`words`, as the curriculum lists them), `ladders` (each `id`, `title`, `kind` `step` or `story`,
+`sentences` target).
+
+**A ladder file**: `{ "id": "u01-l01", "sentences": [...] }`. A sentence:
+
+```json
+{
+  "id": "u01-l01-s03",
+  "et": "Ma elan Tallinnas.",
+  "en": "I live in Tallinn.",
+  "words": [
+    { "text": "Ma", "base": "mina", "parts": [{ "text": "Ma", "meaning": "I" }] },
+    {
+      "text": "elan",
+      "base": "elama",
+      "parts": [
+        { "text": "ela", "meaning": "live" },
+        { "text": "n", "meaning": "I", "label": ["1sg"] }
+      ]
+    },
+    {
+      "text": "Tallinnas",
+      "base": "Tallinn",
+      "name": true,
+      "parts": [
+        { "text": "Tallinna", "meaning": "Tallinn" },
+        { "text": "s", "meaning": "in", "label": ["in"] }
+      ]
+    }
+  ],
+  "patterns": ["present", "case-where"],
+  "notes": [{ "pattern": "case-where", "text": "-s = in, on the genitive stem: Tallinna-s." }],
+  "audio": "u01-l01-s03.mp3"
+}
+```
+
+- `words`: every word of `et`, in order; punctuation and spaces between them are left out.
+- A word: `text` as written, `base` (its Vabamorf lemma), `parts`, and optionally `name: true`
+  (a proper name: not a word of the vocabulary), `phrase` (the fixed phrase it belongs to,
+  spelled as the unit lists it) and `note`.
+- A part: `text`, `meaning` in plain English (`in`, `I`, `school`), optionally `label` (the
+  grammar it carries, below) and `note` (`irregular`). Joined, the parts spell the word exactly.
+  An irregular form is one part with a note: `koju` = `to home`, label `ill`, note `irregular`.
+- `patterns`: every pattern the sentence uses (an empty list if none). A sentence that uses any R
+  pattern is never asked in Recall.
+- `notes`: a note with `pattern` introduces that pattern; it sits on the pattern's first sentence
+  only. A note without `pattern` is free (a second meaning, say).
+- `audio`: the file's name in `content/audio/`, written by the audio generator.
+
+## Labels
+
+A part's `label` says what grammar the part carries. The check reads each word with Vabamorf and
+holds the labels to its readings: the labels must fit one reading whose lemma is the `base`, and
+every marked label of that reading must be on some part. The plain singular, nominative and
+present (`sg`, `nom`, `pres`) are unmarked: they may be left out. So `maja` needs no label,
+`kooli-s` needs `in` on `-s`, `toa-d` needs `pl`, `ela-b` needs `3sg`.
+
+| Label | Means | Vabamorf form code |
+| --- | --- | --- |
+| `sg`, `pl` | singular, plural | `sg …`, `pl …` |
+| `nom` `gen` `part` | nominative, genitive, partitive | `n` `g` `p` |
+| `ill` | into (also the short form, `koju`) | `ill`, `adt` |
+| `in` `el` | in, out of | `in` `el` |
+| `all` `ad` `abl` | onto/to, on/at, off/from | `all` `ad` `abl` |
+| `tr` `ter` `es` `ab` `kom` | -ks, -ni, -na, -ta, -ga | `tr` `ter` `es` `ab` `kom` |
+| `1sg` … `3pl` | the person | in the verb codes |
+| `pres` | present | `n d b me te vad` |
+| `past` | past | `s sin sid sime site`; `ti`, `nuks…` |
+| `cond` | conditional (`-ks-`) | `ks ksin ksid ksime ksite`, `nuks…` |
+| `imp` | imperative | `o` (`tule!`), `ge gem gu` |
+| `neg` | negative | `neg` (`ei`), `neg o` (`pole`, `ära`), and `o` after `ei` |
+| `imps` | impersonal | `takse ti ta tagu taks tuks` |
+| `quot` | reported (`-vat`) | `vat nuvat tavat tuvat` |
+| `da` `ma` `mas` `mast` `maks` `mata` `tama` | infinitives | the same codes |
+| `des` `nud` `tud` `v` `tav` | gerund and participles | the same codes |
+| `comp`, `super` | comparative, superlative | part of speech `C`, `U` |
+| `gi` | the `-gi`/`-ki` clitic | Vabamorf's clitic |
+
+What Vabamorf reads, which writers need to know:
+
+- `ma, sa, ta` have the lemmas `mina, sina, tema`; `me, te, nad` are their plurals, and `need` the
+  plural of `see`: label them `pl`.
+- `palun` is `palu-n` (`paluma`, `1sg`): please is "I ask".
+- The verb after `ei` is the bare stem: `ela`, label `neg` (Vabamorf gives it the imperative code
+  `o`). `pole` is `olema`, label `neg`.
+- `sid` is both "you" and "they" in the past; label the one the sentence means.
+- `oleks` (the bare conditional) serves every person: `cond`, with or without the person.
+- A comparative is its own lemma: `odavam` (`odava-m`, `m` labelled `comp`). `parim` is `super`.
+- Plural-only nouns have their singular as the lemma: `püksid` has the base `püks`.
+- Names (`Tallinnas`, `Anna`) take `name: true`; a name's base is its Vabamorf name lemma
+  (`Tallinn`), and its endings are labelled like any word's.
+- Many forms have several readings (`koolis` is also a form of `koolma`); the base picks which.
+
+## The check
+
+`./redel content:check` reads `content/` and `docs/curriculum.md` and refuses:
+
+- **Format**: a file that isn't JSON or doesn't fit the format; a ladder file not named by its
+  id or not planned by its unit; a sentence id not starting with its ladder's; a repeated id.
+- **Parts and words**: parts that don't spell their word; words that don't cover the sentence in
+  order (only spaces and punctuation between them).
+- **Vabamorf** (EstNLTK 1.7.4, no guessing for plain words): a form Vabamorf doesn't know, with
+  the speller's suggestion; a base that isn't one of its lemmas; labels that fit none of its
+  readings; a name it doesn't read as that name.
+- **Patterns**: a tag that isn't a pattern; a sentence tagged with a pattern before the pattern's
+  ladder; a written ladder that doesn't use a pattern it introduces; the first sentence with a
+  pattern without its note, or the note on another sentence; a word whose labels show a pattern
+  (below) outside a fixed phrase, in a sentence not tagged with it.
+- **Curriculum**: a fixed phrase no unit lists or a later unit's; marked words that don't spell
+  their phrase; a word whose base is a later unit's anchor word (an anchor that isn't its own
+  lemma, like `palun`, stands for its lemmas); an anchor Vabamorf doesn't know; a sentence outside
+  its unit's length band; a ladder more than 2 sentences off its target; a unit whose last ladder
+  isn't its one story ladder; `patterns.json` or a unit file that differs from the curriculum.
+- **Audio**: a sentence with no audio file, or one not in `content/audio/`.
+
+Labels that show a pattern: `imp` imperative; `cond` a conditional pattern; `past` a past pattern;
+`imps` an impersonal; `tud` the -tud passive; `quot` reported; `des`, `mata`, `mas`/`mast`;
+`super` the -im superlative; `comp` comparison; `ma` the ma-infinitive (or modals, future); `da`
+the da-infinitive or a pattern built on it; `tr` -ks; `es` -na; `ab` -ta; `ter` -ni; `kom` -ga.
+Constructions (the perfect, `ei` + -nud, the pluperfect) aren't seen this way: tag them.
+
+Each problem names the file, the sentence and the word:
+
+```
+content/units/u01/u01-l01.json, sentence u01-l01-s04, word "koolis": has parts labelled el,
+but Vabamorf reads it (base kool) only as: sg+in (sg in)
+```
+
+Vabamorf's readings are cached by word form within a run; 2,000 sentences take about 1.5 s plus
+3 s to load EstNLTK (a test holds the check under 10 s). It runs in `./redel check`.
+
+The rules are tested in `tools/tests/`: a 5-sentence fixture ladder that passes
+(`tools/tests/fixtures/content/`), and one break of it per rule.
+
+## How to write a ladder
+
+1. Read the unit in `docs/curriculum.md` and its `unit.json`: the ladder's title, kind and
+   target, the unit's anchors and phrases, the patterns it introduces (`patterns.json`).
+2. Write the sentences: one change from the one before (a story ladder: one connected text),
+   natural Estonian at the unit's level, within the length band, only patterns already introduced.
+3. For each word: its base (the Vabamorf lemma), its parts with meanings, a label on each part
+   that carries grammar. Tag every pattern the sentence uses; put the pattern's note on its first
+   sentence.
+4. Run `./redel content:check` and fix what it names. Run `./redel format` (Prettier keeps the
+   JSON in one style).
+5. Generate the audio, then check again: every sentence needs its file.

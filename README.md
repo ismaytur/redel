@@ -6,6 +6,7 @@ format.
 
 - What it is and isn't: `docs/product.md`
 - The exam: `docs/exam.md`
+- The content format and its check: `docs/content.md`
 - How work is done: `CLAUDE.md`
 
 ## Setup
@@ -20,12 +21,12 @@ git clone git@github.com:ismaytur/redel.git && cd redel
 ```
 
 Every command goes through `./redel <task>`; `./redel` alone lists them. The main ones:
-`dev`, `build`, `preview`, `lint`, `types`, `test`, `check` (all checks, run before every push),
-`exec <command>` (a one-off with the pinned tools on PATH).
+`dev`, `build`, `preview`, `lint`, `types`, `test`, `content:check`, `check` (all checks, run
+before every push), `exec <command>` (a one-off with the pinned tools on PATH).
 
 Tools and caches live in the clone's git folder (`.git/redel/`), shared by its worktrees; deleting
-it costs only a new download. Python 3.12 (`.python-version`, installed by uv) is for the content
-check in `tools/`, which comes later.
+it costs only a new download. Python 3.12 (`.python-version`, installed by uv) runs the content
+check in `tools/` (EstNLTK, locked in `tools/uv.lock`, installed into `tools/.venv/`).
 
 ### If setup fails on pnpm or uv (attestation)
 
