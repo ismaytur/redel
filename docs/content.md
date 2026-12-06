@@ -190,7 +190,8 @@ The rules are tested in `tools/tests/`: a 5-sentence fixture ladder that passes
 
 1. Read the unit in `docs/curriculum.md` and its `unit.json`: the ladder's title, kind and
    target, the unit's anchors and phrases, the patterns it introduces (`patterns.json`).
-2. Write the sentences: one change from the one before (a story ladder: one connected text),
+2. Write the sentences: one new thing each; a ladder that introduces a pattern changes one thing
+   from the one before, a topic ladder may be a themed set (a story ladder: one connected text),
    natural Estonian at the unit's level, within the length band, only patterns already introduced.
 3. For each word: its base (the Vabamorf lemma), its parts with meanings, a label on each part
    that carries grammar. Tag every pattern the sentence uses; put the pattern's note on its first

@@ -7,8 +7,9 @@ content to B1 ships inside it.
 ## The method
 
 - **Sentence ladders.** Learning happens through sentences, never word lists. Each ladder is a run
-  of 15-25 sentences where every sentence changes one thing from the one before (i+1): a new word,
-  ending, person or tense. The last ladder of each unit is a story ladder: its sentences make one
+  of 15-25 sentences, each bringing one new thing: a word, ending, person or tense (i+1). A ladder
+  that introduces a grammar pattern is a chain: every sentence changes one thing from the one
+  before. A topic ladder may be a themed set (room by room, person by person). The last ladder of each unit is a story ladder: its sentences make one
   connected text, each still bringing at most one new word or form.
 - **Every word shown in its parts.** Tapping a word shows its base and parts with their meanings:
   `kooli-s` = school + **in**, `lähe-n` = go + **I**. The first sentence where a pattern appears

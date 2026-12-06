@@ -26,8 +26,10 @@ lessons 1-3 in `docs/reference/early-lessons/`, which become the start of unit 1
   infinitives, the past tense and the partitive family (3-5), to the perfect, the conditional with
   `kui` and, for recognition, the impersonal (8-12).
 - **Ladders.** A ladder is 15-25 sentences. Two kinds:
-  - **Step ladder** (the default): each sentence changes one thing from the one before (i+1): a new
-    word, ending, person or tense.
+  - **Step ladder** (the default): each sentence brings one new thing (i+1): a word, ending,
+    person or tense. A step ladder that introduces a pattern (section 4) is a chain: each sentence
+    changes one thing from the one before, so the new ending or tense is the only difference.
+    Other step ladders may be themed sets (room by room, person by person).
   - **Story ladder** (the last ladder of each unit): the sentences make one short connected text,
     shaped like an exam text or an exam answer; each sentence still brings at most one new word or
     form, and nothing else new.
@@ -56,6 +58,8 @@ lessons 1-3 in `docs/reference/early-lessons/`, which become the start of unit 1
   reviewer decides what counts as international. This is how about 2,500 words fit in about 2,000
   sentences: roughly 1,500 opaque words and 1,000 transparent compounds, derivatives and
   international words.
+- Exception: a list of concrete nouns may bring up to three new nouns at once (`Köögis on pliit,
+  ahi ja kraanikauss.`). A sentence still brings at most one new verb or abstract word.
 - Every new word appears in **at least three sentences of the unit that introduces it**.
 - **Anchor words** (listed per unit in section 5, about 1,230 in all) are the core: each unit must
   introduce its anchors, and later units may use them freely. The first units carry the most
@@ -662,7 +666,7 @@ earlier units: their other words are unknown to it.
 
 **A batch must:**
 - write exactly the ladders of its units, with the ids and titles here, each within ±2 sentences of
-  its count and each unit within ±5% of its total;
+  its count and each unit within ±5% of its total (unit 1 has 209 of 192, accepted);
 - introduce every pattern in its listed ladder, with the note on the first sentence that uses it,
   and use no pattern before that ladder;
 - introduce every anchor word of its units, each in at least three sentences of that unit;
