@@ -1188,25 +1188,15 @@
     },
     {
       "id": "u01-l08-s18",
-      "et": "Ma töötan palju, kaheksa tundi päevas.",
-      "en": "I work a lot, eight hours a day.",
+      "et": "Töötan kella üheksast viieni, kaheksa tundi päevas.",
+      "en": "I work from nine to five, eight hours a day.",
       "words": [
         {
-          "text": "Ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "töötan",
+          "text": "Töötan",
           "base": "töötama",
           "parts": [
             {
-              "text": "tööta",
+              "text": "Tööta",
               "meaning": "work"
             },
             {
@@ -1217,12 +1207,43 @@
           ]
         },
         {
-          "text": "palju",
-          "base": "palju",
+          "text": "kella",
+          "base": "kell",
           "parts": [
             {
-              "text": "palju",
-              "meaning": "much, a lot"
+              "text": "kella",
+              "meaning": "o'clock",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "üheksast",
+          "base": "üheksa",
+          "parts": [
+            {
+              "text": "üheksa",
+              "meaning": "nine"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "viieni",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viie",
+              "meaning": "five"
+            },
+            {
+              "text": "ni",
+              "meaning": "until",
+              "label": ["ter"]
             }
           ]
         },
@@ -1264,8 +1285,8 @@
           "note": "päevas = a day (literally: in a day)"
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "numbers", "part-number"],
-      "audio": "274de5ffca7a0de8.mp3"
+      "patterns": ["present", "case-where", "case-motion", "numbers", "part-number", "clock", "ni"],
+      "audio": "2169efe5957c54e5.mp3"
     },
     {
       "id": "u01-l08-s19",
