@@ -699,6 +699,61 @@
     },
     {
       "id": "u01-l08-s12",
+      "et": "Mis kell te tõusete?",
+      "en": "What time do you get up?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tõusete",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõuse",
+              "meaning": "get up"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "clock"],
+      "audio": "ee1cfc20084b47d7.mp3"
+    },
+    {
+      "id": "u01-l08-s13",
       "et": "Kolmapäeval ja neljapäeval tõusen ma kell seitse.",
       "en": "On Wednesday and Thursday I get up at seven.",
       "words": [
@@ -799,10 +854,10 @@
           "text": "kolmapäeva-l = on Wednesday, hommiku-l = in the morning: -l on a time word says when."
         }
       ],
-      "audio": "51125067cb40041a.mp3"
+      "audio": "be8d5a58e46688d3.mp3"
     },
     {
-      "id": "u01-l08-s13",
+      "id": "u01-l08-s14",
       "et": "Mari tõuseb umbes kell pool seitse.",
       "en": "Mari gets up at about half past six.",
       "words": [
@@ -874,10 +929,10 @@
         }
       ],
       "patterns": ["present", "numbers", "clock"],
-      "audio": "5d3ee0c6aa5439c9.mp3"
+      "audio": "097d4d16d36d72ab.mp3"
     },
     {
-      "id": "u01-l08-s14",
+      "id": "u01-l08-s15",
       "et": "Millal sa tööle lähed?",
       "en": "When do you go to work?",
       "words": [
@@ -934,10 +989,10 @@
         }
       ],
       "patterns": ["pronouns", "questions", "present", "case-motion"],
-      "audio": "cb3133395de3f94b.mp3"
+      "audio": "f2192e1963eba7cb.mp3"
     },
     {
-      "id": "u01-l08-s15",
+      "id": "u01-l08-s16",
       "et": "Hommikul lähen ma tööle kell kolmveerand kaheksa.",
       "en": "In the morning I go to work at a quarter to eight.",
       "words": [
@@ -1038,10 +1093,10 @@
         "time-l",
         "word-order"
       ],
-      "audio": "25a6f9c270de32eb.mp3"
+      "audio": "4c649550b3c42133.mp3"
     },
     {
-      "id": "u01-l08-s16",
+      "id": "u01-l08-s17",
       "et": "Mis kellast mis kellani te töötate?",
       "en": "From what time to what time do you work?",
       "words": [
@@ -1129,93 +1184,7 @@
           "text": "kella-ni = until o'clock: -ni means until, as far as."
         }
       ],
-      "audio": "e40f91dfc87f6ed0.mp3"
-    },
-    {
-      "id": "u01-l08-s17",
-      "et": "Ma töötan kella üheksast kella viieni.",
-      "en": "I work from nine o'clock to five o'clock.",
-      "words": [
-        {
-          "text": "Ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "töötan",
-          "base": "töötama",
-          "parts": [
-            {
-              "text": "tööta",
-              "meaning": "work"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "kella",
-          "base": "kell",
-          "parts": [
-            {
-              "text": "kella",
-              "meaning": "o'clock",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "üheksast",
-          "base": "üheksa",
-          "parts": [
-            {
-              "text": "üheksa",
-              "meaning": "nine"
-            },
-            {
-              "text": "st",
-              "meaning": "from",
-              "label": ["el"]
-            }
-          ]
-        },
-        {
-          "text": "kella",
-          "base": "kell",
-          "parts": [
-            {
-              "text": "kella",
-              "meaning": "o'clock",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "viieni",
-          "base": "viis",
-          "parts": [
-            {
-              "text": "viie",
-              "meaning": "five"
-            },
-            {
-              "text": "ni",
-              "meaning": "until",
-              "label": ["ter"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "present", "case-motion", "numbers", "clock", "ni"],
-      "audio": "410c0f337878b60a.mp3"
+      "audio": "4da33eda8da14d86.mp3"
     },
     {
       "id": "u01-l08-s18",
