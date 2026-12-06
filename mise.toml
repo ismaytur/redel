@@ -94,7 +94,7 @@ description = "Generates the missing audio (TartuNLP) for every sentence, and wr
 env = { PYTHONPATH = "tools" }
 run = [
   "uv run --project tools --locked python -m audio generate content",
-  "pnpm exec prettier --log-level warn --no-error-on-unmatched-pattern --write "content/units/*/u*-l*.json"",
+  "pnpm exec prettier --log-level warn --no-error-on-unmatched-pattern --write content/units/*/u*-l*.json",
 ]
 
 [tasks."audio:prune"]
