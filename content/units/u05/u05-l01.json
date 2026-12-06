@@ -1,0 +1,1833 @@
+{
+  "id": "u05-l01",
+  "sentences": [
+    {
+      "id": "u05-l01-s01",
+      "et": "Laual on palju õunu.",
+      "en": "There are a lot of apples on the table.",
+      "words": [
+        {
+          "text": "Laual",
+          "base": "laud",
+          "parts": [
+            {
+              "text": "Laua",
+              "meaning": "table"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "õunu",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õun",
+              "meaning": "apple"
+            },
+            {
+              "text": "u",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l01-s02",
+      "et": "Laual on kilo õunu.",
+      "en": "There's a kilo of apples on the table.",
+      "words": [
+        {
+          "text": "Laual",
+          "base": "laud",
+          "parts": [
+            {
+              "text": "Laua",
+              "meaning": "table"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kilo",
+          "base": "kilo",
+          "parts": [
+            {
+              "text": "kilo",
+              "meaning": "kilo"
+            }
+          ]
+        },
+        {
+          "text": "õunu",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õun",
+              "meaning": "apple"
+            },
+            {
+              "text": "u",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "part-plural", "part-amount"],
+      "notes": [
+        {
+          "pattern": "part-amount",
+          "text": "kilo õun-u = a kilo of apples: after an amount word (kilo, pudel, palju, natuke) the thing is partitive."
+        }
+      ]
+    },
+    {
+      "id": "u05-l01-s03",
+      "et": "Kotis on kilo õunu.",
+      "en": "There's a kilo of apples in the bag.",
+      "words": [
+        {
+          "text": "Kotis",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "Koti",
+              "meaning": "bag"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kilo",
+          "base": "kilo",
+          "parts": [
+            {
+              "text": "kilo",
+              "meaning": "kilo"
+            }
+          ]
+        },
+        {
+          "text": "õunu",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õun",
+              "meaning": "apple"
+            },
+            {
+              "text": "u",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "part-plural", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s04",
+      "et": "Kotis on kilo õunu ja pudel piima.",
+      "en": "In the bag there's a kilo of apples and a bottle of milk.",
+      "words": [
+        {
+          "text": "Kotis",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "Koti",
+              "meaning": "bag"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kilo",
+          "base": "kilo",
+          "parts": [
+            {
+              "text": "kilo",
+              "meaning": "kilo"
+            }
+          ]
+        },
+        {
+          "text": "õunu",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õun",
+              "meaning": "apple"
+            },
+            {
+              "text": "u",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pudel",
+          "base": "pudel",
+          "parts": [
+            {
+              "text": "pudel",
+              "meaning": "bottle"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "part-plural", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s05",
+      "et": "Kotis on pudel piima ja pakk kohvi.",
+      "en": "In the bag there's a bottle of milk and a packet of coffee.",
+      "words": [
+        {
+          "text": "Kotis",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "Koti",
+              "meaning": "bag"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pudel",
+          "base": "pudel",
+          "parts": [
+            {
+              "text": "pudel",
+              "meaning": "bottle"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pakk",
+          "base": "pakk",
+          "parts": [
+            {
+              "text": "pakk",
+              "meaning": "packet"
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s06",
+      "et": "Kotis on pudel piima, pakk kohvi ja tükk leiba.",
+      "en": "In the bag there's a bottle of milk, a packet of coffee and a piece of bread.",
+      "words": [
+        {
+          "text": "Kotis",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "Koti",
+              "meaning": "bag"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pudel",
+          "base": "pudel",
+          "parts": [
+            {
+              "text": "pudel",
+              "meaning": "bottle"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "pakk",
+          "base": "pakk",
+          "parts": [
+            {
+              "text": "pakk",
+              "meaning": "packet"
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tükk",
+          "base": "tükk",
+          "parts": [
+            {
+              "text": "tükk",
+              "meaning": "piece"
+            }
+          ]
+        },
+        {
+          "text": "leiba",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "leiba",
+              "meaning": "bread",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s07",
+      "et": "Pudel piima maksab üks euro.",
+      "en": "A bottle of milk costs one euro.",
+      "words": [
+        {
+          "text": "Pudel",
+          "base": "pudel",
+          "parts": [
+            {
+              "text": "Pudel",
+              "meaning": "bottle"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "maksab",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "euro",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s08",
+      "et": "Purk kohvi maksab viis eurot.",
+      "en": "A jar of coffee costs five euros.",
+      "words": [
+        {
+          "text": "Purk",
+          "base": "purk",
+          "parts": [
+            {
+              "text": "Purk",
+              "meaning": "jar"
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "maksab",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s09",
+      "et": "Tükk leiba ja liiter piima maksavad kolm eurot.",
+      "en": "A piece of bread and a litre of milk cost three euros.",
+      "words": [
+        {
+          "text": "Tükk",
+          "base": "tükk",
+          "parts": [
+            {
+              "text": "Tükk",
+              "meaning": "piece"
+            }
+          ]
+        },
+        {
+          "text": "leiba",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "leiba",
+              "meaning": "bread",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "liiter",
+          "base": "liiter",
+          "parts": [
+            {
+              "text": "liiter",
+              "meaning": "litre"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "maksavad",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "numbers", "part-number", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s10",
+      "et": "Mul on vaja piima.",
+      "en": "I need milk.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "mul-on", "vaja"],
+      "notes": [
+        {
+          "pattern": "vaja",
+          "text": "Mul on vaja … = I need …: what you need is partitive (Mul on vaja leiba), or a da-form (Mul on vaja minna)."
+        }
+      ]
+    },
+    {
+      "id": "u05-l01-s11",
+      "et": "Mul on vaja piima ja leiba.",
+      "en": "I need milk and bread.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "leiba",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "leiba",
+              "meaning": "bread",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "part-object", "mul-on", "vaja"]
+    },
+    {
+      "id": "u05-l01-s12",
+      "et": "Mul on vaja liiter piima ja tükk leiba.",
+      "en": "I need a litre of milk and a piece of bread.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "liiter",
+          "base": "liiter",
+          "parts": [
+            {
+              "text": "liiter",
+              "meaning": "litre"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tükk",
+          "base": "tükk",
+          "parts": [
+            {
+              "text": "tükk",
+              "meaning": "piece"
+            }
+          ]
+        },
+        {
+          "text": "leiba",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "leiba",
+              "meaning": "bread",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on", "part-amount", "vaja"]
+    },
+    {
+      "id": "u05-l01-s13",
+      "et": "Mul on vaja liiter vett ja paar õuna.",
+      "en": "I need a litre of water and a couple of apples.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "liiter",
+          "base": "liiter",
+          "parts": [
+            {
+              "text": "liiter",
+              "meaning": "litre"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "paar",
+          "base": "paar",
+          "parts": [
+            {
+              "text": "paar",
+              "meaning": "a couple, two or three"
+            }
+          ]
+        },
+        {
+          "text": "õuna",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õuna",
+              "meaning": "apple",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on", "part-amount", "vaja"]
+    },
+    {
+      "id": "u05-l01-s14",
+      "et": "Mul on vähe raha, aga mul on vaja vett.",
+      "en": "I have little money, but I need water.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vähe",
+          "base": "vähe",
+          "parts": [
+            {
+              "text": "vähe",
+              "meaning": "little, few"
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "part-object", "mul-on", "vaja"]
+    },
+    {
+      "id": "u05-l01-s15",
+      "et": "Mul on vaja minna poodi.",
+      "en": "I need to go to the shop.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        },
+        {
+          "text": "poodi",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poodi",
+              "meaning": "(to the) shop",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "short-illative", "vaja"]
+    },
+    {
+      "id": "u05-l01-s16",
+      "et": "Mul on vaja minna turule.",
+      "en": "I need to go to the market.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        },
+        {
+          "text": "turule",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "turu",
+              "meaning": "market"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "mul-on", "vaja"]
+    },
+    {
+      "id": "u05-l01-s17",
+      "et": "Täna on turul vähe inimesi.",
+      "en": "There are few people at the market today.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "turul",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "turu",
+              "meaning": "market"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "vähe",
+          "base": "vähe",
+          "parts": [
+            {
+              "text": "vähe",
+              "meaning": "little, few"
+            }
+          ]
+        },
+        {
+          "text": "inimesi",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l01-s18",
+      "et": "Turul müüb üks naine õunu ja piima.",
+      "en": "At the market a woman sells apples and milk.",
+      "words": [
+        {
+          "text": "Turul",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "Turu",
+              "meaning": "market"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "müüb",
+          "base": "müüma",
+          "parts": [
+            {
+              "text": "müü",
+              "meaning": "sell"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "naine",
+          "base": "naine",
+          "parts": [
+            {
+              "text": "naine",
+              "meaning": "woman, wife"
+            }
+          ]
+        },
+        {
+          "text": "õunu",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õun",
+              "meaning": "apple"
+            },
+            {
+              "text": "u",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "numbers",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u05-l01-s19",
+      "et": "Palun kaks kilo õunu ja pudel vett!",
+      "en": "Two kilos of apples and a bottle of water, please!",
+      "words": [
+        {
+          "text": "Palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "Palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "kilo",
+          "base": "kilo",
+          "parts": [
+            {
+              "text": "kilo",
+              "meaning": "kilo"
+            }
+          ]
+        },
+        {
+          "text": "õunu",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õun",
+              "meaning": "apple"
+            },
+            {
+              "text": "u",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pudel",
+          "base": "pudel",
+          "parts": [
+            {
+              "text": "pudel",
+              "meaning": "bottle"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "numbers", "plural", "part-plural", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s20",
+      "et": "Palun sada grammi kohvi ja paar õuna!",
+      "en": "A hundred grams of coffee and a couple of apples, please!",
+      "words": [
+        {
+          "text": "Palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "Palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        },
+        {
+          "text": "sada",
+          "base": "sada",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "hundred"
+            }
+          ]
+        },
+        {
+          "text": "grammi",
+          "base": "gramm",
+          "parts": [
+            {
+              "text": "grammi",
+              "meaning": "gram",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "paar",
+          "base": "paar",
+          "parts": [
+            {
+              "text": "paar",
+              "meaning": "a couple, two or three"
+            }
+          ]
+        },
+        {
+          "text": "õuna",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õuna",
+              "meaning": "apple",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "numbers", "part-number", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s21",
+      "et": "Palun purk kohvi ja karp piima!",
+      "en": "A jar of coffee and a carton of milk, please!",
+      "words": [
+        {
+          "text": "Palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "Palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        },
+        {
+          "text": "purk",
+          "base": "purk",
+          "parts": [
+            {
+              "text": "purk",
+              "meaning": "jar"
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "karp",
+          "base": "karp",
+          "parts": [
+            {
+              "text": "karp",
+              "meaning": "box, carton"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-amount"]
+    },
+    {
+      "id": "u05-l01-s22",
+      "et": "Karp piima ja purk kohvi maksavad neli eurot.",
+      "en": "A carton of milk and a jar of coffee cost four euros.",
+      "words": [
+        {
+          "text": "Karp",
+          "base": "karp",
+          "parts": [
+            {
+              "text": "Karp",
+              "meaning": "box, carton"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "purk",
+          "base": "purk",
+          "parts": [
+            {
+              "text": "purk",
+              "meaning": "jar"
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "maksavad",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "neli",
+          "base": "neli",
+          "parts": [
+            {
+              "text": "neli",
+              "meaning": "four"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "numbers", "part-number", "part-amount"]
+    }
+  ]
+}

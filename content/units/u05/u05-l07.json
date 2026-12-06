@@ -1,0 +1,1766 @@
+{
+  "id": "u05-l07",
+  "sentences": [
+    {
+      "id": "u05-l07-s01",
+      "et": "Kas te soovite veel midagi?",
+      "en": "Would you like anything else?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "soovite",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "te",
+              "meaning": "you (polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "midagi",
+          "base": "miski",
+          "parts": [
+            {
+              "text": "midagi",
+              "meaning": "something, anything",
+              "label": ["part"],
+              "note": "partitive of miski"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "part-object", "indefinite"],
+      "notes": [
+        {
+          "pattern": "indefinite",
+          "text": "midagi = something, anything: keegi = someone, kõik = everyone, everything, muu = other; with ei: mitte keegi, mitte midagi."
+        }
+      ]
+    },
+    {
+      "id": "u05-l07-s02",
+      "et": "Ei, aitäh, muud ei ole vaja.",
+      "en": "No, thank you, nothing else is needed.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        },
+        {
+          "text": "muud",
+          "base": "muu",
+          "parts": [
+            {
+              "text": "muu",
+              "meaning": "other, else"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "part-neg", "vaja", "indefinite"]
+    },
+    {
+      "id": "u05-l07-s03",
+      "et": "Kas mõni teenindaja saab mind aidata?",
+      "en": "Can a clerk help me?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "mõni",
+          "base": "mõni",
+          "parts": [
+            {
+              "text": "mõni",
+              "meaning": "some, any"
+            }
+          ]
+        },
+        {
+          "text": "teenindaja",
+          "base": "teenindaja",
+          "parts": [
+            {
+              "text": "teenindaja",
+              "meaning": "clerk, service worker"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "aidata",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aida",
+              "meaning": "help"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "present", "part-object", "da-inf", "pron-cases"]
+    },
+    {
+      "id": "u05-l07-s04",
+      "et": "Kas juuksur on täna vaba? Ei, keegi ei ole vaba.",
+      "en": "Is the hairdresser free today? No, nobody is free.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "juuksur",
+          "base": "juuksur",
+          "parts": [
+            {
+              "text": "juuksur",
+              "meaning": "hairdresser"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "vaba",
+          "base": "vaba",
+          "parts": [
+            {
+              "text": "vaba",
+              "meaning": "free"
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "keegi",
+          "base": "keegi",
+          "parts": [
+            {
+              "text": "keegi",
+              "meaning": "someone; with ei: nobody"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "vaba",
+          "base": "vaba",
+          "parts": [
+            {
+              "text": "vaba",
+              "meaning": "free"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ei-ole", "indefinite"]
+    },
+    {
+      "id": "u05-l07-s05",
+      "et": "Ma käin kord kuus juuksuri juures juukseid lõikamas.",
+      "en": "Once a month I go to the hairdresser's to have my hair cut.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "käin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kord",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "kord",
+              "meaning": "time (once)"
+            }
+          ]
+        },
+        {
+          "text": "kuus",
+          "base": "kuus",
+          "parts": [
+            {
+              "text": "kuus",
+              "meaning": "six"
+            }
+          ]
+        },
+        {
+          "text": "juuksuri",
+          "base": "juuksur",
+          "parts": [
+            {
+              "text": "juuksuri",
+              "meaning": "hairdresser",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        },
+        {
+          "text": "juukseid",
+          "base": "juus",
+          "parts": [
+            {
+              "text": "juukse",
+              "meaning": "hair"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "lõikamas",
+          "base": "lõikama",
+          "parts": [
+            {
+              "text": "lõika",
+              "meaning": "cut"
+            },
+            {
+              "text": "mas",
+              "meaning": "(out) doing",
+              "label": ["mas"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "part-object",
+        "numbers",
+        "postpositions",
+        "plural",
+        "mas",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u05-l07-s06",
+      "et": "Uus juuksur on halvem kui vana.",
+      "en": "The new hairdresser is worse than the old one.",
+      "words": [
+        {
+          "text": "Uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "Uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "juuksur",
+          "base": "juuksur",
+          "parts": [
+            {
+              "text": "juuksur",
+              "meaning": "hairdresser"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "halvem",
+          "base": "halvem",
+          "parts": [
+            {
+              "text": "halvem",
+              "meaning": "worse",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u05-l07-s07",
+      "et": "Ma broneerisin aja ja juuksur lõikas mu juukseid.",
+      "en": "I booked an appointment and the hairdresser cut my hair.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "broneerisin",
+          "base": "broneerima",
+          "parts": [
+            {
+              "text": "broneeri",
+              "meaning": "book"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "aja",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time, appointment (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "juuksur",
+          "base": "juuksur",
+          "parts": [
+            {
+              "text": "juuksur",
+              "meaning": "hairdresser"
+            }
+          ]
+        },
+        {
+          "text": "lõikas",
+          "base": "lõikama",
+          "parts": [
+            {
+              "text": "lõika",
+              "meaning": "cut"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juukseid",
+          "base": "juus",
+          "parts": [
+            {
+              "text": "juukse",
+              "meaning": "hair"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "genitive-pron",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u05-l07-s08",
+      "et": "Juuksur lõikas mu juukseid nagu alati ja kõik oli hästi.",
+      "en": "The hairdresser cut my hair as always and everything was fine.",
+      "words": [
+        {
+          "text": "Juuksur",
+          "base": "juuksur",
+          "parts": [
+            {
+              "text": "Juuksur",
+              "meaning": "hairdresser"
+            }
+          ]
+        },
+        {
+          "text": "lõikas",
+          "base": "lõikama",
+          "parts": [
+            {
+              "text": "lõika",
+              "meaning": "cut"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juukseid",
+          "base": "juus",
+          "parts": [
+            {
+              "text": "juukse",
+              "meaning": "hair"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "nagu",
+          "base": "nagu",
+          "parts": [
+            {
+              "text": "nagu",
+              "meaning": "like, as"
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past",
+        "comparison-equal",
+        "indefinite"
+      ]
+    },
+    {
+      "id": "u05-l07-s09",
+      "et": "Kas teil on veel mõni küsimus?",
+      "en": "Do you have any other question?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teil",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you (plural, polite)"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "mõni",
+          "base": "mõni",
+          "parts": [
+            {
+              "text": "mõni",
+              "meaning": "some, any"
+            }
+          ]
+        },
+        {
+          "text": "küsimus",
+          "base": "küsimus",
+          "parts": [
+            {
+              "text": "küsimus",
+              "meaning": "question"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "mul-on"]
+    },
+    {
+      "id": "u05-l07-s10",
+      "et": "Mul on veel üks küsimus: kus on postkontor?",
+      "en": "I have one more question: where is the post office?",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "küsimus",
+          "base": "küsimus",
+          "parts": [
+            {
+              "text": "küsimus",
+              "meaning": "question"
+            }
+          ]
+        },
+        {
+          "text": "kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "postkontor",
+          "base": "postkontor",
+          "parts": [
+            {
+              "text": "postkontor",
+              "meaning": "post office"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "mul-on", "numbers"]
+    },
+    {
+      "id": "u05-l07-s11",
+      "et": "Postkontoris saadan sõbrale karbi.",
+      "en": "At the post office I send a box to a friend.",
+      "words": [
+        {
+          "text": "Postkontoris",
+          "base": "postkontor",
+          "parts": [
+            {
+              "text": "Postkontori",
+              "meaning": "post office"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "saadan",
+          "base": "saatma",
+          "parts": [
+            {
+              "text": "saada",
+              "meaning": "send"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sõbrale",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõbra",
+              "meaning": "friend"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "karbi",
+          "base": "karp",
+          "parts": [
+            {
+              "text": "karbi",
+              "meaning": "box (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "case-motion", "total-object"]
+    },
+    {
+      "id": "u05-l07-s12",
+      "et": "Ma lähen panka, mul on vaja sularaha.",
+      "en": "I'm going to the bank, I need cash.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "panka",
+          "base": "pank",
+          "parts": [
+            {
+              "text": "panka",
+              "meaning": "(to the) bank",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "sularaha",
+          "base": "sularaha",
+          "parts": [
+            {
+              "text": "sularaha",
+              "meaning": "cash"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "mul-on", "short-illative", "vaja"]
+    },
+    {
+      "id": "u05-l07-s13",
+      "et": "Kas te võtate kaarti või sularaha?",
+      "en": "Do you take cards or cash?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "võtate",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võta",
+              "meaning": "take"
+            },
+            {
+              "text": "te",
+              "meaning": "you (polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "kaarti",
+          "base": "kaart",
+          "parts": [
+            {
+              "text": "kaarti",
+              "meaning": "card",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "sularaha",
+          "base": "sularaha",
+          "parts": [
+            {
+              "text": "sularaha",
+              "meaning": "cash"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u05-l07-s14",
+      "et": "Kõik kliendid ootasid kassas kaua, teenindaja oli ainult üks.",
+      "en": "All the customers waited a long time at the counter, there was only one clerk.",
+      "words": [
+        {
+          "text": "Kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "Kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "kliendid",
+          "base": "klient",
+          "parts": [
+            {
+              "text": "kliendi",
+              "meaning": "customer"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ootasid",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kassas",
+          "base": "kassa",
+          "parts": [
+            {
+              "text": "kassa",
+              "meaning": "till, checkout"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kaua",
+          "base": "kaua",
+          "parts": [
+            {
+              "text": "kaua",
+              "meaning": "long, for a long time"
+            }
+          ]
+        },
+        {
+          "text": "teenindaja",
+          "base": "teenindaja",
+          "parts": [
+            {
+              "text": "teenindaja",
+              "meaning": "clerk, service worker"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "numbers", "plural", "past", "indefinite"]
+    },
+    {
+      "id": "u05-l07-s15",
+      "et": "Teenindaja aitas kõiki kliente, panga teenus oli hea.",
+      "en": "The clerk helped all the customers, the bank's service was good.",
+      "words": [
+        {
+          "text": "Teenindaja",
+          "base": "teenindaja",
+          "parts": [
+            {
+              "text": "Teenindaja",
+              "meaning": "clerk, service worker"
+            }
+          ]
+        },
+        {
+          "text": "aitas",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aita",
+              "meaning": "help"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõiki",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõiki",
+              "meaning": "all (object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "kliente",
+          "base": "klient",
+          "parts": [
+            {
+              "text": "klient",
+              "meaning": "customer"
+            },
+            {
+              "text": "e",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "panga",
+          "base": "pank",
+          "parts": [
+            {
+              "text": "panga",
+              "meaning": "bank",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "teenus",
+          "base": "teenus",
+          "parts": [
+            {
+              "text": "teenus",
+              "meaning": "service"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "part-object", "plural", "part-plural", "past", "indefinite"]
+    },
+    {
+      "id": "u05-l07-s16",
+      "et": "Töökoda müüb ja parandab jalgrattaid, remont on soodne.",
+      "en": "The workshop sells and repairs bicycles, repairs are cheap.",
+      "words": [
+        {
+          "text": "Töökoda",
+          "base": "töökoda",
+          "parts": [
+            {
+              "text": "Töökoda",
+              "meaning": "workshop, repair shop"
+            }
+          ]
+        },
+        {
+          "text": "müüb",
+          "base": "müüma",
+          "parts": [
+            {
+              "text": "müü",
+              "meaning": "sell"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "parandab",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "repair"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "jalgrattaid",
+          "base": "jalgratas",
+          "parts": [
+            {
+              "text": "jalgratta",
+              "meaning": "bicycle"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "remont",
+          "base": "remont",
+          "parts": [
+            {
+              "text": "remont",
+              "meaning": "repair, renovation"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "soodne",
+          "base": "soodne",
+          "parts": [
+            {
+              "text": "soodne",
+              "meaning": "good value, cheap"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "compounds",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u05-l07-s17",
+      "et": "Kas keegi saab minu jalgratta parandada?",
+      "en": "Can someone repair my bicycle?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "keegi",
+          "base": "keegi",
+          "parts": [
+            {
+              "text": "keegi",
+              "meaning": "someone; with ei: nobody"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jalgratta",
+          "base": "jalgratas",
+          "parts": [
+            {
+              "text": "jalgratta",
+              "meaning": "bicycle (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "parandada",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "repair"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "questions",
+        "genitive-pron",
+        "compounds",
+        "present",
+        "da-inf",
+        "total-object",
+        "indefinite"
+      ]
+    },
+    {
+      "id": "u05-l07-s18",
+      "et": "Töökojas ei olnud kedagi, kõik olid lõunal.",
+      "en": "There was nobody at the workshop, everyone was at lunch.",
+      "words": [
+        {
+          "text": "Töökojas",
+          "base": "töökoda",
+          "parts": [
+            {
+              "text": "Töökoja",
+              "meaning": "workshop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "kedagi",
+          "base": "keegi",
+          "parts": [
+            {
+              "text": "kedagi",
+              "meaning": "anybody (object)",
+              "label": ["part"],
+              "note": "partitive of keegi"
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõunal",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "lõuna",
+              "meaning": "lunch, lunch break"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-neg", "time-l", "past", "neg-past", "indefinite"]
+    },
+    {
+      "id": "u05-l07-s19",
+      "et": "Pangas saab raha vahetada.",
+      "en": "You can change money at the bank.",
+      "words": [
+        {
+          "text": "Pangas",
+          "base": "pank",
+          "parts": [
+            {
+              "text": "Panga",
+              "meaning": "bank"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money"
+            }
+          ]
+        },
+        {
+          "text": "vahetada",
+          "base": "vahetama",
+          "parts": [
+            {
+              "text": "vaheta",
+              "meaning": "change"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "da-inf"]
+    }
+  ]
+}

@@ -1,0 +1,1891 @@
+{
+  "id": "u05-l06",
+  "sentences": [
+    {
+      "id": "u05-l06-s01",
+      "et": "Tule homme meie poodi!",
+      "en": "Come to our shop tomorrow!",
+      "words": [
+        {
+          "text": "Tule",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "Tule",
+              "meaning": "come",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "poodi",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poodi",
+              "meaning": "(to the) shop",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "short-illative", "imperative"],
+      "notes": [
+        {
+          "pattern": "imperative",
+          "text": "Tule! = Come! (to one person you know); Tulge! = Come! (to several, or polite); ära tule = don't come."
+        }
+      ]
+    },
+    {
+      "id": "u05-l06-s02",
+      "et": "Tulge homme meie poodi!",
+      "en": "Come to our shop tomorrow! (you all)",
+      "words": [
+        {
+          "text": "Tulge",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "Tul",
+              "meaning": "come"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "poodi",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poodi",
+              "meaning": "(to the) shop",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "short-illative", "imperative"]
+    },
+    {
+      "id": "u05-l06-s03",
+      "et": "Tulge homme meie uude poodi!",
+      "en": "Come to our new shop tomorrow!",
+      "words": [
+        {
+          "text": "Tulge",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "Tul",
+              "meaning": "come"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "uude",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "de",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "poodi",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poodi",
+              "meaning": "(to the) shop",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "short-illative", "imperative"]
+    },
+    {
+      "id": "u05-l06-s04",
+      "et": "Vaadake meie reklaami ja kodulehte!",
+      "en": "Look at our advert and website!",
+      "words": [
+        {
+          "text": "Vaadake",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "Vaada",
+              "meaning": "look"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "reklaami",
+          "base": "reklaam",
+          "parts": [
+            {
+              "text": "reklaami",
+              "meaning": "advert",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kodulehte",
+          "base": "koduleht",
+          "parts": [
+            {
+              "text": "kodulehte",
+              "meaning": "website",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "conj-basic", "present", "part-object", "imperative"]
+    },
+    {
+      "id": "u05-l06-s05",
+      "et": "Ostke meie kohvi, sada grammi maksab ainult üks euro!",
+      "en": "Buy our coffee, a hundred grams costs only one euro!",
+      "words": [
+        {
+          "text": "Ostke",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "Ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sada",
+          "base": "sada",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "hundred"
+            }
+          ]
+        },
+        {
+          "text": "grammi",
+          "base": "gramm",
+          "parts": [
+            {
+              "text": "grammi",
+              "meaning": "gram",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "maksab",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "euro",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "genitive-pron",
+        "present",
+        "part-object",
+        "numbers",
+        "part-number",
+        "imperative"
+      ]
+    },
+    {
+      "id": "u05-l06-s06",
+      "et": "Helistage meile ja tellige kohe!",
+      "en": "Call us and order now!",
+      "words": [
+        {
+          "text": "Helistage",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "Helista",
+              "meaning": "call"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "meile",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tellige",
+          "base": "tellima",
+          "parts": [
+            {
+              "text": "telli",
+              "meaning": "order"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "pron-cases", "imperative"]
+    },
+    {
+      "id": "u05-l06-s07",
+      "et": "Helistage meile, me toome kauba koju!",
+      "en": "Call us, we'll bring the goods to your home!",
+      "words": [
+        {
+          "text": "Helistage",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "Helista",
+              "meaning": "call"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "meile",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "toome",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "too",
+              "meaning": "bring"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "kauba",
+          "base": "kaup",
+          "parts": [
+            {
+              "text": "kauba",
+              "meaning": "goods (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-motion",
+        "short-illative",
+        "pron-cases",
+        "total-object",
+        "imperative"
+      ]
+    },
+    {
+      "id": "u05-l06-s08",
+      "et": "Ärge oodake, tellige kohe!",
+      "en": "Don't wait, order now!",
+      "words": [
+        {
+          "text": "Ärge",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "Är",
+              "meaning": "don't"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all)",
+              "label": ["neg", "imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "oodake",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "ooda",
+              "meaning": "wait"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "tellige",
+          "base": "tellima",
+          "parts": [
+            {
+              "text": "telli",
+              "meaning": "order"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "neg-verb", "particle-verbs", "imperative"]
+    },
+    {
+      "id": "u05-l06-s09",
+      "et": "Ärge oodake, hinnad on soodsad ainult täna!",
+      "en": "Don't wait, the prices are good only today!",
+      "words": [
+        {
+          "text": "Ärge",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "Är",
+              "meaning": "don't"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all)",
+              "label": ["neg", "imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "oodake",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "ooda",
+              "meaning": "wait"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "hinnad",
+          "base": "hind",
+          "parts": [
+            {
+              "text": "hinna",
+              "meaning": "price"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "soodsad",
+          "base": "soodne",
+          "parts": [
+            {
+              "text": "soodsa",
+              "meaning": "good value, cheap"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "neg-verb", "plural", "particle-verbs", "imperative"]
+    },
+    {
+      "id": "u05-l06-s10",
+      "et": "Meil on kõige soodsamad hinnad!",
+      "en": "We have the best prices!",
+      "words": [
+        {
+          "text": "Meil",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "soodsamad",
+          "base": "soodsam",
+          "parts": [
+            {
+              "text": "soodsama",
+              "meaning": "cheaper, better value"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "hinnad",
+          "base": "hind",
+          "parts": [
+            {
+              "text": "hinna",
+              "meaning": "price"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "plural", "comparison"]
+    },
+    {
+      "id": "u05-l06-s11",
+      "et": "Tellige lõuna tööle! Meie teenus on kiire.",
+      "en": "Order lunch to your work! Our service is fast.",
+      "words": [
+        {
+          "text": "Tellige",
+          "base": "tellima",
+          "parts": [
+            {
+              "text": "Telli",
+              "meaning": "order"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "lõuna",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "lõuna",
+              "meaning": "lunch, lunch break"
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "teenus",
+          "base": "teenus",
+          "parts": [
+            {
+              "text": "teenus",
+              "meaning": "service"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kiire",
+          "base": "kiire",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast, busy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "present", "case-motion", "imperative"]
+    },
+    {
+      "id": "u05-l06-s12",
+      "et": "Kas sul on vaja remonti? Helista meile!",
+      "en": "Do you need a repair? Call us!",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "remonti",
+          "base": "remont",
+          "parts": [
+            {
+              "text": "remonti",
+              "meaning": "repair",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Helista",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "Helista",
+              "meaning": "call",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "meile",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "present",
+        "case-motion",
+        "part-object",
+        "mul-on",
+        "pron-cases",
+        "vaja",
+        "imperative"
+      ]
+    },
+    {
+      "id": "u05-l06-s13",
+      "et": "Kas teie autol on vaja uut tuuleklaasi? Helistage meile!",
+      "en": "Does your car need a new windscreen? Call us!",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teie",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "teie",
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "autol",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            },
+            {
+              "text": "l",
+              "meaning": "at, has",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuuleklaasi",
+          "base": "tuuleklaas",
+          "parts": [
+            {
+              "text": "tuuleklaasi",
+              "meaning": "windscreen",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Helistage",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "Helista",
+              "meaning": "call"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "meile",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "present",
+        "case-where",
+        "case-motion",
+        "part-object",
+        "pron-cases",
+        "vaja",
+        "imperative"
+      ]
+    },
+    {
+      "id": "u05-l06-s14",
+      "et": "Me müüme ja parandame autosid kiiresti.",
+      "en": "We sell and repair cars quickly.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "müüme",
+          "base": "müüma",
+          "parts": [
+            {
+              "text": "müü",
+              "meaning": "sell"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "parandame",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "repair"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "autosid",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "adverbs",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u05-l06-s15",
+      "et": "Tellige uued kardinad meie kodulehelt!",
+      "en": "Order new curtains from our website!",
+      "words": [
+        {
+          "text": "Tellige",
+          "base": "tellima",
+          "parts": [
+            {
+              "text": "Telli",
+              "meaning": "order"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "uued",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kardinad",
+          "base": "kardin",
+          "parts": [
+            {
+              "text": "kardina",
+              "meaning": "curtains (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "kodulehelt",
+          "base": "koduleht",
+          "parts": [
+            {
+              "text": "kodulehe",
+              "meaning": "website"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "genitive-pron",
+        "present",
+        "case-motion",
+        "plural",
+        "total-object",
+        "imperative"
+      ]
+    },
+    {
+      "id": "u05-l06-s16",
+      "et": "Tule meie käsitöökooli ja õpi kuduma!",
+      "en": "Come to our crafts school and learn to knit!",
+      "words": [
+        {
+          "text": "Tule",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "Tule",
+              "meaning": "come",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "käsitöökooli",
+          "base": "käsitöökool",
+          "parts": [
+            {
+              "text": "käsitöökooli",
+              "meaning": "crafts school",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "õpi",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õpi",
+              "meaning": "learn",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "kuduma",
+          "base": "kuduma",
+          "parts": [
+            {
+              "text": "kudu",
+              "meaning": "knit"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "genitive-pron",
+        "conj-basic",
+        "present",
+        "short-illative",
+        "ma-inf",
+        "imperative"
+      ]
+    },
+    {
+      "id": "u05-l06-s17",
+      "et": "Õppige eesti keelt koos meiega!",
+      "en": "Learn Estonian with us!",
+      "words": [
+        {
+          "text": "Õppige",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "Õppi",
+              "meaning": "learn"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "koos",
+          "base": "koos",
+          "parts": [
+            {
+              "text": "koos",
+              "meaning": "together"
+            }
+          ]
+        },
+        {
+          "text": "meiega",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "us"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["pl", "kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "ga", "pron-cases", "imperative"]
+    },
+    {
+      "id": "u05-l06-s18",
+      "et": "Too vanad riided meile, me parandame need!",
+      "en": "Bring your old clothes to us, we'll repair them!",
+      "words": [
+        {
+          "text": "Too",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "Too",
+              "meaning": "bring",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "vanad",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "riided",
+          "base": "riie",
+          "parts": [
+            {
+              "text": "riide",
+              "meaning": "clothes (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "meile",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "parandame",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "repair"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "nee",
+              "meaning": "these, them (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-motion",
+        "plural",
+        "pron-cases",
+        "total-object",
+        "imperative"
+      ]
+    },
+    {
+      "id": "u05-l06-s19",
+      "et": "Vii oma vanad saapad töökotta!",
+      "en": "Take your old boots to the repair shop!",
+      "words": [
+        {
+          "text": "Vii",
+          "base": "viima",
+          "parts": [
+            {
+              "text": "Vii",
+              "meaning": "take (somewhere)",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "vanad",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "saapad",
+          "base": "saabas",
+          "parts": [
+            {
+              "text": "saapa",
+              "meaning": "boots (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "töökotta",
+          "base": "töökoda",
+          "parts": [
+            {
+              "text": "töökotta",
+              "meaning": "(to the) workshop",
+              "label": ["ill"],
+              "note": "irregular: the short illative of töökoda"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "short-illative", "plural", "oma", "total-object", "imperative"]
+    },
+    {
+      "id": "u05-l06-s20",
+      "et": "Loe kuulutust meie kodulehel ja helista kohe!",
+      "en": "Read the advert on our website and call now!",
+      "words": [
+        {
+          "text": "Loe",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "Loe",
+              "meaning": "read",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "kuulutust",
+          "base": "kuulutus",
+          "parts": [
+            {
+              "text": "kuulutus",
+              "meaning": "advert, notice"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "kodulehel",
+          "base": "koduleht",
+          "parts": [
+            {
+              "text": "kodulehe",
+              "meaning": "website"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "helista",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "helista",
+              "meaning": "call",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "genitive-pron",
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "imperative"
+      ]
+    },
+    {
+      "id": "u05-l06-s21",
+      "et": "Uus klient saab kümme protsenti soodustust!",
+      "en": "A new customer gets a ten percent discount!",
+      "words": [
+        {
+          "text": "Uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "Uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "klient",
+          "base": "klient",
+          "parts": [
+            {
+              "text": "klient",
+              "meaning": "customer"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "protsenti",
+          "base": "protsent",
+          "parts": [
+            {
+              "text": "protsenti",
+              "meaning": "percent",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "soodustust",
+          "base": "soodustus",
+          "parts": [
+            {
+              "text": "soodustus",
+              "meaning": "discount"
+            },
+            {
+              "text": "t",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number"]
+    },
+    {
+      "id": "u05-l06-s22",
+      "et": "Meie kaubad on paremad ja odavamad!",
+      "en": "Our goods are better and cheaper!",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "kaubad",
+          "base": "kaup",
+          "parts": [
+            {
+              "text": "kauba",
+              "meaning": "goods"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "paremad",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parema",
+              "meaning": "better"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "odavamad",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavama",
+              "meaning": "cheaper"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "plural", "comparison"]
+    }
+  ]
+}

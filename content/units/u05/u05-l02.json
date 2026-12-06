@@ -1,0 +1,1858 @@
+{
+  "id": "u05-l02",
+  "sentences": [
+    {
+      "id": "u05-l02-s01",
+      "et": "Ma vaatan poes jopesid.",
+      "en": "I'm looking at jackets in the shop.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jopesid",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l02-s02",
+      "et": "Ma vaatan poes seda jopet.",
+      "en": "I'm looking at this jacket in the shop.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "jopet",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u05-l02-s03",
+      "et": "Ma ostan selle jope.",
+      "en": "I'll buy this jacket.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jope",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "demonstratives", "total-object"],
+      "notes": [
+        {
+          "pattern": "total-object",
+          "text": "Ma ostan selle jope = I'll buy this jacket: a whole, finished object is genitive; the partitive (vaatan jopet) means not all or not finished."
+        }
+      ]
+    },
+    {
+      "id": "u05-l02-s04",
+      "et": "Ma ostan selle jope ja selle mütsi.",
+      "en": "I'll buy this jacket and this hat.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jope",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "mütsi",
+          "base": "müts",
+          "parts": [
+            {
+              "text": "mütsi",
+              "meaning": "hat (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "demonstratives", "total-object"]
+    },
+    {
+      "id": "u05-l02-s05",
+      "et": "Ma ostsin eile selle mütsi.",
+      "en": "Yesterday I bought this hat.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "mütsi",
+          "base": "müts",
+          "parts": [
+            {
+              "text": "mütsi",
+              "meaning": "hat (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "demonstratives", "past", "total-object"]
+    },
+    {
+      "id": "u05-l02-s06",
+      "et": "Ma ostsin eile uue mütsi.",
+      "en": "Yesterday I bought a new hat.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "mütsi",
+          "base": "müts",
+          "parts": [
+            {
+              "text": "mütsi",
+              "meaning": "hat (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "past", "total-object"]
+    },
+    {
+      "id": "u05-l02-s07",
+      "et": "Ma ostsin eile uue kleidi.",
+      "en": "Yesterday I bought a new dress.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kleidi",
+          "base": "kleit",
+          "parts": [
+            {
+              "text": "kleidi",
+              "meaning": "dress (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "past", "total-object"]
+    },
+    {
+      "id": "u05-l02-s08",
+      "et": "Ma proovisin poes kleiti.",
+      "en": "I tried on a dress in the shop.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "proovisin",
+          "base": "proovima",
+          "parts": [
+            {
+              "text": "proovi",
+              "meaning": "try (on)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kleiti",
+          "base": "kleit",
+          "parts": [
+            {
+              "text": "kleiti",
+              "meaning": "dress",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "part-object", "past"]
+    },
+    {
+      "id": "u05-l02-s09",
+      "et": "Ma proovisin poes kleiti ja ostsin selle.",
+      "en": "I tried on a dress in the shop and bought it.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "proovisin",
+          "base": "proovima",
+          "parts": [
+            {
+              "text": "proovi",
+              "meaning": "try (on)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kleiti",
+          "base": "kleit",
+          "parts": [
+            {
+              "text": "kleiti",
+              "meaning": "dress",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "it (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "demonstratives",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u05-l02-s10",
+      "et": "Ma proovisin poes kingi ja ostsin need.",
+      "en": "I tried on shoes in the shop and bought them.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "proovisin",
+          "base": "proovima",
+          "parts": [
+            {
+              "text": "proovi",
+              "meaning": "try (on)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kingi",
+          "base": "king",
+          "parts": [
+            {
+              "text": "king",
+              "meaning": "shoe"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "nee",
+              "meaning": "these, them (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u05-l02-s11",
+      "et": "Ma proovisin poes kingi, aga ma ei ostnud neid.",
+      "en": "I tried on shoes in the shop, but I didn't buy them.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "proovisin",
+          "base": "proovima",
+          "parts": [
+            {
+              "text": "proovi",
+              "meaning": "try (on)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kingi",
+          "base": "king",
+          "parts": [
+            {
+              "text": "king",
+              "meaning": "shoe"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ostnud",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "neid",
+          "base": "see",
+          "parts": [
+            {
+              "text": "neid",
+              "meaning": "them (object)",
+              "label": ["pl", "part"],
+              "note": "partitive plural of see"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-neg",
+        "plural",
+        "part-plural",
+        "past",
+        "neg-past"
+      ]
+    },
+    {
+      "id": "u05-l02-s12",
+      "et": "Ma valisin poes uued kingad.",
+      "en": "I chose new shoes in the shop.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "valisin",
+          "base": "valima",
+          "parts": [
+            {
+              "text": "vali",
+              "meaning": "choose"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "uued",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kingad",
+          "base": "king",
+          "parts": [
+            {
+              "text": "kinga",
+              "meaning": "shoes (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "plural", "past", "total-object"]
+    },
+    {
+      "id": "u05-l02-s13",
+      "et": "Ma valisin uued kingad ja maksin kassas kaardiga.",
+      "en": "I chose new shoes and paid by card at the till.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "valisin",
+          "base": "valima",
+          "parts": [
+            {
+              "text": "vali",
+              "meaning": "choose"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "uued",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kingad",
+          "base": "king",
+          "parts": [
+            {
+              "text": "kinga",
+              "meaning": "shoes (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "maksin",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "pay"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kassas",
+          "base": "kassa",
+          "parts": [
+            {
+              "text": "kassa",
+              "meaning": "till, checkout"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kaardiga",
+          "base": "kaart",
+          "parts": [
+            {
+              "text": "kaardi",
+              "meaning": "card"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-where",
+        "plural",
+        "ga",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u05-l02-s14",
+      "et": "Ma maksin kassas kaardiga, mitte sularahaga.",
+      "en": "I paid by card at the till, not in cash.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "maksin",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "pay"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kassas",
+          "base": "kassa",
+          "parts": [
+            {
+              "text": "kassa",
+              "meaning": "till, checkout"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kaardiga",
+          "base": "kaart",
+          "parts": [
+            {
+              "text": "kaardi",
+              "meaning": "card"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "sularahaga",
+          "base": "sularaha",
+          "parts": [
+            {
+              "text": "sularaha",
+              "meaning": "cash"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "ga", "past"]
+    },
+    {
+      "id": "u05-l02-s15",
+      "et": "Ma võtan need kingad ja maksan sularahaga.",
+      "en": "I'll take these shoes and pay in cash.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "võtan",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võta",
+              "meaning": "take"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "nee",
+              "meaning": "these, them (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kingad",
+          "base": "king",
+          "parts": [
+            {
+              "text": "kinga",
+              "meaning": "shoe"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "maksan",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "pay"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sularahaga",
+          "base": "sularaha",
+          "parts": [
+            {
+              "text": "sularaha",
+              "meaning": "cash"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "plural", "ga", "total-object"]
+    },
+    {
+      "id": "u05-l02-s16",
+      "et": "Müüja annab mulle tšeki.",
+      "en": "The shop assistant gives me the receipt.",
+      "words": [
+        {
+          "text": "Müüja",
+          "base": "müüja",
+          "parts": [
+            {
+              "text": "Müüja",
+              "meaning": "shop assistant"
+            }
+          ]
+        },
+        {
+          "text": "annab",
+          "base": "andma",
+          "parts": [
+            {
+              "text": "anna",
+              "meaning": "give"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "tšeki",
+          "base": "tšekk",
+          "parts": [
+            {
+              "text": "tšeki",
+              "meaning": "receipt (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "person-words", "pron-cases", "total-object"]
+    },
+    {
+      "id": "u05-l02-s17",
+      "et": "Müüja annab mulle tšeki ja koti.",
+      "en": "The shop assistant gives me the receipt and a bag.",
+      "words": [
+        {
+          "text": "Müüja",
+          "base": "müüja",
+          "parts": [
+            {
+              "text": "Müüja",
+              "meaning": "shop assistant"
+            }
+          ]
+        },
+        {
+          "text": "annab",
+          "base": "andma",
+          "parts": [
+            {
+              "text": "anna",
+              "meaning": "give"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "tšeki",
+          "base": "tšekk",
+          "parts": [
+            {
+              "text": "tšeki",
+              "meaning": "receipt (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "koti",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "koti",
+              "meaning": "bag (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-motion",
+        "person-words",
+        "pron-cases",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u05-l02-s18",
+      "et": "Olge lahke, siin on teie tšekk ja kott.",
+      "en": "Here you are, here's your receipt and bag.",
+      "words": [
+        {
+          "text": "Olge",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "Ol",
+              "meaning": "be"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) be!",
+              "label": ["imp", "2pl"]
+            }
+          ],
+          "phrase": "olge lahke"
+        },
+        {
+          "text": "lahke",
+          "base": "lahke",
+          "parts": [
+            {
+              "text": "lahke",
+              "meaning": "kind"
+            }
+          ],
+          "phrase": "olge lahke"
+        },
+        {
+          "text": "siin",
+          "base": "siin",
+          "parts": [
+            {
+              "text": "siin",
+              "meaning": "here"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "teie",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "teie",
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "tšekk",
+          "base": "tšekk",
+          "parts": [
+            {
+              "text": "tšekk",
+              "meaning": "receipt"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kott",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "kott",
+              "meaning": "bag"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "place-adverbs"]
+    },
+    {
+      "id": "u05-l02-s19",
+      "et": "Ma tellisin internetist uue kleidi.",
+      "en": "I ordered a new dress online.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tellisin",
+          "base": "tellima",
+          "parts": [
+            {
+              "text": "telli",
+              "meaning": "order"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "internetist",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "interneti",
+              "meaning": "internet"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kleidi",
+          "base": "kleit",
+          "parts": [
+            {
+              "text": "kleidi",
+              "meaning": "dress (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u05-l02-s20",
+      "et": "Ma tellisin internetist uue särgi.",
+      "en": "I ordered a new shirt online.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tellisin",
+          "base": "tellima",
+          "parts": [
+            {
+              "text": "telli",
+              "meaning": "order"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "internetist",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "interneti",
+              "meaning": "internet"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "särgi",
+          "base": "särk",
+          "parts": [
+            {
+              "text": "särgi",
+              "meaning": "shirt (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u05-l02-s21",
+      "et": "Sõber tõi mulle särgi koju.",
+      "en": "A friend brought the shirt home to me.",
+      "words": [
+        {
+          "text": "Sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "Sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "tõi",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "tõi",
+              "meaning": "brought",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of tooma"
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "särgi",
+          "base": "särk",
+          "parts": [
+            {
+              "text": "särgi",
+              "meaning": "shirt (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "short-illative", "pron-cases", "past", "total-object"]
+    },
+    {
+      "id": "u05-l02-s22",
+      "et": "Ma viisin särgi poodi tagasi, see oli liiga väike.",
+      "en": "I took the shirt back to the shop, it was too small.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "viisin",
+          "base": "viima",
+          "parts": [
+            {
+              "text": "vii",
+              "meaning": "take (somewhere)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "särgi",
+          "base": "särk",
+          "parts": [
+            {
+              "text": "särgi",
+              "meaning": "shirt (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "poodi",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poodi",
+              "meaning": "(to the) shop",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "present",
+        "short-illative",
+        "particle-verbs",
+        "past",
+        "total-object"
+      ]
+    }
+  ]
+}

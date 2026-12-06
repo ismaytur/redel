@@ -1,0 +1,1726 @@
+{
+  "id": "u05-l05",
+  "sentences": [
+    {
+      "id": "u05-l05-s01",
+      "et": "Ma tahan uut jopet.",
+      "en": "I want a new jacket.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "jopet",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object"]
+    },
+    {
+      "id": "u05-l05-s02",
+      "et": "Ma tahaksin uut jopet.",
+      "en": "I would like a new jacket.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tahaksin",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "jopet",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "cond-polite"],
+      "notes": [
+        {
+          "pattern": "cond-polite",
+          "text": "taha-ksin = I would like: -ks- before the person ending makes a polite wish or question."
+        }
+      ]
+    },
+    {
+      "id": "u05-l05-s03",
+      "et": "Ma sooviksin uut jopet.",
+      "en": "I would like a new jacket, please.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sooviksin",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "jopet",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s04",
+      "et": "Ma sooviksin proovida seda jopet.",
+      "en": "I would like to try on this jacket.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sooviksin",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "proovida",
+          "base": "proovima",
+          "parts": [
+            {
+              "text": "proovi",
+              "meaning": "try (on)"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "jopet",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "da-inf", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s05",
+      "et": "Kas ma saaksin seda jopet proovida?",
+      "en": "Could I try on this jacket?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "saaksin",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can, get"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "jopet",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "proovida",
+          "base": "proovima",
+          "parts": [
+            {
+              "text": "proovi",
+              "meaning": "try (on)"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "part-object", "da-inf", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s06",
+      "et": "Kas teil oleks seda jopet teises suuruses?",
+      "en": "Would you have this jacket in another size?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teil",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you (plural, polite)"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "oleks",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "jopet",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "teises",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teise",
+              "meaning": "other"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "suuruses",
+          "base": "suurus",
+          "parts": [
+            {
+              "text": "suuruse",
+              "meaning": "size"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "case-where",
+        "part-object",
+        "mul-on",
+        "ordinals",
+        "cond-polite"
+      ]
+    },
+    {
+      "id": "u05-l05-s07",
+      "et": "Kas teil oleks sama jopet teises värvis?",
+      "en": "Would you have the same jacket in another colour?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teil",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you (plural, polite)"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "oleks",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
+            }
+          ]
+        },
+        {
+          "text": "sama",
+          "base": "sama",
+          "parts": [
+            {
+              "text": "sama",
+              "meaning": "same"
+            }
+          ]
+        },
+        {
+          "text": "jopet",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "teises",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teise",
+              "meaning": "other"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "värvis",
+          "base": "värv",
+          "parts": [
+            {
+              "text": "värvi",
+              "meaning": "colour"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "case-where",
+        "part-object",
+        "mul-on",
+        "ordinals",
+        "comparison-equal",
+        "cond-polite"
+      ]
+    },
+    {
+      "id": "u05-l05-s08",
+      "et": "Kas te saaksite selle jope koju tuua?",
+      "en": "Could you bring this jacket to my home?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "saaksite",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "ksite",
+              "meaning": "you would",
+              "label": ["cond", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jope",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        },
+        {
+          "text": "tuua",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "tuua",
+              "meaning": "to bring",
+              "label": ["da"],
+              "note": "irregular: the da-form of tooma"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "present",
+        "short-illative",
+        "demonstratives",
+        "da-inf",
+        "total-object",
+        "cond-polite"
+      ]
+    },
+    {
+      "id": "u05-l05-s09",
+      "et": "Kas te võiksite mulle ka koti anda?",
+      "en": "Could you give me a bag too?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "võiksite",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "may, could"
+            },
+            {
+              "text": "ksite",
+              "meaning": "you would",
+              "label": ["cond", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "koti",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "koti",
+              "meaning": "bag",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "anda",
+          "base": "andma",
+          "parts": [
+            {
+              "text": "and",
+              "meaning": "give"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "da-inf",
+        "pron-cases",
+        "cond-polite"
+      ]
+    },
+    {
+      "id": "u05-l05-s10",
+      "et": "Kas te võiksite selle paki postkontorisse viia?",
+      "en": "Could you take this parcel to the post office?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "võiksite",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "may, could"
+            },
+            {
+              "text": "ksite",
+              "meaning": "you would",
+              "label": ["cond", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "paki",
+          "base": "pakk",
+          "parts": [
+            {
+              "text": "paki",
+              "meaning": "parcel (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "postkontorisse",
+          "base": "postkontor",
+          "parts": [
+            {
+              "text": "postkontori",
+              "meaning": "post office"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "viia",
+          "base": "viima",
+          "parts": [
+            {
+              "text": "vii",
+              "meaning": "take (somewhere)"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "present",
+        "case-motion",
+        "demonstratives",
+        "da-inf",
+        "total-object",
+        "cond-polite"
+      ]
+    },
+    {
+      "id": "u05-l05-s11",
+      "et": "Kas oleks võimalik maksta sularahaga?",
+      "en": "Would it be possible to pay in cash?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "oleks",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
+            }
+          ]
+        },
+        {
+          "text": "võimalik",
+          "base": "võimalik",
+          "parts": [
+            {
+              "text": "võimalik",
+              "meaning": "possible"
+            }
+          ]
+        },
+        {
+          "text": "maksta",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "pay"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "sularahaga",
+          "base": "sularaha",
+          "parts": [
+            {
+              "text": "sularaha",
+              "meaning": "cash"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "ga", "da-inf", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s12",
+      "et": "Kas oleks võimalik maksta kaardiga?",
+      "en": "Would it be possible to pay by card?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "oleks",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
+            }
+          ]
+        },
+        {
+          "text": "võimalik",
+          "base": "võimalik",
+          "parts": [
+            {
+              "text": "võimalik",
+              "meaning": "possible"
+            }
+          ]
+        },
+        {
+          "text": "maksta",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "pay"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "kaardiga",
+          "base": "kaart",
+          "parts": [
+            {
+              "text": "kaardi",
+              "meaning": "card"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "ga", "da-inf", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s13",
+      "et": "Ma sooviksin tellida internetist uue mantli.",
+      "en": "I would like to order a new coat online.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sooviksin",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tellida",
+          "base": "tellima",
+          "parts": [
+            {
+              "text": "telli",
+              "meaning": "order"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "internetist",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "interneti",
+              "meaning": "internet"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "mantli",
+          "base": "mantel",
+          "parts": [
+            {
+              "text": "mantli",
+              "meaning": "coat (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "da-inf", "total-object", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s14",
+      "et": "Ma sooviksin broneerida aja.",
+      "en": "I would like to book an appointment.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sooviksin",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "broneerida",
+          "base": "broneerima",
+          "parts": [
+            {
+              "text": "broneeri",
+              "meaning": "book"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "aja",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time, appointment (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "da-inf", "total-object", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s15",
+      "et": "Ma sooviksin broneerida aja juuksuri juurde.",
+      "en": "I would like to book an appointment at the hairdresser's.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sooviksin",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "broneerida",
+          "base": "broneerima",
+          "parts": [
+            {
+              "text": "broneeri",
+              "meaning": "book"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "aja",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time, appointment (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juuksuri",
+          "base": "juuksur",
+          "parts": [
+            {
+              "text": "juuksuri",
+              "meaning": "hairdresser",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "postpositions", "da-inf", "total-object", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s16",
+      "et": "Kas homme kell kümme sobiks? Jah, sobib.",
+      "en": "Would tomorrow at ten suit you? Yes, it does.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "sobiks",
+          "base": "sobima",
+          "parts": [
+            {
+              "text": "sobi",
+              "meaning": "suit"
+            },
+            {
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "sobib",
+          "base": "sobima",
+          "parts": [
+            {
+              "text": "sobi",
+              "meaning": "suit, fit"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "clock", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s17",
+      "et": "Kas te saaksite mulle hinna e-postiga saata?",
+      "en": "Could you send me the price by e-mail?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "saaksite",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "ksite",
+              "meaning": "you would",
+              "label": ["cond", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "hinna",
+          "base": "hind",
+          "parts": [
+            {
+              "text": "hinna",
+              "meaning": "price (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "e-postiga",
+          "base": "e-post",
+          "parts": [
+            {
+              "text": "e-posti",
+              "meaning": "e-mail"
+            },
+            {
+              "text": "ga",
+              "meaning": "with, by",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "saata",
+          "base": "saatma",
+          "parts": [
+            {
+              "text": "saat",
+              "meaning": "send"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "present",
+        "case-motion",
+        "ga",
+        "da-inf",
+        "pron-cases",
+        "total-object",
+        "cond-polite"
+      ]
+    },
+    {
+      "id": "u05-l05-s18",
+      "et": "Ma võtaksin natuke rohkem piima.",
+      "en": "I'd take a little more milk.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "võtaksin",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võta",
+              "meaning": "take"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-amount", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s19",
+      "et": "Ma tahaksin valida uue salli.",
+      "en": "I would like to choose a new scarf.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tahaksin",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "valida",
+          "base": "valima",
+          "parts": [
+            {
+              "text": "vali",
+              "meaning": "choose"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "salli",
+          "base": "sall",
+          "parts": [
+            {
+              "text": "salli",
+              "meaning": "scarf (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "da-inf", "total-object", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s20",
+      "et": "Ma tahaksin maksta vähem.",
+      "en": "I would like to pay less.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tahaksin",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "maksta",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "pay"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "vähem",
+          "base": "vähem",
+          "parts": [
+            {
+              "text": "vähem",
+              "meaning": "less"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "da-inf", "cond-polite"]
+    },
+    {
+      "id": "u05-l05-s21",
+      "et": "Kas ma saaksin suurust vahetada?",
+      "en": "Could I change the size?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "saaksin",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can, get"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "suurust",
+          "base": "suurus",
+          "parts": [
+            {
+              "text": "suurus",
+              "meaning": "size"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vahetada",
+          "base": "vahetama",
+          "parts": [
+            {
+              "text": "vaheta",
+              "meaning": "change"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "part-object", "da-inf", "cond-polite"]
+    }
+  ]
+}

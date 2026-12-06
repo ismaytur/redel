@@ -1,0 +1,2185 @@
+{
+  "id": "u05-l08",
+  "sentences": [
+    {
+      "id": "u05-l08-s01",
+      "et": "Minu sünnipäev on jaanuaris, mitte veebruaris.",
+      "en": "My birthday is in January, not in February.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sünnipäev",
+          "base": "sünnipäev",
+          "parts": [
+            {
+              "text": "sünnipäev",
+              "meaning": "birthday"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jaanuaris",
+          "base": "jaanuar",
+          "parts": [
+            {
+              "text": "jaanuari",
+              "meaning": "January"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "veebruaris",
+          "base": "veebruar",
+          "parts": [
+            {
+              "text": "veebruari",
+              "meaning": "February"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "dates"],
+      "notes": [
+        {
+          "pattern": "dates",
+          "text": "jaanuari-s = in January: a month takes -s; in a date the ordinal and the month take -l (viiendal mail = on the fifth of May)."
+        }
+      ]
+    },
+    {
+      "id": "u05-l08-s02",
+      "et": "Ma sündisin jaanuaris, mu õde sündis veebruaris.",
+      "en": "I was born in January, my sister was born in February.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sündisin",
+          "base": "sündima",
+          "parts": [
+            {
+              "text": "sündi",
+              "meaning": "be born"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jaanuaris",
+          "base": "jaanuar",
+          "parts": [
+            {
+              "text": "jaanuari",
+              "meaning": "January"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "sündis",
+          "base": "sündima",
+          "parts": [
+            {
+              "text": "sündi",
+              "meaning": "be born"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "veebruaris",
+          "base": "veebruar",
+          "parts": [
+            {
+              "text": "veebruari",
+              "meaning": "February"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "present", "case-where", "past", "dates"]
+    },
+    {
+      "id": "u05-l08-s03",
+      "et": "Mu vend sündis veebruaris ja ema märtsis.",
+      "en": "My brother was born in February and my mother in March.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vend",
+          "base": "vend",
+          "parts": [
+            {
+              "text": "vend",
+              "meaning": "brother"
+            }
+          ]
+        },
+        {
+          "text": "sündis",
+          "base": "sündima",
+          "parts": [
+            {
+              "text": "sündi",
+              "meaning": "be born"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "veebruaris",
+          "base": "veebruar",
+          "parts": [
+            {
+              "text": "veebruari",
+              "meaning": "February"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            }
+          ]
+        },
+        {
+          "text": "märtsis",
+          "base": "märts",
+          "parts": [
+            {
+              "text": "märtsi",
+              "meaning": "March"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "conj-basic", "present", "case-where", "past", "dates"]
+    },
+    {
+      "id": "u05-l08-s04",
+      "et": "Märtsis ja aprillis on kauplus suletud, muud poed on avatud.",
+      "en": "In March and April the shop is closed, other shops are open.",
+      "words": [
+        {
+          "text": "Märtsis",
+          "base": "märts",
+          "parts": [
+            {
+              "text": "Märtsi",
+              "meaning": "March"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "aprillis",
+          "base": "aprill",
+          "parts": [
+            {
+              "text": "aprilli",
+              "meaning": "April"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kauplus",
+          "base": "kauplus",
+          "parts": [
+            {
+              "text": "kauplus",
+              "meaning": "shop, store"
+            }
+          ]
+        },
+        {
+          "text": "suletud",
+          "base": "suletud",
+          "parts": [
+            {
+              "text": "suletud",
+              "meaning": "closed"
+            }
+          ]
+        },
+        {
+          "text": "muud",
+          "base": "muu",
+          "parts": [
+            {
+              "text": "muu",
+              "meaning": "other, else"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "poed",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "avatud",
+          "base": "avatud",
+          "parts": [
+            {
+              "text": "avatud",
+              "meaning": "open"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "plural",
+        "indefinite",
+        "dates"
+      ]
+    },
+    {
+      "id": "u05-l08-s05",
+      "et": "Märtsis, aprillis ja mais on kaubanduskeskuses allahindlus.",
+      "en": "In March, April and May there's a sale at the shopping centre.",
+      "words": [
+        {
+          "text": "Märtsis",
+          "base": "märts",
+          "parts": [
+            {
+              "text": "Märtsi",
+              "meaning": "March"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "aprillis",
+          "base": "aprill",
+          "parts": [
+            {
+              "text": "aprilli",
+              "meaning": "April"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mais",
+          "base": "mai",
+          "parts": [
+            {
+              "text": "mai",
+              "meaning": "May"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kaubanduskeskuses",
+          "base": "kaubanduskeskus",
+          "parts": [
+            {
+              "text": "kaubanduskeskuse",
+              "meaning": "shopping centre"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "allahindlus",
+          "base": "allahindlus",
+          "parts": [
+            {
+              "text": "allahindlus",
+              "meaning": "sale, discount"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "dates"]
+    },
+    {
+      "id": "u05-l08-s06",
+      "et": "Aprillis, mais ja juunis on kaubanduskeskuses kõik riided odavamad.",
+      "en": "In April, May and June all clothes are cheaper at the shopping centre.",
+      "words": [
+        {
+          "text": "Aprillis",
+          "base": "aprill",
+          "parts": [
+            {
+              "text": "Aprilli",
+              "meaning": "April"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mais",
+          "base": "mai",
+          "parts": [
+            {
+              "text": "mai",
+              "meaning": "May"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "juunis",
+          "base": "juuni",
+          "parts": [
+            {
+              "text": "juuni",
+              "meaning": "June"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kaubanduskeskuses",
+          "base": "kaubanduskeskus",
+          "parts": [
+            {
+              "text": "kaubanduskeskuse",
+              "meaning": "shopping centre"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "riided",
+          "base": "riie",
+          "parts": [
+            {
+              "text": "riide",
+              "meaning": "clothes"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "odavamad",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavama",
+              "meaning": "cheaper"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "plural",
+        "comparison",
+        "indefinite",
+        "dates"
+      ]
+    },
+    {
+      "id": "u05-l08-s07",
+      "et": "Mais ja juunis on kaubanduskeskus avatud kella kümneni.",
+      "en": "In May and June the shopping centre is open until ten.",
+      "words": [
+        {
+          "text": "Mais",
+          "base": "mai",
+          "parts": [
+            {
+              "text": "Mai",
+              "meaning": "May"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "juunis",
+          "base": "juuni",
+          "parts": [
+            {
+              "text": "juuni",
+              "meaning": "June"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kaubanduskeskus",
+          "base": "kaubanduskeskus",
+          "parts": [
+            {
+              "text": "kaubanduskeskus",
+              "meaning": "shopping centre"
+            }
+          ]
+        },
+        {
+          "text": "avatud",
+          "base": "avatud",
+          "parts": [
+            {
+              "text": "avatud",
+              "meaning": "open"
+            }
+          ]
+        },
+        {
+          "text": "kella",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kella",
+              "meaning": "o'clock",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kümneni",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümne",
+              "meaning": "ten"
+            },
+            {
+              "text": "ni",
+              "meaning": "until",
+              "label": ["ter"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "numbers", "clock", "ni", "dates"]
+    },
+    {
+      "id": "u05-l08-s08",
+      "et": "Juunis ja juulis on poes suur allahindlus.",
+      "en": "In June and July there's a big sale in the shop.",
+      "words": [
+        {
+          "text": "Juunis",
+          "base": "juuni",
+          "parts": [
+            {
+              "text": "Juuni",
+              "meaning": "June"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "juulis",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "juuli",
+              "meaning": "July"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "allahindlus",
+          "base": "allahindlus",
+          "parts": [
+            {
+              "text": "allahindlus",
+              "meaning": "sale, discount"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "dates"]
+    },
+    {
+      "id": "u05-l08-s09",
+      "et": "Juulis on poes remont ja kauplus on suletud.",
+      "en": "In July the shop is being renovated and it's closed.",
+      "words": [
+        {
+          "text": "Juulis",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "Juuli",
+              "meaning": "July"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "remont",
+          "base": "remont",
+          "parts": [
+            {
+              "text": "remont",
+              "meaning": "repair, renovation"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kauplus",
+          "base": "kauplus",
+          "parts": [
+            {
+              "text": "kauplus",
+              "meaning": "shop, store"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suletud",
+          "base": "suletud",
+          "parts": [
+            {
+              "text": "suletud",
+              "meaning": "closed"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "dates"]
+    },
+    {
+      "id": "u05-l08-s10",
+      "et": "Reklaam: augustis on allahindlus, kõik on odavam!",
+      "en": "Advert: in August there's a sale, everything is cheaper!",
+      "words": [
+        {
+          "text": "Reklaam",
+          "base": "reklaam",
+          "parts": [
+            {
+              "text": "Reklaam",
+              "meaning": "advert"
+            }
+          ]
+        },
+        {
+          "text": "augustis",
+          "base": "august",
+          "parts": [
+            {
+              "text": "augusti",
+              "meaning": "August"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "allahindlus",
+          "base": "allahindlus",
+          "parts": [
+            {
+              "text": "allahindlus",
+              "meaning": "sale, discount"
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "comparison", "indefinite", "dates"]
+    },
+    {
+      "id": "u05-l08-s11",
+      "et": "Kuulutus: augustis ja septembris on kauplus avatud pühapäeviti.",
+      "en": "Notice: in August and September the shop is open on Sundays.",
+      "words": [
+        {
+          "text": "Kuulutus",
+          "base": "kuulutus",
+          "parts": [
+            {
+              "text": "Kuulutus",
+              "meaning": "notice, advert"
+            }
+          ]
+        },
+        {
+          "text": "augustis",
+          "base": "august",
+          "parts": [
+            {
+              "text": "augusti",
+              "meaning": "August"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "septembris",
+          "base": "september",
+          "parts": [
+            {
+              "text": "septembri",
+              "meaning": "September"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kauplus",
+          "base": "kauplus",
+          "parts": [
+            {
+              "text": "kauplus",
+              "meaning": "shop, store"
+            }
+          ]
+        },
+        {
+          "text": "avatud",
+          "base": "avatud",
+          "parts": [
+            {
+              "text": "avatud",
+              "meaning": "open"
+            }
+          ]
+        },
+        {
+          "text": "pühapäeviti",
+          "base": "pühapäeviti",
+          "parts": [
+            {
+              "text": "pühapäeviti",
+              "meaning": "on Sundays"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "dates"]
+    },
+    {
+      "id": "u05-l08-s12",
+      "et": "Septembris ja oktoobris on kaubad kakskümmend protsenti soodsamad.",
+      "en": "In September and October goods are twenty percent cheaper.",
+      "words": [
+        {
+          "text": "Septembris",
+          "base": "september",
+          "parts": [
+            {
+              "text": "Septembri",
+              "meaning": "September"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "oktoobris",
+          "base": "oktoober",
+          "parts": [
+            {
+              "text": "oktoobri",
+              "meaning": "October"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kaubad",
+          "base": "kaup",
+          "parts": [
+            {
+              "text": "kauba",
+              "meaning": "goods"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kakskümmend",
+          "base": "kakskümmend",
+          "parts": [
+            {
+              "text": "kakskümmend",
+              "meaning": "twenty"
+            }
+          ]
+        },
+        {
+          "text": "protsenti",
+          "base": "protsent",
+          "parts": [
+            {
+              "text": "protsenti",
+              "meaning": "percent",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "soodsamad",
+          "base": "soodsam",
+          "parts": [
+            {
+              "text": "soodsama",
+              "meaning": "cheaper, better value"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "numbers",
+        "part-number",
+        "plural",
+        "comparison",
+        "dates"
+      ]
+    },
+    {
+      "id": "u05-l08-s13",
+      "et": "Septembris, oktoobris ja novembris on poes vähe kliente.",
+      "en": "In September, October and November there are few customers in the shop.",
+      "words": [
+        {
+          "text": "Septembris",
+          "base": "september",
+          "parts": [
+            {
+              "text": "Septembri",
+              "meaning": "September"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "oktoobris",
+          "base": "oktoober",
+          "parts": [
+            {
+              "text": "oktoobri",
+              "meaning": "October"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "novembris",
+          "base": "november",
+          "parts": [
+            {
+              "text": "novembri",
+              "meaning": "November"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vähe",
+          "base": "vähe",
+          "parts": [
+            {
+              "text": "vähe",
+              "meaning": "little, few"
+            }
+          ]
+        },
+        {
+          "text": "kliente",
+          "base": "klient",
+          "parts": [
+            {
+              "text": "klient",
+              "meaning": "customer"
+            },
+            {
+              "text": "e",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "dates"
+      ]
+    },
+    {
+      "id": "u05-l08-s14",
+      "et": "Kuulutus: novembris ja detsembris on kauplus suletud pühapäeviti.",
+      "en": "Notice: in November and December the shop is closed on Sundays.",
+      "words": [
+        {
+          "text": "Kuulutus",
+          "base": "kuulutus",
+          "parts": [
+            {
+              "text": "Kuulutus",
+              "meaning": "notice, advert"
+            }
+          ]
+        },
+        {
+          "text": "novembris",
+          "base": "november",
+          "parts": [
+            {
+              "text": "novembri",
+              "meaning": "November"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "detsembris",
+          "base": "detsember",
+          "parts": [
+            {
+              "text": "detsembri",
+              "meaning": "December"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kauplus",
+          "base": "kauplus",
+          "parts": [
+            {
+              "text": "kauplus",
+              "meaning": "shop, store"
+            }
+          ]
+        },
+        {
+          "text": "suletud",
+          "base": "suletud",
+          "parts": [
+            {
+              "text": "suletud",
+              "meaning": "closed"
+            }
+          ]
+        },
+        {
+          "text": "pühapäeviti",
+          "base": "pühapäeviti",
+          "parts": [
+            {
+              "text": "pühapäeviti",
+              "meaning": "on Sundays"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "dates"]
+    },
+    {
+      "id": "u05-l08-s15",
+      "et": "Oktoobris ja detsembris ostan sõbrale midagi ilusat.",
+      "en": "In October and December I buy my friend something nice.",
+      "words": [
+        {
+          "text": "Oktoobris",
+          "base": "oktoober",
+          "parts": [
+            {
+              "text": "Oktoobri",
+              "meaning": "October"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "detsembris",
+          "base": "detsember",
+          "parts": [
+            {
+              "text": "detsembri",
+              "meaning": "December"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sõbrale",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõbra",
+              "meaning": "friend"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "midagi",
+          "base": "miski",
+          "parts": [
+            {
+              "text": "midagi",
+              "meaning": "something, anything",
+              "label": ["part"],
+              "note": "partitive of miski"
+            }
+          ]
+        },
+        {
+          "text": "ilusat",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful, nice"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-where",
+        "case-motion",
+        "part-object",
+        "indefinite",
+        "dates"
+      ]
+    },
+    {
+      "id": "u05-l08-s16",
+      "et": "Novembris, detsembris ja jaanuaris on kauplus kaua avatud.",
+      "en": "In November, December and January the shop is open late.",
+      "words": [
+        {
+          "text": "Novembris",
+          "base": "november",
+          "parts": [
+            {
+              "text": "Novembri",
+              "meaning": "November"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "detsembris",
+          "base": "detsember",
+          "parts": [
+            {
+              "text": "detsembri",
+              "meaning": "December"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jaanuaris",
+          "base": "jaanuar",
+          "parts": [
+            {
+              "text": "jaanuari",
+              "meaning": "January"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kauplus",
+          "base": "kauplus",
+          "parts": [
+            {
+              "text": "kauplus",
+              "meaning": "shop, store"
+            }
+          ]
+        },
+        {
+          "text": "kaua",
+          "base": "kaua",
+          "parts": [
+            {
+              "text": "kaua",
+              "meaning": "long, for a long time"
+            }
+          ]
+        },
+        {
+          "text": "avatud",
+          "base": "avatud",
+          "parts": [
+            {
+              "text": "avatud",
+              "meaning": "open"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "dates"]
+    },
+    {
+      "id": "u05-l08-s17",
+      "et": "Mis kuupäev täna on? Täna on viies juuli.",
+      "en": "What's the date today? Today is the fifth of July.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "kuupäev",
+          "base": "kuupäev",
+          "parts": [
+            {
+              "text": "kuupäev",
+              "meaning": "date"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "viies",
+          "base": "viies",
+          "parts": [
+            {
+              "text": "viies",
+              "meaning": "fifth"
+            }
+          ]
+        },
+        {
+          "text": "juuli",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "juuli",
+              "meaning": "July"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ordinals"]
+    },
+    {
+      "id": "u05-l08-s18",
+      "et": "Mis kuupäeval algab käsitöökool? Viiendal augustil.",
+      "en": "On what date does the crafts school start? On the fifth of August.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "kuupäeval",
+          "base": "kuupäev",
+          "parts": [
+            {
+              "text": "kuupäeva",
+              "meaning": "date"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "algab",
+          "base": "algama",
+          "parts": [
+            {
+              "text": "alga",
+              "meaning": "begin"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "käsitöökool",
+          "base": "käsitöökool",
+          "parts": [
+            {
+              "text": "käsitöökool",
+              "meaning": "crafts school"
+            }
+          ]
+        },
+        {
+          "text": "Viiendal",
+          "base": "viies",
+          "parts": [
+            {
+              "text": "Viienda",
+              "meaning": "fifth"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "augustil",
+          "base": "august",
+          "parts": [
+            {
+              "text": "augusti",
+              "meaning": "August"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ordinals"]
+    },
+    {
+      "id": "u05-l08-s19",
+      "et": "Ma nägin reklaami: uus tuuleklaas, soodne hind!",
+      "en": "I saw an advert: a new windscreen, a good price!",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "nägin",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näg",
+              "meaning": "see"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "reklaami",
+          "base": "reklaam",
+          "parts": [
+            {
+              "text": "reklaami",
+              "meaning": "advert",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "tuuleklaas",
+          "base": "tuuleklaas",
+          "parts": [
+            {
+              "text": "tuuleklaas",
+              "meaning": "windscreen"
+            }
+          ]
+        },
+        {
+          "text": "soodne",
+          "base": "soodne",
+          "parts": [
+            {
+              "text": "soodne",
+              "meaning": "good value, cheap"
+            }
+          ]
+        },
+        {
+          "text": "hind",
+          "base": "hind",
+          "parts": [
+            {
+              "text": "hind",
+              "meaning": "price"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "past"]
+    },
+    {
+      "id": "u05-l08-s20",
+      "et": "Ma tahan õppida kuduma, ma lähen käsitöökooli.",
+      "en": "I want to learn to knit, I'm going to the crafts school.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õppida",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "learn"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "kuduma",
+          "base": "kuduma",
+          "parts": [
+            {
+              "text": "kudu",
+              "meaning": "knit"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "käsitöökooli",
+          "base": "käsitöökool",
+          "parts": [
+            {
+              "text": "käsitöökooli",
+              "meaning": "crafts school",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "short-illative", "da-inf", "ma-inf"]
+    },
+    {
+      "id": "u05-l08-s21",
+      "et": "Ma pean auto tuuleklaasi vahetama, ma helistan töökotta.",
+      "en": "I have to change the car's windscreen, I'll call the repair shop.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "auto",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            }
+          ]
+        },
+        {
+          "text": "tuuleklaasi",
+          "base": "tuuleklaas",
+          "parts": [
+            {
+              "text": "tuuleklaasi",
+              "meaning": "windscreen (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vahetama",
+          "base": "vahetama",
+          "parts": [
+            {
+              "text": "vaheta",
+              "meaning": "change"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "helistan",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "helista",
+              "meaning": "call, phone"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "töökotta",
+          "base": "töökoda",
+          "parts": [
+            {
+              "text": "töökotta",
+              "meaning": "(to the) workshop",
+              "label": ["ill"],
+              "note": "irregular: the short illative of töökoda"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "short-illative", "ma-inf", "total-object"]
+    }
+  ]
+}
