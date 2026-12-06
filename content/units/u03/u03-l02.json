@@ -376,8 +376,8 @@
     },
     {
       "id": "u03-l02-s05",
-      "et": "Keda Peeter ootab? Ametnikku.",
-      "en": "Who is Peeter waiting for? An official.",
+      "et": "Keda Peeter aitab? Ametnikku.",
+      "en": "Who is Peeter helping? An official.",
       "words": [
         {
           "text": "Keda",
@@ -406,12 +406,12 @@
           ]
         },
         {
-          "text": "ootab",
-          "base": "ootama",
+          "text": "aitab",
+          "base": "aitama",
           "parts": [
             {
-              "text": "oota",
-              "meaning": "wait"
+              "text": "aita",
+              "meaning": "help"
             },
             {
               "text": "b",
@@ -433,7 +433,7 @@
         }
       ],
       "patterns": ["present", "part-object", "q-cases"],
-      "audio": "aaaf09530ce543dd.mp3"
+      "audio": "87ff83f2dea11235.mp3"
     },
     {
       "id": "u03-l02-s06",
@@ -637,7 +637,8 @@
           "parts": [
             {
               "text": "Firma",
-              "meaning": "firm, company"
+              "meaning": "firm's",
+              "label": ["gen"]
             }
           ]
         },

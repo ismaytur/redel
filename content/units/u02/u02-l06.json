@@ -205,8 +205,8 @@
           "parts": [
             {
               "text": "Meie",
-              "meaning": "we",
-              "label": ["pl"]
+              "meaning": "our",
+              "label": ["pl", "gen"]
             }
           ]
         },
@@ -278,7 +278,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic", "plural"],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "plural"],
       "audio": "19191e2db211a913.mp3"
     },
     {
@@ -1578,7 +1578,8 @@
           "parts": [
             {
               "text": "maja",
-              "meaning": "house"
+              "meaning": "house",
+              "label": ["gen"]
             }
           ]
         },

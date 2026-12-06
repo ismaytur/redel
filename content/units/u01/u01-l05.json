@@ -672,8 +672,8 @@
     },
     {
       "id": "u01-l05-s10",
-      "et": "Ma elan ja töötan nüüd Eestis.",
-      "en": "I live and work in Estonia now.",
+      "et": "Ma räägin soome ja eesti keelt.",
+      "en": "I speak Finnish and Estonian.",
       "words": [
         {
           "text": "Ma",
@@ -686,17 +686,27 @@
           ]
         },
         {
-          "text": "elan",
-          "base": "elama",
+          "text": "räägin",
+          "base": "rääkima",
           "parts": [
             {
-              "text": "ela",
-              "meaning": "live"
+              "text": "räägi",
+              "meaning": "speak"
             },
             {
               "text": "n",
               "meaning": "I",
               "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "soome",
+          "base": "soome",
+          "parts": [
+            {
+              "text": "soome",
+              "meaning": "Finnish"
             }
           ]
         },
@@ -711,49 +721,33 @@
           ]
         },
         {
-          "text": "töötan",
-          "base": "töötama",
+          "text": "eesti",
+          "base": "eesti",
           "parts": [
             {
-              "text": "tööta",
-              "meaning": "work"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
+              "text": "eesti",
+              "meaning": "Estonian"
             }
           ]
         },
         {
-          "text": "nüüd",
-          "base": "nüüd",
+          "text": "keelt",
+          "base": "keel",
           "parts": [
             {
-              "text": "nüüd",
-              "meaning": "now"
-            }
-          ]
-        },
-        {
-          "text": "Eestis",
-          "base": "Eesti",
-          "name": true,
-          "parts": [
-            {
-              "text": "Eesti",
-              "meaning": "Estonia"
+              "text": "keel",
+              "meaning": "language"
             },
             {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "present", "case-where"],
-      "audio": "07b6693014bfcfe3.mp3"
+      "patterns": ["pronouns", "conj-basic", "present", "part-object"],
+      "audio": "14dc0cd8df8bd198.mp3"
     },
     {
       "id": "u01-l05-s11",
@@ -1282,8 +1276,8 @@
     },
     {
       "id": "u01-l05-s18",
-      "et": "Ma ei tea, mis see sõna tähendab.",
-      "en": "I don't know what this word means.",
+      "et": "Ma ei tea. Mis see sõna tähendab?",
+      "en": "I don't know. What does this word mean?",
       "words": [
         {
           "text": "Ma",
@@ -1317,11 +1311,11 @@
           ]
         },
         {
-          "text": "mis",
+          "text": "Mis",
           "base": "mis",
           "parts": [
             {
-              "text": "mis",
+              "text": "Mis",
               "meaning": "what"
             }
           ]
@@ -1362,8 +1356,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "neg-verb"],
-      "audio": "5bdd6b6ce5beada2.mp3"
+      "patterns": ["pronouns", "questions", "present", "neg-verb"],
+      "audio": "8fb709a8b97651f9.mp3"
     },
     {
       "id": "u01-l05-s19",

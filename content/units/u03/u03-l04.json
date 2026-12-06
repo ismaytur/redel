@@ -73,7 +73,7 @@
       "notes": [
         {
           "pattern": "da-inf",
-          "text": "tahan minna = I want to go: after tahtma, oskama, võima, saama the second verb takes -da, the dictionary form."
+          "text": "tahan minna = I want to go: after tahtma, oskama, võima, saama the second verb takes the da-form (minna, teha: learn it with the verb)."
         }
       ],
       "audio": "eebc434fa786f4c5.mp3"
@@ -327,8 +327,8 @@
     },
     {
       "id": "u03-l04-s05",
-      "et": "Kas ma võin teid aidata?",
-      "en": "May I help you?",
+      "et": "Kas ma saan aidata?",
+      "en": "Can I help?",
       "words": [
         {
           "text": "Kas",
@@ -351,32 +351,17 @@
           ]
         },
         {
-          "text": "võin",
-          "base": "võima",
+          "text": "saan",
+          "base": "saama",
           "parts": [
             {
-              "text": "või",
-              "meaning": "may"
+              "text": "saa",
+              "meaning": "get"
             },
             {
               "text": "n",
               "meaning": "I",
               "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "teid",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "tei",
-              "meaning": "you (plural, polite)"
-            },
-            {
-              "text": "d",
-              "meaning": "(object)",
-              "label": ["pl", "part"]
             }
           ]
         },
@@ -396,13 +381,13 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "present", "part-object", "da-inf"],
-      "audio": "7ce8dc36c89ad846.mp3"
+      "patterns": ["pronouns", "questions", "present", "da-inf"],
+      "audio": "92f0feffcc9fd346.mp3"
     },
     {
       "id": "u03-l04-s06",
-      "et": "Jah, olen töötu, võite mind aidata.",
-      "en": "Yes, I'm unemployed, you may help me.",
+      "et": "Jah, olen töötu, otsin tööd.",
+      "en": "Yes, I'm unemployed, I'm looking for work.",
       "words": [
         {
           "text": "Jah",
@@ -440,27 +425,27 @@
           ]
         },
         {
-          "text": "võite",
-          "base": "võima",
+          "text": "otsin",
+          "base": "otsima",
           "parts": [
             {
-              "text": "või",
-              "meaning": "may"
+              "text": "otsi",
+              "meaning": "look for"
             },
             {
-              "text": "te",
-              "meaning": "you",
-              "label": ["2pl"]
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
             }
           ]
         },
         {
-          "text": "mind",
-          "base": "mina",
+          "text": "tööd",
+          "base": "töö",
           "parts": [
             {
-              "text": "min",
-              "meaning": "I, me"
+              "text": "töö",
+              "meaning": "work"
             },
             {
               "text": "d",
@@ -468,25 +453,10 @@
               "label": ["part"]
             }
           ]
-        },
-        {
-          "text": "aidata",
-          "base": "aitama",
-          "parts": [
-            {
-              "text": "aida",
-              "meaning": "help"
-            },
-            {
-              "text": "ta",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
         }
       ],
-      "patterns": ["olema", "present", "part-object", "da-inf"],
-      "audio": "03e1c6346e37d437.mp3"
+      "patterns": ["olema", "present", "part-object"],
+      "audio": "0ac0219882f0b9cd.mp3"
     },
     {
       "id": "u03-l04-s07",
@@ -684,7 +654,7 @@
     },
     {
       "id": "u03-l04-s09",
-      "et": "Tabeli teist osa ei taha teha.",
+      "et": "Tabeli teist osa ma ei taha teha.",
       "en": "I don't want to do the second part of the spreadsheet.",
       "words": [
         {
@@ -724,6 +694,16 @@
           ]
         },
         {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
           "text": "ei",
           "base": "ei",
           "parts": [
@@ -735,11 +715,12 @@
         },
         {
           "text": "taha",
-          "base": "taha",
+          "base": "tahtma",
           "parts": [
             {
               "text": "taha",
-              "meaning": "behind (to)"
+              "meaning": "want",
+              "label": ["neg"]
             }
           ]
         },
@@ -756,8 +737,8 @@
           ]
         }
       ],
-      "patterns": ["part-neg", "ordinals", "da-inf"],
-      "audio": "326c404a2efd235b.mp3"
+      "patterns": ["pronouns", "neg-verb", "part-neg", "ordinals", "da-inf"],
+      "audio": "4768c58ead0d45fe.mp3"
     },
     {
       "id": "u03-l04-s10",

@@ -73,8 +73,8 @@
     },
     {
       "id": "u03-l09-s02",
-      "et": "Tööpäeval äratab mind äratuskell kell kuus.",
-      "en": "On a working day the alarm clock wakes me at six.",
+      "et": "Tööpäeval ärkan kell kuus, äratuskell heliseb.",
+      "en": "On a working day I wake up at six, the alarm clock rings.",
       "words": [
         {
           "text": "Tööpäeval",
@@ -92,42 +92,17 @@
           ]
         },
         {
-          "text": "äratab",
-          "base": "äratama",
+          "text": "ärkan",
+          "base": "ärkama",
           "parts": [
             {
-              "text": "ärata",
-              "meaning": "wake (someone)"
+              "text": "ärka",
+              "meaning": "wake up"
             },
             {
-              "text": "b",
-              "meaning": "he, she, it",
-              "label": ["3sg"]
-            }
-          ]
-        },
-        {
-          "text": "mind",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "min",
-              "meaning": "I, me"
-            },
-            {
-              "text": "d",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "äratuskell",
-          "base": "äratuskell",
-          "parts": [
-            {
-              "text": "äratuskell",
-              "meaning": "alarm clock"
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
             }
           ]
         },
@@ -150,10 +125,35 @@
               "meaning": "six"
             }
           ]
+        },
+        {
+          "text": "äratuskell",
+          "base": "äratuskell",
+          "parts": [
+            {
+              "text": "äratuskell",
+              "meaning": "alarm clock"
+            }
+          ]
+        },
+        {
+          "text": "heliseb",
+          "base": "helisema",
+          "parts": [
+            {
+              "text": "helise",
+              "meaning": "ring"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
         }
       ],
-      "patterns": ["compounds", "present", "part-object", "numbers", "clock", "time-l"],
-      "audio": "9edafec3589b2101.mp3"
+      "patterns": ["compounds", "present", "numbers", "clock", "time-l"],
+      "audio": "f10f808f81781cc6.mp3"
     },
     {
       "id": "u03-l09-s03",
@@ -354,8 +354,8 @@
           "parts": [
             {
               "text": "teie",
-              "meaning": "you (plural, polite)",
-              "label": ["pl"]
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
             }
           ]
         },
@@ -370,7 +370,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "questions", "compounds"],
+      "patterns": ["olema", "questions", "genitive-pron", "compounds"],
       "audio": "60dafdfc074d52f0.mp3"
     },
     {
@@ -633,8 +633,8 @@
           "parts": [
             {
               "text": "teie",
-              "meaning": "you (plural, polite)",
-              "label": ["pl"]
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
             }
           ]
         },
@@ -689,7 +689,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "compounds", "present", "case-motion"],
+      "patterns": ["questions", "genitive-pron", "compounds", "present", "case-motion"],
       "audio": "2f9fe66b2c1bba46.mp3"
     },
     {

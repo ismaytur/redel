@@ -1597,6 +1597,83 @@
       ],
       "patterns": ["ei-ole", "compounds", "mul-on", "part-neg"],
       "audio": "917c5baaf215c05e.mp3"
+    },
+    {
+      "id": "u01-l06-s21",
+      "et": "Need on sinu õde ja vend?",
+      "en": "These are your sister and brother?",
+      "words": [
+        {
+          "text": "Need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Nee",
+              "meaning": "this"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vend",
+          "base": "vend",
+          "parts": [
+            {
+              "text": "vend",
+              "meaning": "brother"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "genitive-pron", "conj-basic"],
+      "audio": "12dae5ccbf244498.mp3"
     }
   ]
 }

@@ -539,6 +539,80 @@
     },
     {
       "id": "u01-l02-s09",
+      "et": "Nemad on meie vanaema ja vanaisa.",
+      "en": "They are our grandmother and grandfather.",
+      "words": [
+        {
+          "text": "Nemad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Nemad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of tema"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron", "compounds", "conj-basic"],
+      "audio": "ec270b012b3b36e3.mp3"
+    },
+    {
+      "id": "u01-l02-s10",
       "et": "Kas see on poiss või tüdruk?",
       "en": "Is this a boy or a girl?",
       "words": [
@@ -606,10 +680,10 @@
         }
       ],
       "patterns": ["olema", "questions", "conj-basic"],
-      "audio": "7c7320c8d44482a2.mp3"
+      "audio": "884a51717c366a12.mp3"
     },
     {
-      "id": "u01-l02-s10",
+      "id": "u01-l02-s11",
       "et": "See on poiss, minu poeg.",
       "en": "It's a boy, my son.",
       "words": [
@@ -668,40 +742,25 @@
         }
       ],
       "patterns": ["olema", "genitive-pron"],
-      "audio": "f200acc3d11d7f17.mp3"
+      "audio": "3d352671040e4ebf.mp3"
     },
     {
-      "id": "u01-l02-s11",
-      "et": "Ja see tüdruk on minu tütar.",
-      "en": "And this girl is my daughter.",
+      "id": "u01-l02-s12",
+      "et": "Need on minu poeg ja tütar.",
+      "en": "These are my son and daughter.",
       "words": [
         {
-          "text": "Ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "Ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "see",
+          "text": "Need",
           "base": "see",
           "parts": [
             {
-              "text": "see",
-              "meaning": "this, it"
-            }
-          ]
-        },
-        {
-          "text": "tüdruk",
-          "base": "tüdruk",
-          "parts": [
+              "text": "Nee",
+              "meaning": "this"
+            },
             {
-              "text": "tüdruk",
-              "meaning": "girl"
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         },
@@ -729,6 +788,26 @@
           ]
         },
         {
+          "text": "poeg",
+          "base": "poeg",
+          "parts": [
+            {
+              "text": "poeg",
+              "meaning": "son"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
           "text": "tütar",
           "base": "tütar",
           "parts": [
@@ -740,10 +819,10 @@
         }
       ],
       "patterns": ["olema", "genitive-pron", "conj-basic"],
-      "audio": "ee4c2bf9811c4af2.mp3"
+      "audio": "c6826f12fe12c4d9.mp3"
     },
     {
-      "id": "u01-l02-s12",
+      "id": "u01-l02-s13",
       "et": "Minu tütre nimi on Liis.",
       "en": "My daughter's name is Liis.",
       "words": [
@@ -804,10 +883,10 @@
         }
       ],
       "patterns": ["olema", "genitive-pron", "genitive"],
-      "audio": "b7a0a6188a724fce.mp3"
+      "audio": "e3467e09e2922d5c.mp3"
     },
     {
-      "id": "u01-l02-s13",
+      "id": "u01-l02-s14",
       "et": "Liis on alles beebi.",
       "en": "Liis is still a baby.",
       "words": [
@@ -856,10 +935,10 @@
         }
       ],
       "patterns": ["olema"],
-      "audio": "e9147fa4e6295726.mp3"
+      "audio": "b6e1fed6d19dd736.mp3"
     },
     {
-      "id": "u01-l02-s14",
+      "id": "u01-l02-s15",
       "et": "Kas te olete Liisi vanem?",
       "en": "Are you Liis's parent?",
       "words": [
@@ -924,10 +1003,10 @@
         }
       ],
       "patterns": ["pronouns", "olema", "questions", "genitive"],
-      "audio": "c4bc5729dbb0b223.mp3"
+      "audio": "bc8b9d81ed71f891.mp3"
     },
     {
-      "id": "u01-l02-s15",
+      "id": "u01-l02-s16",
       "et": "Jah, ma olen tema ema.",
       "en": "Yes, I am her mother.",
       "words": [
@@ -972,7 +1051,8 @@
           "parts": [
             {
               "text": "tema",
-              "meaning": "he, she"
+              "meaning": "his, her",
+              "label": ["gen"]
             }
           ]
         },
@@ -987,11 +1067,11 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema"],
-      "audio": "59b7d32eb9d57aa3.mp3"
+      "patterns": ["pronouns", "olema", "genitive-pron"],
+      "audio": "9b2a578267d87d13.mp3"
     },
     {
-      "id": "u01-l02-s16",
+      "id": "u01-l02-s17",
       "et": "Minu õde Kadri on noor ja vallaline.",
       "en": "My sister Kadri is young and single.",
       "words": [
@@ -1071,20 +1151,25 @@
         }
       ],
       "patterns": ["olema", "genitive-pron", "conj-basic"],
-      "audio": "b8d7f905e9c84e6f.mp3"
+      "audio": "8a175b4727471668.mp3"
     },
     {
-      "id": "u01-l02-s17",
-      "et": "See on minu onu ja tädi.",
-      "en": "This is my uncle and aunt.",
+      "id": "u01-l02-s18",
+      "et": "Need on minu onu ja tädi.",
+      "en": "These are my uncle and aunt.",
       "words": [
         {
-          "text": "See",
+          "text": "Need",
           "base": "see",
           "parts": [
             {
-              "text": "See",
-              "meaning": "this, it"
+              "text": "Nee",
+              "meaning": "this"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         },
@@ -1143,10 +1228,10 @@
         }
       ],
       "patterns": ["olema", "genitive-pron", "conj-basic"],
-      "audio": "d6af3bdd5ad7f7c5.mp3"
+      "audio": "8b6bb5327248f251.mp3"
     },
     {
-      "id": "u01-l02-s18",
+      "id": "u01-l02-s19",
       "et": "Minu sõber on väga lahke inimene.",
       "en": "My friend is a very kind person.",
       "words": [
@@ -1215,10 +1300,10 @@
         }
       ],
       "patterns": ["olema", "genitive-pron"],
-      "audio": "74b53195a8c600ad.mp3"
+      "audio": "74a4c2327fda1c49.mp3"
     },
     {
-      "id": "u01-l02-s19",
+      "id": "u01-l02-s20",
       "et": "Minu perekond on suur.",
       "en": "My family is big.",
       "words": [
@@ -1267,7 +1352,7 @@
         }
       ],
       "patterns": ["olema", "genitive-pron"],
-      "audio": "b02d718382987c06.mp3"
+      "audio": "28cb836ff44e0cb1.mp3"
     }
   ]
 }

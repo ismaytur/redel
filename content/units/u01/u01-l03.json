@@ -283,7 +283,7 @@
     },
     {
       "id": "u01-l03-s05",
-      "et": "Kus su isa elab?",
+      "et": "Kus sinu isa elab?",
       "en": "Where does your father live?",
       "words": [
         {
@@ -297,11 +297,11 @@
           ]
         },
         {
-          "text": "su",
+          "text": "sinu",
           "base": "sina",
           "parts": [
             {
-              "text": "su",
+              "text": "sinu",
               "meaning": "your",
               "label": ["gen"]
             }
@@ -334,7 +334,7 @@
         }
       ],
       "patterns": ["questions", "genitive-pron", "present"],
-      "audio": "42e3616685b2ceca.mp3"
+      "audio": "6fe79aec47406b2b.mp3"
     },
     {
       "id": "u01-l03-s06",
@@ -430,8 +430,8 @@
     },
     {
       "id": "u01-l03-s07",
-      "et": "Vanaema ja vanaisa elavad talus.",
-      "en": "Grandmother and grandfather live on a farm.",
+      "et": "Vanaema ja vanaisa? Nad elavad talus.",
+      "en": "Grandmother and grandfather? They live on a farm.",
       "words": [
         {
           "text": "Vanaema",
@@ -460,6 +460,18 @@
             {
               "text": "vanaisa",
               "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "Nad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Nad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of ta"
             }
           ]
         },
@@ -495,8 +507,8 @@
           "note": "talus = on a farm (literally: in a farm)"
         }
       ],
-      "patterns": ["compounds", "conj-basic", "present", "case-where"],
-      "audio": "6f6c6e728dcacde0.mp3"
+      "patterns": ["pronouns", "compounds", "conj-basic", "present", "case-where"],
+      "audio": "1ae7f6b11afe80bc.mp3"
     },
     {
       "id": "u01-l03-s08",
@@ -780,8 +792,8 @@
     },
     {
       "id": "u01-l03-s12",
-      "et": "Kas teie perekond elab ka Eestis?",
-      "en": "Does your family live in Estonia too?",
+      "et": "Kas nende perekond elab ka Eestis?",
+      "en": "Does their family live in Estonia too?",
       "words": [
         {
           "text": "Kas",
@@ -794,13 +806,14 @@
           ]
         },
         {
-          "text": "teie",
-          "base": "sina",
+          "text": "nende",
+          "base": "tema",
           "parts": [
             {
-              "text": "teie",
-              "meaning": "your (plural, polite)",
-              "label": ["pl", "gen"]
+              "text": "nende",
+              "meaning": "their",
+              "label": ["pl", "gen"],
+              "note": "plural of tema"
             }
           ]
         },
@@ -857,7 +870,7 @@
         }
       ],
       "patterns": ["questions", "genitive-pron", "conj-basic", "present", "case-where"],
-      "audio": "5c729b373a7cd5f8.mp3"
+      "audio": "8889d29bd49e4479.mp3"
     },
     {
       "id": "u01-l03-s13",
@@ -1040,7 +1053,7 @@
     },
     {
       "id": "u01-l03-s15",
-      "et": "Kus sa praegu oled? On juba öö!",
+      "et": "Kus sina praegu oled? On juba öö!",
       "en": "Where are you now? It's already night!",
       "words": [
         {
@@ -1054,11 +1067,11 @@
           ]
         },
         {
-          "text": "sa",
+          "text": "sina",
           "base": "sina",
           "parts": [
             {
-              "text": "sa",
+              "text": "sina",
               "meaning": "you"
             }
           ]
@@ -1122,25 +1135,26 @@
         }
       ],
       "patterns": ["pronouns", "olema"],
-      "audio": "aa55babd95632073.mp3"
+      "audio": "765987a4c1308826.mp3"
     },
     {
       "id": "u01-l03-s16",
-      "et": "Ma olen peaaegu kodus.",
-      "en": "I'm almost home.",
+      "et": "Me oleme peaaegu kodus.",
+      "en": "We're almost home.",
       "words": [
         {
-          "text": "Ma",
+          "text": "Me",
           "base": "mina",
           "parts": [
             {
-              "text": "Ma",
-              "meaning": "I"
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
             }
           ]
         },
         {
-          "text": "olen",
+          "text": "oleme",
           "base": "olema",
           "parts": [
             {
@@ -1148,9 +1162,9 @@
               "meaning": "be"
             },
             {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
             }
           ]
         },
@@ -1181,7 +1195,7 @@
         }
       ],
       "patterns": ["pronouns", "olema", "case-where"],
-      "audio": "fdf4d9085c7ccf15.mp3"
+      "audio": "4220886c0205e4a6.mp3"
     },
     {
       "id": "u01-l03-s17",
@@ -1530,6 +1544,176 @@
       ],
       "patterns": ["pronouns", "conj-basic", "present", "case-where"],
       "audio": "5eff2707ca1cf9a7.mp3"
+    },
+    {
+      "id": "u01-l03-s21",
+      "et": "Kus nemad elavad? Nende kodu on maal.",
+      "en": "Where do they live? Their home is in the country.",
+      "words": [
+        {
+          "text": "Kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "Kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "nemad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nemad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of tema"
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "Nende",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Nende",
+              "meaning": "their",
+              "label": ["pl", "gen"],
+              "note": "plural of tema"
+            }
+          ]
+        },
+        {
+          "text": "kodu",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "maal",
+          "base": "maa",
+          "parts": [
+            {
+              "text": "maa",
+              "meaning": "country(side)"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron", "present", "case-where"],
+      "audio": "031bb3a6f14ca990.mp3"
+    },
+    {
+      "id": "u01-l03-s22",
+      "et": "Kes nemad on? Kati ja Mart.",
+      "en": "Who are they? Kati and Mart.",
+      "words": [
+        {
+          "text": "Kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "nemad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nemad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of tema"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic"],
+      "audio": "f6c5e0296a49214a.mp3"
     }
   ]
 }

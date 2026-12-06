@@ -3,8 +3,8 @@
   "sentences": [
     {
       "id": "u03-l05-s01",
-      "et": "Pean riietuma ja tööle minema.",
-      "en": "I have to get dressed and go to work.",
+      "et": "Pean Katit äratama ja tööle minema.",
+      "en": "I have to wake Kati and go to work.",
       "words": [
         {
           "text": "Pean",
@@ -22,12 +22,28 @@
           ]
         },
         {
-          "text": "riietuma",
-          "base": "riietuma",
+          "text": "Katit",
+          "base": "Kati",
+          "name": true,
           "parts": [
             {
-              "text": "riietu",
-              "meaning": "get dressed"
+              "text": "Kati",
+              "meaning": "Kati"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "äratama",
+          "base": "äratama",
+          "parts": [
+            {
+              "text": "ärata",
+              "meaning": "wake (someone)"
             },
             {
               "text": "ma",
@@ -77,14 +93,14 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-motion", "ma-inf"],
+      "patterns": ["conj-basic", "present", "case-motion", "part-object", "ma-inf"],
       "notes": [
         {
           "pattern": "ma-inf",
           "text": "pean minema = I have to go: after pidama, minema, tulema, hakkama the second verb takes -ma."
         }
       ],
-      "audio": "350dd274d62a778c.mp3"
+      "audio": "16794774c2847232.mp3"
     },
     {
       "id": "u03-l05-s02",
@@ -489,16 +505,16 @@
     },
     {
       "id": "u03-l05-s07",
-      "et": "Koosolek lõpeb, siis lähen ära.",
-      "en": "The meeting ends, then I leave.",
+      "et": "Kõne lõpeb, siis lähen ära.",
+      "en": "The call ends, then I leave.",
       "words": [
         {
-          "text": "Koosolek",
-          "base": "koosolek",
+          "text": "Kõne",
+          "base": "kõne",
           "parts": [
             {
-              "text": "Koosolek",
-              "meaning": "meeting"
+              "text": "Kõne",
+              "meaning": "call"
             }
           ]
         },
@@ -555,20 +571,20 @@
         }
       ],
       "patterns": ["present", "particle-verbs"],
-      "audio": "e1559354eae25758.mp3"
+      "audio": "a4098459e0616075.mp3"
     },
     {
       "id": "u03-l05-s08",
-      "et": "Autojuht hakkab taksoga sõitma.",
-      "en": "The driver is starting to drive a taxi.",
+      "et": "Ülemus hakkab taksoga sõitma, autojuht puhkab.",
+      "en": "The boss is starting to go by taxi, the driver is resting.",
       "words": [
         {
-          "text": "Autojuht",
-          "base": "autojuht",
+          "text": "Ülemus",
+          "base": "ülemus",
           "parts": [
             {
-              "text": "Autojuht",
-              "meaning": "driver"
+              "text": "Ülemus",
+              "meaning": "boss"
             }
           ]
         },
@@ -616,10 +632,35 @@
               "label": ["ma"]
             }
           ]
+        },
+        {
+          "text": "autojuht",
+          "base": "autojuht",
+          "parts": [
+            {
+              "text": "autojuht",
+              "meaning": "driver"
+            }
+          ]
+        },
+        {
+          "text": "puhkab",
+          "base": "puhkama",
+          "parts": [
+            {
+              "text": "puhka",
+              "meaning": "rest"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
         }
       ],
       "patterns": ["compounds", "present", "ga", "ma-inf"],
-      "audio": "94a87b12b63e65ab.mp3"
+      "audio": "2d595ff5a9ee13c2.mp3"
     },
     {
       "id": "u03-l05-s09",
@@ -702,7 +743,8 @@
           "parts": [
             {
               "text": "pesu",
-              "meaning": "laundry"
+              "meaning": "laundry",
+              "label": ["part"]
             }
           ]
         },
@@ -722,7 +764,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "time-l", "ma-inf"],
+      "patterns": ["conj-basic", "present", "part-object", "time-l", "ma-inf"],
       "audio": "c254f982ebb46c6d.mp3"
     },
     {

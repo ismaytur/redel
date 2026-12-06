@@ -185,7 +185,8 @@
           "parts": [
             {
               "text": "Eesti",
-              "meaning": "Estonia"
+              "meaning": "Estonia's",
+              "label": ["gen"]
             }
           ]
         },
@@ -634,8 +635,7 @@
           "parts": [
             {
               "text": "Nõmme",
-              "meaning": "Nõmme",
-              "label": ["gen"]
+              "meaning": "Nõmme"
             }
           ]
         },
@@ -1292,8 +1292,8 @@
           "parts": [
             {
               "text": "Meie",
-              "meaning": "we",
-              "label": ["pl"]
+              "meaning": "our",
+              "label": ["pl", "gen"]
             }
           ]
         },
@@ -1360,7 +1360,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic"],
+      "patterns": ["olema", "genitive-pron", "conj-basic"],
       "audio": "28f3fd1117864845.mp3"
     },
     {

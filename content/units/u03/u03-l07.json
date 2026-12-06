@@ -336,7 +336,8 @@
           "parts": [
             {
               "text": "pesu",
-              "meaning": "laundry"
+              "meaning": "laundry",
+              "label": ["part"]
             }
           ]
         },
@@ -378,7 +379,7 @@
           "note": "nädalas = a week (literally: in a week)"
         }
       ],
-      "patterns": ["present", "case-where", "numbers", "enne-parast", "times-per"],
+      "patterns": ["present", "case-where", "part-object", "numbers", "enne-parast", "times-per"],
       "notes": [
         {
           "pattern": "times-per",
@@ -389,8 +390,8 @@
     },
     {
       "id": "u03-l07-s05",
-      "et": "Tavaliselt äratab mind äratuskell, ärkan vara.",
-      "en": "Usually the alarm clock wakes me, I wake up early.",
+      "et": "Tavaliselt äratab äratuskell Marti kell kuus.",
+      "en": "Usually the alarm clock wakes Mart at six.",
       "words": [
         {
           "text": "Tavaliselt",
@@ -418,21 +419,6 @@
           ]
         },
         {
-          "text": "mind",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "min",
-              "meaning": "I, me"
-            },
-            {
-              "text": "d",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
           "text": "äratuskell",
           "base": "äratuskell",
           "parts": [
@@ -443,39 +429,46 @@
           ]
         },
         {
-          "text": "ärkan",
-          "base": "ärkama",
+          "text": "Marti",
+          "base": "Mart",
+          "name": true,
           "parts": [
             {
-              "text": "ärka",
-              "meaning": "wake up"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
+              "text": "Marti",
+              "meaning": "Mart",
+              "label": ["part"]
             }
           ]
         },
         {
-          "text": "vara",
-          "base": "vara",
+          "text": "kell",
+          "base": "kell",
           "parts": [
             {
-              "text": "vara",
-              "meaning": "early"
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kuus",
+          "base": "kuus",
+          "parts": [
+            {
+              "text": "kuus",
+              "meaning": "six"
             }
           ]
         }
       ],
-      "patterns": ["present", "part-object", "adverbs"],
+      "patterns": ["present", "part-object", "numbers", "clock", "adverbs"],
       "notes": [
         {
           "pattern": "adverbs",
           "text": "tavalise-lt = usually: -lt or -sti on the genitive stem makes an adverb (kiire-sti = quickly)."
         }
       ],
-      "audio": "a905c04ed46cc0b1.mp3"
+      "audio": "405c2c863b81d609.mp3"
     },
     {
       "id": "u03-l07-s06",
@@ -1499,8 +1492,8 @@
     },
     {
       "id": "u03-l07-s19",
-      "et": "Venelane ja lätlane räägivad eesti keelt halvasti.",
-      "en": "The Russian and the Latvian speak Estonian badly.",
+      "et": "Venelane ja soomlane räägivad eesti keelt halvasti.",
+      "en": "The Russian and the Finn speak Estonian badly.",
       "words": [
         {
           "text": "Venelane",
@@ -1523,12 +1516,12 @@
           ]
         },
         {
-          "text": "lätlane",
-          "base": "lätlane",
+          "text": "soomlane",
+          "base": "soomlane",
           "parts": [
             {
-              "text": "lätlane",
-              "meaning": "Latvian"
+              "text": "soomlane",
+              "meaning": "Finn"
             }
           ]
         },
@@ -1584,7 +1577,7 @@
         }
       ],
       "patterns": ["conj-basic", "present", "part-object", "person-words", "adverbs"],
-      "audio": "e9a163f2b7f309cb.mp3"
+      "audio": "a8daea72091c873a.mp3"
     },
     {
       "id": "u03-l07-s20",

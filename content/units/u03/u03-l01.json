@@ -333,7 +333,7 @@
           "parts": [
             {
               "text": "ikka",
-              "meaning": "still"
+              "meaning": "always"
             }
           ]
         },
@@ -597,8 +597,8 @@
     },
     {
       "id": "u03-l01-s09",
-      "et": "Telefon heliseb, see on ülemuse kõne.",
-      "en": "The phone rings, it's the boss's call.",
+      "et": "Telefon heliseb, ülemus helistab.",
+      "en": "The phone rings, the boss is calling.",
       "words": [
         {
           "text": "Telefon",
@@ -626,51 +626,33 @@
           ]
         },
         {
-          "text": "see",
-          "base": "see",
-          "parts": [
-            {
-              "text": "see",
-              "meaning": "this, it"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "ülemuse",
+          "text": "ülemus",
           "base": "ülemus",
           "parts": [
             {
-              "text": "ülemuse",
-              "meaning": "boss",
-              "label": ["gen"]
+              "text": "ülemus",
+              "meaning": "boss"
             }
           ]
         },
         {
-          "text": "kõne",
-          "base": "kõne",
+          "text": "helistab",
+          "base": "helistama",
           "parts": [
             {
-              "text": "kõne",
-              "meaning": "call"
+              "text": "helista",
+              "meaning": "call, phone"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "present"],
-      "audio": "b96683c063e17e96.mp3"
+      "patterns": ["present"],
+      "audio": "2969b8acbdc742bd.mp3"
     },
     {
       "id": "u03-l01-s10",
@@ -1555,7 +1537,8 @@
           "parts": [
             {
               "text": "pesu",
-              "meaning": "laundry"
+              "meaning": "laundry",
+              "label": ["part"]
             }
           ]
         },
@@ -1595,7 +1578,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "time-l"],
+      "patterns": ["conj-basic", "present", "part-object", "time-l"],
       "audio": "4f5bebb63abd01a4.mp3"
     },
     {

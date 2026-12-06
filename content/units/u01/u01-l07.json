@@ -228,57 +228,84 @@
     },
     {
       "id": "u01-l07-s04",
-      "et": "Kui vana sa oled?",
-      "en": "How old are you?",
+      "et": "Mis aasta on? Kaks tuhat kakskümmend seitse.",
+      "en": "What year is it? Two thousand and twenty-seven.",
       "words": [
         {
-          "text": "Kui",
-          "base": "kui",
+          "text": "Mis",
+          "base": "mis",
           "parts": [
             {
-              "text": "Kui",
-              "meaning": "how"
+              "text": "Mis",
+              "meaning": "what"
             }
           ]
         },
         {
-          "text": "vana",
-          "base": "vana",
+          "text": "aasta",
+          "base": "aasta",
           "parts": [
             {
-              "text": "vana",
-              "meaning": "old"
+              "text": "aasta",
+              "meaning": "year"
             }
           ]
         },
         {
-          "text": "sa",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "sa",
-              "meaning": "you"
-            }
-          ]
-        },
-        {
-          "text": "oled",
+          "text": "on",
           "base": "olema",
           "parts": [
             {
-              "text": "ole",
-              "meaning": "be"
-            },
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Kaks",
+          "base": "kaks",
+          "parts": [
             {
-              "text": "d",
-              "meaning": "you",
-              "label": ["2sg"]
+              "text": "Kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "tuhat",
+          "base": "tuhat",
+          "parts": [
+            {
+              "text": "tuhat",
+              "meaning": "thousand"
+            }
+          ]
+        },
+        {
+          "text": "kakskümmend",
+          "base": "kakskümmend",
+          "parts": [
+            {
+              "text": "kakskümmend",
+              "meaning": "twenty"
+            }
+          ]
+        },
+        {
+          "text": "seitse",
+          "base": "seitse",
+          "parts": [
+            {
+              "text": "seitse",
+              "meaning": "seven"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "questions"],
-      "audio": "f13f3bbe7f493f3e.mp3"
+      "patterns": ["olema", "numbers"],
+      "audio": "562ea2be1defac4e.mp3"
     },
     {
       "id": "u01-l07-s05",

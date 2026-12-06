@@ -700,8 +700,8 @@
           "parts": [
             {
               "text": "Meie",
-              "meaning": "we",
-              "label": ["pl"]
+              "meaning": "our",
+              "label": ["pl", "gen"]
             }
           ]
         },
@@ -768,7 +768,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "numbers", "part-number"],
+      "patterns": ["pronouns", "genitive-pron", "conj-basic", "numbers", "part-number"],
       "audio": "64dc7b8b30664b1f.mp3"
     },
     {

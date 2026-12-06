@@ -375,7 +375,8 @@
           "parts": [
             {
               "text": "Firma",
-              "meaning": "firm, company"
+              "meaning": "firm's",
+              "label": ["gen"]
             }
           ]
         },
@@ -400,8 +401,8 @@
     },
     {
       "id": "u03-l03-s06",
-      "et": "Mari kõnnib jalgsi ja kuulab raadiot.",
-      "en": "Mari walks and listens to the radio.",
+      "et": "Mari kõnnib tööle ja kuulab raadiot.",
+      "en": "Mari walks to work and listens to the radio.",
       "words": [
         {
           "text": "Mari",
@@ -430,12 +431,17 @@
           ]
         },
         {
-          "text": "jalgsi",
-          "base": "jalgsi",
+          "text": "tööle",
+          "base": "töö",
           "parts": [
             {
-              "text": "jalgsi",
-              "meaning": "on foot"
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
             }
           ]
         },
@@ -480,8 +486,8 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object"],
-      "audio": "75376bd1ff8e9cae.mp3"
+      "patterns": ["conj-basic", "present", "case-motion", "part-object"],
+      "audio": "c50f86ec56b834c5.mp3"
     },
     {
       "id": "u03-l03-s07",
@@ -1022,8 +1028,8 @@
     },
     {
       "id": "u03-l03-s13",
-      "et": "Kas sul on sõidukaart? Jah, on.",
-      "en": "Do you have a travel card? Yes, I do.",
+      "et": "Kas sul on sõidukaart? Ei, käin jalgsi.",
+      "en": "Do you have a travel card? No, I walk.",
       "words": [
         {
           "text": "Kas",
@@ -1073,30 +1079,43 @@
           ]
         },
         {
-          "text": "Jah",
-          "base": "jah",
+          "text": "Ei",
+          "base": "ei",
           "parts": [
             {
-              "text": "Jah",
-              "meaning": "yes"
+              "text": "Ei",
+              "meaning": "not"
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "käin",
+          "base": "käima",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jalgsi",
+          "base": "jalgsi",
+          "parts": [
+            {
+              "text": "jalgsi",
+              "meaning": "on foot"
             }
           ]
         }
       ],
-      "patterns": ["olema", "mul-on"],
-      "audio": "3b12d04df3d7469b.mp3"
+      "patterns": ["olema", "present", "mul-on"],
+      "audio": "26215cd110adba61.mp3"
     },
     {
       "id": "u03-l03-s14",

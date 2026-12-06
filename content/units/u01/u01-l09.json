@@ -680,9 +680,51 @@
     },
     {
       "id": "u01-l09-s10",
-      "et": "Ma ei näe, millal pood lahti on.",
-      "en": "I can't see when the shop is open.",
+      "et": "Millal on pood lahti? Ma ei näe.",
+      "en": "When is the shop open? I can't see.",
       "words": [
+        {
+          "text": "Millal",
+          "base": "millal",
+          "parts": [
+            {
+              "text": "Millal",
+              "meaning": "when"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pood",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "pood",
+              "meaning": "shop"
+            }
+          ]
+        },
+        {
+          "text": "lahti",
+          "base": "lahti",
+          "parts": [
+            {
+              "text": "lahti",
+              "meaning": "open"
+            }
+          ]
+        },
         {
           "text": "Ma",
           "base": "mina",
@@ -713,52 +755,10 @@
               "label": ["neg"]
             }
           ]
-        },
-        {
-          "text": "millal",
-          "base": "millal",
-          "parts": [
-            {
-              "text": "millal",
-              "meaning": "when"
-            }
-          ]
-        },
-        {
-          "text": "pood",
-          "base": "pood",
-          "parts": [
-            {
-              "text": "pood",
-              "meaning": "shop"
-            }
-          ]
-        },
-        {
-          "text": "lahti",
-          "base": "lahti",
-          "parts": [
-            {
-              "text": "lahti",
-              "meaning": "open"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
         }
       ],
       "patterns": ["pronouns", "olema", "neg-verb"],
-      "audio": "ede428edd9ed0c23.mp3"
+      "audio": "31ba2713942a1178.mp3"
     },
     {
       "id": "u01-l09-s11",
@@ -940,21 +940,16 @@
     },
     {
       "id": "u01-l09-s13",
-      "et": "Pühapäeval on pood kinni.",
-      "en": "On Sunday the shop is closed.",
+      "et": "Pood on lahti E–R 9–17, pühapäeval kinni.",
+      "en": "The shop is open Mon–Fri 9–17, closed on Sunday.",
       "words": [
         {
-          "text": "Pühapäeval",
-          "base": "pühapäev",
+          "text": "Pood",
+          "base": "pood",
           "parts": [
             {
-              "text": "Pühapäeva",
-              "meaning": "Sunday"
-            },
-            {
-              "text": "l",
-              "meaning": "on",
-              "label": ["ad"]
+              "text": "Pood",
+              "meaning": "shop"
             }
           ]
         },
@@ -971,12 +966,48 @@
           ]
         },
         {
-          "text": "pood",
-          "base": "pood",
+          "text": "lahti",
+          "base": "lahti",
           "parts": [
             {
-              "text": "pood",
-              "meaning": "shop"
+              "text": "lahti",
+              "meaning": "open"
+            }
+          ]
+        },
+        {
+          "text": "E–R",
+          "base": "E-R",
+          "parts": [
+            {
+              "text": "E–R",
+              "meaning": "Monday to Friday",
+              "note": "shop-hours shorthand: E esmaspäev, R reede"
+            }
+          ]
+        },
+        {
+          "text": "9–17",
+          "base": "9-17",
+          "parts": [
+            {
+              "text": "9–17",
+              "meaning": "9 to 17 (o'clock)"
+            }
+          ]
+        },
+        {
+          "text": "pühapäeval",
+          "base": "pühapäev",
+          "parts": [
+            {
+              "text": "pühapäeva",
+              "meaning": "Sunday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
             }
           ]
         },
@@ -991,8 +1022,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "time-l", "word-order"],
-      "audio": "a8a4054b7f2de879.mp3"
+      "patterns": ["olema", "time-l"],
+      "audio": "113337cde624f809.mp3"
     },
     {
       "id": "u01-l09-s14",
@@ -1159,16 +1190,26 @@
     },
     {
       "id": "u01-l09-s16",
-      "et": "Kas see asi maksab sada või tuhat?",
-      "en": "Does this thing cost a hundred or a thousand?",
+      "et": "Kui palju see asi maksab? Sada?",
+      "en": "How much does this thing cost? A hundred?",
       "words": [
         {
-          "text": "Kas",
-          "base": "kas",
+          "text": "Kui",
+          "base": "kui",
           "parts": [
             {
-              "text": "Kas",
-              "meaning": "(yes/no question)"
+              "text": "Kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
             }
           ]
         },
@@ -1208,38 +1249,18 @@
           ]
         },
         {
-          "text": "sada",
+          "text": "Sada",
           "base": "sada",
           "parts": [
             {
-              "text": "sada",
+              "text": "Sada",
               "meaning": "hundred"
-            }
-          ]
-        },
-        {
-          "text": "või",
-          "base": "või",
-          "parts": [
-            {
-              "text": "või",
-              "meaning": "or"
-            }
-          ]
-        },
-        {
-          "text": "tuhat",
-          "base": "tuhat",
-          "parts": [
-            {
-              "text": "tuhat",
-              "meaning": "thousand"
             }
           ]
         }
       ],
-      "patterns": ["questions", "conj-basic", "present", "numbers"],
-      "audio": "02c9765f9cc99dc0.mp3"
+      "patterns": ["questions", "present", "numbers"],
+      "audio": "17e4106a2a522196.mp3"
     },
     {
       "id": "u01-l09-s17",

@@ -12,8 +12,8 @@
           "parts": [
             {
               "text": "Meie",
-              "meaning": "we",
-              "label": ["pl"]
+              "meaning": "our",
+              "label": ["pl", "gen"]
             }
           ]
         },
@@ -88,7 +88,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "adj-agree"],
+      "patterns": ["genitive-pron", "present", "case-where", "adj-agree"],
       "notes": [
         {
           "pattern": "adj-agree",

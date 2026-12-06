@@ -3,19 +3,9 @@
   "sentences": [
     {
       "id": "u03-l06-s01",
-      "et": "Eestlane Mari töötab koolis õpetajana.",
-      "en": "Mari, an Estonian, works at a school as a teacher.",
+      "et": "Mari on eestlane, ta töötab õpetajana.",
+      "en": "Mari is Estonian, she works as a teacher.",
       "words": [
-        {
-          "text": "Eestlane",
-          "base": "eestlane",
-          "parts": [
-            {
-              "text": "Eestlane",
-              "meaning": "Estonian"
-            }
-          ]
-        },
         {
           "text": "Mari",
           "base": "Mari",
@@ -24,6 +14,38 @@
             {
               "text": "Mari",
               "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "eestlane",
+          "base": "eestlane",
+          "parts": [
+            {
+              "text": "eestlane",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
             }
           ]
         },
@@ -43,21 +65,6 @@
           ]
         },
         {
-          "text": "koolis",
-          "base": "kool",
-          "parts": [
-            {
-              "text": "kooli",
-              "meaning": "school"
-            },
-            {
-              "text": "s",
-              "meaning": "in, at",
-              "label": ["in"]
-            }
-          ]
-        },
-        {
           "text": "õpetajana",
           "base": "õpetaja",
           "parts": [
@@ -73,7 +80,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "na", "person-words"],
+      "patterns": ["pronouns", "olema", "present", "na", "person-words"],
       "notes": [
         {
           "pattern": "person-words",
@@ -84,7 +91,7 @@
           "text": "õpetaja-na = as a teacher: -na means in the role of."
         }
       ],
-      "audio": "810cba9900c40776.mp3"
+      "audio": "54bff16ba60c8c14.mp3"
     },
     {
       "id": "u03-l06-s02",
@@ -160,8 +167,8 @@
           "parts": [
             {
               "text": "teie",
-              "meaning": "you (plural, polite)",
-              "label": ["pl"]
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
             }
           ]
         },
@@ -176,7 +183,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "questions", "present", "q-cases", "na"],
+      "patterns": ["pronouns", "olema", "questions", "genitive-pron", "present", "q-cases", "na"],
       "audio": "7063763fcb973de6.mp3"
     },
     {
@@ -287,7 +294,8 @@
           "parts": [
             {
               "text": "tema",
-              "meaning": "he, she"
+              "meaning": "his, her",
+              "label": ["gen"]
             }
           ]
         },
@@ -324,7 +332,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema"],
+      "patterns": ["olema", "genitive-pron"],
       "audio": "f7056d108d08ba78.mp3"
     },
     {
@@ -403,8 +411,8 @@
     },
     {
       "id": "u03-l06-s06",
-      "et": "Anna on soomlane, ta töötab ajakirjanikuna.",
-      "en": "Anna is a Finn, she works as a journalist.",
+      "et": "Anna on lätlane, ta töötab ajakirjanikuna.",
+      "en": "Anna is Latvian, she works as a journalist.",
       "words": [
         {
           "text": "Anna",
@@ -430,12 +438,12 @@
           ]
         },
         {
-          "text": "soomlane",
-          "base": "soomlane",
+          "text": "lätlane",
+          "base": "lätlane",
           "parts": [
             {
-              "text": "soomlane",
-              "meaning": "Finn"
+              "text": "lätlane",
+              "meaning": "Latvian"
             }
           ]
         },
@@ -481,7 +489,7 @@
         }
       ],
       "patterns": ["pronouns", "olema", "present", "na", "person-words"],
-      "audio": "eeb7d8a0d5e8edee.mp3"
+      "audio": "179efe53d8793182.mp3"
     },
     {
       "id": "u03-l06-s07",
@@ -600,7 +608,8 @@
           "parts": [
             {
               "text": "firma",
-              "meaning": "firm, company"
+              "meaning": "firm's",
+              "label": ["gen"]
             }
           ]
         },
@@ -944,27 +953,21 @@
     },
     {
       "id": "u03-l06-s13",
-      "et": "Tartlane Jüri töötab bussijuhina.",
-      "en": "Jüri from Tartu works as a bus driver.",
+      "et": "Kellena töötab Joel? Bussijuhina, ta on tartlane.",
+      "en": "What does Joel work as? As a bus driver, he is from Tartu.",
       "words": [
         {
-          "text": "Tartlane",
-          "base": "tartlane",
+          "text": "Kellena",
+          "base": "kes",
           "parts": [
             {
-              "text": "Tartlane",
-              "meaning": "person from Tartu"
-            }
-          ]
-        },
-        {
-          "text": "Jüri",
-          "base": "Jüri",
-          "name": true,
-          "parts": [
+              "text": "Kelle",
+              "meaning": "who"
+            },
             {
-              "text": "Jüri",
-              "meaning": "Jüri"
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
             }
           ]
         },
@@ -984,11 +987,22 @@
           ]
         },
         {
-          "text": "bussijuhina",
+          "text": "Joel",
+          "base": "Joel",
+          "name": true,
+          "parts": [
+            {
+              "text": "Joel",
+              "meaning": "Joel"
+            }
+          ]
+        },
+        {
+          "text": "Bussijuhina",
           "base": "bussijuht",
           "parts": [
             {
-              "text": "bussijuhi",
+              "text": "Bussijuhi",
               "meaning": "bus driver"
             },
             {
@@ -997,10 +1011,42 @@
               "label": ["es"]
             }
           ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tartlane",
+          "base": "tartlane",
+          "parts": [
+            {
+              "text": "tartlane",
+              "meaning": "person from Tartu"
+            }
+          ]
         }
       ],
-      "patterns": ["present", "na", "person-words"],
-      "audio": "45bf7fde127e7128.mp3"
+      "patterns": ["pronouns", "olema", "present", "q-cases", "na", "person-words"],
+      "audio": "2d86486fd3ba168e.mp3"
     },
     {
       "id": "u03-l06-s14",
@@ -1312,8 +1358,8 @@
     },
     {
       "id": "u03-l06-s18",
-      "et": "Toomas on tallinlane, müüja Jüri tartlane.",
-      "en": "Toomas is from Tallinn, Jüri the shop assistant from Tartu.",
+      "et": "Toomas on tallinlane, müüja Tõnu tartlane.",
+      "en": "Toomas is from Tallinn, Tõnu the shop assistant from Tartu.",
       "words": [
         {
           "text": "Toomas",
@@ -1359,13 +1405,13 @@
           ]
         },
         {
-          "text": "Jüri",
-          "base": "Jüri",
+          "text": "Tõnu",
+          "base": "Tõnu",
           "name": true,
           "parts": [
             {
-              "text": "Jüri",
-              "meaning": "Jüri"
+              "text": "Tõnu",
+              "meaning": "Tõnu"
             }
           ]
         },
@@ -1381,7 +1427,7 @@
         }
       ],
       "patterns": ["olema", "person-words"],
-      "audio": "066088eabce3a79c.mp3"
+      "audio": "f601d80784a373a4.mp3"
     },
     {
       "id": "u03-l06-s19",

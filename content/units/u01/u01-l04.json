@@ -1203,11 +1203,12 @@
       "words": [
         {
           "text": "Soome",
-          "base": "soome",
+          "base": "Soome",
+          "name": true,
           "parts": [
             {
               "text": "Soome",
-              "meaning": "Finnish"
+              "meaning": "Finland"
             }
           ]
         },
@@ -1279,6 +1280,222 @@
       ],
       "patterns": ["olema"],
       "audio": "001e5f3016bd7ede.mp3"
+    },
+    {
+      "id": "u01-l04-s20",
+      "et": "Meie oleme Eestist. Ja sina?",
+      "en": "We are from Estonia. And you?",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "oleme",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "Eestist",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "Ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "Ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sina",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sina",
+              "meaning": "you"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "conj-basic", "case-motion"],
+      "audio": "022e9d13d1c69c6a.mp3"
+    },
+    {
+      "id": "u01-l04-s21",
+      "et": "Kust sina pärit oled?",
+      "en": "Where are you from?",
+      "words": [
+        {
+          "text": "Kust",
+          "base": "kust",
+          "parts": [
+            {
+              "text": "Kust",
+              "meaning": "where from"
+            }
+          ]
+        },
+        {
+          "text": "sina",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sina",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "pärit",
+          "base": "pärit",
+          "parts": [
+            {
+              "text": "pärit",
+              "meaning": "from (by origin)"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions"],
+      "audio": "bbfa59cd47757b5f.mp3"
+    },
+    {
+      "id": "u01-l04-s22",
+      "et": "Me oleme Tartust, nad on Pärnust.",
+      "en": "We are from Tartu, they are from Pärnu.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "oleme",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "Tartust",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "nad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of ta"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Pärnust",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion"],
+      "audio": "76f072437a9b8de8.mp3"
     }
   ]
 }

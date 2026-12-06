@@ -133,7 +133,8 @@
           "parts": [
             {
               "text": "voodi",
-              "meaning": "bed"
+              "meaning": "bed",
+              "label": ["gen"]
             }
           ]
         },
@@ -388,7 +389,8 @@
           "parts": [
             {
               "text": "Maja",
-              "meaning": "house"
+              "meaning": "house",
+              "label": ["gen"]
             }
           ]
         },
@@ -516,7 +518,8 @@
           "parts": [
             {
               "text": "parkla",
-              "meaning": "car park"
+              "meaning": "car park",
+              "label": ["gen"]
             }
           ]
         },
@@ -585,7 +588,8 @@
           "parts": [
             {
               "text": "aiamaja",
-              "meaning": "garden shed"
+              "meaning": "garden shed",
+              "label": ["gen"]
             }
           ]
         },
@@ -600,7 +604,7 @@
           ]
         }
       ],
-      "patterns": ["compounds", "present", "case-where"],
+      "patterns": ["compounds", "present", "case-where", "postpositions"],
       "audio": "dc16372edf88b252.mp3"
     },
     {
@@ -680,7 +684,7 @@
     {
       "id": "u02-l03-s10",
       "et": "Kass läheb sinna, köögilaua peale, koer taha.",
-      "en": "The cat goes there, onto the kitchen table, the dog goes behind it.",
+      "en": "The cat goes there, onto the kitchen table, the dog behind it.",
       "words": [
         {
           "text": "Kass",
@@ -870,7 +874,8 @@
           "parts": [
             {
               "text": "voodi",
-              "meaning": "bed"
+              "meaning": "bed",
+              "label": ["gen"]
             }
           ]
         },
@@ -916,7 +921,7 @@
           ]
         }
       ],
-      "patterns": ["present"],
+      "patterns": ["present", "postpositions"],
       "audio": "f2257df4cda9964a.mp3"
     },
     {
@@ -1333,7 +1338,8 @@
           "parts": [
             {
               "text": "Maantee",
-              "meaning": "road, highway"
+              "meaning": "road, highway",
+              "label": ["gen"]
             }
           ]
         },
@@ -1390,7 +1396,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "compounds", "conj-basic", "existential"],
+      "patterns": ["olema", "compounds", "conj-basic", "existential", "postpositions"],
       "audio": "a5aa850493801604.mp3"
     },
     {

@@ -43,8 +43,8 @@
           "parts": [
             {
               "text": "kella",
-              "meaning": "o'clock",
-              "label": ["gen"]
+              "meaning": "clock",
+              "label": ["part"]
             }
           ]
         },
@@ -81,7 +81,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "questions", "neg-verb", "clock"],
+      "patterns": ["pronouns", "olema", "questions", "neg-verb", "part-neg", "clock"],
       "notes": [
         {
           "pattern": "clock",
@@ -637,58 +637,65 @@
     },
     {
       "id": "u01-l08-s11",
-      "et": "Mis kell te tõusete?",
-      "en": "What time do you get up?",
+      "et": "Pood on lahti E–R 9–17.",
+      "en": "The shop is open Mon–Fri 9–17.",
       "words": [
         {
-          "text": "Mis",
-          "base": "mis",
+          "text": "Pood",
+          "base": "pood",
           "parts": [
             {
-              "text": "Mis",
-              "meaning": "what"
+              "text": "Pood",
+              "meaning": "shop"
             }
           ]
         },
         {
-          "text": "kell",
-          "base": "kell",
+          "text": "on",
+          "base": "olema",
           "parts": [
             {
-              "text": "kell",
-              "meaning": "clock, o'clock"
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
         {
-          "text": "te",
-          "base": "sina",
+          "text": "lahti",
+          "base": "lahti",
           "parts": [
             {
-              "text": "te",
-              "meaning": "you (plural, polite)",
-              "label": ["pl"]
+              "text": "lahti",
+              "meaning": "open"
             }
           ]
         },
         {
-          "text": "tõusete",
-          "base": "tõusma",
+          "text": "E–R",
+          "base": "E-R",
           "parts": [
             {
-              "text": "tõuse",
-              "meaning": "get up"
-            },
+              "text": "E–R",
+              "meaning": "Monday to Friday",
+              "note": "shop-hours shorthand: E esmaspäev, R reede"
+            }
+          ]
+        },
+        {
+          "text": "9–17",
+          "base": "9-17",
+          "parts": [
             {
-              "text": "te",
-              "meaning": "you (plural, polite)",
-              "label": ["2pl"]
+              "text": "9–17",
+              "meaning": "9 to 17 (o'clock)"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "present", "clock"],
-      "audio": "781735c0f0ab4386.mp3"
+      "patterns": ["olema"],
+      "audio": "5635b55f2d50911a.mp3"
     },
     {
       "id": "u01-l08-s12",
@@ -1576,6 +1583,111 @@
       ],
       "patterns": ["olema", "numbers", "clock"],
       "audio": "e6a2b33938732853.mp3"
+    },
+    {
+      "id": "u01-l08-s22",
+      "et": "E–R 9–17 tähendab: esmaspäevast reedeni, üheksast viieni.",
+      "en": "E–R 9–17 means: Monday to Friday, nine to five.",
+      "words": [
+        {
+          "text": "E–R",
+          "base": "E-R",
+          "parts": [
+            {
+              "text": "E–R",
+              "meaning": "Monday to Friday",
+              "note": "shop-hours shorthand: E esmaspäev, R reede"
+            }
+          ]
+        },
+        {
+          "text": "9–17",
+          "base": "9-17",
+          "parts": [
+            {
+              "text": "9–17",
+              "meaning": "9 to 17 (o'clock)"
+            }
+          ]
+        },
+        {
+          "text": "tähendab",
+          "base": "tähendama",
+          "parts": [
+            {
+              "text": "tähenda",
+              "meaning": "mean"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "esmaspäevast",
+          "base": "esmaspäev",
+          "parts": [
+            {
+              "text": "esmaspäeva",
+              "meaning": "Monday"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "reedeni",
+          "base": "reede",
+          "parts": [
+            {
+              "text": "reede",
+              "meaning": "Friday"
+            },
+            {
+              "text": "ni",
+              "meaning": "until",
+              "label": ["ter"]
+            }
+          ]
+        },
+        {
+          "text": "üheksast",
+          "base": "üheksa",
+          "parts": [
+            {
+              "text": "üheksa",
+              "meaning": "nine"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "viieni",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viie",
+              "meaning": "five"
+            },
+            {
+              "text": "ni",
+              "meaning": "until",
+              "label": ["ter"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "numbers", "ni"],
+      "audio": "2b160516aae7ad07.mp3"
     }
   ]
 }
