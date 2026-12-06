@@ -47,8 +47,12 @@ description = "TypeScript over the app and the tooling files"
 run = ["pnpm --filter @redel/app typecheck", "pnpm exec tsc -p tsconfig.json"]
 
 [tasks.test]
-description = "Vitest over the app"
-run = "pnpm --filter @redel/app test"
+description = "Vitest over the app, and the wrapper's test"
+run = ["pnpm --filter @redel/app test", { task = "test:wrapper" }]
+
+[tasks."test:wrapper"]
+description = "./redel's choice of tool and cache folders, in scratch repositories"
+run = "sh tools/test-wrapper.sh"
 
 [tasks."check:secrets"]
 description = "gitleaks over the history HEAD holds: a secret in any commit fails"
