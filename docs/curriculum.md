@@ -128,7 +128,7 @@ content refers to them.
 | 14 | `part-object` | The partitive object | Most verbs take their object in the partitive, the third dictionary form, learned with each noun (`keel, keele, keelt`; `laps, lapse, last`): `Ma õpin eesti keel-t`. | u01-l05 | P |
 | 15 | `mul-on` | Having | "At me is": `mul, sul, tal, meil, teil, neil on`; not having: `mul ei ole`. | u01-l06 | P |
 | 16 | `part-neg` | Partitive after not | What you don't have or don't do goes into the partitive: `Mul ei ole auto-t`. | u01-l06 | P |
-| 17 | `numbers` | Numbers | `-teist` -teen, `-kümmend` -ty, `sada` 100, `tuhat` 1000 (`kolmteist` 13, `kolmkümmend` 30); a number takes its noun's case: `kella viie-ni`, `kahe päeva jooksul`. | u01-l07 | P |
+| 17 | `numbers` | Numbers | `-teist` -teen, `-kümmend` -ty, `sada` 100, `tuhat` 1000 (`kolmteist` 13, `kolmkümmend` 30); a number takes its noun's case: `kella viie-ni`, `kahe-s linna-s`. | u01-l07 | P |
 | 18 | `part-number` | Partitive after numbers | After 2 and up the noun is partitive singular: `kaks euro-t`, `kolm last`; also after `mitu`. | u01-l07 | P |
 | 19 | `clock` | Clock time | `Kell on kaks`; `kell kaks` = at two; `pool kolm` = 2:30, `veerand kolm` 2:15, `kolmveerand kolm` 2:45; timetables read digits (14.30). | u01-l08 | P |
 | 20 | `time-l` | On Monday, in the morning | `-l` for days, parts of the day and "which week": `esmaspäeva-l, hommiku-l, eelmisel nädala-l`. | u01-l08 | P |
@@ -171,7 +171,7 @@ content refers to them.
 | 57 | `vaja` | I need | `Mul on vaja` + a partitive or a da-inf: `Mul on vaja uut jopet`, `Mul on vaja minna`. | u05-l01 | P |
 | 58 | `total-object` | The whole object | A whole, finished object is genitive (plural nominative): `Ma ostan selle jope`, compare `Ma vaatan jopesid`; with the imperative it is nominative: `Osta see jope!` | u05-l02 | P |
 | 59 | `comparison` | -er, -est | Comparative `-m` + `kui`: `odava-m kui`; superlative `kõige` + comparative: `kõige odavam`; `parem` better. | u05-l04 | P |
-| 60 | `comparison-equal` | As … as, like | `sama` … `kui`: `sama hind kui eile`; `nagu` = like: `kiire nagu tuul`. | u05-l04 | P |
+| 60 | `comparison-equal` | As … as, like | `sama` … `kui`: `sama hind kui eile`; `nagu` = like: `Ta räägib nagu eestlane`. | u05-l04 | P |
 | 61 | `cond-polite` | Would like | Conditional `-ks-` + ending for polite wishes: `sooviksin, tahaksin, saaksite, võiksime, oleks`. | u05-l05 | P |
 | 62 | `imperative` | Do it! | `tule!` (you), `tul-ge!` (you all, polite); not: `ära tule!`, `ärge tulge!`; `lähme` = let's go. | u05-l06 | P |
 | 63 | `indefinite` | Someone, nothing | `keegi`, `miski` (`midagi`), `mõni`, `kõik`, `muu`; with `ei`: `mitte keegi`, `mitte midagi`, `mitte kunagi`. | u05-l07 | P |
@@ -179,12 +179,12 @@ content refers to them.
 | 65 | `ks-for` | For (a purpose or a time) | `-ks`: `hommikusöögi-ks` for breakfast, `kingi-ks` as a gift, `nelja-ks päeva-ks` for four days. | u06-l01 | P |
 | 66 | `ta` | Without | `-ta`, often with `ilma`: `piima-ta` without milk, `ilma suhkru-ta`. | u06-l02 | P |
 | 67 | `ara-done` | Finished: ära | `ära` (also `läbi`, `valmis`) marks a finished action with a whole object: `Ma sõin koogi ära`; `Söö supp ära!` | u06-l03 | P |
-| 68 | `experiencer` | I'm hungry, my head aches | The person in `-l`: `Mul on kõht tühi`, `Mul on janu`, `Mul on külm/halb`, `Mul valutab pea` (or `Pea valutab`). | u06-l05 | P |
+| 68 | `experiencer` | I'm hungry, I'm cold | The person in `-l`: `Mul on kõht tühi`, `Mul on janu`, `Mul on külm`, `Mul on halb`; unit 7 adds aches in the same frame. | u06-l05 | P |
 | 69 | `plural-cases` | Plural cases | Plural stem `-de-/-te-` + case ending: `sõpra-de-ga`, `poodi-de-s`, `laste-le`, `tomati-te-st`. | u06-l06 | P |
 | 70 | `modals` | May, must not | `tohin` + da-inf = I'm allowed to; `ei tohi` = must not; `ei pea` + ma-inf = don't have to (`pean` = must, unit 3). | u07-l03 | P |
 | 71 | `tuleb` | One has to | `Tuleb` + da-inf, with no person: `Tuleb juua palju vett`. | u07-l04 | P |
 | 72 | `reflexive` | Myself | `ise` (self), `ennast/end` (myself as object), `enda`, `endale`: `Ma tunnen end hästi`. | u07-l05 | P |
-| 73 | `ks-become` | Become | `-ks` with `jääma`, `saama`, `minema`, `muutuma` = become: `Ma jäin haige-ks`, `Ta sai terve-ks`; `-st` with `saama`: `Temast sai arst`. | u07-l07 | P |
+| 73 | `ks-become` | Become | `-ks` with `jääma`, `saama`, `minema` = become: `Ma jäin haige-ks`, `Ta sai terve-ks`; `-st` with `saama`: `Temast sai arst`. | u07-l07 | P |
 | 74 | `time-phrases` | In, during, for | `tunni pärast` in an hour, `kahe päeva jooksul` within two days, `nädal aega` for a week, `20 minuti-ga` in 20 minutes. | u08-l02 | P |
 | 75 | `perfect` | Have done | `olema` + `-nud`: `Olen käinud Saaremaal`; not: `Ma ei ole (pole) käinud`. | u08-l04 | P |
 | 76 | `place-names` | Saaremaal, Tartus | Islands and some places take the outer cases (`Saaremaa-l, Hiiumaa-l, Otepää-l, maa-l`); most towns and countries take the inner (`Tartu-s, Eesti-s`). | u08-l04 | P |
