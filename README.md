@@ -9,6 +9,7 @@ format.
 - The content format and its check: `docs/content.md`
 - Scheduling and stored progress: `docs/progress.md`
 - The sentence card (Read, Listen, Recall): `docs/card.md`
+- Today, sessions and Settings: `docs/today.md`
 - Audio generation and pruning: `docs/audio.md`
 - How work is done: `CLAUDE.md`
 

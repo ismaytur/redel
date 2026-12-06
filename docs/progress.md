@@ -42,7 +42,7 @@ evenings never shift them.
 1. Due reviews (due today or earlier), the most overdue first; equally due ones in curriculum
    order.
 2. New sentences in curriculum order (unit, ladder, position in the ladder), up to the day's limit
-   (Settings, 10 by default, 0-50). New sentences already started today on any device count
+   (Settings, 15 by default, 0-50). New sentences already started today on any device count
    against it.
 
 **In a session**, Again puts the sentence back three cards later (or last, if fewer remain),

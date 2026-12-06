@@ -1,7 +1,7 @@
 # The sentence card
 
 The card the learner spends most time on: one sentence in one of three modes. The code is
-`app/src/card/`; the Today screen hosts it. The card knows nothing of the scheduler's choices: it
+`app/src/card/`; the Today screen hosts it (`docs/today.md`). The card knows nothing of the scheduler's choices: it
 is given a sentence and a mode, and reports an answer.
 
 ## Using it
