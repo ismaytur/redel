@@ -1,7 +1,6 @@
 export const SCREENS = [
   { id: "today", label: "Today" },
   { id: "patterns", label: "Patterns" },
-  { id: "exam", label: "Exam" },
   { id: "progress", label: "Progress" },
 ] as const;
 
