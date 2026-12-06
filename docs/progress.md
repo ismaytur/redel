@@ -102,6 +102,10 @@ either knows:
 The merge is commutative, idempotent and associative (held by property tests), so copies can be
 merged in any order and any number of times and end the same.
 
+Known edges: two tabs on one device share a device id, so on a day both are used their counters
+merge by the larger, and one tab's reviews and time can be undercounted (schedules are kept
+right). An answer stamped by a clock that has moved back loses to a later stored one.
+
 **Sync.** The hosting provides a `SyncRemote` (`app/src/progress/sync.ts`): `pull` returns the
 stored document or null, `push` stores one. `syncWith` pulls, merges the remote copy into the
 local one and pushes the merge; the app then saves it (saving merges it into what is stored). A
