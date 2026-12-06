@@ -1,0 +1,1973 @@
+{
+  "id": "u05-l11",
+  "sentences": [
+    {
+      "id": "u05-l11-s01",
+      "et": "Mul on seljakott, aga õel on käekott.",
+      "en": "I have a backpack, but my sister has a handbag.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "seljakott",
+          "base": "seljakott",
+          "parts": [
+            {
+              "text": "seljakott",
+              "meaning": "backpack"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "õel",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õe",
+              "meaning": "sister"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "käekott",
+          "base": "käekott",
+          "parts": [
+            {
+              "text": "käekott",
+              "meaning": "handbag"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "mul-on"]
+    },
+    {
+      "id": "u05-l11-s02",
+      "et": "Minu rahakott on käekotis.",
+      "en": "My wallet is in the handbag.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "rahakott",
+          "base": "rahakott",
+          "parts": [
+            {
+              "text": "rahakott",
+              "meaning": "wallet, purse"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "käekotis",
+          "base": "käekott",
+          "parts": [
+            {
+              "text": "käekoti",
+              "meaning": "handbag"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where"]
+    },
+    {
+      "id": "u05-l11-s03",
+      "et": "Seljakotis on raamat, rahakott ja vihmavari.",
+      "en": "In the backpack there's a book, a wallet and an umbrella.",
+      "words": [
+        {
+          "text": "Seljakotis",
+          "base": "seljakott",
+          "parts": [
+            {
+              "text": "Seljakoti",
+              "meaning": "backpack"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "raamat",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamat",
+              "meaning": "book"
+            }
+          ]
+        },
+        {
+          "text": "rahakott",
+          "base": "rahakott",
+          "parts": [
+            {
+              "text": "rahakott",
+              "meaning": "wallet, purse"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vihmavari",
+          "base": "vihmavari",
+          "parts": [
+            {
+              "text": "vihmavari",
+              "meaning": "umbrella"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u05-l11-s04",
+      "et": "Ma ostsin uue beeži käekoti ja rahakoti.",
+      "en": "I bought a new beige handbag and a wallet.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "beeži",
+          "base": "beež",
+          "parts": [
+            {
+              "text": "beeži",
+              "meaning": "beige",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "käekoti",
+          "base": "käekott",
+          "parts": [
+            {
+              "text": "käekoti",
+              "meaning": "handbag (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rahakoti",
+          "base": "rahakott",
+          "parts": [
+            {
+              "text": "rahakoti",
+              "meaning": "wallet, purse (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "past", "total-object"]
+    },
+    {
+      "id": "u05-l11-s05",
+      "et": "Seljakott on mugavam kui käekott.",
+      "en": "A backpack is more comfortable than a handbag.",
+      "words": [
+        {
+          "text": "Seljakott",
+          "base": "seljakott",
+          "parts": [
+            {
+              "text": "Seljakott",
+              "meaning": "backpack"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mugavam",
+          "base": "mugavam",
+          "parts": [
+            {
+              "text": "mugavam",
+              "meaning": "more comfortable",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "käekott",
+          "base": "käekott",
+          "parts": [
+            {
+              "text": "käekott",
+              "meaning": "handbag"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u05-l11-s06",
+      "et": "Ma unustasin vihmavarju poodi.",
+      "en": "I left my umbrella in the shop.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "unustasin",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vihmavarju",
+          "base": "vihmavari",
+          "parts": [
+            {
+              "text": "vihmavarju",
+              "meaning": "umbrella (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "poodi",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poodi",
+              "meaning": "(to the) shop",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "short-illative", "past", "total-object"]
+    },
+    {
+      "id": "u05-l11-s07",
+      "et": "Osta uus oranž vihmavari, see on odav!",
+      "en": "Buy a new orange umbrella, it's cheap!",
+      "words": [
+        {
+          "text": "Osta",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "Osta",
+              "meaning": "buy",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "oranž",
+          "base": "oranž",
+          "parts": [
+            {
+              "text": "oranž",
+              "meaning": "orange"
+            }
+          ]
+        },
+        {
+          "text": "vihmavari",
+          "base": "vihmavari",
+          "parts": [
+            {
+              "text": "vihmavari",
+              "meaning": "umbrella (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odav",
+          "base": "odav",
+          "parts": [
+            {
+              "text": "odav",
+              "meaning": "cheap"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "total-object", "imperative"]
+    },
+    {
+      "id": "u05-l11-s08",
+      "et": "Emal on ilus sõrmus ja kaelakee.",
+      "en": "Mum has a beautiful ring and necklace.",
+      "words": [
+        {
+          "text": "Emal",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "Ema",
+              "meaning": "mother"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "sõrmus",
+          "base": "sõrmus",
+          "parts": [
+            {
+              "text": "sõrmus",
+              "meaning": "ring"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kaelakee",
+          "base": "kaelakee",
+          "parts": [
+            {
+              "text": "kaelakee",
+              "meaning": "necklace"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u05-l11-s09",
+      "et": "Õde kannab kõrvarõngaid ja käevõru.",
+      "en": "My sister wears earrings and a bracelet.",
+      "words": [
+        {
+          "text": "Õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "Õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "kannab",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõrvarõngaid",
+          "base": "kõrvarõngas",
+          "parts": [
+            {
+              "text": "kõrvarõnga",
+              "meaning": "earring"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "käevõru",
+          "base": "käevõru",
+          "parts": [
+            {
+              "text": "käevõru",
+              "meaning": "bracelet"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l11-s10",
+      "et": "Ma ostan emale sõrmuse.",
+      "en": "I'll buy Mum a ring.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "emale",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "sõrmuse",
+          "base": "sõrmus",
+          "parts": [
+            {
+              "text": "sõrmuse",
+              "meaning": "ring (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "total-object"]
+    },
+    {
+      "id": "u05-l11-s11",
+      "et": "Kaelakee ja kõrvarõngad on mu kõige kallimad ehted.",
+      "en": "The necklace and the earrings are my most expensive jewellery.",
+      "words": [
+        {
+          "text": "Kaelakee",
+          "base": "kaelakee",
+          "parts": [
+            {
+              "text": "Kaelakee",
+              "meaning": "necklace"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kõrvarõngad",
+          "base": "kõrvarõngas",
+          "parts": [
+            {
+              "text": "kõrvarõnga",
+              "meaning": "earring"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "kallimad",
+          "base": "kallim",
+          "parts": [
+            {
+              "text": "kallima",
+              "meaning": "more expensive"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ehted",
+          "base": "ehe",
+          "parts": [
+            {
+              "text": "ehte",
+              "meaning": "piece of jewellery"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "plural", "comparison"]
+    },
+    {
+      "id": "u05-l11-s12",
+      "et": "Käevõru on odavam kui sõrmus.",
+      "en": "The bracelet is cheaper than the ring.",
+      "words": [
+        {
+          "text": "Käevõru",
+          "base": "käevõru",
+          "parts": [
+            {
+              "text": "Käevõru",
+              "meaning": "bracelet"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "sõrmus",
+          "base": "sõrmus",
+          "parts": [
+            {
+              "text": "sõrmus",
+              "meaning": "ring"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u05-l11-s13",
+      "et": "Kaelakee, käevõru ja kõrvarõngad on ühes karbis.",
+      "en": "The necklace, the bracelet and the earrings are in one box.",
+      "words": [
+        {
+          "text": "Kaelakee",
+          "base": "kaelakee",
+          "parts": [
+            {
+              "text": "Kaelakee",
+              "meaning": "necklace"
+            }
+          ]
+        },
+        {
+          "text": "käevõru",
+          "base": "käevõru",
+          "parts": [
+            {
+              "text": "käevõru",
+              "meaning": "bracelet"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kõrvarõngad",
+          "base": "kõrvarõngas",
+          "parts": [
+            {
+              "text": "kõrvarõnga",
+              "meaning": "earring"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ühes",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "ühe",
+              "meaning": "one"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "karbis",
+          "base": "karp",
+          "parts": [
+            {
+              "text": "karbi",
+              "meaning": "box"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "numbers", "plural"]
+    },
+    {
+      "id": "u05-l11-s14",
+      "et": "Kas see sõrmus on kullast või hõbedast?",
+      "en": "Is this ring made of gold or silver?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "sõrmus",
+          "base": "sõrmus",
+          "parts": [
+            {
+              "text": "sõrmus",
+              "meaning": "ring"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kullast",
+          "base": "kuld",
+          "parts": [
+            {
+              "text": "kulla",
+              "meaning": "gold"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "hõbedast",
+          "base": "hõbe",
+          "parts": [
+            {
+              "text": "hõbeda",
+              "meaning": "silver"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "conj-basic", "case-motion"]
+    },
+    {
+      "id": "u05-l11-s15",
+      "et": "Kuld on kallim kui hõbe.",
+      "en": "Gold is more expensive than silver.",
+      "words": [
+        {
+          "text": "Kuld",
+          "base": "kuld",
+          "parts": [
+            {
+              "text": "Kuld",
+              "meaning": "gold"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kallim",
+          "base": "kallim",
+          "parts": [
+            {
+              "text": "kallim",
+              "meaning": "more expensive",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "hõbe",
+          "base": "hõbe",
+          "parts": [
+            {
+              "text": "hõbe",
+              "meaning": "silver"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u05-l11-s16",
+      "et": "Hõbedast ehted on odavamad.",
+      "en": "Silver jewellery is cheaper.",
+      "words": [
+        {
+          "text": "Hõbedast",
+          "base": "hõbe",
+          "parts": [
+            {
+              "text": "Hõbeda",
+              "meaning": "silver"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "ehted",
+          "base": "ehe",
+          "parts": [
+            {
+              "text": "ehte",
+              "meaning": "piece of jewellery"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odavamad",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavama",
+              "meaning": "cheaper"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "plural", "comparison"]
+    },
+    {
+      "id": "u05-l11-s17",
+      "et": "Ma ostan ehteid ainult kullast.",
+      "en": "I buy jewellery made only of gold.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ehteid",
+          "base": "ehe",
+          "parts": [
+            {
+              "text": "ehte",
+              "meaning": "piece of jewellery"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "kullast",
+          "base": "kuld",
+          "parts": [
+            {
+              "text": "kulla",
+              "meaning": "gold"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l11-s18",
+      "et": "See t-särk on puuvillast, see sall on siidist.",
+      "en": "This T-shirt is made of cotton, this scarf is made of silk.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "t-särk",
+          "base": "t-särk",
+          "parts": [
+            {
+              "text": "t-särk",
+              "meaning": "T-shirt"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "puuvillast",
+          "base": "puuvill",
+          "parts": [
+            {
+              "text": "puuvilla",
+              "meaning": "cotton"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "sall",
+          "base": "sall",
+          "parts": [
+            {
+              "text": "sall",
+              "meaning": "scarf"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "siidist",
+          "base": "siid",
+          "parts": [
+            {
+              "text": "siidi",
+              "meaning": "silk"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion"]
+    },
+    {
+      "id": "u05-l11-s19",
+      "et": "See beež kampsun on villast ja väga soe.",
+      "en": "This beige jumper is made of wool and is very warm.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "beež",
+          "base": "beež",
+          "parts": [
+            {
+              "text": "beež",
+              "meaning": "beige"
+            }
+          ]
+        },
+        {
+          "text": "kampsun",
+          "base": "kampsun",
+          "parts": [
+            {
+              "text": "kampsun",
+              "meaning": "jumper"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "villast",
+          "base": "vill",
+          "parts": [
+            {
+              "text": "villa",
+              "meaning": "wool"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion"]
+    },
+    {
+      "id": "u05-l11-s20",
+      "et": "Siidist sall on kallim kui villast sall.",
+      "en": "A silk scarf is more expensive than a wool scarf.",
+      "words": [
+        {
+          "text": "Siidist",
+          "base": "siid",
+          "parts": [
+            {
+              "text": "Siidi",
+              "meaning": "silk"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "sall",
+          "base": "sall",
+          "parts": [
+            {
+              "text": "sall",
+              "meaning": "scarf"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kallim",
+          "base": "kallim",
+          "parts": [
+            {
+              "text": "kallim",
+              "meaning": "more expensive",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "villast",
+          "base": "vill",
+          "parts": [
+            {
+              "text": "villa",
+              "meaning": "wool"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "sall",
+          "base": "sall",
+          "parts": [
+            {
+              "text": "sall",
+              "meaning": "scarf"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "comparison"]
+    },
+    {
+      "id": "u05-l11-s21",
+      "et": "Kas see kleit on siidist või puuvillast?",
+      "en": "Is this dress made of silk or cotton?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "kleit",
+          "base": "kleit",
+          "parts": [
+            {
+              "text": "kleit",
+              "meaning": "dress"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "siidist",
+          "base": "siid",
+          "parts": [
+            {
+              "text": "siidi",
+              "meaning": "silk"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "puuvillast",
+          "base": "puuvill",
+          "parts": [
+            {
+              "text": "puuvilla",
+              "meaning": "cotton"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "conj-basic", "case-motion"]
+    },
+    {
+      "id": "u05-l11-s22",
+      "et": "Puuvill on odavam kui vill ja siid.",
+      "en": "Cotton is cheaper than wool and silk.",
+      "words": [
+        {
+          "text": "Puuvill",
+          "base": "puuvill",
+          "parts": [
+            {
+              "text": "Puuvill",
+              "meaning": "cotton"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "vill",
+          "base": "vill",
+          "parts": [
+            {
+              "text": "vill",
+              "meaning": "wool"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "siid",
+          "base": "siid",
+          "parts": [
+            {
+              "text": "siid",
+              "meaning": "silk"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "comparison"]
+    },
+    {
+      "id": "u05-l11-s23",
+      "et": "Mul on lilla sall ja oranž müts.",
+      "en": "I have a purple scarf and an orange hat.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lilla",
+          "base": "lilla",
+          "parts": [
+            {
+              "text": "lilla",
+              "meaning": "purple"
+            }
+          ]
+        },
+        {
+          "text": "sall",
+          "base": "sall",
+          "parts": [
+            {
+              "text": "sall",
+              "meaning": "scarf"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "oranž",
+          "base": "oranž",
+          "parts": [
+            {
+              "text": "oranž",
+              "meaning": "orange"
+            }
+          ]
+        },
+        {
+          "text": "müts",
+          "base": "müts",
+          "parts": [
+            {
+              "text": "müts",
+              "meaning": "hat"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on"]
+    },
+    {
+      "id": "u05-l11-s24",
+      "et": "Beež mantel ja lilla vihmavari sobivad hästi.",
+      "en": "A beige coat and a purple umbrella go well together.",
+      "words": [
+        {
+          "text": "Beež",
+          "base": "beež",
+          "parts": [
+            {
+              "text": "Beež",
+              "meaning": "beige"
+            }
+          ]
+        },
+        {
+          "text": "mantel",
+          "base": "mantel",
+          "parts": [
+            {
+              "text": "mantel",
+              "meaning": "coat"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lilla",
+          "base": "lilla",
+          "parts": [
+            {
+              "text": "lilla",
+              "meaning": "purple"
+            }
+          ]
+        },
+        {
+          "text": "vihmavari",
+          "base": "vihmavari",
+          "parts": [
+            {
+              "text": "vihmavari",
+              "meaning": "umbrella"
+            }
+          ]
+        },
+        {
+          "text": "sobivad",
+          "base": "sobima",
+          "parts": [
+            {
+              "text": "sobi",
+              "meaning": "suit, go with"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present"]
+    },
+    {
+      "id": "u05-l11-s25",
+      "et": "Oranž ja lilla on moekad värvid.",
+      "en": "Orange and purple are fashionable colours.",
+      "words": [
+        {
+          "text": "Oranž",
+          "base": "oranž",
+          "parts": [
+            {
+              "text": "Oranž",
+              "meaning": "orange"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lilla",
+          "base": "lilla",
+          "parts": [
+            {
+              "text": "lilla",
+              "meaning": "purple"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "moekad",
+          "base": "moekas",
+          "parts": [
+            {
+              "text": "moeka",
+              "meaning": "stylish, fashionable"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "värvid",
+          "base": "värv",
+          "parts": [
+            {
+              "text": "värvi",
+              "meaning": "colour"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    }
+  ]
+}

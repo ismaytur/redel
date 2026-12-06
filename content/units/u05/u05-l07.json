@@ -1789,6 +1789,378 @@
       ],
       "patterns": ["present", "case-where", "da-inf"],
       "audio": "7a74309d665bbe64.mp3"
+    },
+    {
+      "id": "u05-l07-s20",
+      "et": "Köögis on kraan katki, mul on vaja torumeest.",
+      "en": "The tap in the kitchen is broken, I need a plumber.",
+      "words": [
+        {
+          "text": "Köögis",
+          "base": "köök",
+          "parts": [
+            {
+              "text": "Köögi",
+              "meaning": "kitchen"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kraan",
+          "base": "kraan",
+          "parts": [
+            {
+              "text": "kraan",
+              "meaning": "tap"
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "torumeest",
+          "base": "torumees",
+          "parts": [
+            {
+              "text": "torumees",
+              "meaning": "plumber"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "mul-on", "vaja"]
+    },
+    {
+      "id": "u05-l07-s21",
+      "et": "Torumees parandas kraani kiiresti.",
+      "en": "The plumber repaired the tap quickly.",
+      "words": [
+        {
+          "text": "Torumees",
+          "base": "torumees",
+          "parts": [
+            {
+              "text": "Torumees",
+              "meaning": "plumber"
+            }
+          ]
+        },
+        {
+          "text": "parandas",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "repair"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kraani",
+          "base": "kraan",
+          "parts": [
+            {
+              "text": "kraani",
+              "meaning": "tap (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "adverbs", "past", "total-object"]
+    },
+    {
+      "id": "u05-l07-s22",
+      "et": "Kas keegi tunneb head elektrikut?",
+      "en": "Does anyone know a good electrician?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "keegi",
+          "base": "keegi",
+          "parts": [
+            {
+              "text": "keegi",
+              "meaning": "someone; with ei: nobody"
+            }
+          ]
+        },
+        {
+          "text": "tunneb",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tunne",
+              "meaning": "know (a person)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "elektrikut",
+          "base": "elektrik",
+          "parts": [
+            {
+              "text": "elektriku",
+              "meaning": "electrician"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "present", "part-object", "indefinite"]
+    },
+    {
+      "id": "u05-l07-s23",
+      "et": "Elektrik ja torumees tulevad homme.",
+      "en": "The electrician and the plumber are coming tomorrow.",
+      "words": [
+        {
+          "text": "Elektrik",
+          "base": "elektrik",
+          "parts": [
+            {
+              "text": "Elektrik",
+              "meaning": "electrician"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "torumees",
+          "base": "torumees",
+          "parts": [
+            {
+              "text": "torumees",
+              "meaning": "plumber"
+            }
+          ]
+        },
+        {
+          "text": "tulevad",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present"]
+    },
+    {
+      "id": "u05-l07-s24",
+      "et": "Elektrik parandas lambi ja torumees kraani.",
+      "en": "The electrician repaired the lamp and the plumber the tap.",
+      "words": [
+        {
+          "text": "Elektrik",
+          "base": "elektrik",
+          "parts": [
+            {
+              "text": "Elektrik",
+              "meaning": "electrician"
+            }
+          ]
+        },
+        {
+          "text": "parandas",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "repair"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lambi",
+          "base": "lamp",
+          "parts": [
+            {
+              "text": "lambi",
+              "meaning": "lamp (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "torumees",
+          "base": "torumees",
+          "parts": [
+            {
+              "text": "torumees",
+              "meaning": "plumber"
+            }
+          ]
+        },
+        {
+          "text": "kraani",
+          "base": "kraan",
+          "parts": [
+            {
+              "text": "kraani",
+              "meaning": "tap (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "past", "total-object"]
     }
   ]
 }

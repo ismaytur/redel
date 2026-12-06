@@ -1,0 +1,1633 @@
+{
+  "id": "u05-l14",
+  "sentences": [
+    {
+      "id": "u05-l14-s01",
+      "et": "Minu pakk on pakiautomaadis.",
+      "en": "My parcel is in the parcel machine.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pakk",
+          "base": "pakk",
+          "parts": [
+            {
+              "text": "pakk",
+              "meaning": "packet"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pakiautomaadis",
+          "base": "pakiautomaat",
+          "parts": [
+            {
+              "text": "pakiautomaadi",
+              "meaning": "parcel machine"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where"]
+    },
+    {
+      "id": "u05-l14-s02",
+      "et": "Kuller toob paki koju.",
+      "en": "The courier brings the parcel home.",
+      "words": [
+        {
+          "text": "Kuller",
+          "base": "kuller",
+          "parts": [
+            {
+              "text": "Kuller",
+              "meaning": "courier"
+            }
+          ]
+        },
+        {
+          "text": "toob",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "too",
+              "meaning": "bring"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "paki",
+          "base": "pakk",
+          "parts": [
+            {
+              "text": "paki",
+              "meaning": "parcel (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "short-illative", "total-object"]
+    },
+    {
+      "id": "u05-l14-s03",
+      "et": "Kas soovite paki pakiautomaati või kulleriga?",
+      "en": "Do you want the parcel at a parcel machine or by courier?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "soovite",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "te",
+              "meaning": "you (polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "paki",
+          "base": "pakk",
+          "parts": [
+            {
+              "text": "paki",
+              "meaning": "parcel (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pakiautomaati",
+          "base": "pakiautomaat",
+          "parts": [
+            {
+              "text": "pakiautomaati",
+              "meaning": "parcel machine",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "kulleriga",
+          "base": "kuller",
+          "parts": [
+            {
+              "text": "kulleri",
+              "meaning": "courier"
+            },
+            {
+              "text": "ga",
+              "meaning": "with, by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "conj-basic", "present", "short-illative", "ga", "total-object"]
+    },
+    {
+      "id": "u05-l14-s04",
+      "et": "Pakiautomaat on poe juures.",
+      "en": "The parcel machine is by the shop.",
+      "words": [
+        {
+          "text": "Pakiautomaat",
+          "base": "pakiautomaat",
+          "parts": [
+            {
+              "text": "Pakiautomaat",
+              "meaning": "parcel machine"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poe",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions"]
+    },
+    {
+      "id": "u05-l14-s05",
+      "et": "Kuller tõi mulle ümbriku.",
+      "en": "The courier brought me an envelope.",
+      "words": [
+        {
+          "text": "Kuller",
+          "base": "kuller",
+          "parts": [
+            {
+              "text": "Kuller",
+              "meaning": "courier"
+            }
+          ]
+        },
+        {
+          "text": "tõi",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "tõi",
+              "meaning": "brought",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of tooma"
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ümbriku",
+          "base": "ümbrik",
+          "parts": [
+            {
+              "text": "ümbriku",
+              "meaning": "envelope (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "pron-cases", "past", "total-object"]
+    },
+    {
+      "id": "u05-l14-s06",
+      "et": "Ümbrikus on kiri ja foto.",
+      "en": "In the envelope there's a letter and a photo.",
+      "words": [
+        {
+          "text": "Ümbrikus",
+          "base": "ümbrik",
+          "parts": [
+            {
+              "text": "Ümbriku",
+              "meaning": "envelope"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kiri",
+          "base": "kiri",
+          "parts": [
+            {
+              "text": "kiri",
+              "meaning": "letter"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "foto",
+          "base": "foto",
+          "parts": [
+            {
+              "text": "foto",
+              "meaning": "photo"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u05-l14-s07",
+      "et": "Osta postkontorist ümbrik ja mark!",
+      "en": "Buy an envelope and a stamp at the post office!",
+      "words": [
+        {
+          "text": "Osta",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "Osta",
+              "meaning": "buy",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "postkontorist",
+          "base": "postkontor",
+          "parts": [
+            {
+              "text": "postkontori",
+              "meaning": "post office"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "ümbrik",
+          "base": "ümbrik",
+          "parts": [
+            {
+              "text": "ümbrik",
+              "meaning": "envelope (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mark",
+          "base": "mark",
+          "parts": [
+            {
+              "text": "mark",
+              "meaning": "stamp (whole object)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "total-object", "imperative"]
+    },
+    {
+      "id": "u05-l14-s08",
+      "et": "Mul on pangas konto.",
+      "en": "I have an account at the bank.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pangas",
+          "base": "pank",
+          "parts": [
+            {
+              "text": "panga",
+              "meaning": "bank"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "konto",
+          "base": "konto",
+          "parts": [
+            {
+              "text": "konto",
+              "meaning": "account"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "mul-on"]
+    },
+    {
+      "id": "u05-l14-s09",
+      "et": "Kontol on vähe raha, ma kulutasin palju.",
+      "en": "There's little money in the account, I spent a lot.",
+      "words": [
+        {
+          "text": "Kontol",
+          "base": "konto",
+          "parts": [
+            {
+              "text": "Konto",
+              "meaning": "account"
+            },
+            {
+              "text": "l",
+              "meaning": "on, in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vähe",
+          "base": "vähe",
+          "parts": [
+            {
+              "text": "vähe",
+              "meaning": "little, few"
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kulutasin",
+          "base": "kulutama",
+          "parts": [
+            {
+              "text": "kuluta",
+              "meaning": "spend"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "case-where", "past"]
+    },
+    {
+      "id": "u05-l14-s10",
+      "et": "Ma panen raha kontole.",
+      "en": "I'm putting money into the account.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money"
+            }
+          ]
+        },
+        {
+          "text": "kontole",
+          "base": "konto",
+          "parts": [
+            {
+              "text": "konto",
+              "meaning": "account"
+            },
+            {
+              "text": "le",
+              "meaning": "to, into",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion"]
+    },
+    {
+      "id": "u05-l14-s11",
+      "et": "Pangakaardiga saab poes maksta.",
+      "en": "You can pay with a bank card in the shop.",
+      "words": [
+        {
+          "text": "Pangakaardiga",
+          "base": "pangakaart",
+          "parts": [
+            {
+              "text": "Pangakaardi",
+              "meaning": "bank card"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "maksta",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "pay"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ga", "da-inf"]
+    },
+    {
+      "id": "u05-l14-s12",
+      "et": "Ma unustasin pangakaardi koju.",
+      "en": "I left my bank card at home.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "unustasin",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pangakaardi",
+          "base": "pangakaart",
+          "parts": [
+            {
+              "text": "pangakaardi",
+              "meaning": "bank card (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "short-illative", "past", "total-object"]
+    },
+    {
+      "id": "u05-l14-s13",
+      "et": "Sularahaautomaat on panga juures.",
+      "en": "The cash machine is by the bank.",
+      "words": [
+        {
+          "text": "Sularahaautomaat",
+          "base": "sularahaautomaat",
+          "parts": [
+            {
+              "text": "Sularahaautomaat",
+              "meaning": "cash machine"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "panga",
+          "base": "pank",
+          "parts": [
+            {
+              "text": "panga",
+              "meaning": "bank",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions"]
+    },
+    {
+      "id": "u05-l14-s14",
+      "et": "Ma võtan sularahaautomaadist raha.",
+      "en": "I take money from the cash machine.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "võtan",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võta",
+              "meaning": "take"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sularahaautomaadist",
+          "base": "sularahaautomaat",
+          "parts": [
+            {
+              "text": "sularahaautomaadi",
+              "meaning": "cash machine"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion"]
+    },
+    {
+      "id": "u05-l14-s15",
+      "et": "Mul on pangakaart, aga ma unustasin koodi.",
+      "en": "I have a bank card, but I forgot the code.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pangakaart",
+          "base": "pangakaart",
+          "parts": [
+            {
+              "text": "pangakaart",
+              "meaning": "bank card"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "unustasin",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "koodi",
+          "base": "kood",
+          "parts": [
+            {
+              "text": "koodi",
+              "meaning": "code (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "mul-on", "past", "total-object"]
+    },
+    {
+      "id": "u05-l14-s16",
+      "et": "Kood on neli numbrit.",
+      "en": "The code is four digits.",
+      "words": [
+        {
+          "text": "Kood",
+          "base": "kood",
+          "parts": [
+            {
+              "text": "Kood",
+              "meaning": "code"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "neli",
+          "base": "neli",
+          "parts": [
+            {
+              "text": "neli",
+              "meaning": "four"
+            }
+          ]
+        },
+        {
+          "text": "numbrit",
+          "base": "number",
+          "parts": [
+            {
+              "text": "numbri",
+              "meaning": "number"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "part-number"]
+    },
+    {
+      "id": "u05-l14-s17",
+      "et": "Sularahaautomaat küsib nüüd koodi.",
+      "en": "Now the cash machine asks for the code.",
+      "words": [
+        {
+          "text": "Sularahaautomaat",
+          "base": "sularahaautomaat",
+          "parts": [
+            {
+              "text": "Sularahaautomaat",
+              "meaning": "cash machine"
+            }
+          ]
+        },
+        {
+          "text": "küsib",
+          "base": "küsima",
+          "parts": [
+            {
+              "text": "küsi",
+              "meaning": "ask"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "nüüd",
+          "base": "nüüd",
+          "parts": [
+            {
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "koodi",
+          "base": "kood",
+          "parts": [
+            {
+              "text": "koodi",
+              "meaning": "code",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object"]
+    },
+    {
+      "id": "u05-l14-s18",
+      "et": "Ma teen sõbrale ülekande.",
+      "en": "I'm making a bank transfer to my friend.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sõbrale",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõbra",
+              "meaning": "friend"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ülekande",
+          "base": "ülekanne",
+          "parts": [
+            {
+              "text": "ülekande",
+              "meaning": "bank transfer (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "total-object"]
+    },
+    {
+      "id": "u05-l14-s19",
+      "et": "Ülekanne võtab ühe päeva.",
+      "en": "A transfer takes one day.",
+      "words": [
+        {
+          "text": "Ülekanne",
+          "base": "ülekanne",
+          "parts": [
+            {
+              "text": "Ülekanne",
+              "meaning": "bank transfer"
+            }
+          ]
+        },
+        {
+          "text": "võtab",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võta",
+              "meaning": "take"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ühe",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "ühe",
+              "meaning": "one",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "päeva",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number"]
+    },
+    {
+      "id": "u05-l14-s20",
+      "et": "Kas sa said minu ülekande? Jah, aitäh!",
+      "en": "Did you get my transfer? Yes, thank you!",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "said",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ülekande",
+          "base": "ülekanne",
+          "parts": [
+            {
+              "text": "ülekande",
+              "meaning": "bank transfer (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "present", "past", "total-object"]
+    },
+    {
+      "id": "u05-l14-s21",
+      "et": "Pank annab meile laenu.",
+      "en": "The bank gives us a loan.",
+      "words": [
+        {
+          "text": "Pank",
+          "base": "pank",
+          "parts": [
+            {
+              "text": "Pank",
+              "meaning": "bank"
+            }
+          ]
+        },
+        {
+          "text": "annab",
+          "base": "andma",
+          "parts": [
+            {
+              "text": "anna",
+              "meaning": "give"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "meile",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "laenu",
+          "base": "laen",
+          "parts": [
+            {
+              "text": "laenu",
+              "meaning": "loan",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u05-l14-s22",
+      "et": "Me võtsime pangast laenu, et osta korter.",
+      "en": "We took a loan from the bank to buy a flat.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "võtsime",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võt",
+              "meaning": "take"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "pangast",
+          "base": "pank",
+          "parts": [
+            {
+              "text": "panga",
+              "meaning": "bank"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "laenu",
+          "base": "laen",
+          "parts": [
+            {
+              "text": "laenu",
+              "meaning": "loan",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "osta",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "korter",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korter",
+              "meaning": "flat (whole object)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-motion",
+        "part-object",
+        "past",
+        "conj-et",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u05-l14-s23",
+      "et": "Laen on suur, aga korter on ilus.",
+      "en": "The loan is big, but the flat is beautiful.",
+      "words": [
+        {
+          "text": "Laen",
+          "base": "laen",
+          "parts": [
+            {
+              "text": "Laen",
+              "meaning": "loan"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "korter",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korter",
+              "meaning": "flat"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u05-l14-s24",
+      "et": "Ära kuluta palju raha!",
+      "en": "Don't spend a lot of money!",
+      "words": [
+        {
+          "text": "Ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "Ära",
+              "meaning": "don't",
+              "label": ["neg", "imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kuluta",
+          "base": "kulutama",
+          "parts": [
+            {
+              "text": "kuluta",
+              "meaning": "spend",
+              "label": ["2sg", "imp"],
+              "note": "after ära: don't do it"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "neg-verb", "particle-verbs", "imperative"]
+    },
+    {
+      "id": "u05-l14-s25",
+      "et": "Kui palju sa kuus kulutad?",
+      "en": "How much do you spend a month?",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "kuus",
+          "base": "kuus",
+          "parts": [
+            {
+              "text": "kuus",
+              "meaning": "six"
+            }
+          ]
+        },
+        {
+          "text": "kulutad",
+          "base": "kulutama",
+          "parts": [
+            {
+              "text": "kuluta",
+              "meaning": "spend"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "numbers"]
+    }
+  ]
+}

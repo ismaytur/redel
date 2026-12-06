@@ -1,0 +1,1699 @@
+{
+  "id": "u05-l15",
+  "sentences": [
+    {
+      "id": "u05-l15-s01",
+      "et": "Kaubamajas on palju poode.",
+      "en": "There are lots of shops in the department store.",
+      "words": [
+        {
+          "text": "Kaubamajas",
+          "base": "kaubamaja",
+          "parts": [
+            {
+              "text": "Kaubamaja",
+              "meaning": "department store"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "poode",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "pood",
+              "meaning": "shop"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l15-s02",
+      "et": "Kaubamaja esimesel korrusel on kingapood ja raamatupood.",
+      "en": "On the ground floor of the department store there's a shoe shop and a bookshop.",
+      "words": [
+        {
+          "text": "Kaubamaja",
+          "base": "kaubamaja",
+          "parts": [
+            {
+              "text": "Kaubamaja",
+              "meaning": "department store"
+            }
+          ]
+        },
+        {
+          "text": "esimesel",
+          "base": "esimene",
+          "parts": [
+            {
+              "text": "esimese",
+              "meaning": "first"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "korrusel",
+          "base": "korrus",
+          "parts": [
+            {
+              "text": "korruse",
+              "meaning": "floor, storey"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kingapood",
+          "base": "kingapood",
+          "parts": [
+            {
+              "text": "kingapood",
+              "meaning": "shoe shop"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "raamatupood",
+          "base": "raamatupood",
+          "parts": [
+            {
+              "text": "raamatupood",
+              "meaning": "bookshop"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "ordinals"]
+    },
+    {
+      "id": "u05-l15-s03",
+      "et": "Kingapoes on täna allahindlus.",
+      "en": "There's a sale at the shoe shop today.",
+      "words": [
+        {
+          "text": "Kingapoes",
+          "base": "kingapood",
+          "parts": [
+            {
+              "text": "Kingapoe",
+              "meaning": "shoe shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "allahindlus",
+          "base": "allahindlus",
+          "parts": [
+            {
+              "text": "allahindlus",
+              "meaning": "sale, discount"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u05-l15-s04",
+      "et": "Ma ostsin raamatupoest kaks raamatut.",
+      "en": "I bought two books at the bookshop.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "raamatupoest",
+          "base": "raamatupood",
+          "parts": [
+            {
+              "text": "raamatupoe",
+              "meaning": "bookshop"
+            },
+            {
+              "text": "st",
+              "meaning": "from, at",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "raamatut",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamatu",
+              "meaning": "book"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "numbers", "part-number", "past"]
+    },
+    {
+      "id": "u05-l15-s05",
+      "et": "Raamatupood on kingapoe kõrval.",
+      "en": "The bookshop is next to the shoe shop.",
+      "words": [
+        {
+          "text": "Raamatupood",
+          "base": "raamatupood",
+          "parts": [
+            {
+              "text": "Raamatupood",
+              "meaning": "bookshop"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kingapoe",
+          "base": "kingapood",
+          "parts": [
+            {
+              "text": "kingapoe",
+              "meaning": "shoe shop's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõrval",
+          "base": "kõrval",
+          "parts": [
+            {
+              "text": "kõrval",
+              "meaning": "next to"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions"]
+    },
+    {
+      "id": "u05-l15-s06",
+      "et": "Lillepood on kaubamaja kõrval.",
+      "en": "The flower shop is next to the department store.",
+      "words": [
+        {
+          "text": "Lillepood",
+          "base": "lillepood",
+          "parts": [
+            {
+              "text": "Lillepood",
+              "meaning": "flower shop"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kaubamaja",
+          "base": "kaubamaja",
+          "parts": [
+            {
+              "text": "kaubamaja",
+              "meaning": "department store"
+            }
+          ]
+        },
+        {
+          "text": "kõrval",
+          "base": "kõrval",
+          "parts": [
+            {
+              "text": "kõrval",
+              "meaning": "next to"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u05-l15-s07",
+      "et": "Lillepood on suletud, täna on pühapäev.",
+      "en": "The flower shop is closed, today is Sunday.",
+      "words": [
+        {
+          "text": "Lillepood",
+          "base": "lillepood",
+          "parts": [
+            {
+              "text": "Lillepood",
+              "meaning": "flower shop"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suletud",
+          "base": "suletud",
+          "parts": [
+            {
+              "text": "suletud",
+              "meaning": "closed"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pühapäev",
+          "base": "pühapäev",
+          "parts": [
+            {
+              "text": "pühapäev",
+              "meaning": "Sunday"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u05-l15-s08",
+      "et": "Mööblipoes vaatasime uut diivanit.",
+      "en": "At the furniture shop we looked at a new sofa.",
+      "words": [
+        {
+          "text": "Mööblipoes",
+          "base": "mööblipood",
+          "parts": [
+            {
+              "text": "Mööblipoe",
+              "meaning": "furniture shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vaatasime",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "diivanit",
+          "base": "diivan",
+          "parts": [
+            {
+              "text": "diivani",
+              "meaning": "sofa"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "past"]
+    },
+    {
+      "id": "u05-l15-s09",
+      "et": "Ehituspoes ostsime värvi ja pintsli.",
+      "en": "At the hardware shop we bought paint and a brush.",
+      "words": [
+        {
+          "text": "Ehituspoes",
+          "base": "ehituspood",
+          "parts": [
+            {
+              "text": "Ehituspoe",
+              "meaning": "hardware shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ostsime",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "värvi",
+          "base": "värv",
+          "parts": [
+            {
+              "text": "värvi",
+              "meaning": "paint (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pintsli",
+          "base": "pintsel",
+          "parts": [
+            {
+              "text": "pintsli",
+              "meaning": "brush (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "past", "total-object"]
+    },
+    {
+      "id": "u05-l15-s10",
+      "et": "Mööblipood ja ehituspood asuvad linna lähedal.",
+      "en": "The furniture shop and the hardware shop are near the town.",
+      "words": [
+        {
+          "text": "Mööblipood",
+          "base": "mööblipood",
+          "parts": [
+            {
+              "text": "Mööblipood",
+              "meaning": "furniture shop"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ehituspood",
+          "base": "ehituspood",
+          "parts": [
+            {
+              "text": "ehituspood",
+              "meaning": "hardware shop"
+            }
+          ]
+        },
+        {
+          "text": "asuvad",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "linna",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "lähedal",
+          "base": "lähedal",
+          "parts": [
+            {
+              "text": "lähedal",
+              "meaning": "near"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "short-illative"]
+    },
+    {
+      "id": "u05-l15-s11",
+      "et": "Mänguasjapoes on palju mänguasju.",
+      "en": "There are lots of toys in the toy shop.",
+      "words": [
+        {
+          "text": "Mänguasjapoes",
+          "base": "mänguasjapood",
+          "parts": [
+            {
+              "text": "Mänguasjapoe",
+              "meaning": "toy shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "mänguasju",
+          "base": "mänguasi",
+          "parts": [
+            {
+              "text": "mänguasj",
+              "meaning": "toy"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l15-s12",
+      "et": "Laps tahab uut mänguasja.",
+      "en": "The child wants a new toy.",
+      "words": [
+        {
+          "text": "Laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "tahab",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "mänguasja",
+          "base": "mänguasi",
+          "parts": [
+            {
+              "text": "mänguasja",
+              "meaning": "toy",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object"]
+    },
+    {
+      "id": "u05-l15-s13",
+      "et": "Mänguasjapood on kaubamaja teisel korrusel.",
+      "en": "The toy shop is on the first floor of the department store.",
+      "words": [
+        {
+          "text": "Mänguasjapood",
+          "base": "mänguasjapood",
+          "parts": [
+            {
+              "text": "Mänguasjapood",
+              "meaning": "toy shop"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kaubamaja",
+          "base": "kaubamaja",
+          "parts": [
+            {
+              "text": "kaubamaja",
+              "meaning": "department store"
+            }
+          ]
+        },
+        {
+          "text": "teisel",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teise",
+              "meaning": "second, other"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "korrusel",
+          "base": "korrus",
+          "parts": [
+            {
+              "text": "korruse",
+              "meaning": "floor, storey"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "ordinals"]
+    },
+    {
+      "id": "u05-l15-s14",
+      "et": "See mänguasi on kallim kui raamat.",
+      "en": "This toy is more expensive than a book.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "mänguasi",
+          "base": "mänguasi",
+          "parts": [
+            {
+              "text": "mänguasi",
+              "meaning": "toy"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kallim",
+          "base": "kallim",
+          "parts": [
+            {
+              "text": "kallim",
+              "meaning": "more expensive",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "raamat",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamat",
+              "meaning": "book"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u05-l15-s15",
+      "et": "Lillepood, mänguasjapood ja ehituspood on lahti.",
+      "en": "The flower shop, the toy shop and the hardware shop are open.",
+      "words": [
+        {
+          "text": "Lillepood",
+          "base": "lillepood",
+          "parts": [
+            {
+              "text": "Lillepood",
+              "meaning": "flower shop"
+            }
+          ]
+        },
+        {
+          "text": "mänguasjapood",
+          "base": "mänguasjapood",
+          "parts": [
+            {
+              "text": "mänguasjapood",
+              "meaning": "toy shop"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ehituspood",
+          "base": "ehituspood",
+          "parts": [
+            {
+              "text": "ehituspood",
+              "meaning": "hardware shop"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lahti",
+          "base": "lahti",
+          "parts": [
+            {
+              "text": "lahti",
+              "meaning": "open"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u05-l15-s16",
+      "et": "Mööblipoes on kataloog, seal on kõik hinnad.",
+      "en": "The furniture shop has a catalogue, all the prices are in it.",
+      "words": [
+        {
+          "text": "Mööblipoes",
+          "base": "mööblipood",
+          "parts": [
+            {
+              "text": "Mööblipoe",
+              "meaning": "furniture shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kataloog",
+          "base": "kataloog",
+          "parts": [
+            {
+              "text": "kataloog",
+              "meaning": "catalogue"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "hinnad",
+          "base": "hind",
+          "parts": [
+            {
+              "text": "hinna",
+              "meaning": "price"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "place-adverbs", "plural", "indefinite"]
+    },
+    {
+      "id": "u05-l15-s17",
+      "et": "Ma vaatan kataloogist uusi tooteid.",
+      "en": "I'm looking at new products in the catalogue.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kataloogist",
+          "base": "kataloog",
+          "parts": [
+            {
+              "text": "kataloogi",
+              "meaning": "catalogue"
+            },
+            {
+              "text": "st",
+              "meaning": "from, in",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "uusi",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "tooteid",
+          "base": "toode",
+          "parts": [
+            {
+              "text": "toote",
+              "meaning": "product"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l15-s18",
+      "et": "Selles kataloogis on palju tooteid.",
+      "en": "There are lots of products in this catalogue.",
+      "words": [
+        {
+          "text": "Selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kataloogis",
+          "base": "kataloog",
+          "parts": [
+            {
+              "text": "kataloogi",
+              "meaning": "catalogue"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "tooteid",
+          "base": "toode",
+          "parts": [
+            {
+              "text": "toote",
+              "meaning": "product"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "demonstratives", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l15-s19",
+      "et": "See toode on väga kvaliteetne.",
+      "en": "This product is very high quality.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "toode",
+          "base": "toode",
+          "parts": [
+            {
+              "text": "toode",
+              "meaning": "product"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "kvaliteetne",
+          "base": "kvaliteetne",
+          "parts": [
+            {
+              "text": "kvaliteetne",
+              "meaning": "high-quality"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u05-l15-s20",
+      "et": "Kvaliteetne mantel on kallis, aga see on soe.",
+      "en": "A good-quality coat is expensive, but it's warm.",
+      "words": [
+        {
+          "text": "Kvaliteetne",
+          "base": "kvaliteetne",
+          "parts": [
+            {
+              "text": "Kvaliteetne",
+              "meaning": "high-quality"
+            }
+          ]
+        },
+        {
+          "text": "mantel",
+          "base": "mantel",
+          "parts": [
+            {
+              "text": "mantel",
+              "meaning": "coat"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kallis",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "kallis",
+              "meaning": "expensive"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u05-l15-s21",
+      "et": "Kvaliteetsed kingad on kõige paremad.",
+      "en": "Good-quality shoes are the best.",
+      "words": [
+        {
+          "text": "Kvaliteetsed",
+          "base": "kvaliteetne",
+          "parts": [
+            {
+              "text": "Kvaliteetse",
+              "meaning": "high-quality"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kingad",
+          "base": "king",
+          "parts": [
+            {
+              "text": "kinga",
+              "meaning": "shoe"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "paremad",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parema",
+              "meaning": "better"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural", "comparison"]
+    },
+    {
+      "id": "u05-l15-s22",
+      "et": "Mulle meeldib mood ja ilusad riided.",
+      "en": "I like fashion and beautiful clothes.",
+      "words": [
+        {
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "meeldib",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mood",
+          "base": "mood",
+          "parts": [
+            {
+              "text": "mood",
+              "meaning": "fashion"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ilusad",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "riided",
+          "base": "riie",
+          "parts": [
+            {
+              "text": "riide",
+              "meaning": "clothes"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "plural", "meeldima"]
+    },
+    {
+      "id": "u05-l15-s23",
+      "et": "Mis on praegu moes? Täpiline ja triibuline.",
+      "en": "What's in fashion now? Polka dots and stripes.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "praegu",
+          "base": "praegu",
+          "parts": [
+            {
+              "text": "praegu",
+              "meaning": "now, at the moment"
+            }
+          ]
+        },
+        {
+          "text": "moes",
+          "base": "mood",
+          "parts": [
+            {
+              "text": "moe",
+              "meaning": "fashion"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Täpiline",
+          "base": "täpiline",
+          "parts": [
+            {
+              "text": "Täpiline",
+              "meaning": "polka-dot"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "triibuline",
+          "base": "triibuline",
+          "parts": [
+            {
+              "text": "triibuline",
+              "meaning": "striped"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u05-l15-s24",
+      "et": "Ruuduline on jälle moes.",
+      "en": "Checks are in fashion again.",
+      "words": [
+        {
+          "text": "Ruuduline",
+          "base": "ruuduline",
+          "parts": [
+            {
+              "text": "Ruuduline",
+              "meaning": "checked"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "moes",
+          "base": "mood",
+          "parts": [
+            {
+              "text": "moe",
+              "meaning": "fashion"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    }
+  ]
+}

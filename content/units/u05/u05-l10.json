@@ -1,0 +1,2063 @@
+{
+  "id": "u05-l10",
+  "sentences": [
+    {
+      "id": "u05-l10-s01",
+      "et": "Ma ostan sokke, sukki ja aluspesu.",
+      "en": "I'm buying socks, stockings and underwear.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sokke",
+          "base": "sokk",
+          "parts": [
+            {
+              "text": "sokk",
+              "meaning": "sock"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "sukki",
+          "base": "sukk",
+          "parts": [
+            {
+              "text": "sukk",
+              "meaning": "stocking"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "aluspesu",
+          "base": "aluspesu",
+          "parts": [
+            {
+              "text": "aluspesu",
+              "meaning": "underwear"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l10-s02",
+      "et": "Sokid, sukad ja aluspesu on kapis.",
+      "en": "The socks, stockings and underwear are in the wardrobe.",
+      "words": [
+        {
+          "text": "Sokid",
+          "base": "sokk",
+          "parts": [
+            {
+              "text": "Soki",
+              "meaning": "sock"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "sukad",
+          "base": "sukk",
+          "parts": [
+            {
+              "text": "suka",
+              "meaning": "stocking"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "aluspesu",
+          "base": "aluspesu",
+          "parts": [
+            {
+              "text": "aluspesu",
+              "meaning": "underwear"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kapis",
+          "base": "kapp",
+          "parts": [
+            {
+              "text": "kapi",
+              "meaning": "wardrobe, cupboard"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u05-l10-s03",
+      "et": "Õde kannab kleidiga musti sukki.",
+      "en": "My sister wears black stockings with a dress.",
+      "words": [
+        {
+          "text": "Õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "Õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "kannab",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kleidiga",
+          "base": "kleit",
+          "parts": [
+            {
+              "text": "kleidi",
+              "meaning": "dress"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "musti",
+          "base": "must",
+          "parts": [
+            {
+              "text": "must",
+              "meaning": "black"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "sukki",
+          "base": "sukk",
+          "parts": [
+            {
+              "text": "sukk",
+              "meaning": "stocking"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "plural", "ga", "part-plural"]
+    },
+    {
+      "id": "u05-l10-s04",
+      "et": "Aluspesu on poes täna odavam.",
+      "en": "Underwear is cheaper in the shop today.",
+      "words": [
+        {
+          "text": "Aluspesu",
+          "base": "aluspesu",
+          "parts": [
+            {
+              "text": "Aluspesu",
+              "meaning": "underwear"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "comparison"]
+    },
+    {
+      "id": "u05-l10-s05",
+      "et": "Trennis kannan dressi ja tosse.",
+      "en": "At training I wear a tracksuit and trainers.",
+      "words": [
+        {
+          "text": "Trennis",
+          "base": "trenn",
+          "parts": [
+            {
+              "text": "Trenni",
+              "meaning": "training, workout"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kannan",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "dressi",
+          "base": "dress",
+          "parts": [
+            {
+              "text": "dressi",
+              "meaning": "tracksuit",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tosse",
+          "base": "toss",
+          "parts": [
+            {
+              "text": "toss",
+              "meaning": "trainer (shoe)"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l10-s06",
+      "et": "Mu dress ja tossud on kulunud.",
+      "en": "My tracksuit and trainers are worn out.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "dress",
+          "base": "dress",
+          "parts": [
+            {
+              "text": "dress",
+              "meaning": "tracksuit"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tossud",
+          "base": "toss",
+          "parts": [
+            {
+              "text": "tossu",
+              "meaning": "trainer (shoe)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kulunud",
+          "base": "kulunud",
+          "parts": [
+            {
+              "text": "kulunud",
+              "meaning": "worn out"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "plural"]
+    },
+    {
+      "id": "u05-l10-s07",
+      "et": "Need tossud on kõige mugavamad.",
+      "en": "These trainers are the most comfortable.",
+      "words": [
+        {
+          "text": "Need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Nee",
+              "meaning": "this"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tossud",
+          "base": "toss",
+          "parts": [
+            {
+              "text": "tossu",
+              "meaning": "trainer (shoe)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "mugavamad",
+          "base": "mugavam",
+          "parts": [
+            {
+              "text": "mugavama",
+              "meaning": "more comfortable"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural", "comparison"]
+    },
+    {
+      "id": "u05-l10-s08",
+      "et": "Uus dress maksab kolmkümmend eurot.",
+      "en": "A new tracksuit costs thirty euros.",
+      "words": [
+        {
+          "text": "Uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "Uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "dress",
+          "base": "dress",
+          "parts": [
+            {
+              "text": "dress",
+              "meaning": "tracksuit"
+            }
+          ]
+        },
+        {
+          "text": "maksab",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kolmkümmend",
+          "base": "kolmkümmend",
+          "parts": [
+            {
+              "text": "kolmkümmend",
+              "meaning": "thirty"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number"]
+    },
+    {
+      "id": "u05-l10-s09",
+      "et": "Kui on soe, kannan sandaale ja lühikesi pükse.",
+      "en": "When it's warm, I wear sandals and shorts.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        },
+        {
+          "text": "kannan",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sandaale",
+          "base": "sandaal",
+          "parts": [
+            {
+              "text": "sandaal",
+              "meaning": "sandal"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lühikesi",
+          "base": "lühike",
+          "parts": [
+            {
+              "text": "lühikes",
+              "meaning": "short"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "pükse",
+          "base": "püks",
+          "parts": [
+            {
+              "text": "püks",
+              "meaning": "trousers"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l10-s10",
+      "et": "Lapsel on punased kummikud ja sandaalid.",
+      "en": "The child has red wellies and sandals.",
+      "words": [
+        {
+          "text": "Lapsel",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "punased",
+          "base": "punane",
+          "parts": [
+            {
+              "text": "punase",
+              "meaning": "red"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kummikud",
+          "base": "kummik",
+          "parts": [
+            {
+              "text": "kummiku",
+              "meaning": "welly, rubber boot"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sandaalid",
+          "base": "sandaal",
+          "parts": [
+            {
+              "text": "sandaali",
+              "meaning": "sandal"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u05-l10-s11",
+      "et": "Kummikud ja sandaalid on ukse juures.",
+      "en": "The wellies and the sandals are by the door.",
+      "words": [
+        {
+          "text": "Kummikud",
+          "base": "kummik",
+          "parts": [
+            {
+              "text": "Kummiku",
+              "meaning": "welly, rubber boot"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sandaalid",
+          "base": "sandaal",
+          "parts": [
+            {
+              "text": "sandaali",
+              "meaning": "sandal"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ukse",
+          "base": "uks",
+          "parts": [
+            {
+              "text": "ukse",
+              "meaning": "door",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "postpositions", "plural"]
+    },
+    {
+      "id": "u05-l10-s12",
+      "et": "Kummikul ei ole kontsa.",
+      "en": "A welly has no heel.",
+      "words": [
+        {
+          "text": "Kummikul",
+          "base": "kummik",
+          "parts": [
+            {
+              "text": "Kummiku",
+              "meaning": "welly, rubber boot"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kontsa",
+          "base": "konts",
+          "parts": [
+            {
+              "text": "kontsa",
+              "meaning": "heel",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "case-where", "part-neg"]
+    },
+    {
+      "id": "u05-l10-s13",
+      "et": "See king on kõrge kontsaga, see ei ole mugav.",
+      "en": "This shoe has a high heel, it isn't comfortable.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "king",
+          "base": "king",
+          "parts": [
+            {
+              "text": "king",
+              "meaning": "shoe"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõrge",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "kõrge",
+              "meaning": "high"
+            }
+          ]
+        },
+        {
+          "text": "kontsaga",
+          "base": "konts",
+          "parts": [
+            {
+              "text": "kontsa",
+              "meaning": "heel"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "mugav",
+          "base": "mugav",
+          "parts": [
+            {
+              "text": "mugav",
+              "meaning": "comfortable"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ei-ole", "ga"]
+    },
+    {
+      "id": "u05-l10-s14",
+      "et": "Kontsaga kingad on ilusad, aga tossud on mugavamad.",
+      "en": "Shoes with heels are pretty, but trainers are more comfortable.",
+      "words": [
+        {
+          "text": "Kontsaga",
+          "base": "konts",
+          "parts": [
+            {
+              "text": "Kontsa",
+              "meaning": "heel"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "kingad",
+          "base": "king",
+          "parts": [
+            {
+              "text": "kinga",
+              "meaning": "shoe"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilusad",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "tossud",
+          "base": "toss",
+          "parts": [
+            {
+              "text": "tossu",
+              "meaning": "trainer (shoe)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mugavamad",
+          "base": "mugavam",
+          "parts": [
+            {
+              "text": "mugavama",
+              "meaning": "more comfortable"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural", "ga", "comparison"]
+    },
+    {
+      "id": "u05-l10-s15",
+      "et": "Saapal on pikk pael.",
+      "en": "The boot has a long lace.",
+      "words": [
+        {
+          "text": "Saapal",
+          "base": "saabas",
+          "parts": [
+            {
+              "text": "Saapa",
+              "meaning": "boot"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "pael",
+          "base": "pael",
+          "parts": [
+            {
+              "text": "pael",
+              "meaning": "lace"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u05-l10-s16",
+      "et": "Pael on kulunud, mul on vaja uut paela.",
+      "en": "The lace is worn out, I need a new lace.",
+      "words": [
+        {
+          "text": "Pael",
+          "base": "pael",
+          "parts": [
+            {
+              "text": "Pael",
+              "meaning": "lace"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kulunud",
+          "base": "kulunud",
+          "parts": [
+            {
+              "text": "kulunud",
+              "meaning": "worn out"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "paela",
+          "base": "pael",
+          "parts": [
+            {
+              "text": "paela",
+              "meaning": "lace",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "mul-on", "vaja"]
+    },
+    {
+      "id": "u05-l10-s17",
+      "et": "Mustad paelad on paremad kui valged.",
+      "en": "The black laces are better than the white ones.",
+      "words": [
+        {
+          "text": "Mustad",
+          "base": "must",
+          "parts": [
+            {
+              "text": "Musta",
+              "meaning": "dirty"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "paelad",
+          "base": "pael",
+          "parts": [
+            {
+              "text": "paela",
+              "meaning": "lace"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "paremad",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parema",
+              "meaning": "better"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "valged",
+          "base": "valge",
+          "parts": [
+            {
+              "text": "valge",
+              "meaning": "white"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural", "comparison"]
+    },
+    {
+      "id": "u05-l10-s18",
+      "et": "Õhtul kannan pidžaamat ja susse.",
+      "en": "In the evening I wear pyjamas and slippers.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kannan",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pidžaamat",
+          "base": "pidžaama",
+          "parts": [
+            {
+              "text": "pidžaama",
+              "meaning": "pyjamas"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "susse",
+          "base": "suss",
+          "parts": [
+            {
+              "text": "suss",
+              "meaning": "slipper"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l10-s19",
+      "et": "Hommikul kannan hommikumantlit ja susse.",
+      "en": "In the morning I wear a dressing gown and slippers.",
+      "words": [
+        {
+          "text": "Hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "Hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kannan",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hommikumantlit",
+          "base": "hommikumantel",
+          "parts": [
+            {
+              "text": "hommikumantli",
+              "meaning": "dressing gown"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "susse",
+          "base": "suss",
+          "parts": [
+            {
+              "text": "suss",
+              "meaning": "slipper"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l10-s20",
+      "et": "Pidžaama ja hommikumantel on pehmed.",
+      "en": "The pyjamas and the dressing gown are soft.",
+      "words": [
+        {
+          "text": "Pidžaama",
+          "base": "pidžaama",
+          "parts": [
+            {
+              "text": "Pidžaama",
+              "meaning": "pyjamas"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hommikumantel",
+          "base": "hommikumantel",
+          "parts": [
+            {
+              "text": "hommikumantel",
+              "meaning": "dressing gown"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pehmed",
+          "base": "pehme",
+          "parts": [
+            {
+              "text": "pehme",
+              "meaning": "soft"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u05-l10-s21",
+      "et": "Mu sussid on kulunud, aga väga mugavad.",
+      "en": "My slippers are worn out, but very comfortable.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sussid",
+          "base": "suss",
+          "parts": [
+            {
+              "text": "sussi",
+              "meaning": "slipper"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kulunud",
+          "base": "kulunud",
+          "parts": [
+            {
+              "text": "kulunud",
+              "meaning": "worn out"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "mugavad",
+          "base": "mugav",
+          "parts": [
+            {
+              "text": "mugava",
+              "meaning": "comfortable"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "plural"]
+    },
+    {
+      "id": "u05-l10-s22",
+      "et": "Ma ostan vanaemale pidžaama ja hommikumantli.",
+      "en": "I'm buying Grandma pyjamas and a dressing gown.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vanaemale",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "vanaema",
+              "meaning": "grandmother"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "pidžaama",
+          "base": "pidžaama",
+          "parts": [
+            {
+              "text": "pidžaama",
+              "meaning": "pyjamas (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hommikumantli",
+          "base": "hommikumantel",
+          "parts": [
+            {
+              "text": "hommikumantli",
+              "meaning": "dressing gown (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "compounds", "conj-basic", "present", "case-motion", "total-object"]
+    },
+    {
+      "id": "u05-l10-s23",
+      "et": "Jopel on kapuuts ja kõrge krae.",
+      "en": "The jacket has a hood and a high collar.",
+      "words": [
+        {
+          "text": "Jopel",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "Jope",
+              "meaning": "jacket"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kapuuts",
+          "base": "kapuuts",
+          "parts": [
+            {
+              "text": "kapuuts",
+              "meaning": "hood"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kõrge",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "kõrge",
+              "meaning": "high"
+            }
+          ]
+        },
+        {
+          "text": "krae",
+          "base": "krae",
+          "parts": [
+            {
+              "text": "krae",
+              "meaning": "collar"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u05-l10-s24",
+      "et": "Kapuuts on soe ja krae on pehme.",
+      "en": "The hood is warm and the collar is soft.",
+      "words": [
+        {
+          "text": "Kapuuts",
+          "base": "kapuuts",
+          "parts": [
+            {
+              "text": "Kapuuts",
+              "meaning": "hood"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "krae",
+          "base": "krae",
+          "parts": [
+            {
+              "text": "krae",
+              "meaning": "collar"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pehme",
+          "base": "pehme",
+          "parts": [
+            {
+              "text": "pehme",
+              "meaning": "soft"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u05-l10-s25",
+      "et": "Mantlil ei ole kapuutsi, aga krae on suur.",
+      "en": "The coat has no hood, but the collar is big.",
+      "words": [
+        {
+          "text": "Mantlil",
+          "base": "mantel",
+          "parts": [
+            {
+              "text": "Mantli",
+              "meaning": "coat"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kapuutsi",
+          "base": "kapuuts",
+          "parts": [
+            {
+              "text": "kapuutsi",
+              "meaning": "hood",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "krae",
+          "base": "krae",
+          "parts": [
+            {
+              "text": "krae",
+              "meaning": "collar"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ei-ole", "conj-basic", "case-where", "part-neg"]
+    }
+  ]
+}

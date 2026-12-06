@@ -1630,6 +1630,539 @@
       ],
       "patterns": ["olema", "conj-basic", "part-object", "mul-on", "plural", "part-plural", "vaja"],
       "audio": "0ead9323052460e0.mp3"
+    },
+    {
+      "id": "u05-l03-s19",
+      "et": "Proovikabiin on vaba, ma proovin seal kleiti.",
+      "en": "The fitting room is free, I'm trying on a dress there.",
+      "words": [
+        {
+          "text": "Proovikabiin",
+          "base": "proovikabiin",
+          "parts": [
+            {
+              "text": "Proovikabiin",
+              "meaning": "fitting room"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaba",
+          "base": "vaba",
+          "parts": [
+            {
+              "text": "vaba",
+              "meaning": "free"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "proovin",
+          "base": "proovima",
+          "parts": [
+            {
+              "text": "proovi",
+              "meaning": "try (on)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "kleiti",
+          "base": "kleit",
+          "parts": [
+            {
+              "text": "kleiti",
+              "meaning": "dress",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object", "place-adverbs"]
+    },
+    {
+      "id": "u05-l03-s20",
+      "et": "Proovikabiinis on suur peegel.",
+      "en": "There's a big mirror in the fitting room.",
+      "words": [
+        {
+          "text": "Proovikabiinis",
+          "base": "proovikabiin",
+          "parts": [
+            {
+              "text": "Proovikabiini",
+              "meaning": "fitting room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "peegel",
+          "base": "peegel",
+          "parts": [
+            {
+              "text": "peegel",
+              "meaning": "mirror"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u05-l03-s21",
+      "et": "Ma vaatan peeglist uut kostüümi.",
+      "en": "I'm looking at a new suit in the mirror.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "peeglist",
+          "base": "peegel",
+          "parts": [
+            {
+              "text": "peegli",
+              "meaning": "mirror"
+            },
+            {
+              "text": "st",
+              "meaning": "in (from)",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kostüümi",
+          "base": "kostüüm",
+          "parts": [
+            {
+              "text": "kostüümi",
+              "meaning": "suit (women's)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "part-object"]
+    },
+    {
+      "id": "u05-l03-s22",
+      "et": "Kostüüm on hall ja jakk on must.",
+      "en": "The suit is grey and the jacket is black.",
+      "words": [
+        {
+          "text": "Kostüüm",
+          "base": "kostüüm",
+          "parts": [
+            {
+              "text": "Kostüüm",
+              "meaning": "suit (women's)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hall",
+          "base": "hall",
+          "parts": [
+            {
+              "text": "hall",
+              "meaning": "grey"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jakk",
+          "base": "jakk",
+          "parts": [
+            {
+              "text": "jakk",
+              "meaning": "jacket"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "must",
+          "base": "must",
+          "parts": [
+            {
+              "text": "must",
+              "meaning": "dirty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u05-l03-s23",
+      "et": "Müüja mõõdab, mis suurus mul on.",
+      "en": "The shop assistant measures what size I am.",
+      "words": [
+        {
+          "text": "Müüja",
+          "base": "müüja",
+          "parts": [
+            {
+              "text": "Müüja",
+              "meaning": "shop assistant"
+            }
+          ]
+        },
+        {
+          "text": "mõõdab",
+          "base": "mõõtma",
+          "parts": [
+            {
+              "text": "mõõda",
+              "meaning": "measure, try on"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "suurus",
+          "base": "suurus",
+          "parts": [
+            {
+              "text": "suurus",
+              "meaning": "size"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "mul-on", "person-words"]
+    },
+    {
+      "id": "u05-l03-s24",
+      "et": "Ma mõõdan jakki ja kostüümi proovikabiinis.",
+      "en": "I'm trying on the jacket and the suit in the fitting room.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mõõdan",
+          "base": "mõõtma",
+          "parts": [
+            {
+              "text": "mõõda",
+              "meaning": "measure, try on"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jakki",
+          "base": "jakk",
+          "parts": [
+            {
+              "text": "jakki",
+              "meaning": "jacket",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kostüümi",
+          "base": "kostüüm",
+          "parts": [
+            {
+              "text": "kostüümi",
+              "meaning": "suit (women's)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "proovikabiinis",
+          "base": "proovikabiin",
+          "parts": [
+            {
+              "text": "proovikabiini",
+              "meaning": "fitting room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u05-l03-s25",
+      "et": "Ma mõõtsin jakki, see on hea.",
+      "en": "I tried on the jacket, it's good.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mõõtsin",
+          "base": "mõõtma",
+          "parts": [
+            {
+              "text": "mõõt",
+              "meaning": "measure, try on"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jakki",
+          "base": "jakk",
+          "parts": [
+            {
+              "text": "jakki",
+              "meaning": "jacket",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object", "past"]
     }
   ]
 }

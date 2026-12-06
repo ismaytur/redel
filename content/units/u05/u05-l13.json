@@ -1,0 +1,1683 @@
+{
+  "id": "u05-l13",
+  "sentences": [
+    {
+      "id": "u05-l13-s01",
+      "et": "Mu jope lukk on katki.",
+      "en": "The zip on my jacket is broken.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jope",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket"
+            }
+          ]
+        },
+        {
+          "text": "lukk",
+          "base": "lukk",
+          "parts": [
+            {
+              "text": "lukk",
+              "meaning": "zip, lock"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron"]
+    },
+    {
+      "id": "u05-l13-s02",
+      "et": "Ma viin jope rätsepale.",
+      "en": "I'm taking the jacket to the tailor.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "viin",
+          "base": "viima",
+          "parts": [
+            {
+              "text": "vii",
+              "meaning": "take (somewhere)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jope",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "rätsepale",
+          "base": "rätsep",
+          "parts": [
+            {
+              "text": "rätsepa",
+              "meaning": "tailor"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "total-object"]
+    },
+    {
+      "id": "u05-l13-s03",
+      "et": "Rätsep parandab luku ja nööbi.",
+      "en": "The tailor repairs the zip and the button.",
+      "words": [
+        {
+          "text": "Rätsep",
+          "base": "rätsep",
+          "parts": [
+            {
+              "text": "Rätsep",
+              "meaning": "tailor"
+            }
+          ]
+        },
+        {
+          "text": "parandab",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "repair"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "luku",
+          "base": "lukk",
+          "parts": [
+            {
+              "text": "luku",
+              "meaning": "zip (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nööbi",
+          "base": "nööp",
+          "parts": [
+            {
+              "text": "nööbi",
+              "meaning": "button (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "total-object"]
+    },
+    {
+      "id": "u05-l13-s04",
+      "et": "Saapad on katki, ma viin need kingsepale.",
+      "en": "The boots are broken, I'm taking them to the shoemaker.",
+      "words": [
+        {
+          "text": "Saapad",
+          "base": "saabas",
+          "parts": [
+            {
+              "text": "Saapa",
+              "meaning": "boot"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "viin",
+          "base": "viima",
+          "parts": [
+            {
+              "text": "vii",
+              "meaning": "take (somewhere)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "nee",
+              "meaning": "these, them (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kingsepale",
+          "base": "kingsepp",
+          "parts": [
+            {
+              "text": "kingsepa",
+              "meaning": "shoemaker"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "case-motion", "plural", "total-object"]
+    },
+    {
+      "id": "u05-l13-s05",
+      "et": "Kingsepp parandas saapad kiiresti.",
+      "en": "The shoemaker repaired the boots quickly.",
+      "words": [
+        {
+          "text": "Kingsepp",
+          "base": "kingsepp",
+          "parts": [
+            {
+              "text": "Kingsepp",
+              "meaning": "shoemaker"
+            }
+          ]
+        },
+        {
+          "text": "parandas",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "repair"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "saapad",
+          "base": "saabas",
+          "parts": [
+            {
+              "text": "saapa",
+              "meaning": "boots (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "plural", "adverbs", "past", "total-object"]
+    },
+    {
+      "id": "u05-l13-s06",
+      "et": "Rätsep ja kingsepp töötavad samas majas.",
+      "en": "The tailor and the shoemaker work in the same building.",
+      "words": [
+        {
+          "text": "Rätsep",
+          "base": "rätsep",
+          "parts": [
+            {
+              "text": "Rätsep",
+              "meaning": "tailor"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kingsepp",
+          "base": "kingsepp",
+          "parts": [
+            {
+              "text": "kingsepp",
+              "meaning": "shoemaker"
+            }
+          ]
+        },
+        {
+          "text": "töötavad",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "samas",
+          "base": "sama",
+          "parts": [
+            {
+              "text": "sama",
+              "meaning": "same"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "majas",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "comparison-equal"]
+    },
+    {
+      "id": "u05-l13-s07",
+      "et": "Mantli lukk on jälle katki.",
+      "en": "The coat's zip is broken again.",
+      "words": [
+        {
+          "text": "Mantli",
+          "base": "mantel",
+          "parts": [
+            {
+              "text": "Mantli",
+              "meaning": "coat's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lukk",
+          "base": "lukk",
+          "parts": [
+            {
+              "text": "lukk",
+              "meaning": "zip, lock"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u05-l13-s08",
+      "et": "Särgil on suur plekk.",
+      "en": "There's a big stain on the shirt.",
+      "words": [
+        {
+          "text": "Särgil",
+          "base": "särk",
+          "parts": [
+            {
+              "text": "Särgi",
+              "meaning": "shirt"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "plekk",
+          "base": "plekk",
+          "parts": [
+            {
+              "text": "plekk",
+              "meaning": "stain"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u05-l13-s09",
+      "et": "Pesula puhastab särgi ja ülikonna.",
+      "en": "The dry cleaner's cleans the shirt and the suit.",
+      "words": [
+        {
+          "text": "Pesula",
+          "base": "pesula",
+          "parts": [
+            {
+              "text": "Pesula",
+              "meaning": "dry cleaner's, laundry"
+            }
+          ]
+        },
+        {
+          "text": "puhastab",
+          "base": "puhastama",
+          "parts": [
+            {
+              "text": "puhasta",
+              "meaning": "clean"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "särgi",
+          "base": "särk",
+          "parts": [
+            {
+              "text": "särgi",
+              "meaning": "shirt (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ülikonna",
+          "base": "ülikond",
+          "parts": [
+            {
+              "text": "ülikonna",
+              "meaning": "suit (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "total-object"]
+    },
+    {
+      "id": "u05-l13-s10",
+      "et": "Kas te saaksite selle pleki puhastada?",
+      "en": "Could you clean this stain?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "saaksite",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "ksite",
+              "meaning": "you would",
+              "label": ["cond", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pleki",
+          "base": "plekk",
+          "parts": [
+            {
+              "text": "pleki",
+              "meaning": "stain (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "puhastada",
+          "base": "puhastama",
+          "parts": [
+            {
+              "text": "puhasta",
+              "meaning": "clean"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "present",
+        "demonstratives",
+        "da-inf",
+        "total-object",
+        "cond-polite"
+      ]
+    },
+    {
+      "id": "u05-l13-s11",
+      "et": "Pleki pärast viisin kleidi pesulasse.",
+      "en": "Because of the stain I took the dress to the dry cleaner's.",
+      "words": [
+        {
+          "text": "Pleki",
+          "base": "plekk",
+          "parts": [
+            {
+              "text": "Pleki",
+              "meaning": "stain",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "viisin",
+          "base": "viima",
+          "parts": [
+            {
+              "text": "vii",
+              "meaning": "take (somewhere)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kleidi",
+          "base": "kleit",
+          "parts": [
+            {
+              "text": "kleidi",
+              "meaning": "dress (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pesulasse",
+          "base": "pesula",
+          "parts": [
+            {
+              "text": "pesula",
+              "meaning": "dry cleaner's, laundry"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "enne-parast", "past", "total-object"]
+    },
+    {
+      "id": "u05-l13-s12",
+      "et": "Puhasta oma kingad enne pidu!",
+      "en": "Clean your shoes before the party!",
+      "words": [
+        {
+          "text": "Puhasta",
+          "base": "puhastama",
+          "parts": [
+            {
+              "text": "Puhasta",
+              "meaning": "clean",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "kingad",
+          "base": "king",
+          "parts": [
+            {
+              "text": "kinga",
+              "meaning": "shoes (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "enne",
+          "base": "enne",
+          "parts": [
+            {
+              "text": "enne",
+              "meaning": "before"
+            }
+          ]
+        },
+        {
+          "text": "pidu",
+          "base": "pidu",
+          "parts": [
+            {
+              "text": "pidu",
+              "meaning": "party"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "plural", "oma", "enne-parast", "total-object", "imperative"]
+    },
+    {
+      "id": "u05-l13-s13",
+      "et": "Pesulas oli palju kliente.",
+      "en": "There were lots of customers at the dry cleaner's.",
+      "words": [
+        {
+          "text": "Pesulas",
+          "base": "pesula",
+          "parts": [
+            {
+              "text": "Pesula",
+              "meaning": "dry cleaner's, laundry"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "kliente",
+          "base": "klient",
+          "parts": [
+            {
+              "text": "klient",
+              "meaning": "customer"
+            },
+            {
+              "text": "e",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural", "past"]
+    },
+    {
+      "id": "u05-l13-s14",
+      "et": "Ma broneerisin aja fotograafi juurde.",
+      "en": "I booked an appointment with a photographer.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "broneerisin",
+          "base": "broneerima",
+          "parts": [
+            {
+              "text": "broneeri",
+              "meaning": "book"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "aja",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time, appointment",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "fotograafi",
+          "base": "fotograaf",
+          "parts": [
+            {
+              "text": "fotograafi",
+              "meaning": "photographer's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "postpositions", "past"]
+    },
+    {
+      "id": "u05-l13-s15",
+      "et": "Fotograaf tegi minust ilusa pildi.",
+      "en": "The photographer took a nice picture of me.",
+      "words": [
+        {
+          "text": "Fotograaf",
+          "base": "fotograaf",
+          "parts": [
+            {
+              "text": "Fotograaf",
+              "meaning": "photographer"
+            }
+          ]
+        },
+        {
+          "text": "tegi",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tegi",
+              "meaning": "did, made",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of tegema"
+            }
+          ]
+        },
+        {
+          "text": "minust",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "st",
+              "meaning": "of, from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "ilusa",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pildi",
+          "base": "pilt",
+          "parts": [
+            {
+              "text": "pildi",
+              "meaning": "picture (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "pron-cases", "past", "total-object"]
+    },
+    {
+      "id": "u05-l13-s16",
+      "et": "Kosmeetik teeb mulle maniküüri.",
+      "en": "The beautician is doing my manicure.",
+      "words": [
+        {
+          "text": "Kosmeetik",
+          "base": "kosmeetik",
+          "parts": [
+            {
+              "text": "Kosmeetik",
+              "meaning": "beautician"
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "maniküüri",
+          "base": "maniküür",
+          "parts": [
+            {
+              "text": "maniküüri",
+              "meaning": "manicure",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u05-l13-s17",
+      "et": "Õde käis kosmeetiku juures maniküüri tegemas.",
+      "en": "My sister went to the beautician's for a manicure.",
+      "words": [
+        {
+          "text": "Õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "Õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "käis",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kosmeetiku",
+          "base": "kosmeetik",
+          "parts": [
+            {
+              "text": "kosmeetiku",
+              "meaning": "beautician's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        },
+        {
+          "text": "maniküüri",
+          "base": "maniküür",
+          "parts": [
+            {
+              "text": "maniküüri",
+              "meaning": "manicure",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tegemas",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tege",
+              "meaning": "do, make"
+            },
+            {
+              "text": "mas",
+              "meaning": "(go and) do",
+              "label": ["mas"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "postpositions", "mas", "past"]
+    },
+    {
+      "id": "u05-l13-s18",
+      "et": "Fotograaf, kosmeetik ja juuksur töötavad samas majas.",
+      "en": "The photographer, the beautician and the hairdresser work in the same building.",
+      "words": [
+        {
+          "text": "Fotograaf",
+          "base": "fotograaf",
+          "parts": [
+            {
+              "text": "Fotograaf",
+              "meaning": "photographer"
+            }
+          ]
+        },
+        {
+          "text": "kosmeetik",
+          "base": "kosmeetik",
+          "parts": [
+            {
+              "text": "kosmeetik",
+              "meaning": "beautician"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "juuksur",
+          "base": "juuksur",
+          "parts": [
+            {
+              "text": "juuksur",
+              "meaning": "hairdresser"
+            }
+          ]
+        },
+        {
+          "text": "töötavad",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "samas",
+          "base": "sama",
+          "parts": [
+            {
+              "text": "sama",
+              "meaning": "same"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "majas",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "comparison-equal"]
+    },
+    {
+      "id": "u05-l13-s19",
+      "et": "Maniküür maksab kakskümmend eurot.",
+      "en": "A manicure costs twenty euros.",
+      "words": [
+        {
+          "text": "Maniküür",
+          "base": "maniküür",
+          "parts": [
+            {
+              "text": "Maniküür",
+              "meaning": "manicure"
+            }
+          ]
+        },
+        {
+          "text": "maksab",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kakskümmend",
+          "base": "kakskümmend",
+          "parts": [
+            {
+              "text": "kakskümmend",
+              "meaning": "twenty"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number"]
+    },
+    {
+      "id": "u05-l13-s20",
+      "et": "Telefon on katki ja laadija ka.",
+      "en": "The phone is broken and so is the charger.",
+      "words": [
+        {
+          "text": "Telefon",
+          "base": "telefon",
+          "parts": [
+            {
+              "text": "Telefon",
+              "meaning": "phone"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "laadija",
+          "base": "laadija",
+          "parts": [
+            {
+              "text": "laadija",
+              "meaning": "charger"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u05-l13-s21",
+      "et": "Ma laadin telefoni iga õhtu.",
+      "en": "I charge my phone every evening.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "laadin",
+          "base": "laadima",
+          "parts": [
+            {
+              "text": "laadi",
+              "meaning": "charge"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "telefoni",
+          "base": "telefon",
+          "parts": [
+            {
+              "text": "telefoni",
+              "meaning": "phone",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "õhtu",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object"]
+    },
+    {
+      "id": "u05-l13-s22",
+      "et": "Mul on vaja uut laadijat.",
+      "en": "I need a new charger.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "laadijat",
+          "base": "laadija",
+          "parts": [
+            {
+              "text": "laadija",
+              "meaning": "charger"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "mul-on", "vaja"]
+    },
+    {
+      "id": "u05-l13-s23",
+      "et": "Ma laadisin telefoni, aga see ei tööta.",
+      "en": "I charged the phone, but it doesn't work.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "laadisin",
+          "base": "laadima",
+          "parts": [
+            {
+              "text": "laadi",
+              "meaning": "charge"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "telefoni",
+          "base": "telefon",
+          "parts": [
+            {
+              "text": "telefoni",
+              "meaning": "phone",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tööta",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "neg-verb", "part-neg", "past"]
+    },
+    {
+      "id": "u05-l13-s24",
+      "et": "Laadija on laual, laadi telefoni!",
+      "en": "The charger is on the table, charge the phone!",
+      "words": [
+        {
+          "text": "Laadija",
+          "base": "laadija",
+          "parts": [
+            {
+              "text": "Laadija",
+              "meaning": "charger"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "laual",
+          "base": "laud",
+          "parts": [
+            {
+              "text": "laua",
+              "meaning": "table"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "laadi",
+          "base": "laadima",
+          "parts": [
+            {
+              "text": "laadi",
+              "meaning": "charge",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "telefoni",
+          "base": "telefon",
+          "parts": [
+            {
+              "text": "telefoni",
+              "meaning": "phone",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "part-object", "imperative"]
+    }
+  ]
+}

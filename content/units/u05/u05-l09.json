@@ -3,36 +3,32 @@
   "sentences": [
     {
       "id": "u05-l09-s01",
-      "et": "Tere! Kas see on Tööbüroo?",
-      "en": "Hello! Is this the Job Office?",
+      "et": "Minu lemmikud on t-särk ja pusa.",
+      "en": "My favourites are a T-shirt and a hoodie.",
       "words": [
         {
-          "text": "Tere",
-          "base": "tere",
+          "text": "Minu",
+          "base": "mina",
           "parts": [
             {
-              "text": "Tere",
-              "meaning": "hello"
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "Kas",
-          "base": "kas",
+          "text": "lemmikud",
+          "base": "lemmik",
           "parts": [
             {
-              "text": "Kas",
-              "meaning": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "text": "see",
-          "base": "see",
-          "parts": [
+              "text": "lemmiku",
+              "meaning": "favourite"
+            },
             {
-              "text": "see",
-              "meaning": "this, it"
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         },
@@ -49,188 +45,55 @@
           ]
         },
         {
-          "text": "Tööbüroo",
-          "base": "Tööbüroo",
-          "name": true,
+          "text": "t-särk",
+          "base": "t-särk",
           "parts": [
             {
-              "text": "Tööbüroo",
-              "meaning": "the Job Office"
+              "text": "t-särk",
+              "meaning": "T-shirt"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pusa",
+          "base": "pusa",
+          "parts": [
+            {
+              "text": "pusa",
+              "meaning": "hoodie"
             }
           ]
         }
       ],
-      "patterns": ["olema", "questions"],
-      "audio": "e1ea2688092eb8b2.mp3"
+      "patterns": ["olema", "genitive-pron", "conj-basic", "plural"]
     },
     {
       "id": "u05-l09-s02",
-      "et": "Jah, tere! Kuidas ma saan teid aidata?",
-      "en": "Yes, hello! How can I help you?",
+      "et": "Pusal on suur tasku.",
+      "en": "The hoodie has a big pocket.",
       "words": [
         {
-          "text": "Jah",
-          "base": "jah",
+          "text": "Pusal",
+          "base": "pusa",
           "parts": [
             {
-              "text": "Jah",
-              "meaning": "yes"
-            }
-          ]
-        },
-        {
-          "text": "tere",
-          "base": "tere",
-          "parts": [
-            {
-              "text": "tere",
-              "meaning": "hello"
-            }
-          ]
-        },
-        {
-          "text": "Kuidas",
-          "base": "kuidas",
-          "parts": [
-            {
-              "text": "Kuidas",
-              "meaning": "how"
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "saan",
-          "base": "saama",
-          "parts": [
-            {
-              "text": "saa",
-              "meaning": "get"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "teid",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "teid",
-              "meaning": "you (object)",
-              "label": ["pl", "part"],
-              "note": "partitive of teie"
-            }
-          ]
-        },
-        {
-          "text": "aidata",
-          "base": "aitama",
-          "parts": [
-            {
-              "text": "aida",
-              "meaning": "help"
-            },
-            {
-              "text": "ta",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "questions", "present", "part-object", "da-inf", "pron-cases"],
-      "audio": "f59936ffdb0a2822.mp3"
-    },
-    {
-      "id": "u05-l09-s03",
-      "et": "Ma helistan, et küsida, kas teil on vabu töökohti.",
-      "en": "I'm calling to ask whether you have any vacancies.",
-      "words": [
-        {
-          "text": "Ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "helistan",
-          "base": "helistama",
-          "parts": [
-            {
-              "text": "helista",
-              "meaning": "call, phone"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "et",
-          "base": "et",
-          "parts": [
-            {
-              "text": "et",
-              "meaning": "that"
-            }
-          ]
-        },
-        {
-          "text": "küsida",
-          "base": "küsima",
-          "parts": [
-            {
-              "text": "küsi",
-              "meaning": "ask"
-            },
-            {
-              "text": "da",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
-        },
-        {
-          "text": "kas",
-          "base": "kas",
-          "parts": [
-            {
-              "text": "kas",
-              "meaning": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "text": "teil",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "tei",
-              "meaning": "you (plural, polite)"
+              "text": "Pusa",
+              "meaning": "hoodie"
             },
             {
               "text": "l",
-              "meaning": "at",
-              "label": ["pl", "ad"]
+              "meaning": "at, on (has)",
+              "label": ["ad"]
             }
           ]
         },
@@ -243,725 +106,6 @@
               "meaning": "is",
               "label": ["3sg"],
               "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "vabu",
-          "base": "vaba",
-          "parts": [
-            {
-              "text": "vab",
-              "meaning": "free"
-            },
-            {
-              "text": "u",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
-            }
-          ]
-        },
-        {
-          "text": "töökohti",
-          "base": "töökoht",
-          "parts": [
-            {
-              "text": "töökoht",
-              "meaning": "job, workplace"
-            },
-            {
-              "text": "i",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
-            }
-          ]
-        }
-      ],
-      "patterns": [
-        "pronouns",
-        "olema",
-        "compounds",
-        "present",
-        "part-object",
-        "mul-on",
-        "plural",
-        "part-plural",
-        "conj-et"
-      ],
-      "audio": "c8de8d8df640e2b9.mp3"
-    },
-    {
-      "id": "u05-l09-s04",
-      "et": "Jah, meil on praegu mõned vabad töökohad.",
-      "en": "Yes, we have some vacancies at the moment.",
-      "words": [
-        {
-          "text": "Jah",
-          "base": "jah",
-          "parts": [
-            {
-              "text": "Jah",
-              "meaning": "yes"
-            }
-          ]
-        },
-        {
-          "text": "meil",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "mei",
-              "meaning": "we, us"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["pl", "ad"]
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "praegu",
-          "base": "praegu",
-          "parts": [
-            {
-              "text": "praegu",
-              "meaning": "now, at the moment"
-            }
-          ]
-        },
-        {
-          "text": "mõned",
-          "base": "mõni",
-          "parts": [
-            {
-              "text": "mõne",
-              "meaning": "some"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "vabad",
-          "base": "vaba",
-          "parts": [
-            {
-              "text": "vaba",
-              "meaning": "free"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "töökohad",
-          "base": "töökoht",
-          "parts": [
-            {
-              "text": "töökoha",
-              "meaning": "job, workplace"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "compounds", "mul-on", "plural"],
-      "audio": "f34926be33cc3393.mp3"
-    },
-    {
-      "id": "u05-l09-s05",
-      "et": "Kus need töökohad asuvad?",
-      "en": "Where are these jobs?",
-      "words": [
-        {
-          "text": "Kus",
-          "base": "kus",
-          "parts": [
-            {
-              "text": "Kus",
-              "meaning": "where"
-            }
-          ]
-        },
-        {
-          "text": "need",
-          "base": "see",
-          "parts": [
-            {
-              "text": "nee",
-              "meaning": "this"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "töökohad",
-          "base": "töökoht",
-          "parts": [
-            {
-              "text": "töökoha",
-              "meaning": "job, workplace"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "asuvad",
-          "base": "asuma",
-          "parts": [
-            {
-              "text": "asu",
-              "meaning": "be located"
-            },
-            {
-              "text": "vad",
-              "meaning": "they",
-              "label": ["3pl"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["questions", "compounds", "present", "plural"],
-      "audio": "35424f3ada7c529d.mp3"
-    },
-    {
-      "id": "u05-l09-s06",
-      "et": "Kõik töökohad asuvad Tallinnas, muid töökohti meil ei ole.",
-      "en": "All the jobs are in Tallinn, we don't have other jobs.",
-      "words": [
-        {
-          "text": "Kõik",
-          "base": "kõik",
-          "parts": [
-            {
-              "text": "Kõik",
-              "meaning": "everything, all"
-            }
-          ]
-        },
-        {
-          "text": "töökohad",
-          "base": "töökoht",
-          "parts": [
-            {
-              "text": "töökoha",
-              "meaning": "job, workplace"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "asuvad",
-          "base": "asuma",
-          "parts": [
-            {
-              "text": "asu",
-              "meaning": "be located"
-            },
-            {
-              "text": "vad",
-              "meaning": "they",
-              "label": ["3pl"]
-            }
-          ]
-        },
-        {
-          "text": "Tallinnas",
-          "base": "Tallinn",
-          "name": true,
-          "parts": [
-            {
-              "text": "Tallinna",
-              "meaning": "Tallinn"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        },
-        {
-          "text": "muid",
-          "base": "muu",
-          "parts": [
-            {
-              "text": "mu",
-              "meaning": "other"
-            },
-            {
-              "text": "id",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
-            }
-          ]
-        },
-        {
-          "text": "töökohti",
-          "base": "töökoht",
-          "parts": [
-            {
-              "text": "töökoht",
-              "meaning": "job, workplace"
-            },
-            {
-              "text": "i",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
-            }
-          ]
-        },
-        {
-          "text": "meil",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "mei",
-              "meaning": "we, us"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["pl", "ad"]
-            }
-          ]
-        },
-        {
-          "text": "ei",
-          "base": "ei",
-          "parts": [
-            {
-              "text": "ei",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "ole",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ole",
-              "meaning": "be",
-              "label": ["neg"]
-            }
-          ]
-        }
-      ],
-      "patterns": [
-        "ei-ole",
-        "compounds",
-        "present",
-        "case-where",
-        "mul-on",
-        "part-neg",
-        "plural",
-        "part-plural",
-        "indefinite"
-      ],
-      "audio": "a41738f425517eb4.mp3"
-    },
-    {
-      "id": "u05-l09-s07",
-      "et": "Millised on teie töötingimused?",
-      "en": "What are your working conditions?",
-      "words": [
-        {
-          "text": "Millised",
-          "base": "milline",
-          "parts": [
-            {
-              "text": "Millise",
-              "meaning": "which, what kind"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "teie",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "teie",
-              "meaning": "your (plural, polite)",
-              "label": ["pl", "gen"]
-            }
-          ]
-        },
-        {
-          "text": "töötingimused",
-          "base": "töötingimus",
-          "parts": [
-            {
-              "text": "töö",
-              "meaning": "work"
-            },
-            {
-              "text": "tingimuse",
-              "meaning": "condition"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "questions", "genitive-pron", "plural", "q-cases"],
-      "audio": "fe1484b2c974a32e.mp3"
-    },
-    {
-      "id": "u05-l09-s08",
-      "et": "Töötingimused on head: tööaeg on kaheksast viieni.",
-      "en": "The working conditions are good: the working hours are from eight to five.",
-      "words": [
-        {
-          "text": "Töötingimused",
-          "base": "töötingimus",
-          "parts": [
-            {
-              "text": "Töö",
-              "meaning": "work"
-            },
-            {
-              "text": "tingimuse",
-              "meaning": "condition"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "head",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "hea",
-              "meaning": "good"
-            },
-            {
-              "text": "d",
-              "meaning": "(a wish)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "tööaeg",
-          "base": "tööaeg",
-          "parts": [
-            {
-              "text": "tööaeg",
-              "meaning": "working hours"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "kaheksast",
-          "base": "kaheksa",
-          "parts": [
-            {
-              "text": "kaheksa",
-              "meaning": "eight"
-            },
-            {
-              "text": "st",
-              "meaning": "from",
-              "label": ["el"]
-            }
-          ]
-        },
-        {
-          "text": "viieni",
-          "base": "viis",
-          "parts": [
-            {
-              "text": "viie",
-              "meaning": "five"
-            },
-            {
-              "text": "ni",
-              "meaning": "until",
-              "label": ["ter"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "case-motion", "numbers", "ni", "plural"],
-      "audio": "81c470667b23609e.mp3"
-    },
-    {
-      "id": "u05-l09-s09",
-      "et": "Kas te saaksite töötingimused mulle e-postiga saata?",
-      "en": "Could you send me the working conditions by e-mail?",
-      "words": [
-        {
-          "text": "Kas",
-          "base": "kas",
-          "parts": [
-            {
-              "text": "Kas",
-              "meaning": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "text": "te",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "te",
-              "meaning": "you (plural, polite)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "saaksite",
-          "base": "saama",
-          "parts": [
-            {
-              "text": "saa",
-              "meaning": "can"
-            },
-            {
-              "text": "ksite",
-              "meaning": "you would",
-              "label": ["cond", "2pl"]
-            }
-          ]
-        },
-        {
-          "text": "töötingimused",
-          "base": "töötingimus",
-          "parts": [
-            {
-              "text": "töö",
-              "meaning": "work"
-            },
-            {
-              "text": "tingimuse",
-              "meaning": "conditions (whole object)"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "mulle",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "mu",
-              "meaning": "I, me"
-            },
-            {
-              "text": "lle",
-              "meaning": "to",
-              "label": ["all"]
-            }
-          ]
-        },
-        {
-          "text": "e-postiga",
-          "base": "e-post",
-          "parts": [
-            {
-              "text": "e-posti",
-              "meaning": "e-mail"
-            },
-            {
-              "text": "ga",
-              "meaning": "with, by",
-              "label": ["kom"]
-            }
-          ]
-        },
-        {
-          "text": "saata",
-          "base": "saatma",
-          "parts": [
-            {
-              "text": "saat",
-              "meaning": "send"
-            },
-            {
-              "text": "a",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
-        }
-      ],
-      "patterns": [
-        "pronouns",
-        "questions",
-        "present",
-        "case-motion",
-        "plural",
-        "ga",
-        "da-inf",
-        "pron-cases",
-        "total-object",
-        "cond-polite"
-      ],
-      "audio": "4a8658d85f0055cb.mp3"
-    },
-    {
-      "id": "u05-l09-s10",
-      "et": "Jah, muidugi, see on võimalik.",
-      "en": "Yes, of course, that's possible.",
-      "words": [
-        {
-          "text": "Jah",
-          "base": "jah",
-          "parts": [
-            {
-              "text": "Jah",
-              "meaning": "yes"
-            }
-          ]
-        },
-        {
-          "text": "muidugi",
-          "base": "muidugi",
-          "parts": [
-            {
-              "text": "muidugi",
-              "meaning": "of course"
-            }
-          ]
-        },
-        {
-          "text": "see",
-          "base": "see",
-          "parts": [
-            {
-              "text": "see",
-              "meaning": "this, it"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "võimalik",
-          "base": "võimalik",
-          "parts": [
-            {
-              "text": "võimalik",
-              "meaning": "possible"
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema"],
-      "audio": "72865e06689d7458.mp3"
-    },
-    {
-      "id": "u05-l09-s11",
-      "et": "Kui suur on palk?",
-      "en": "How big is the salary?",
-      "words": [
-        {
-          "text": "Kui",
-          "base": "kui",
-          "parts": [
-            {
-              "text": "Kui",
-              "meaning": "how"
             }
           ]
         },
@@ -976,561 +120,46 @@
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "tasku",
+          "base": "tasku",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "palk",
-          "base": "palk",
-          "parts": [
-            {
-              "text": "palk",
-              "meaning": "pay, salary"
+              "text": "tasku",
+              "meaning": "pocket"
             }
           ]
         }
       ],
-      "patterns": ["olema", "questions"],
-      "audio": "cdf56426f8728212.mp3"
+      "patterns": ["olema", "case-where"]
     },
     {
-      "id": "u05-l09-s12",
-      "et": "Palk on paar tuhat eurot kuus, mitte vähem.",
-      "en": "The salary is a couple of thousand euros a month, not less.",
+      "id": "u05-l09-s03",
+      "et": "Minu t-särgil ei ole taskut.",
+      "en": "My T-shirt has no pocket.",
       "words": [
         {
-          "text": "Palk",
-          "base": "palk",
-          "parts": [
-            {
-              "text": "Palk",
-              "meaning": "pay, salary"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "paar",
-          "base": "paar",
-          "parts": [
-            {
-              "text": "paar",
-              "meaning": "a couple, two or three"
-            }
-          ]
-        },
-        {
-          "text": "tuhat",
-          "base": "tuhat",
-          "parts": [
-            {
-              "text": "tuhat",
-              "meaning": "thousand"
-            }
-          ]
-        },
-        {
-          "text": "eurot",
-          "base": "euro",
-          "parts": [
-            {
-              "text": "euro",
-              "meaning": "euro"
-            },
-            {
-              "text": "t",
-              "meaning": "(after a number)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "kuus",
-          "base": "kuus",
-          "parts": [
-            {
-              "text": "kuus",
-              "meaning": "six"
-            }
-          ]
-        },
-        {
-          "text": "mitte",
-          "base": "mitte",
-          "parts": [
-            {
-              "text": "mitte",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "vähem",
-          "base": "vähem",
-          "parts": [
-            {
-              "text": "vähem",
-              "meaning": "less"
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "numbers", "part-number"],
-      "audio": "1b2f152780a3c7f6.mp3"
-    },
-    {
-      "id": "u05-l09-s13",
-      "et": "Kas ma peaksin saatma oma CV?",
-      "en": "Should I send my CV?",
-      "words": [
-        {
-          "text": "Kas",
-          "base": "kas",
-          "parts": [
-            {
-              "text": "Kas",
-              "meaning": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "text": "ma",
+          "text": "Minu",
           "base": "mina",
           "parts": [
             {
-              "text": "ma",
-              "meaning": "I"
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "peaksin",
-          "base": "pidama",
+          "text": "t-särgil",
+          "base": "t-särk",
           "parts": [
             {
-              "text": "pea",
-              "meaning": "have to"
-            },
-            {
-              "text": "ksin",
-              "meaning": "I would",
-              "label": ["cond", "1sg"]
-            }
-          ]
-        },
-        {
-          "text": "saatma",
-          "base": "saatma",
-          "parts": [
-            {
-              "text": "saat",
-              "meaning": "send"
-            },
-            {
-              "text": "ma",
-              "meaning": "to",
-              "label": ["ma"]
-            }
-          ]
-        },
-        {
-          "text": "oma",
-          "base": "oma",
-          "parts": [
-            {
-              "text": "oma",
-              "meaning": "own"
-            }
-          ]
-        },
-        {
-          "text": "CV",
-          "base": "CV",
-          "parts": [
-            {
-              "text": "CV",
-              "meaning": "CV (whole object)"
-            }
-          ]
-        }
-      ],
-      "patterns": [
-        "pronouns",
-        "questions",
-        "present",
-        "oma",
-        "ma-inf",
-        "total-object",
-        "cond-polite"
-      ],
-      "audio": "f471b7105d0a6ba2.mp3"
-    },
-    {
-      "id": "u05-l09-s14",
-      "et": "Jah, saatke palun oma CV e-postiga.",
-      "en": "Yes, please send your CV by e-mail.",
-      "words": [
-        {
-          "text": "Jah",
-          "base": "jah",
-          "parts": [
-            {
-              "text": "Jah",
-              "meaning": "yes"
-            }
-          ]
-        },
-        {
-          "text": "saatke",
-          "base": "saatma",
-          "parts": [
-            {
-              "text": "saat",
-              "meaning": "send"
-            },
-            {
-              "text": "ke",
-              "meaning": "(you all) do!",
-              "label": ["imp", "2pl"]
-            }
-          ]
-        },
-        {
-          "text": "palun",
-          "base": "paluma",
-          "parts": [
-            {
-              "text": "palu",
-              "meaning": "ask"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ],
-          "note": "palun = please (literally: I ask)"
-        },
-        {
-          "text": "oma",
-          "base": "oma",
-          "parts": [
-            {
-              "text": "oma",
-              "meaning": "own"
-            }
-          ]
-        },
-        {
-          "text": "CV",
-          "base": "CV",
-          "parts": [
-            {
-              "text": "CV",
-              "meaning": "CV (whole object)"
-            }
-          ]
-        },
-        {
-          "text": "e-postiga",
-          "base": "e-post",
-          "parts": [
-            {
-              "text": "e-posti",
-              "meaning": "e-mail"
-            },
-            {
-              "text": "ga",
-              "meaning": "with, by",
-              "label": ["kom"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["present", "oma", "ga", "total-object", "imperative"],
-      "audio": "8fb345adb89925f5.mp3"
-    },
-    {
-      "id": "u05-l09-s15",
-      "et": "Mis kuupäeval ma saaksin alustada?",
-      "en": "On what date could I start?",
-      "words": [
-        {
-          "text": "Mis",
-          "base": "mis",
-          "parts": [
-            {
-              "text": "Mis",
-              "meaning": "what"
-            }
-          ]
-        },
-        {
-          "text": "kuupäeval",
-          "base": "kuupäev",
-          "parts": [
-            {
-              "text": "kuupäeva",
-              "meaning": "date"
+              "text": "t-särgi",
+              "meaning": "T-shirt"
             },
             {
               "text": "l",
-              "meaning": "on",
+              "meaning": "at, on (has)",
               "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "saaksin",
-          "base": "saama",
-          "parts": [
-            {
-              "text": "saa",
-              "meaning": "can, get"
-            },
-            {
-              "text": "ksin",
-              "meaning": "I would",
-              "label": ["cond", "1sg"]
-            }
-          ]
-        },
-        {
-          "text": "alustada",
-          "base": "alustama",
-          "parts": [
-            {
-              "text": "alusta",
-              "meaning": "start"
-            },
-            {
-              "text": "da",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "questions", "present", "case-where", "da-inf", "cond-polite"],
-      "audio": "a7ab6026446b1608.mp3"
-    },
-    {
-      "id": "u05-l09-s16",
-      "et": "Esimesel juunil, kui see teile sobib.",
-      "en": "On the first of June, if that suits you.",
-      "words": [
-        {
-          "text": "Esimesel",
-          "base": "esimene",
-          "parts": [
-            {
-              "text": "Esimese",
-              "meaning": "first"
-            },
-            {
-              "text": "l",
-              "meaning": "at, on",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "juunil",
-          "base": "juuni",
-          "parts": [
-            {
-              "text": "juuni",
-              "meaning": "June"
-            },
-            {
-              "text": "l",
-              "meaning": "on",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "kui",
-          "base": "kui",
-          "parts": [
-            {
-              "text": "kui",
-              "meaning": "when, if"
-            }
-          ]
-        },
-        {
-          "text": "see",
-          "base": "see",
-          "parts": [
-            {
-              "text": "see",
-              "meaning": "this, it"
-            }
-          ]
-        },
-        {
-          "text": "teile",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "tei",
-              "meaning": "you"
-            },
-            {
-              "text": "le",
-              "meaning": "to (plural)",
-              "label": ["all", "pl"]
-            }
-          ]
-        },
-        {
-          "text": "sobib",
-          "base": "sobima",
-          "parts": [
-            {
-              "text": "sobi",
-              "meaning": "suit, fit"
-            },
-            {
-              "text": "b",
-              "meaning": "it",
-              "label": ["3sg"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["present", "case-where", "case-motion", "ordinals", "pron-cases", "conj-kui"],
-      "audio": "25088bcecd1c7616.mp3"
-    },
-    {
-      "id": "u05-l09-s17",
-      "et": "Kas teil on veel küsimusi? Ei, rohkem küsimusi ei ole.",
-      "en": "Do you have any more questions? No, no more questions.",
-      "words": [
-        {
-          "text": "Kas",
-          "base": "kas",
-          "parts": [
-            {
-              "text": "Kas",
-              "meaning": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "text": "teil",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "tei",
-              "meaning": "you (plural, polite)"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["pl", "ad"]
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "veel",
-          "base": "veel",
-          "parts": [
-            {
-              "text": "veel",
-              "meaning": "yet, still"
-            }
-          ]
-        },
-        {
-          "text": "küsimusi",
-          "base": "küsimus",
-          "parts": [
-            {
-              "text": "küsimus",
-              "meaning": "question"
-            },
-            {
-              "text": "i",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
-            }
-          ]
-        },
-        {
-          "text": "Ei",
-          "base": "ei",
-          "parts": [
-            {
-              "text": "Ei",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "rohkem",
-          "base": "rohkem",
-          "parts": [
-            {
-              "text": "rohkem",
-              "meaning": "more"
-            }
-          ]
-        },
-        {
-          "text": "küsimusi",
-          "base": "küsimus",
-          "parts": [
-            {
-              "text": "küsimus",
-              "meaning": "question"
-            },
-            {
-              "text": "i",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
             }
           ]
         },
@@ -1554,15 +183,1229 @@
               "label": ["neg"]
             }
           ]
+        },
+        {
+          "text": "taskut",
+          "base": "tasku",
+          "parts": [
+            {
+              "text": "tasku",
+              "meaning": "pocket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "ei-ole", "mul-on", "part-neg", "plural", "part-plural", "part-amount"],
-      "audio": "c5bc5f1455382736.mp3"
+      "patterns": ["ei-ole", "genitive-pron", "case-where", "part-neg"]
+    },
+    {
+      "id": "u05-l09-s04",
+      "et": "Sõber kannab alati t-särki ja teksaseid.",
+      "en": "My friend always wears a T-shirt and jeans.",
+      "words": [
+        {
+          "text": "Sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "Sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "kannab",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "t-särki",
+          "base": "t-särk",
+          "parts": [
+            {
+              "text": "t-särki",
+              "meaning": "T-shirt",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "teksaseid",
+          "base": "teksased",
+          "parts": [
+            {
+              "text": "teksase",
+              "meaning": "jeans"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u05-l09-s05",
+      "et": "Ma panen telefoni pusa taskusse.",
+      "en": "I put my phone in the hoodie pocket.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "telefoni",
+          "base": "telefon",
+          "parts": [
+            {
+              "text": "telefoni",
+              "meaning": "phone",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "pusa",
+          "base": "pusa",
+          "parts": [
+            {
+              "text": "pusa",
+              "meaning": "hoodie"
+            }
+          ]
+        },
+        {
+          "text": "taskusse",
+          "base": "tasku",
+          "parts": [
+            {
+              "text": "tasku",
+              "meaning": "pocket"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "part-object"]
+    },
+    {
+      "id": "u05-l09-s06",
+      "et": "Teksased on mugavad, ma kannan neid iga päev.",
+      "en": "Jeans are comfortable, I wear them every day.",
+      "words": [
+        {
+          "text": "Teksased",
+          "base": "teksased",
+          "parts": [
+            {
+              "text": "Teksase",
+              "meaning": "jeans"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mugavad",
+          "base": "mugav",
+          "parts": [
+            {
+              "text": "mugava",
+              "meaning": "comfortable"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kannan",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "neid",
+          "base": "see",
+          "parts": [
+            {
+              "text": "neid",
+              "meaning": "them (object)",
+              "label": ["pl", "part"],
+              "note": "partitive plural of see"
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "plural"]
+    },
+    {
+      "id": "u05-l09-s07",
+      "et": "Isa kannab tööl ülikonda ja lipsu.",
+      "en": "Dad wears a suit and tie at work.",
+      "words": [
+        {
+          "text": "Isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "Isa",
+              "meaning": "father"
+            }
+          ]
+        },
+        {
+          "text": "kannab",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööl",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ülikonda",
+          "base": "ülikond",
+          "parts": [
+            {
+              "text": "ülikonda",
+              "meaning": "suit",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lipsu",
+          "base": "lips",
+          "parts": [
+            {
+              "text": "lipsu",
+              "meaning": "tie",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u05-l09-s08",
+      "et": "Ülikond on must ja lips on punane.",
+      "en": "The suit is black and the tie is red.",
+      "words": [
+        {
+          "text": "Ülikond",
+          "base": "ülikond",
+          "parts": [
+            {
+              "text": "Ülikond",
+              "meaning": "suit"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "must",
+          "base": "must",
+          "parts": [
+            {
+              "text": "must",
+              "meaning": "dirty"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lips",
+          "base": "lips",
+          "parts": [
+            {
+              "text": "lips",
+              "meaning": "tie"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "punane",
+          "base": "punane",
+          "parts": [
+            {
+              "text": "punane",
+              "meaning": "red"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u05-l09-s09",
+      "et": "Peol kandis vend ülikonda ja vesti.",
+      "en": "At the party my brother wore a suit and a waistcoat.",
+      "words": [
+        {
+          "text": "Peol",
+          "base": "pidu",
+          "parts": [
+            {
+              "text": "Peo",
+              "meaning": "party"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kandis",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kand",
+              "meaning": "wear, carry"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vend",
+          "base": "vend",
+          "parts": [
+            {
+              "text": "vend",
+              "meaning": "brother"
+            }
+          ]
+        },
+        {
+          "text": "ülikonda",
+          "base": "ülikond",
+          "parts": [
+            {
+              "text": "ülikonda",
+              "meaning": "suit",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vesti",
+          "base": "vest",
+          "parts": [
+            {
+              "text": "vesti",
+              "meaning": "waistcoat",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "past"]
+    },
+    {
+      "id": "u05-l09-s10",
+      "et": "Ma ostsin isale uue vesti ja lipsu.",
+      "en": "I bought Dad a new waistcoat and tie.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "isale",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "isa",
+              "meaning": "father, Dad"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vesti",
+          "base": "vest",
+          "parts": [
+            {
+              "text": "vesti",
+              "meaning": "waistcoat (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lipsu",
+          "base": "lips",
+          "parts": [
+            {
+              "text": "lipsu",
+              "meaning": "tie (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u05-l09-s11",
+      "et": "Triiksärgil on pikad varrukad ja valged nööbid.",
+      "en": "The shirt has long sleeves and white buttons.",
+      "words": [
+        {
+          "text": "Triiksärgil",
+          "base": "triiksärk",
+          "parts": [
+            {
+              "text": "Triiksärgi",
+              "meaning": "shirt"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pikad",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pika",
+              "meaning": "long"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "varrukad",
+          "base": "varrukas",
+          "parts": [
+            {
+              "text": "varruka",
+              "meaning": "sleeve"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "valged",
+          "base": "valge",
+          "parts": [
+            {
+              "text": "valge",
+              "meaning": "white"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "nööbid",
+          "base": "nööp",
+          "parts": [
+            {
+              "text": "nööbi",
+              "meaning": "button"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u05-l09-s12",
+      "et": "Pintsaku varrukad on liiga pikad.",
+      "en": "The jacket's sleeves are too long.",
+      "words": [
+        {
+          "text": "Pintsaku",
+          "base": "pintsak",
+          "parts": [
+            {
+              "text": "Pintsaku",
+              "meaning": "jacket's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "varrukad",
+          "base": "varrukas",
+          "parts": [
+            {
+              "text": "varruka",
+              "meaning": "sleeve"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "pikad",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pika",
+              "meaning": "long"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural"]
+    },
+    {
+      "id": "u05-l09-s13",
+      "et": "Pintsakul on kolm nööpi.",
+      "en": "The jacket has three buttons.",
+      "words": [
+        {
+          "text": "Pintsakul",
+          "base": "pintsak",
+          "parts": [
+            {
+              "text": "Pintsaku",
+              "meaning": "jacket"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "nööpi",
+          "base": "nööp",
+          "parts": [
+            {
+              "text": "nööpi",
+              "meaning": "button",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u05-l09-s14",
+      "et": "Isa triigib triiksärki ja pintsakut.",
+      "en": "Dad is ironing his shirt and jacket.",
+      "words": [
+        {
+          "text": "Isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "Isa",
+              "meaning": "father"
+            }
+          ]
+        },
+        {
+          "text": "triigib",
+          "base": "triikima",
+          "parts": [
+            {
+              "text": "triigi",
+              "meaning": "iron"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "triiksärki",
+          "base": "triiksärk",
+          "parts": [
+            {
+              "text": "triiksärki",
+              "meaning": "shirt",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pintsakut",
+          "base": "pintsak",
+          "parts": [
+            {
+              "text": "pintsaku",
+              "meaning": "jacket"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u05-l09-s15",
+      "et": "Mul on vaja triiksärgile uut nööpi.",
+      "en": "I need a new button for the shirt.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "triiksärgile",
+          "base": "triiksärk",
+          "parts": [
+            {
+              "text": "triiksärgi",
+              "meaning": "shirt"
+            },
+            {
+              "text": "le",
+              "meaning": "for, onto",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "nööpi",
+          "base": "nööp",
+          "parts": [
+            {
+              "text": "nööpi",
+              "meaning": "button",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "part-object", "mul-on", "vaja"]
+    },
+    {
+      "id": "u05-l09-s16",
+      "et": "Sellel t-särgil on lühikesed varrukad.",
+      "en": "This T-shirt has short sleeves.",
+      "words": [
+        {
+          "text": "Sellel",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "t-särgil",
+          "base": "t-särk",
+          "parts": [
+            {
+              "text": "t-särgi",
+              "meaning": "T-shirt"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lühikesed",
+          "base": "lühike",
+          "parts": [
+            {
+              "text": "lühikese",
+              "meaning": "short"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "varrukad",
+          "base": "varrukas",
+          "parts": [
+            {
+              "text": "varruka",
+              "meaning": "sleeve"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "demonstratives", "plural"]
+    },
+    {
+      "id": "u05-l09-s17",
+      "et": "Vest, pintsak ja triiksärk on moekad.",
+      "en": "The waistcoat, the jacket and the shirt are stylish.",
+      "words": [
+        {
+          "text": "Vest",
+          "base": "vest",
+          "parts": [
+            {
+              "text": "Vest",
+              "meaning": "waistcoat"
+            }
+          ]
+        },
+        {
+          "text": "pintsak",
+          "base": "pintsak",
+          "parts": [
+            {
+              "text": "pintsak",
+              "meaning": "jacket"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "triiksärk",
+          "base": "triiksärk",
+          "parts": [
+            {
+              "text": "triiksärk",
+              "meaning": "shirt"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "moekad",
+          "base": "moekas",
+          "parts": [
+            {
+              "text": "moeka",
+              "meaning": "stylish, fashionable"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
     },
     {
       "id": "u05-l09-s18",
-      "et": "Kas Tööbüroo teenus maksab midagi? Ei, see ei maksa midagi.",
-      "en": "Does the Job Office service cost anything? No, it doesn't cost anything.",
+      "et": "See ruuduline triiksärk on väga moekas.",
+      "en": "This checked shirt is very stylish.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "ruuduline",
+          "base": "ruuduline",
+          "parts": [
+            {
+              "text": "ruuduline",
+              "meaning": "checked"
+            }
+          ]
+        },
+        {
+          "text": "triiksärk",
+          "base": "triiksärk",
+          "parts": [
+            {
+              "text": "triiksärk",
+              "meaning": "shirt"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "moekas",
+          "base": "moekas",
+          "parts": [
+            {
+              "text": "moekas",
+              "meaning": "stylish, fashionable"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u05-l09-s19",
+      "et": "Kas triibuline või ruuduline lips?",
+      "en": "A striped or a checked tie?",
       "words": [
         {
           "text": "Kas",
@@ -1575,60 +1418,171 @@
           ]
         },
         {
-          "text": "Tööbüroo",
-          "base": "Tööbüroo",
-          "name": true,
+          "text": "triibuline",
+          "base": "triibuline",
           "parts": [
             {
-              "text": "Tööbüroo",
-              "meaning": "the Job Office"
+              "text": "triibuline",
+              "meaning": "striped"
             }
           ]
         },
         {
-          "text": "teenus",
-          "base": "teenus",
+          "text": "või",
+          "base": "või",
           "parts": [
             {
-              "text": "teenus",
-              "meaning": "service"
+              "text": "või",
+              "meaning": "or"
             }
           ]
         },
         {
-          "text": "maksab",
-          "base": "maksma",
+          "text": "ruuduline",
+          "base": "ruuduline",
           "parts": [
             {
-              "text": "maksa",
-              "meaning": "cost"
+              "text": "ruuduline",
+              "meaning": "checked"
+            }
+          ]
+        },
+        {
+          "text": "lips",
+          "base": "lips",
+          "parts": [
+            {
+              "text": "lips",
+              "meaning": "tie"
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "conj-basic"]
+    },
+    {
+      "id": "u05-l09-s20",
+      "et": "Triibuline pusa on odavam kui ruuduline.",
+      "en": "The striped hoodie is cheaper than the checked one.",
+      "words": [
+        {
+          "text": "Triibuline",
+          "base": "triibuline",
+          "parts": [
+            {
+              "text": "Triibuline",
+              "meaning": "striped"
+            }
+          ]
+        },
+        {
+          "text": "pusa",
+          "base": "pusa",
+          "parts": [
+            {
+              "text": "pusa",
+              "meaning": "hoodie"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "ruuduline",
+          "base": "ruuduline",
+          "parts": [
+            {
+              "text": "ruuduline",
+              "meaning": "checked"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u05-l09-s21",
+      "et": "Mulle meeldib täpiline kleit, see on moekas.",
+      "en": "I like the polka-dot dress, it's stylish.",
+      "words": [
+        {
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "meeldib",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
             },
             {
               "text": "b",
-              "meaning": "it",
+              "meaning": "he, she, it",
               "label": ["3sg"]
             }
           ]
         },
         {
-          "text": "midagi",
-          "base": "miski",
+          "text": "täpiline",
+          "base": "täpiline",
           "parts": [
             {
-              "text": "midagi",
-              "meaning": "something, anything",
-              "label": ["part"],
-              "note": "partitive of miski"
+              "text": "täpiline",
+              "meaning": "polka-dot"
             }
           ]
         },
         {
-          "text": "Ei",
-          "base": "ei",
+          "text": "kleit",
+          "base": "kleit",
           "parts": [
             {
-              "text": "Ei",
-              "meaning": "not"
+              "text": "kleit",
+              "meaning": "dress"
             }
           ]
         },
@@ -1643,244 +1597,328 @@
           ]
         },
         {
-          "text": "ei",
-          "base": "ei",
+          "text": "on",
+          "base": "olema",
           "parts": [
             {
-              "text": "ei",
-              "meaning": "not"
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
         {
-          "text": "maksa",
-          "base": "maksma",
+          "text": "moekas",
+          "base": "moekas",
           "parts": [
             {
-              "text": "maksa",
-              "meaning": "cost",
-              "label": ["neg"]
-            }
-          ]
-        },
-        {
-          "text": "midagi",
-          "base": "miski",
-          "parts": [
-            {
-              "text": "midagi",
-              "meaning": "something, anything",
-              "label": ["part"],
-              "note": "partitive of miski"
+              "text": "moekas",
+              "meaning": "stylish, fashionable"
             }
           ]
         }
       ],
-      "patterns": ["present", "neg-verb", "part-neg", "indefinite"],
-      "audio": "6318a4815647bf50.mp3"
+      "patterns": ["olema", "present", "case-motion", "meeldima"]
     },
     {
-      "id": "u05-l09-s19",
-      "et": "Aitäh, te olite väga lahke! Palun väga!",
-      "en": "Thank you, you were very kind! You're welcome!",
+      "id": "u05-l09-s22",
+      "et": "Õel on täpiline sall ja triibuline müts.",
+      "en": "My sister has a polka-dot scarf and a striped hat.",
       "words": [
         {
-          "text": "Aitäh",
-          "base": "aitäh",
+          "text": "Õel",
+          "base": "õde",
           "parts": [
             {
-              "text": "Aitäh",
-              "meaning": "thank you"
+              "text": "Õe",
+              "meaning": "sister"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
             }
           ]
         },
         {
-          "text": "te",
-          "base": "sina",
+          "text": "on",
+          "base": "olema",
           "parts": [
             {
-              "text": "te",
-              "meaning": "you (plural, polite)",
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täpiline",
+          "base": "täpiline",
+          "parts": [
+            {
+              "text": "täpiline",
+              "meaning": "polka-dot"
+            }
+          ]
+        },
+        {
+          "text": "sall",
+          "base": "sall",
+          "parts": [
+            {
+              "text": "sall",
+              "meaning": "scarf"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "triibuline",
+          "base": "triibuline",
+          "parts": [
+            {
+              "text": "triibuline",
+              "meaning": "striped"
+            }
+          ]
+        },
+        {
+          "text": "müts",
+          "base": "müts",
+          "parts": [
+            {
+              "text": "müts",
+              "meaning": "hat"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u05-l09-s23",
+      "et": "Täpilised sokid on lõbusad.",
+      "en": "Polka-dot socks are fun.",
+      "words": [
+        {
+          "text": "Täpilised",
+          "base": "täpiline",
+          "parts": [
+            {
+              "text": "Täpilise",
+              "meaning": "polka-dot"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
               "label": ["pl"]
             }
           ]
         },
         {
-          "text": "olite",
+          "text": "sokid",
+          "base": "sokk",
+          "parts": [
+            {
+              "text": "soki",
+              "meaning": "sock"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
           "base": "olema",
           "parts": [
             {
-              "text": "ol",
-              "meaning": "be"
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lõbusad",
+          "base": "lõbus",
+          "parts": [
+            {
+              "text": "lõbusa",
+              "meaning": "fun"
             },
             {
-              "text": "ite",
-              "meaning": "you (polite, past)",
-              "label": ["past", "2pl"]
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural"]
+    },
+    {
+      "id": "u05-l09-s24",
+      "et": "Ülikonnaga kannan alati vesti.",
+      "en": "With a suit I always wear a waistcoat.",
+      "words": [
+        {
+          "text": "Ülikonnaga",
+          "base": "ülikond",
+          "parts": [
+            {
+              "text": "Ülikonna",
+              "meaning": "suit"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         },
         {
-          "text": "väga",
-          "base": "väga",
+          "text": "kannan",
+          "base": "kandma",
           "parts": [
             {
-              "text": "väga",
-              "meaning": "very"
-            }
-          ]
-        },
-        {
-          "text": "lahke",
-          "base": "lahke",
-          "parts": [
-            {
-              "text": "lahke",
-              "meaning": "kind"
-            }
-          ]
-        },
-        {
-          "text": "Palun",
-          "base": "paluma",
-          "parts": [
-            {
-              "text": "Palu",
-              "meaning": "ask"
+              "text": "kanna",
+              "meaning": "wear, carry"
             },
             {
               "text": "n",
               "meaning": "I",
               "label": ["1sg"]
             }
-          ],
-          "note": "palun = please (literally: I ask)",
-          "phrase": "palun väga"
+          ]
         },
         {
-          "text": "väga",
-          "base": "väga",
+          "text": "alati",
+          "base": "alati",
           "parts": [
             {
-              "text": "väga",
-              "meaning": "very"
+              "text": "alati",
+              "meaning": "always"
             }
-          ],
-          "phrase": "palun väga"
+          ]
+        },
+        {
+          "text": "vesti",
+          "base": "vest",
+          "parts": [
+            {
+              "text": "vesti",
+              "meaning": "waistcoat",
+              "label": ["part"]
+            }
+          ]
         }
       ],
-      "patterns": ["pronouns", "olema", "past"],
-      "audio": "475f76e124c0d119.mp3"
+      "patterns": ["present", "part-object", "ga"]
     },
     {
-      "id": "u05-l09-s20",
-      "et": "Ma saatsin samal päeval Tööbüroole oma CV.",
-      "en": "I sent my CV to the Job Office the same day.",
+      "id": "u05-l09-s25",
+      "et": "Teksased ja pusa on mugavamad kui ülikond.",
+      "en": "Jeans and a hoodie are more comfortable than a suit.",
       "words": [
         {
-          "text": "Ma",
-          "base": "mina",
+          "text": "Teksased",
+          "base": "teksased",
           "parts": [
             {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "saatsin",
-          "base": "saatma",
-          "parts": [
-            {
-              "text": "saat",
-              "meaning": "send"
+              "text": "Teksase",
+              "meaning": "jeans"
             },
             {
-              "text": "sin",
-              "meaning": "I (past)",
-              "label": ["past", "1sg"]
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         },
         {
-          "text": "samal",
-          "base": "sama",
+          "text": "ja",
+          "base": "ja",
           "parts": [
             {
-              "text": "sama",
-              "meaning": "same"
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pusa",
+          "base": "pusa",
+          "parts": [
+            {
+              "text": "pusa",
+              "meaning": "hoodie"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mugavamad",
+          "base": "mugavam",
+          "parts": [
+            {
+              "text": "mugavama",
+              "meaning": "more comfortable"
             },
             {
-              "text": "l",
-              "meaning": "on",
-              "label": ["ad"]
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
             }
           ]
         },
         {
-          "text": "päeval",
-          "base": "päev",
+          "text": "kui",
+          "base": "kui",
           "parts": [
             {
-              "text": "päeva",
-              "meaning": "day"
-            },
-            {
-              "text": "l",
-              "meaning": "on",
-              "label": ["ad"]
+              "text": "kui",
+              "meaning": "how"
             }
           ]
         },
         {
-          "text": "Tööbüroole",
-          "base": "Tööbüroo",
-          "name": true,
+          "text": "ülikond",
+          "base": "ülikond",
           "parts": [
             {
-              "text": "Tööbüroo",
-              "meaning": "the Job Office"
-            },
-            {
-              "text": "le",
-              "meaning": "to",
-              "label": ["all"]
-            }
-          ]
-        },
-        {
-          "text": "oma",
-          "base": "oma",
-          "parts": [
-            {
-              "text": "oma",
-              "meaning": "own"
-            }
-          ]
-        },
-        {
-          "text": "CV",
-          "base": "CV",
-          "parts": [
-            {
-              "text": "CV",
-              "meaning": "CV (whole object)"
+              "text": "ülikond",
+              "meaning": "suit"
             }
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "present",
-        "case-where",
-        "case-motion",
-        "time-l",
-        "oma",
-        "past",
-        "total-object",
-        "comparison-equal"
-      ],
-      "audio": "b132f6e5f2cababe.mp3"
+      "patterns": ["olema", "conj-basic", "plural", "comparison"]
     }
   ]
 }

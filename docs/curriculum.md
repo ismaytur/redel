@@ -408,13 +408,20 @@ introduction.
 |---|---|---|---|---|
 | u05-l01 | Kilo õunu ja pudel piima | Amounts with the partitive (`kilo, pudel, pakk, tükk, natuke, palju, vähe, paar`); `Mul on vaja…` | part-amount, vaja | 20 |
 | u05-l02 | Ma ostan selle jope | The whole object against the partitive (`vaatan jopesid / ostan jope / ostsin uue kleidi`); `Osta see!` | total-object | 22 |
-| u05-l03 | Punane või sinine? | Colours, clothes, sizes; adjectives in object forms (`punase kleidi, sinist särki`) | | 18 |
+| u05-l03 | Punane või sinine? | Colours, clothes, sizes; adjectives in object forms (`punase kleidi, sinist särki`) | | 25 |
 | u05-l04 | See on odavam | `odavam, kallim, parem, halvem, kõige odavam, … kui`; `sama hind`, `nagu`; the Harno listening item | comparison, comparison-equal | 20 |
 | u05-l05 | Ma sooviksin… | `sooviksin, tahaksin, saaksite, võiksite, kas oleks võimalik` | cond-polite | 20 |
 | u05-l06 | Vaadake meie kodulehte! | Imperative in ads and service (`helistage, tulge, vaata, ärge oodake`) | imperative | 20 |
-| u05-l07 | Kas veel midagi? | Services: haircut, repair, post office, bank; `midagi, keegi, kõik, mõni, muu, mitte midagi` | indefinite | 18 |
+| u05-l07 | Kas veel midagi? | Services: haircut, repair, post office, bank; `midagi, keegi, kõik, mõni, muu, mitte midagi` | indefinite | 24 |
 | u05-l08 | Pood on avatud 1. juunist | Months, dates, opening hours, sales; situations matched to ads | dates | 20 |
-| u05-l09 | Tere, ma helistan… (story) | The phone frame on the *Tööbüroo* card: greeting, reason (`Helistan, et küsida…`), questions, answers, thanks | | 20 |
+| u05-l09 | Ülikond ja lips | Step ladder: clothes and their parts (`t-särk, pusa, teksased, ülikond, lips, vest, triiksärk, pintsak, tasku, varrukas, nööp`); `kandma`; `triibuline, ruuduline, täpiline, moekas` | | 25 |
+| u05-l10 | Tossud ja sussid | Step ladder: shoes, sportswear, nightwear (`sokk, sukk, aluspesu, dress, toss, sandaal, kummik, konts, pael, pidžaama, hommikumantel, suss, kapuuts, krae`) | | 25 |
+| u05-l11 | Sõrmus ja kaelakee | Step ladder: bags, jewellery, materials, colours (`seljakott, käekott, rahakott, vihmavari, sõrmus, kaelakee, kõrvarõngas, käevõru, kuld, hõbe, puuvill, vill, siid, lilla, oranž, beež`) | | 25 |
+| u05-l12 | Poes ja kassas | Step ladder: at the till (`ostukorv, käru, hinnasilt, sooduspakkumine, kliendikaart, kassapidaja, kilekott, rahatäht, vahetusraha, kviitung, garantii`; `tagastama`) | | 25 |
+| u05-l13 | Rätsep ja kingsepp | Step ladder: repairs and personal services (`rätsep, kingsepp, lukk, plekk, pesula, fotograaf, kosmeetik, maniküür, laadija`; `puhastama, laadima`; `katki`) | | 24 |
+| u05-l14 | Pakk ja pank | Step ladder: parcels and banking (`pakiautomaat, kuller, ümbrik, konto, pangakaart, sularahaautomaat, kood, ülekanne, laen`; `kulutama`) | | 25 |
+| u05-l15 | Kaubamajas | Step ladder: kinds of shop and goods (`kaubamaja, kingapood, raamatupood, lillepood, mööblipood, ehituspood, mänguasi, kataloog, toode, mood, kvaliteetne`) | | 24 |
+| u05-l16 | Tere, ma helistan… (story) | The phone frame on the *Tööbüroo* card: greeting, reason (`Helistan, et küsida…`), questions, answers, thanks | | 20 |
 
 ### Unit 6. Toit: food and drink
 
