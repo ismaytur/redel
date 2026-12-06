@@ -146,6 +146,7 @@ kbd {
 /* A word is a tap target; the dotted line shows it opens. */
 .word {
   display: inline-block;
+  min-width: var(--touch);
   min-height: var(--touch);
   margin: 0;
   padding: 0 2px;
@@ -209,6 +210,10 @@ kbd {
 }
 
 .notes a {
+  display: flex;
+  align-items: center;
+  min-width: var(--touch);
+  min-height: var(--touch);
   color: var(--accent);
 }
 

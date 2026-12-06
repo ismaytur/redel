@@ -1,0 +1,86 @@
+# The sentence card
+
+The card the learner spends most time on: one sentence in one of three modes. The code is
+`app/src/card/`; the Today screen hosts it. The card knows nothing of the scheduler's choices: it
+is given a sentence and a mode, and reports an answer.
+
+## Using it
+
+```tsx
+<SentenceCard
+  sentence={sentence}        // content/schema.ts's Sentence
+  mode={card.mode}           // "read" | "listen" | "recall", from the scheduler
+  schedule={schedules[id]}   // for the intervals on the buttons; undefined for a new sentence
+  patterns={patternsById}    // optional: titles for the pattern note's link
+  onGrade={(grade) => ...}   // "again" | "good" | "easy"
+  onFlag={(note) => ...}     // the learner flagged the sentence; the note may be empty
+/>
+```
+
+- Give each card a `key` of its own (sentence and mode); the card also keys itself, so a new
+  sentence or mode always starts fresh (nothing open, nothing typed).
+- **The card never changes the mode.** The scheduler holds that a sentence with a recognise-only
+  (R) pattern never reaches Recall (`docs/progress.md`); the card shows what it is given.
+- `onGrade` and `onFlag` are the only outputs. Saving progress (`recordAnswer`, `flagSentence`)
+  and moving to the next card are the host's.
+- `audioUrl` (default: `/audio/<file>`, from the sentence's `audio`) and `player` (default: the
+  browser's audio element) are interfaces (`audio.ts`), so the host can say where the files are
+  and tests can listen without a speaker. `speed` (1 or 0.75) is the speed of sound that plays by
+  itself; it takes the stored `audioSpeed` setting.
+- `patternHref` says where a pattern's page is; the default is `#/patterns/<id>`.
+
+## The three modes
+
+| | Before the answer | After |
+|---|---|---|
+| **Read** | The Estonian large, the English below, the sound plays once, the grade buttons | (nothing to reveal) |
+| **Listen** | The sound plays; Replay and 0.75×; the text is hidden | Show text: Estonian, English, parts, grade buttons |
+| **Recall** | The English; a field to type the Estonian, or say it aloud and Show answer | The Estonian, the letter-by-letter comparison, the sound (once), grade buttons |
+
+- **Tapping a word** opens its parts under the sentence: the base (`kool`), each part with its
+  meaning (`kooli = school`, `-s = in`), a part's note (irregular), and whether the word is a name
+  or sits in a fixed phrase. Tapping again closes it. Words are real buttons (44px).
+- **A pattern's first sentence** carries its note under the sentence, with a link to the pattern.
+  Other notes show as they are.
+- **Read's sound** plays once when the card opens, unless "Play sound by itself" is off. The
+  choice is kept on the device (`redel.autoplay` in localStorage, checked with Zod), because the
+  phone may be on silent while the desk is not. Listen always plays; Recall plays after the answer
+  shows, unless off. A browser that holds the sound back, or a file that won't play, is said so on
+  the card, and Replay tries again.
+- **With no audio file** for the sentence the card says "There is no sound for this sentence
+  yet." and works without it: Replay is off, and Listen shows the text at once, since there is
+  nothing to listen to.
+- **Grade buttons** show the interval each grade would give, read from the scheduler (`grade()`):
+  for a new sentence Again today, Good 1 day, Easy 3 days. After a Recall check the likely grade
+  is outlined: Good for an exact match, Again otherwise. The learner may choose any.
+- **Flag**: "Flag this sentence" opens a note field; "Send flag" calls `onFlag`. It is always
+  available, in every mode and before the answer.
+
+## Comparing a typed answer (`compare.ts`)
+
+Both texts are lowercased, stripped of everything that is not a letter, digit or space, and
+spaces are collapsed. So case, full stops, commas and extra spaces never count. What is left is
+aligned letter by letter with the fewest single-letter edits (a wrong letter is one edit, not a
+gap and an extra; with a doubled letter the edit lands on the later one). The result:
+
+- `status`: `exact`; `diacritics` (the only differences are an ä, õ, ö or ü typed as its plain
+  letter a, o, o, u); or `different`;
+- two lines of letters, the answer's (each `ok`, `wrong` or `missing`) and the typed text's (each
+  `ok`, `wrong` or `extra`), shown in the card with a style besides colour (wrong underlined,
+  missing boxed, extra struck through; a missing or extra space shows as ␣);
+- `slips`: each ä, õ, ö or ü of the answer that is wrong or missing, named with its word:
+  `Missing ä (a with two dots) in "käin"`, or, when another letter stands there, `Expected õ (o
+  with a tilde) in "kõik", you typed ö`. Dots typed where the answer has none are an ordinary
+  wrong letter.
+
+## Keys (desktop)
+
+| Key | Does |
+|---|---|
+| space | Shows the text or the answer (Listen, Recall); once the card is open to grade, Good |
+| 1, 2, 3 | Again, Good, Easy (once the card is open to grade) |
+| r | Replay (in Recall, after the answer shows) |
+
+Keys belong to a text field while the learner types in it (the Recall answer, the flag note), and
+space belongs to a focused grade button or the flag form. Keys with ctrl, cmd or alt are left to
+the browser. On a touch screen the key hints are hidden. Recall opens with the field focused.

@@ -167,7 +167,7 @@ describe("Read", () => {
 
   it("the sentence that first uses a pattern shows its note with a link to the pattern", () => {
     show("read");
-    const link = screen.getByRole("link", { name: "In, at" });
+    const link = screen.getByRole("link", { name: "New pattern: In, at" });
     expect(link.getAttribute("href")).toBe("#/patterns/case-where");
     expect(document.querySelector(".notes")?.textContent).toContain(
       "-s = in, on the genitive stem",
@@ -342,6 +342,11 @@ describe("Recall", () => {
     expect(screen.queryByText(/koolis/)).toBeNull();
     expect(player.played).toEqual([]);
     expect(screen.queryByRole("group", { name: "How did it go?" })).toBeNull();
+  });
+
+  it("opens with the field focused, ready to type", () => {
+    show("recall");
+    expect(document.activeElement).toBe(screen.getByLabelText(/Type the Estonian/));
   });
 
   it("Check waits for something typed", () => {

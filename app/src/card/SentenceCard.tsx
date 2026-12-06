@@ -59,6 +59,7 @@ function Card(props: SentenceCardProps) {
   const [openWord, setOpenWord] = useState<number | undefined>(undefined);
   const [flag, setFlag] = useState<"closed" | "open" | "sent">("closed");
   const [flagNote, setFlagNote] = useState("");
+  const fieldRef = useRef<HTMLInputElement>(null);
   const intervals = useMemo(() => nextIntervals(schedule), [schedule]);
 
   const play = (speed: number) => {
@@ -80,6 +81,11 @@ function Card(props: SentenceCardProps) {
     };
     // Once per card: the host keys the card by sentence and mode.
     // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Recall opens ready to type.
+  useEffect(() => {
+    fieldRef.current?.focus();
   }, []);
 
   const reveal = (answer?: Comparison) => {
@@ -137,6 +143,44 @@ function Card(props: SentenceCardProps) {
   const suggested: Grade | undefined =
     comparison === undefined ? undefined : comparison.status === "exact" ? "good" : "again";
 
+  const sound = soundVisible && (
+    <div class="card-sound">
+      <div class="card-row">
+        <button
+          type="button"
+          class="btn"
+          disabled={url === undefined}
+          onClick={() => {
+            play(1);
+          }}
+        >
+          Replay <kbd>r</kbd>
+        </button>
+        <button
+          type="button"
+          class="btn"
+          disabled={url === undefined}
+          onClick={() => {
+            play(0.75);
+          }}
+        >
+          Slow 0.75×
+        </button>
+        {mode !== "listen" && (
+          <label class="card-toggle">
+            <input type="checkbox" checked={autoplay} onChange={toggleAutoplay} />
+            Play sound by itself
+          </label>
+        )}
+      </div>
+      {message !== undefined && (
+        <p class="card-note" role="status">
+          {message}
+        </p>
+      )}
+    </div>
+  );
+
   return (
     <article class="card" data-mode={mode} aria-label={`${MODE_LABEL[mode]} card`}>
       <p class="card-mode">{MODE_LABEL[mode]}</p>
@@ -155,7 +199,7 @@ function Card(props: SentenceCardProps) {
             type="text"
             lang="et"
             value={typed}
-            autoFocus
+            ref={fieldRef}
             autoCapitalize="off"
             autoComplete="off"
             autoCorrect="off"
@@ -184,43 +228,7 @@ function Card(props: SentenceCardProps) {
 
       {mode === "listen" && !revealed && <p class="card-hint">Listen first. The text is hidden.</p>}
 
-      {soundVisible && (
-        <div class="card-sound">
-          <div class="card-row">
-            <button
-              type="button"
-              class="btn"
-              disabled={url === undefined}
-              onClick={() => {
-                play(1);
-              }}
-            >
-              Replay <kbd>r</kbd>
-            </button>
-            <button
-              type="button"
-              class="btn"
-              disabled={url === undefined}
-              onClick={() => {
-                play(0.75);
-              }}
-            >
-              Slow 0.75×
-            </button>
-            {mode !== "listen" && (
-              <label class="card-toggle">
-                <input type="checkbox" checked={autoplay} onChange={toggleAutoplay} />
-                Play sound by itself
-              </label>
-            )}
-          </div>
-          {message !== undefined && (
-            <p class="card-note" role="status">
-              {message}
-            </p>
-          )}
-        </div>
-      )}
+      {!revealed && sound}
 
       {mode === "listen" && !revealed && (
         <button
@@ -260,8 +268,9 @@ function Card(props: SentenceCardProps) {
               {sentence.en}
             </p>
           )}
-          {word ? <WordParts word={word} /> : <p class="card-hint">Tap a word to see its parts.</p>}
           {comparison && <Differences comparison={comparison} />}
+          {sound}
+          {word ? <WordParts word={word} /> : <p class="card-hint">Tap a word to see its parts.</p>}
           <Notes sentence={sentence} patterns={props.patterns} href={props.patternHref} />
 
           <div class="grades" role="group" aria-label="How did it go?">
@@ -387,18 +396,14 @@ function Notes(props: {
   return (
     <aside class="notes" aria-label="Notes">
       {notes.map((note, index) => (
-        <p key={index}>
+        <div key={index} class="note">
           {note.pattern !== undefined && (
-            <>
-              New pattern:{" "}
-              <a href={(props.href ?? ((id) => `#/patterns/${id}`))(note.pattern)}>
-                {props.patterns?.get(note.pattern)?.title ?? note.pattern}
-              </a>
-              .{" "}
-            </>
+            <a href={(props.href ?? ((id) => `#/patterns/${id}`))(note.pattern)}>
+              New pattern: {props.patterns?.get(note.pattern)?.title ?? note.pattern}
+            </a>
           )}
-          {note.text}
-        </p>
+          <p>{note.text}</p>
+        </div>
       ))}
     </aside>
   );

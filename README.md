@@ -8,6 +8,7 @@ format.
 - The exam: `docs/exam.md`
 - The content format and its check: `docs/content.md`
 - Scheduling and stored progress: `docs/progress.md`
+- The sentence card (Read, Listen, Recall): `docs/card.md`
 - How work is done: `CLAUDE.md`
 
 ## Setup
