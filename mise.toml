@@ -89,6 +89,19 @@ run = [
 description = "Writes the content format's JSON Schema (from app/src/content/schema.ts) for the check"
 run = "node app/src/content/write-schema.ts"
 
+[tasks.audio]
+description = "Generates the missing audio (TartuNLP) for every sentence, and writes each sentence's audio field"
+env = { PYTHONPATH = "tools" }
+run = [
+  "uv run --project tools --locked python -m audio generate content",
+  "pnpm exec prettier --log-level warn --no-error-on-unmatched-pattern --write "content/units/*/u*-l*.json"",
+]
+
+[tasks."audio:prune"]
+description = "Removes the audio files no sentence uses (run audio first)"
+env = { PYTHONPATH = "tools" }
+run = "uv run --project tools --locked python -m audio prune content"
+
 [tasks.check]
 description = "Every check, in order, stopping at the first failure"
 run = [
