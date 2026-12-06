@@ -35,16 +35,15 @@ everything ships finished: content, tests, docs.
 - Every word form must be recognised by Vabamorf with the label its parts claim.
 
 ## Issues and the board
-- The work is GitHub issues on the project board (`gh project item-list PROJECT_NUMBER --owner
+- The work is GitHub issues on the project board (`gh project item-list 4 --owner
   ismaytur`). Epics are issues with sub-issues.
 - Each issue's body starts with **Current state**: what is done, what is next, open questions. At
   the end of every step, rewrite it and add a comment saying what was done and why. A new session
   reads the body; the comments only when it needs history.
 - Board status: Backlog (not agreed), Ready (agreed, buildable), In progress (builder started), In
   review (builder handed to its reviewer), Done (joined). The builder moves its issue:
-  `gh project item-edit PROJECT_NUMBER --owner ismaytur --url <issue URL> --field Status --value
-  "In progress"`. (If `item-edit` needs ids, use `gh project item-list` and `field-list` to get
-  them.)
+  `gh project item-edit 4 --owner ismaytur --url <issue URL> --field Status --value
+  "In progress"`.
 - An agreement made in a conversation goes onto its issue before it is built.
 - Docs say how things are now; a change updates the docs it touches in the same branch.
 
