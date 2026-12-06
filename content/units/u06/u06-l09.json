@@ -1,0 +1,1777 @@
+{
+  "id": "u06-l09",
+  "sentences": [
+    {
+      "id": "u06-l09-s01",
+      "et": "Poes ostan sinki, peekonit ja viinereid.",
+      "en": "At the shop I buy ham, bacon and frankfurters.",
+      "words": [
+        {
+          "text": "Poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "Poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sinki",
+          "base": "sink",
+          "parts": [
+            {
+              "text": "sinki",
+              "meaning": "ham",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "peekonit",
+          "base": "peekon",
+          "parts": [
+            {
+              "text": "peekoni",
+              "meaning": "bacon"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "viinereid",
+          "base": "viiner",
+          "parts": [
+            {
+              "text": "viinere",
+              "meaning": "frankfurter"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l09-s02",
+      "et": "Hommikusöögiks söön sinki ja muna.",
+      "en": "For breakfast I eat ham and an egg.",
+      "words": [
+        {
+          "text": "Hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "Hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sinki",
+          "base": "sink",
+          "parts": [
+            {
+              "text": "sinki",
+              "meaning": "ham",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "muna",
+          "base": "muna",
+          "parts": [
+            {
+              "text": "muna",
+              "meaning": "egg",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l09-s03",
+      "et": "Peekon ja munad on minu lemmik.",
+      "en": "Bacon and eggs are my favourite.",
+      "words": [
+        {
+          "text": "Peekon",
+          "base": "peekon",
+          "parts": [
+            {
+              "text": "Peekon",
+              "meaning": "bacon"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "munad",
+          "base": "muna",
+          "parts": [
+            {
+              "text": "muna",
+              "meaning": "egg"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lemmik",
+          "base": "lemmik",
+          "parts": [
+            {
+              "text": "lemmik",
+              "meaning": "favourite"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l09-s04",
+      "et": "Lapsed söövad viinereid kartulitega.",
+      "en": "The children eat frankfurters with potatoes.",
+      "words": [
+        {
+          "text": "Lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "söövad",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "viinereid",
+          "base": "viiner",
+          "parts": [
+            {
+              "text": "viinere",
+              "meaning": "frankfurter"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "kartulitega",
+          "base": "kartul",
+          "parts": [
+            {
+              "text": "kartuli",
+              "meaning": "potato"
+            },
+            {
+              "text": "tega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "plural", "ga", "part-plural", "plural-cases"]
+    },
+    {
+      "id": "u06-l09-s05",
+      "et": "Sink, peekon ja viinerid on külmkapis.",
+      "en": "The ham, bacon and frankfurters are in the fridge.",
+      "words": [
+        {
+          "text": "Sink",
+          "base": "sink",
+          "parts": [
+            {
+              "text": "Sink",
+              "meaning": "ham"
+            }
+          ]
+        },
+        {
+          "text": "peekon",
+          "base": "peekon",
+          "parts": [
+            {
+              "text": "peekon",
+              "meaning": "bacon"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "viinerid",
+          "base": "viiner",
+          "parts": [
+            {
+              "text": "viineri",
+              "meaning": "frankfurter"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "külmkapis",
+          "base": "külmkapp",
+          "parts": [
+            {
+              "text": "külmkapi",
+              "meaning": "fridge"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u06-l09-s06",
+      "et": "Kotlettideks ostan poest hakkliha.",
+      "en": "To make meatballs I buy mince at the shop.",
+      "words": [
+        {
+          "text": "Kotlettideks",
+          "base": "kotlet",
+          "parts": [
+            {
+              "text": "Kotletti",
+              "meaning": "meatball"
+            },
+            {
+              "text": "deks",
+              "meaning": "for (plural)",
+              "label": ["pl", "tr"]
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poest",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "hakkliha",
+          "base": "hakkliha",
+          "parts": [
+            {
+              "text": "hakkliha",
+              "meaning": "mince"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "ks-for", "plural-cases"]
+    },
+    {
+      "id": "u06-l09-s07",
+      "et": "Hakklihast teen kotlette või frikadelle.",
+      "en": "From mince I make meatballs or small soup meatballs.",
+      "words": [
+        {
+          "text": "Hakklihast",
+          "base": "hakkliha",
+          "parts": [
+            {
+              "text": "Hakkliha",
+              "meaning": "mince"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kotlette",
+          "base": "kotlet",
+          "parts": [
+            {
+              "text": "kotlett",
+              "meaning": "meatball"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "frikadelle",
+          "base": "frikadell",
+          "parts": [
+            {
+              "text": "frikadell",
+              "meaning": "soup meatball"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l09-s08",
+      "et": "Frikadellid on supis väga head.",
+      "en": "Meatballs are very good in soup.",
+      "words": [
+        {
+          "text": "Frikadellid",
+          "base": "frikadell",
+          "parts": [
+            {
+              "text": "Frikadelli",
+              "meaning": "soup meatball"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "supis",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supi",
+              "meaning": "soup"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural"]
+    },
+    {
+      "id": "u06-l09-s09",
+      "et": "Mulle meeldib supp frikadellidega.",
+      "en": "I like soup with meatballs.",
+      "words": [
+        {
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "meeldib",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "supp",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supp",
+              "meaning": "soup"
+            }
+          ]
+        },
+        {
+          "text": "frikadellidega",
+          "base": "frikadell",
+          "parts": [
+            {
+              "text": "frikadelli",
+              "meaning": "soup meatball"
+            },
+            {
+              "text": "dega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "meeldima", "ga", "plural-cases"]
+    },
+    {
+      "id": "u06-l09-s10",
+      "et": "Kas hakkliha on sealihast või veiselihast?",
+      "en": "Is the mince pork or beef?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "hakkliha",
+          "base": "hakkliha",
+          "parts": [
+            {
+              "text": "hakkliha",
+              "meaning": "mince"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sealihast",
+          "base": "sealiha",
+          "parts": [
+            {
+              "text": "sealiha",
+              "meaning": "pork"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "veiselihast",
+          "base": "veiseliha",
+          "parts": [
+            {
+              "text": "veiseliha",
+              "meaning": "beef"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "conj-basic", "case-motion"]
+    },
+    {
+      "id": "u06-l09-s11",
+      "et": "Sealiha on rasvane, veiseliha on kallim.",
+      "en": "Pork is fatty, beef is more expensive.",
+      "words": [
+        {
+          "text": "Sealiha",
+          "base": "sealiha",
+          "parts": [
+            {
+              "text": "Sealiha",
+              "meaning": "pork"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "rasvane",
+          "base": "rasvane",
+          "parts": [
+            {
+              "text": "rasvane",
+              "meaning": "fatty"
+            }
+          ]
+        },
+        {
+          "text": "veiseliha",
+          "base": "veiseliha",
+          "parts": [
+            {
+              "text": "veiseliha",
+              "meaning": "beef"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kallim",
+          "base": "kallim",
+          "parts": [
+            {
+              "text": "kallim",
+              "meaning": "more expensive",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u06-l09-s12",
+      "et": "Ma hautan veiseliha kaks tundi.",
+      "en": "I stew the beef for two hours.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "hautan",
+          "base": "hautama",
+          "parts": [
+            {
+              "text": "hauta",
+              "meaning": "stew"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "veiseliha",
+          "base": "veiseliha",
+          "parts": [
+            {
+              "text": "veiseliha",
+              "meaning": "beef"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "numbers", "part-number"]
+    },
+    {
+      "id": "u06-l09-s13",
+      "et": "Hauta sealiha köögiviljadega pool tundi.",
+      "en": "Stew the pork with vegetables for half an hour.",
+      "words": [
+        {
+          "text": "Hauta",
+          "base": "hautama",
+          "parts": [
+            {
+              "text": "Hauta",
+              "meaning": "stew",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "sealiha",
+          "base": "sealiha",
+          "parts": [
+            {
+              "text": "sealiha",
+              "meaning": "pork"
+            }
+          ]
+        },
+        {
+          "text": "köögiviljadega",
+          "base": "köögivili",
+          "parts": [
+            {
+              "text": "köögivilja",
+              "meaning": "vegetable"
+            },
+            {
+              "text": "dega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        },
+        {
+          "text": "pool",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "pool",
+              "meaning": "half"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "ga", "imperative", "plural-cases"]
+    },
+    {
+      "id": "u06-l09-s14",
+      "et": "Rasvane toit mulle ei meeldi.",
+      "en": "I don't like fatty food.",
+      "words": [
+        {
+          "text": "Rasvane",
+          "base": "rasvane",
+          "parts": [
+            {
+              "text": "Rasvane",
+              "meaning": "fatty"
+            }
+          ]
+        },
+        {
+          "text": "toit",
+          "base": "toit",
+          "parts": [
+            {
+              "text": "toit",
+              "meaning": "food"
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "meeldi",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "neg-verb", "meeldima"]
+    },
+    {
+      "id": "u06-l09-s15",
+      "et": "Peekon on väga rasvane.",
+      "en": "Bacon is very fatty.",
+      "words": [
+        {
+          "text": "Peekon",
+          "base": "peekon",
+          "parts": [
+            {
+              "text": "Peekon",
+              "meaning": "bacon"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "rasvane",
+          "base": "rasvane",
+          "parts": [
+            {
+              "text": "rasvane",
+              "meaning": "fatty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l09-s16",
+      "et": "Turul on lõhe, räim ja heeringas.",
+      "en": "At the market there's salmon, Baltic herring and herring.",
+      "words": [
+        {
+          "text": "Turul",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "Turu",
+              "meaning": "market"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lõhe",
+          "base": "lõhe",
+          "parts": [
+            {
+              "text": "lõhe",
+              "meaning": "salmon"
+            }
+          ]
+        },
+        {
+          "text": "räim",
+          "base": "räim",
+          "parts": [
+            {
+              "text": "räim",
+              "meaning": "Baltic herring"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "heeringas",
+          "base": "heeringas",
+          "parts": [
+            {
+              "text": "heeringas",
+              "meaning": "herring"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u06-l09-s17",
+      "et": "Lõhe on kallis, räim on odav.",
+      "en": "Salmon is expensive, Baltic herring is cheap.",
+      "words": [
+        {
+          "text": "Lõhe",
+          "base": "lõhe",
+          "parts": [
+            {
+              "text": "Lõhe",
+              "meaning": "salmon"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kallis",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "kallis",
+              "meaning": "expensive"
+            }
+          ]
+        },
+        {
+          "text": "räim",
+          "base": "räim",
+          "parts": [
+            {
+              "text": "räim",
+              "meaning": "Baltic herring"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odav",
+          "base": "odav",
+          "parts": [
+            {
+              "text": "odav",
+              "meaning": "cheap"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l09-s18",
+      "et": "Heeringas ja kartulid on Eestis populaarsed.",
+      "en": "Herring and potatoes are popular in Estonia.",
+      "words": [
+        {
+          "text": "Heeringas",
+          "base": "heeringas",
+          "parts": [
+            {
+              "text": "Heeringas",
+              "meaning": "herring"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kartulid",
+          "base": "kartul",
+          "parts": [
+            {
+              "text": "kartuli",
+              "meaning": "potato"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "populaarsed",
+          "base": "populaarne",
+          "parts": [
+            {
+              "text": "populaarse",
+              "meaning": "popular"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u06-l09-s19",
+      "et": "Ma praen räimi pannil.",
+      "en": "I fry Baltic herrings in a pan.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "praen",
+          "base": "praadima",
+          "parts": [
+            {
+              "text": "prae",
+              "meaning": "fry"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "räimi",
+          "base": "räim",
+          "parts": [
+            {
+              "text": "räim",
+              "meaning": "Baltic herring"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "pannil",
+          "base": "pann",
+          "parts": [
+            {
+              "text": "panni",
+              "meaning": "frying pan"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l09-s20",
+      "et": "Ma hautasin lõhet koorega.",
+      "en": "I stewed the salmon in cream.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "hautasin",
+          "base": "hautama",
+          "parts": [
+            {
+              "text": "hauta",
+              "meaning": "stew"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõhet",
+          "base": "lõhe",
+          "parts": [
+            {
+              "text": "lõhe",
+              "meaning": "salmon"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "koorega",
+          "base": "koor",
+          "parts": [
+            {
+              "text": "koore",
+              "meaning": "cream"
+            },
+            {
+              "text": "ga",
+              "meaning": "with, in",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga", "past"]
+    },
+    {
+      "id": "u06-l09-s21",
+      "et": "Heeringat söön leiva ja sibulaga.",
+      "en": "I eat herring with bread and onion.",
+      "words": [
+        {
+          "text": "Heeringat",
+          "base": "heeringas",
+          "parts": [
+            {
+              "text": "Heeringa",
+              "meaning": "herring"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "leiva",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "leiva",
+              "meaning": "bread",
+              "label": ["gen"],
+              "note": "before -ga the word takes this form"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sibulaga",
+          "base": "sibul",
+          "parts": [
+            {
+              "text": "sibula",
+              "meaning": "onion"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l09-s22",
+      "et": "Kilu on väike kala.",
+      "en": "A sprat is a small fish.",
+      "words": [
+        {
+          "text": "Kilu",
+          "base": "kilu",
+          "parts": [
+            {
+              "text": "Kilu",
+              "meaning": "sprat"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "kala",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object"]
+    },
+    {
+      "id": "u06-l09-s23",
+      "et": "Mulle meeldivad kilud ja krevetid.",
+      "en": "I like sprats and prawns.",
+      "words": [
+        {
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "meeldivad",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kilud",
+          "base": "kilu",
+          "parts": [
+            {
+              "text": "kilu",
+              "meaning": "sprat"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "krevetid",
+          "base": "krevett",
+          "parts": [
+            {
+              "text": "kreveti",
+              "meaning": "prawn"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "plural", "meeldima"]
+    },
+    {
+      "id": "u06-l09-s24",
+      "et": "Krevetid on kallimad kui kilud.",
+      "en": "Prawns are more expensive than sprats.",
+      "words": [
+        {
+          "text": "Krevetid",
+          "base": "krevett",
+          "parts": [
+            {
+              "text": "Kreveti",
+              "meaning": "prawn"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kallimad",
+          "base": "kallim",
+          "parts": [
+            {
+              "text": "kallima",
+              "meaning": "more expensive"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "kilud",
+          "base": "kilu",
+          "parts": [
+            {
+              "text": "kilu",
+              "meaning": "sprat"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural", "comparison"]
+    },
+    {
+      "id": "u06-l09-s25",
+      "et": "Salatis on krevetid ja munad.",
+      "en": "In the salad there are prawns and eggs.",
+      "words": [
+        {
+          "text": "Salatis",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "Salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "krevetid",
+          "base": "krevett",
+          "parts": [
+            {
+              "text": "kreveti",
+              "meaning": "prawn"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "munad",
+          "base": "muna",
+          "parts": [
+            {
+              "text": "muna",
+              "meaning": "egg"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    }
+  ]
+}

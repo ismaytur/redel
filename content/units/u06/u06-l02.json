@@ -1837,6 +1837,298 @@
       ],
       "patterns": ["conj-basic", "present", "case-where", "part-object", "ga", "past", "ta"],
       "audio": "735ea091577be7c9.mp3"
+    },
+    {
+      "id": "u06-l02-s22",
+      "et": "Mineraalvesi on külm ja värske.",
+      "en": "The mineral water is cold and fresh.",
+      "words": [
+        {
+          "text": "Mineraalvesi",
+          "base": "mineraalvesi",
+          "parts": [
+            {
+              "text": "Mineraalvesi",
+              "meaning": "mineral water"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "värske",
+          "base": "värske",
+          "parts": [
+            {
+              "text": "värske",
+              "meaning": "fresh"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u06-l02-s23",
+      "et": "Ma joon mineraalvett ja kalja.",
+      "en": "I drink mineral water and kvass.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "mineraalvett",
+          "base": "mineraalvesi",
+          "parts": [
+            {
+              "text": "mineraalve",
+              "meaning": "mineral water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kalja",
+          "base": "kali",
+          "parts": [
+            {
+              "text": "kalja",
+              "meaning": "kvass",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u06-l02-s24",
+      "et": "Kali on Eesti jook, see on magus.",
+      "en": "Kvass is an Estonian drink, it's sweet.",
+      "words": [
+        {
+          "text": "Kali",
+          "base": "kali",
+          "parts": [
+            {
+              "text": "Kali",
+              "meaning": "kvass"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            }
+          ]
+        },
+        {
+          "text": "jook",
+          "base": "jook",
+          "parts": [
+            {
+              "text": "jook",
+              "meaning": "drink"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "magus",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magus",
+              "meaning": "sweet"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l02-s25",
+      "et": "Kali ja mineraalvesi on poes odavad.",
+      "en": "Kvass and mineral water are cheap in the shop.",
+      "words": [
+        {
+          "text": "Kali",
+          "base": "kali",
+          "parts": [
+            {
+              "text": "Kali",
+              "meaning": "kvass"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mineraalvesi",
+          "base": "mineraalvesi",
+          "parts": [
+            {
+              "text": "mineraalvesi",
+              "meaning": "mineral water"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "odavad",
+          "base": "odav",
+          "parts": [
+            {
+              "text": "odava",
+              "meaning": "cheap"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
     }
   ]
 }

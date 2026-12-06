@@ -1,0 +1,1637 @@
+{
+  "id": "u06-l16",
+  "sentences": [
+    {
+      "id": "u06-l16-s01",
+      "et": "Supermarketis on palju toitu ja konserve.",
+      "en": "There's lots of food and tins in the supermarket.",
+      "words": [
+        {
+          "text": "Supermarketis",
+          "base": "supermarket",
+          "parts": [
+            {
+              "text": "Supermarketi",
+              "meaning": "supermarket"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "toitu",
+          "base": "toit",
+          "parts": [
+            {
+              "text": "toitu",
+              "meaning": "food",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "konserve",
+          "base": "konserv",
+          "parts": [
+            {
+              "text": "konserv",
+              "meaning": "tin (of food)"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "part-plural", "part-amount"]
+    },
+    {
+      "id": "u06-l16-s02",
+      "et": "Supermarket on avatud kella kümneni.",
+      "en": "The supermarket is open until ten.",
+      "words": [
+        {
+          "text": "Supermarket",
+          "base": "supermarket",
+          "parts": [
+            {
+              "text": "Supermarket",
+              "meaning": "supermarket"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "avatud",
+          "base": "avatud",
+          "parts": [
+            {
+              "text": "avatud",
+              "meaning": "open"
+            }
+          ]
+        },
+        {
+          "text": "kella",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kella",
+              "meaning": "o'clock",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kümneni",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümne",
+              "meaning": "ten"
+            },
+            {
+              "text": "ni",
+              "meaning": "until",
+              "label": ["ter"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "clock", "ni"]
+    },
+    {
+      "id": "u06-l16-s03",
+      "et": "Supermarketi letis on liha ja kala.",
+      "en": "At the supermarket counter there's meat and fish.",
+      "words": [
+        {
+          "text": "Supermarketi",
+          "base": "supermarket",
+          "parts": [
+            {
+              "text": "Supermarketi",
+              "meaning": "supermarket's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "letis",
+          "base": "lett",
+          "parts": [
+            {
+              "text": "leti",
+              "meaning": "counter"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "liha",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kala",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-object"]
+    },
+    {
+      "id": "u06-l16-s04",
+      "et": "Letil on värske kala.",
+      "en": "There's fresh fish on the counter.",
+      "words": [
+        {
+          "text": "Letil",
+          "base": "lett",
+          "parts": [
+            {
+              "text": "Leti",
+              "meaning": "counter"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "värske",
+          "base": "värske",
+          "parts": [
+            {
+              "text": "värske",
+              "meaning": "fresh"
+            }
+          ]
+        },
+        {
+          "text": "kala",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object"]
+    },
+    {
+      "id": "u06-l16-s05",
+      "et": "Müüja tõi letist kilogrammi juustu.",
+      "en": "The shop assistant brought a kilogram of cheese from the counter.",
+      "words": [
+        {
+          "text": "Müüja",
+          "base": "müüja",
+          "parts": [
+            {
+              "text": "Müüja",
+              "meaning": "shop assistant"
+            }
+          ]
+        },
+        {
+          "text": "tõi",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "tõi",
+              "meaning": "brought",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of tooma"
+            }
+          ]
+        },
+        {
+          "text": "letist",
+          "base": "lett",
+          "parts": [
+            {
+              "text": "leti",
+              "meaning": "counter"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "kilogrammi",
+          "base": "kilogramm",
+          "parts": [
+            {
+              "text": "kilogrammi",
+              "meaning": "kilogram",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juustu",
+          "base": "juust",
+          "parts": [
+            {
+              "text": "juustu",
+              "meaning": "cheese",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "person-words", "past"]
+    },
+    {
+      "id": "u06-l16-s06",
+      "et": "Kilogramm kirsse maksab viis eurot.",
+      "en": "A kilogram of cherries costs five euros.",
+      "words": [
+        {
+          "text": "Kilogramm",
+          "base": "kilogramm",
+          "parts": [
+            {
+              "text": "Kilogramm",
+              "meaning": "kilogram"
+            }
+          ]
+        },
+        {
+          "text": "kirsse",
+          "base": "kirss",
+          "parts": [
+            {
+              "text": "kirss",
+              "meaning": "cherry"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "maksab",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "numbers", "part-number", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l16-s07",
+      "et": "Palun kaks kilogrammi kartuleid.",
+      "en": "Two kilograms of potatoes, please.",
+      "words": [
+        {
+          "text": "Palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "Palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "kilogrammi",
+          "base": "kilogramm",
+          "parts": [
+            {
+              "text": "kilogrammi",
+              "meaning": "kilogram",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kartuleid",
+          "base": "kartul",
+          "parts": [
+            {
+              "text": "kartule",
+              "meaning": "potato"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l16-s08",
+      "et": "Konservid on kapis ja sügavkülmikus.",
+      "en": "The tins are in the cupboard and the freezer.",
+      "words": [
+        {
+          "text": "Konservid",
+          "base": "konserv",
+          "parts": [
+            {
+              "text": "Konservi",
+              "meaning": "tin (of food)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kapis",
+          "base": "kapp",
+          "parts": [
+            {
+              "text": "kapi",
+              "meaning": "wardrobe, cupboard"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sügavkülmikus",
+          "base": "sügavkülmik",
+          "parts": [
+            {
+              "text": "sügavkülmiku",
+              "meaning": "freezer"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u06-l16-s09",
+      "et": "Ma ostan kaks konservi ja makarone.",
+      "en": "I'm buying two tins and some macaroni.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "konservi",
+          "base": "konserv",
+          "parts": [
+            {
+              "text": "konservi",
+              "meaning": "tin (of food)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "makarone",
+          "base": "makaron",
+          "parts": [
+            {
+              "text": "makaron",
+              "meaning": "macaroni"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "numbers",
+        "part-number",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u06-l16-s10",
+      "et": "Makaronid hakklihaga on lihtne toit.",
+      "en": "Macaroni with mince is a simple meal.",
+      "words": [
+        {
+          "text": "Makaronid",
+          "base": "makaron",
+          "parts": [
+            {
+              "text": "Makaroni",
+              "meaning": "macaroni"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "hakklihaga",
+          "base": "hakkliha",
+          "parts": [
+            {
+              "text": "hakkliha",
+              "meaning": "mince"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lihtne",
+          "base": "lihtne",
+          "parts": [
+            {
+              "text": "lihtne",
+              "meaning": "simple, easy"
+            }
+          ]
+        },
+        {
+          "text": "toit",
+          "base": "toit",
+          "parts": [
+            {
+              "text": "toit",
+              "meaning": "food"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural", "ga"]
+    },
+    {
+      "id": "u06-l16-s11",
+      "et": "Lapsed armastavad makarone ja nuudleid.",
+      "en": "Children love macaroni and noodles.",
+      "words": [
+        {
+          "text": "Lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "armastavad",
+          "base": "armastama",
+          "parts": [
+            {
+              "text": "armasta",
+              "meaning": "love"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "makarone",
+          "base": "makaron",
+          "parts": [
+            {
+              "text": "makaron",
+              "meaning": "macaroni"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nuudleid",
+          "base": "nuudel",
+          "parts": [
+            {
+              "text": "nuudle",
+              "meaning": "noodle"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l16-s12",
+      "et": "Nuudlid on valmis kolme minutiga.",
+      "en": "Noodles are ready in three minutes.",
+      "words": [
+        {
+          "text": "Nuudlid",
+          "base": "nuudel",
+          "parts": [
+            {
+              "text": "Nuudli",
+              "meaning": "noodle"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "valmis",
+          "base": "valmis",
+          "parts": [
+            {
+              "text": "valmis",
+              "meaning": "ready"
+            }
+          ]
+        },
+        {
+          "text": "kolme",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolme",
+              "meaning": "three",
+              "label": ["gen"],
+              "note": "before -ga the word takes this form"
+            }
+          ]
+        },
+        {
+          "text": "minutiga",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "ga",
+              "meaning": "in, with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "plural", "ga"]
+    },
+    {
+      "id": "u06-l16-s13",
+      "et": "Ma söön nuudleid kanaga.",
+      "en": "I eat noodles with chicken.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "nuudleid",
+          "base": "nuudel",
+          "parts": [
+            {
+              "text": "nuudle",
+              "meaning": "noodle"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "kanaga",
+          "base": "kana",
+          "parts": [
+            {
+              "text": "kana",
+              "meaning": "chicken"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "plural", "ga", "part-plural"]
+    },
+    {
+      "id": "u06-l16-s14",
+      "et": "Kiirtoit on kiire, aga mitte väga hea.",
+      "en": "Fast food is quick, but not very good.",
+      "words": [
+        {
+          "text": "Kiirtoit",
+          "base": "kiirtoit",
+          "parts": [
+            {
+              "text": "Kiirtoit",
+              "meaning": "fast food"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kiire",
+          "base": "kiire",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast, busy"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u06-l16-s15",
+      "et": "Kiirtoitu ma ei söö.",
+      "en": "I don't eat fast food.",
+      "words": [
+        {
+          "text": "Kiirtoitu",
+          "base": "kiirtoit",
+          "parts": [
+            {
+              "text": "Kiirtoitu",
+              "meaning": "fast food",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "söö",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-neg", "imperative"]
+    },
+    {
+      "id": "u06-l16-s16",
+      "et": "Hamburger ja friikartulid on kiirtoit.",
+      "en": "A hamburger and chips are fast food.",
+      "words": [
+        {
+          "text": "Hamburger",
+          "base": "hamburger",
+          "parts": [
+            {
+              "text": "Hamburger",
+              "meaning": "hamburger"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "friikartulid",
+          "base": "friikartul",
+          "parts": [
+            {
+              "text": "friikartuli",
+              "meaning": "chip (fried potato)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kiirtoit",
+          "base": "kiirtoit",
+          "parts": [
+            {
+              "text": "kiirtoit",
+              "meaning": "fast food"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l16-s17",
+      "et": "Laps tahab ainult hamburgerit.",
+      "en": "The child wants only a hamburger.",
+      "words": [
+        {
+          "text": "Laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "tahab",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "hamburgerit",
+          "base": "hamburger",
+          "parts": [
+            {
+              "text": "hamburgeri",
+              "meaning": "hamburger"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object"]
+    },
+    {
+      "id": "u06-l16-s18",
+      "et": "Friikartulid on väga soolased.",
+      "en": "The chips are very salty.",
+      "words": [
+        {
+          "text": "Friikartulid",
+          "base": "friikartul",
+          "parts": [
+            {
+              "text": "Friikartuli",
+              "meaning": "chip (fried potato)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "soolased",
+          "base": "soolane",
+          "parts": [
+            {
+              "text": "soolase",
+              "meaning": "salty"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural"]
+    },
+    {
+      "id": "u06-l16-s19",
+      "et": "Hamburger friikartulitega maksab kuus eurot.",
+      "en": "A hamburger with chips costs six euros.",
+      "words": [
+        {
+          "text": "Hamburger",
+          "base": "hamburger",
+          "parts": [
+            {
+              "text": "Hamburger",
+              "meaning": "hamburger"
+            }
+          ]
+        },
+        {
+          "text": "friikartulitega",
+          "base": "friikartul",
+          "parts": [
+            {
+              "text": "friikartuli",
+              "meaning": "chip (fried potato)"
+            },
+            {
+              "text": "tega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        },
+        {
+          "text": "maksab",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kuus",
+          "base": "kuus",
+          "parts": [
+            {
+              "text": "kuus",
+              "meaning": "six"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number", "ga", "plural-cases"]
+    },
+    {
+      "id": "u06-l16-s20",
+      "et": "Telli pitsa täna koju!",
+      "en": "Order a pizza home today!",
+      "words": [
+        {
+          "text": "Telli",
+          "base": "tellima",
+          "parts": [
+            {
+              "text": "Telli",
+              "meaning": "order",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "pitsa",
+          "base": "pitsa",
+          "parts": [
+            {
+              "text": "pitsa",
+              "meaning": "pizza (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "short-illative", "total-object", "imperative"]
+    },
+    {
+      "id": "u06-l16-s21",
+      "et": "Pitsal on juust, sink ja tomat.",
+      "en": "The pizza has cheese, ham and tomato.",
+      "words": [
+        {
+          "text": "Pitsal",
+          "base": "pitsa",
+          "parts": [
+            {
+              "text": "Pitsa",
+              "meaning": "pizza"
+            },
+            {
+              "text": "l",
+              "meaning": "on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juust",
+          "base": "juust",
+          "parts": [
+            {
+              "text": "juust",
+              "meaning": "cheese"
+            }
+          ]
+        },
+        {
+          "text": "sink",
+          "base": "sink",
+          "parts": [
+            {
+              "text": "sink",
+              "meaning": "ham"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tomat",
+          "base": "tomat",
+          "parts": [
+            {
+              "text": "tomat",
+              "meaning": "tomato"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u06-l16-s22",
+      "et": "Reedel sööme pitsat ja kebabit.",
+      "en": "On Friday we eat pizza and kebab.",
+      "words": [
+        {
+          "text": "Reedel",
+          "base": "reede",
+          "parts": [
+            {
+              "text": "Reede",
+              "meaning": "Friday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "sööme",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "pitsat",
+          "base": "pitsa",
+          "parts": [
+            {
+              "text": "pitsa",
+              "meaning": "pizza"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kebabit",
+          "base": "kebab",
+          "parts": [
+            {
+              "text": "kebabi",
+              "meaning": "kebab"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l"]
+    },
+    {
+      "id": "u06-l16-s23",
+      "et": "Kebab on natuke vürtsikas.",
+      "en": "The kebab is a bit spicy.",
+      "words": [
+        {
+          "text": "Kebab",
+          "base": "kebab",
+          "parts": [
+            {
+              "text": "Kebab",
+              "meaning": "kebab"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "vürtsikas",
+          "base": "vürtsikas",
+          "parts": [
+            {
+              "text": "vürtsikas",
+              "meaning": "spicy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l16-s24",
+      "et": "Kebabit söön ilma sibulata.",
+      "en": "I eat kebab without onion.",
+      "words": [
+        {
+          "text": "Kebabit",
+          "base": "kebab",
+          "parts": [
+            {
+              "text": "Kebabi",
+              "meaning": "kebab"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "sibulata",
+          "base": "sibul",
+          "parts": [
+            {
+              "text": "sibula",
+              "meaning": "onion"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "ta"]
+    }
+  ]
+}

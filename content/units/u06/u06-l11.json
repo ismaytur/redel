@@ -1,0 +1,1701 @@
+{
+  "id": "u06-l11",
+  "sentences": [
+    {
+      "id": "u06-l11-s01",
+      "et": "Hommikusöögiks teen ma omleti.",
+      "en": "For breakfast I make an omelette.",
+      "words": [
+        {
+          "text": "Hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "Hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "omleti",
+          "base": "omlett",
+          "parts": [
+            {
+              "text": "omleti",
+              "meaning": "omelette",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "compounds", "present", "ks-for"]
+    },
+    {
+      "id": "u06-l11-s02",
+      "et": "Omlett on munadest ja piimast.",
+      "en": "An omelette is made from eggs and milk.",
+      "words": [
+        {
+          "text": "Omlett",
+          "base": "omlett",
+          "parts": [
+            {
+              "text": "Omlett",
+              "meaning": "omelette"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "munadest",
+          "base": "muna",
+          "parts": [
+            {
+              "text": "muna",
+              "meaning": "egg"
+            },
+            {
+              "text": "dest",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "piimast",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "plural-cases"]
+    },
+    {
+      "id": "u06-l11-s03",
+      "et": "Omletis on sink ja juust.",
+      "en": "There's ham and cheese in the omelette.",
+      "words": [
+        {
+          "text": "Omletis",
+          "base": "omlett",
+          "parts": [
+            {
+              "text": "Omleti",
+              "meaning": "omelette"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sink",
+          "base": "sink",
+          "parts": [
+            {
+              "text": "sink",
+              "meaning": "ham"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "juust",
+          "base": "juust",
+          "parts": [
+            {
+              "text": "juust",
+              "meaning": "cheese"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u06-l11-s04",
+      "et": "Putru teen ma kaerahelvestest.",
+      "en": "I make porridge from oat flakes.",
+      "words": [
+        {
+          "text": "Putru",
+          "base": "puder",
+          "parts": [
+            {
+              "text": "Putru",
+              "meaning": "porridge",
+              "label": ["part"],
+              "note": "irregular: the partitive of puder"
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kaerahelvestest",
+          "base": "kaerahelves",
+          "parts": [
+            {
+              "text": "kaerahelves",
+              "meaning": "oat flake"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "part-object", "plural-cases"]
+    },
+    {
+      "id": "u06-l11-s05",
+      "et": "Kaerahelbed ja müsli on kapis.",
+      "en": "The oat flakes and the muesli are in the cupboard.",
+      "words": [
+        {
+          "text": "Kaerahelbed",
+          "base": "kaerahelves",
+          "parts": [
+            {
+              "text": "Kaerahelbe",
+              "meaning": "oat flake"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "müsli",
+          "base": "müsli",
+          "parts": [
+            {
+              "text": "müsli",
+              "meaning": "muesli"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kapis",
+          "base": "kapp",
+          "parts": [
+            {
+              "text": "kapi",
+              "meaning": "wardrobe, cupboard"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u06-l11-s06",
+      "et": "Müslit söön ma jogurtiga.",
+      "en": "I eat muesli with yoghurt.",
+      "words": [
+        {
+          "text": "Müslit",
+          "base": "müsli",
+          "parts": [
+            {
+              "text": "Müsli",
+              "meaning": "muesli"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "jogurtiga",
+          "base": "jogurt",
+          "parts": [
+            {
+              "text": "jogurti",
+              "meaning": "yoghurt"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l11-s07",
+      "et": "Müsli ja kaerahelbed on head hommikusöögiks.",
+      "en": "Muesli and oat flakes are good for breakfast.",
+      "words": [
+        {
+          "text": "Müsli",
+          "base": "müsli",
+          "parts": [
+            {
+              "text": "Müsli",
+              "meaning": "muesli"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kaerahelbed",
+          "base": "kaerahelves",
+          "parts": [
+            {
+              "text": "kaerahelbe",
+              "meaning": "oat flake"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "plural", "ks-for"]
+    },
+    {
+      "id": "u06-l11-s08",
+      "et": "Tatar ja riis on poes samas riiulis.",
+      "en": "Buckwheat and rice are on the same shelf in the shop.",
+      "words": [
+        {
+          "text": "Tatar",
+          "base": "tatar",
+          "parts": [
+            {
+              "text": "Tatar",
+              "meaning": "buckwheat"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "riis",
+          "base": "riis",
+          "parts": [
+            {
+              "text": "riis",
+              "meaning": "rice"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "poes",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "samas",
+          "base": "sama",
+          "parts": [
+            {
+              "text": "sama",
+              "meaning": "same"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "riiulis",
+          "base": "riiul",
+          "parts": [
+            {
+              "text": "riiuli",
+              "meaning": "shelf"
+            },
+            {
+              "text": "s",
+              "meaning": "on (in)",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "comparison-equal"]
+    },
+    {
+      "id": "u06-l11-s09",
+      "et": "Tatart söön liha ja kastmega.",
+      "en": "I eat buckwheat with meat and sauce.",
+      "words": [
+        {
+          "text": "Tatart",
+          "base": "tatar",
+          "parts": [
+            {
+              "text": "Tatar",
+              "meaning": "buckwheat"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "liha",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kastmega",
+          "base": "kaste",
+          "parts": [
+            {
+              "text": "kastme",
+              "meaning": "sauce"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l11-s10",
+      "et": "Täna õhtusöögiks keedan tatart.",
+      "en": "Today I'm cooking buckwheat for dinner.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "õhtusöögiks",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "õhtusöögi",
+              "meaning": "dinner"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "keedan",
+          "base": "keetma",
+          "parts": [
+            {
+              "text": "keeda",
+              "meaning": "boil, cook"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tatart",
+          "base": "tatar",
+          "parts": [
+            {
+              "text": "tatar",
+              "meaning": "buckwheat"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l11-s11",
+      "et": "Ma joon keefirit ja söön saia.",
+      "en": "I drink kefir and eat white bread.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "keefirit",
+          "base": "keefir",
+          "parts": [
+            {
+              "text": "keefiri",
+              "meaning": "kefir"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "saia",
+          "base": "sai",
+          "parts": [
+            {
+              "text": "saia",
+              "meaning": "white bread",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u06-l11-s12",
+      "et": "Keefir on natuke hapu.",
+      "en": "Kefir is a bit sour.",
+      "words": [
+        {
+          "text": "Keefir",
+          "base": "keefir",
+          "parts": [
+            {
+              "text": "Keefir",
+              "meaning": "kefir"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "hapu",
+          "base": "hapu",
+          "parts": [
+            {
+              "text": "hapu",
+              "meaning": "sour"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l11-s13",
+      "et": "Hapukoor ja keefir on külmkapis.",
+      "en": "The sour cream and the kefir are in the fridge.",
+      "words": [
+        {
+          "text": "Hapukoor",
+          "base": "hapukoor",
+          "parts": [
+            {
+              "text": "Hapukoor",
+              "meaning": "sour cream"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "keefir",
+          "base": "keefir",
+          "parts": [
+            {
+              "text": "keefir",
+              "meaning": "kefir"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "külmkapis",
+          "base": "külmkapp",
+          "parts": [
+            {
+              "text": "külmkapi",
+              "meaning": "fridge"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u06-l11-s14",
+      "et": "Suppi panen ma natuke hapukoort.",
+      "en": "I put a little sour cream in the soup.",
+      "words": [
+        {
+          "text": "Suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "Suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "hapukoort",
+          "base": "hapukoor",
+          "parts": [
+            {
+              "text": "hapukoor",
+              "meaning": "sour cream"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-amount"]
+    },
+    {
+      "id": "u06-l11-s15",
+      "et": "Pannkooke söön ma hapukoorega.",
+      "en": "I eat pancakes with sour cream.",
+      "words": [
+        {
+          "text": "Pannkooke",
+          "base": "pannkook",
+          "parts": [
+            {
+              "text": "Pannkook",
+              "meaning": "pancake"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "hapukoorega",
+          "base": "hapukoor",
+          "parts": [
+            {
+              "text": "hapukoore",
+              "meaning": "sour cream"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "plural", "ga", "part-plural"]
+    },
+    {
+      "id": "u06-l11-s16",
+      "et": "Vahepalaks söön ma õuna.",
+      "en": "For a snack I eat an apple.",
+      "words": [
+        {
+          "text": "Vahepalaks",
+          "base": "vahepala",
+          "parts": [
+            {
+              "text": "Vahepala",
+              "meaning": "snack"
+            },
+            {
+              "text": "ks",
+              "meaning": "for, as",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "õuna",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õuna",
+              "meaning": "apple",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l11-s17",
+      "et": "Mis on sinu vahepala? Pähklid.",
+      "en": "What's your snack? Nuts.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vahepala",
+          "base": "vahepala",
+          "parts": [
+            {
+              "text": "vahepala",
+              "meaning": "snack"
+            }
+          ]
+        },
+        {
+          "text": "Pähklid",
+          "base": "pähkel",
+          "parts": [
+            {
+              "text": "Pähkli",
+              "meaning": "nut"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "plural"]
+    },
+    {
+      "id": "u06-l11-s18",
+      "et": "Krõpsud ei ole hea vahepala.",
+      "en": "Crisps aren't a good snack.",
+      "words": [
+        {
+          "text": "Krõpsud",
+          "base": "krõps",
+          "parts": [
+            {
+              "text": "Krõpsu",
+              "meaning": "crisp"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "vahepala",
+          "base": "vahepala",
+          "parts": [
+            {
+              "text": "vahepala",
+              "meaning": "snack"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "plural"]
+    },
+    {
+      "id": "u06-l11-s19",
+      "et": "Lapsed söövad krõpse ja joovad limonaadi.",
+      "en": "The children eat crisps and drink lemonade.",
+      "words": [
+        {
+          "text": "Lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "söövad",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "krõpse",
+          "base": "krõps",
+          "parts": [
+            {
+              "text": "krõps",
+              "meaning": "crisp"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "joovad",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "limonaadi",
+          "base": "limonaad",
+          "parts": [
+            {
+              "text": "limonaadi",
+              "meaning": "lemonade",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l11-s20",
+      "et": "Krõpsud on väga soolased.",
+      "en": "Crisps are very salty.",
+      "words": [
+        {
+          "text": "Krõpsud",
+          "base": "krõps",
+          "parts": [
+            {
+              "text": "Krõpsu",
+              "meaning": "crisp"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "soolased",
+          "base": "soolane",
+          "parts": [
+            {
+              "text": "soolase",
+              "meaning": "salty"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural"]
+    },
+    {
+      "id": "u06-l11-s21",
+      "et": "Limonaad on magus ja külm.",
+      "en": "Lemonade is sweet and cold.",
+      "words": [
+        {
+          "text": "Limonaad",
+          "base": "limonaad",
+          "parts": [
+            {
+              "text": "Limonaad",
+              "meaning": "lemonade"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "magus",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magus",
+              "meaning": "sweet"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u06-l11-s22",
+      "et": "Ma ei joo limonaadi.",
+      "en": "I don't drink lemonade.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "joo",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "limonaadi",
+          "base": "limonaad",
+          "parts": [
+            {
+              "text": "limonaadi",
+              "meaning": "lemonade",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-neg", "imperative"]
+    },
+    {
+      "id": "u06-l11-s23",
+      "et": "Kissell ja kompott on magusad.",
+      "en": "Kissel and compote are sweet.",
+      "words": [
+        {
+          "text": "Kissell",
+          "base": "kissell",
+          "parts": [
+            {
+              "text": "Kissell",
+              "meaning": "kissel (berry jelly drink)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kompott",
+          "base": "kompott",
+          "parts": [
+            {
+              "text": "kompott",
+              "meaning": "compote"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "magusad",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magusa",
+              "meaning": "sweet"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l11-s24",
+      "et": "Vanaema teeb kisselli ja kompotti.",
+      "en": "Grandma makes kissel and compote.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kisselli",
+          "base": "kissell",
+          "parts": [
+            {
+              "text": "kisselli",
+              "meaning": "kissel (berry jelly drink)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kompotti",
+          "base": "kompott",
+          "parts": [
+            {
+              "text": "kompotti",
+              "meaning": "compote",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u06-l11-s25",
+      "et": "Kompott on õuntest, kissell on marjadest.",
+      "en": "The compote is made from apples, the kissel from berries.",
+      "words": [
+        {
+          "text": "Kompott",
+          "base": "kompott",
+          "parts": [
+            {
+              "text": "Kompott",
+              "meaning": "compote"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "õuntest",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õun",
+              "meaning": "apple"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "kissell",
+          "base": "kissell",
+          "parts": [
+            {
+              "text": "kissell",
+              "meaning": "kissel (berry jelly drink)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "marjadest",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "marja",
+              "meaning": "berry"
+            },
+            {
+              "text": "dest",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "plural-cases"]
+    }
+  ]
+}

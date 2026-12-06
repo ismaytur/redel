@@ -3,219 +3,21 @@
   "sentences": [
     {
       "id": "u06-l08-s01",
-      "et": "Teeme laupäeval sõpradega pikniku!",
-      "en": "Let's have a picnic with friends on Saturday!",
+      "et": "Köögis on külmkapp ja sügavkülmik.",
+      "en": "In the kitchen there's a fridge and a freezer.",
       "words": [
         {
-          "text": "Teeme",
-          "base": "tegema",
+          "text": "Köögis",
+          "base": "köök",
           "parts": [
             {
-              "text": "Tee",
-              "meaning": "do, make"
-            },
-            {
-              "text": "me",
-              "meaning": "we, let's",
-              "label": ["1pl"]
-            }
-          ]
-        },
-        {
-          "text": "laupäeval",
-          "base": "laupäev",
-          "parts": [
-            {
-              "text": "laupäeva",
-              "meaning": "Saturday"
-            },
-            {
-              "text": "l",
-              "meaning": "on",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "sõpradega",
-          "base": "sõber",
-          "parts": [
-            {
-              "text": "sõpra",
-              "meaning": "friend"
-            },
-            {
-              "text": "dega",
-              "meaning": "with (plural)",
-              "label": ["pl", "kom"]
-            }
-          ]
-        },
-        {
-          "text": "pikniku",
-          "base": "piknik",
-          "parts": [
-            {
-              "text": "pikniku",
-              "meaning": "picnic (whole object)",
-              "label": ["gen"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["present", "time-l", "ga", "total-object", "plural-cases"],
-      "audio": "9e9199e14e9ee223.mp3"
-    },
-    {
-      "id": "u06-l08-s02",
-      "et": "Hea mõte! Millal ja kus võiks pikniku teha?",
-      "en": "Good idea! When and where could we have the picnic?",
-      "words": [
-        {
-          "text": "Hea",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "Hea",
-              "meaning": "good"
-            }
-          ]
-        },
-        {
-          "text": "mõte",
-          "base": "mõte",
-          "parts": [
-            {
-              "text": "mõte",
-              "meaning": "idea, thought"
-            }
-          ]
-        },
-        {
-          "text": "Millal",
-          "base": "millal",
-          "parts": [
-            {
-              "text": "Millal",
-              "meaning": "when"
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "kus",
-          "base": "kus",
-          "parts": [
-            {
-              "text": "kus",
-              "meaning": "where"
-            }
-          ]
-        },
-        {
-          "text": "võiks",
-          "base": "võima",
-          "parts": [
-            {
-              "text": "või",
-              "meaning": "could"
-            },
-            {
-              "text": "ks",
-              "meaning": "would",
-              "label": ["cond"]
-            }
-          ]
-        },
-        {
-          "text": "pikniku",
-          "base": "piknik",
-          "parts": [
-            {
-              "text": "pikniku",
-              "meaning": "picnic (whole object)",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "teha",
-          "base": "tegema",
-          "parts": [
-            {
-              "text": "teha",
-              "meaning": "do",
-              "label": ["da"],
-              "note": "irregular: the da-form of tegema"
-            }
-          ]
-        }
-      ],
-      "patterns": ["questions", "conj-basic", "da-inf", "total-object", "cond-polite"],
-      "audio": "622acebc39993b33.mp3"
-    },
-    {
-      "id": "u06-l08-s03",
-      "et": "Teeme pikniku pargis, seal on ilus.",
-      "en": "Let's have the picnic in the park, it's nice there.",
-      "words": [
-        {
-          "text": "Teeme",
-          "base": "tegema",
-          "parts": [
-            {
-              "text": "Tee",
-              "meaning": "do, make"
-            },
-            {
-              "text": "me",
-              "meaning": "we, let's",
-              "label": ["1pl"]
-            }
-          ]
-        },
-        {
-          "text": "pikniku",
-          "base": "piknik",
-          "parts": [
-            {
-              "text": "pikniku",
-              "meaning": "picnic (whole object)",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "pargis",
-          "base": "park",
-          "parts": [
-            {
-              "text": "pargi",
-              "meaning": "park"
+              "text": "Köögi",
+              "meaning": "kitchen"
             },
             {
               "text": "s",
               "meaning": "in",
               "label": ["in"]
-            }
-          ]
-        },
-        {
-          "text": "seal",
-          "base": "seal",
-          "parts": [
-            {
-              "text": "seal",
-              "meaning": "there"
             }
           ]
         },
@@ -232,136 +34,12 @@
           ]
         },
         {
-          "text": "ilus",
-          "base": "ilus",
+          "text": "külmkapp",
+          "base": "külmkapp",
           "parts": [
             {
-              "text": "ilus",
-              "meaning": "beautiful"
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "present", "case-where", "place-adverbs", "total-object"],
-      "audio": "0ddb6c382a215001.mp3"
-    },
-    {
-      "id": "u06-l08-s04",
-      "et": "Mida peaks kaasa võtma?",
-      "en": "What should we take along?",
-      "words": [
-        {
-          "text": "Mida",
-          "base": "mis",
-          "parts": [
-            {
-              "text": "Mi",
-              "meaning": "what"
-            },
-            {
-              "text": "da",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "peaks",
-          "base": "pidama",
-          "parts": [
-            {
-              "text": "pea",
-              "meaning": "should"
-            },
-            {
-              "text": "ks",
-              "meaning": "would",
-              "label": ["cond"]
-            }
-          ]
-        },
-        {
-          "text": "kaasa",
-          "base": "kaasa",
-          "parts": [
-            {
-              "text": "kaasa",
-              "meaning": "along (with someone)"
-            }
-          ]
-        },
-        {
-          "text": "võtma",
-          "base": "võtma",
-          "parts": [
-            {
-              "text": "võt",
-              "meaning": "take"
-            },
-            {
-              "text": "ma",
-              "meaning": "to",
-              "label": ["ma"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["questions", "q-cases", "ma-inf", "cond-polite"],
-      "audio": "42f6a752736e115a.mp3"
-    },
-    {
-      "id": "u06-l08-s05",
-      "et": "Võtame kaasa võileivad, juustu ja puuvilju.",
-      "en": "Let's take sandwiches, cheese and fruit.",
-      "words": [
-        {
-          "text": "Võtame",
-          "base": "võtma",
-          "parts": [
-            {
-              "text": "Võta",
-              "meaning": "take"
-            },
-            {
-              "text": "me",
-              "meaning": "we, let's",
-              "label": ["1pl"]
-            }
-          ]
-        },
-        {
-          "text": "kaasa",
-          "base": "kaasa",
-          "parts": [
-            {
-              "text": "kaasa",
-              "meaning": "along (with someone)"
-            }
-          ]
-        },
-        {
-          "text": "võileivad",
-          "base": "võileib",
-          "parts": [
-            {
-              "text": "võileiva",
-              "meaning": "sandwiches (whole object)"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "juustu",
-          "base": "juust",
-          "parts": [
-            {
-              "text": "juustu",
-              "meaning": "cheese",
-              "label": ["part"]
+              "text": "külmkapp",
+              "meaning": "fridge"
             }
           ]
         },
@@ -376,624 +54,30 @@
           ]
         },
         {
-          "text": "puuvilju",
-          "base": "puuvili",
+          "text": "sügavkülmik",
+          "base": "sügavkülmik",
           "parts": [
             {
-              "text": "puuvilj",
-              "meaning": "fruit"
-            },
-            {
-              "text": "u",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
+              "text": "sügavkülmik",
+              "meaning": "freezer"
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural", "total-object"],
-      "audio": "e59b2df178765860.mp3"
+      "patterns": ["olema", "conj-basic", "case-where"]
     },
     {
-      "id": "u06-l08-s06",
-      "et": "Mina toon grilli ja vorstid.",
-      "en": "I'll bring the grill and the sausages.",
+      "id": "u06-l08-s02",
+      "et": "Sügavkülmikus on jäätis ja kala.",
+      "en": "There's ice cream and fish in the freezer.",
       "words": [
         {
-          "text": "Mina",
-          "base": "mina",
+          "text": "Sügavkülmikus",
+          "base": "sügavkülmik",
           "parts": [
             {
-              "text": "Mina",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "toon",
-          "base": "tooma",
-          "parts": [
-            {
-              "text": "too",
-              "meaning": "bring"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "grilli",
-          "base": "grill",
-          "parts": [
-            {
-              "text": "grilli",
-              "meaning": "grill (whole object)",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "vorstid",
-          "base": "vorst",
-          "parts": [
-            {
-              "text": "vorsti",
-              "meaning": "sausage"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "conj-basic", "present", "plural", "total-object"],
-      "audio": "6c0b26dae3cb51d3.mp3"
-    },
-    {
-      "id": "u06-l08-s07",
-      "et": "Ma võtan kaasa taldrikud, kahvlid ja noad.",
-      "en": "I'll take plates, forks and knives.",
-      "words": [
-        {
-          "text": "Ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "võtan",
-          "base": "võtma",
-          "parts": [
-            {
-              "text": "võta",
-              "meaning": "take"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "kaasa",
-          "base": "kaasa",
-          "parts": [
-            {
-              "text": "kaasa",
-              "meaning": "along (with someone)"
-            }
-          ]
-        },
-        {
-          "text": "taldrikud",
-          "base": "taldrik",
-          "parts": [
-            {
-              "text": "taldriku",
-              "meaning": "plates (whole object)"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "kahvlid",
-          "base": "kahvel",
-          "parts": [
-            {
-              "text": "kahvli",
-              "meaning": "fork"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "noad",
-          "base": "nuga",
-          "parts": [
-            {
-              "text": "noa",
-              "meaning": "knife"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "conj-basic", "present", "plural", "total-object"],
-      "audio": "992b91d6fef7e34c.mp3"
-    },
-    {
-      "id": "u06-l08-s08",
-      "et": "Ma võtan kaasa ka lusikad ja tassid.",
-      "en": "I'll take spoons and cups too.",
-      "words": [
-        {
-          "text": "Ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "võtan",
-          "base": "võtma",
-          "parts": [
-            {
-              "text": "võta",
-              "meaning": "take"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "kaasa",
-          "base": "kaasa",
-          "parts": [
-            {
-              "text": "kaasa",
-              "meaning": "along (with someone)"
-            }
-          ]
-        },
-        {
-          "text": "ka",
-          "base": "ka",
-          "parts": [
-            {
-              "text": "ka",
-              "meaning": "also, too"
-            }
-          ]
-        },
-        {
-          "text": "lusikad",
-          "base": "lusikas",
-          "parts": [
-            {
-              "text": "lusika",
-              "meaning": "spoons (whole object)"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "tassid",
-          "base": "tass",
-          "parts": [
-            {
-              "text": "tassi",
-              "meaning": "cup"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "conj-basic", "present", "plural", "total-object"],
-      "audio": "89dd257eb78c6f32.mp3"
-    },
-    {
-      "id": "u06-l08-s09",
-      "et": "Mina toon banaane, apelsine ja viinamarju.",
-      "en": "I'll bring bananas, oranges and grapes.",
-      "words": [
-        {
-          "text": "Mina",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Mina",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "toon",
-          "base": "tooma",
-          "parts": [
-            {
-              "text": "too",
-              "meaning": "bring"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "banaane",
-          "base": "banaan",
-          "parts": [
-            {
-              "text": "banaan",
-              "meaning": "banana"
-            },
-            {
-              "text": "e",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
-            }
-          ]
-        },
-        {
-          "text": "apelsine",
-          "base": "apelsin",
-          "parts": [
-            {
-              "text": "apelsin",
-              "meaning": "orange"
-            },
-            {
-              "text": "e",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "viinamarju",
-          "base": "viinamari",
-          "parts": [
-            {
-              "text": "viinamarj",
-              "meaning": "grape"
-            },
-            {
-              "text": "u",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "conj-basic", "present", "part-object", "plural", "part-plural"],
-      "audio": "8f9aa10b9d489261.mp3"
-    },
-    {
-      "id": "u06-l08-s10",
-      "et": "Kas keegi toob kooki? Ma toon küpsiseid.",
-      "en": "Is anyone bringing cake? I'll bring biscuits.",
-      "words": [
-        {
-          "text": "Kas",
-          "base": "kas",
-          "parts": [
-            {
-              "text": "Kas",
-              "meaning": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "text": "keegi",
-          "base": "keegi",
-          "parts": [
-            {
-              "text": "keegi",
-              "meaning": "someone; with ei: nobody"
-            }
-          ]
-        },
-        {
-          "text": "toob",
-          "base": "tooma",
-          "parts": [
-            {
-              "text": "too",
-              "meaning": "bring"
-            },
-            {
-              "text": "b",
-              "meaning": "he, she",
-              "label": ["3sg"]
-            }
-          ]
-        },
-        {
-          "text": "kooki",
-          "base": "kook",
-          "parts": [
-            {
-              "text": "kooki",
-              "meaning": "cake",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "Ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "toon",
-          "base": "tooma",
-          "parts": [
-            {
-              "text": "too",
-              "meaning": "bring"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "küpsiseid",
-          "base": "küpsis",
-          "parts": [
-            {
-              "text": "küpsise",
-              "meaning": "biscuit"
-            },
-            {
-              "text": "id",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "present", "part-object", "plural", "part-plural", "indefinite"],
-      "audio": "b99c4b73ce1636cb.mp3"
-    },
-    {
-      "id": "u06-l08-s11",
-      "et": "Mina toon soola, pipart ja leiba.",
-      "en": "I'll bring salt, pepper and bread.",
-      "words": [
-        {
-          "text": "Mina",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Mina",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "toon",
-          "base": "tooma",
-          "parts": [
-            {
-              "text": "too",
-              "meaning": "bring"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "soola",
-          "base": "sool",
-          "parts": [
-            {
-              "text": "soola",
-              "meaning": "salt",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "pipart",
-          "base": "pipar",
-          "parts": [
-            {
-              "text": "pipar",
-              "meaning": "pepper"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "leiba",
-          "base": "leib",
-          "parts": [
-            {
-              "text": "leiba",
-              "meaning": "bread",
-              "label": ["part"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "conj-basic", "present", "part-object"],
-      "audio": "2a71d4ece82dbadd.mp3"
-    },
-    {
-      "id": "u06-l08-s12",
-      "et": "Laupäeval olid kõik kell kaksteist pargis.",
-      "en": "On Saturday everyone was in the park at twelve.",
-      "words": [
-        {
-          "text": "Laupäeval",
-          "base": "laupäev",
-          "parts": [
-            {
-              "text": "Laupäeva",
-              "meaning": "Saturday"
-            },
-            {
-              "text": "l",
-              "meaning": "on",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "olid",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
-            }
-          ]
-        },
-        {
-          "text": "kõik",
-          "base": "kõik",
-          "parts": [
-            {
-              "text": "kõik",
-              "meaning": "everything, all"
-            }
-          ]
-        },
-        {
-          "text": "kell",
-          "base": "kell",
-          "parts": [
-            {
-              "text": "kell",
-              "meaning": "clock, o'clock"
-            }
-          ]
-        },
-        {
-          "text": "kaksteist",
-          "base": "kaksteist",
-          "parts": [
-            {
-              "text": "kaksteist",
-              "meaning": "twelve"
-            }
-          ]
-        },
-        {
-          "text": "pargis",
-          "base": "park",
-          "parts": [
-            {
-              "text": "pargi",
-              "meaning": "park"
+              "text": "Sügavkülmiku",
+              "meaning": "freezer"
             },
             {
               "text": "s",
@@ -1001,58 +85,67 @@
               "label": ["in"]
             }
           ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jäätis",
+          "base": "jäätis",
+          "parts": [
+            {
+              "text": "jäätis",
+              "meaning": "ice cream"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kala",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish",
+              "label": ["part"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "case-where", "numbers", "clock", "time-l", "past", "indefinite"],
-      "audio": "8d898d6c6e9c3273.mp3"
+      "patterns": ["olema", "conj-basic", "case-where", "part-object"]
     },
     {
-      "id": "u06-l08-s13",
-      "et": "Grillil tegime vorste, liha ja paprikaid.",
-      "en": "On the grill we made sausages, meat and peppers.",
+      "id": "u06-l08-s03",
+      "et": "Pane liha kohe sügavkülmikusse!",
+      "en": "Put the meat in the freezer straight away!",
       "words": [
         {
-          "text": "Grillil",
-          "base": "grill",
+          "text": "Pane",
+          "base": "panema",
           "parts": [
             {
-              "text": "Grilli",
-              "meaning": "grill"
-            },
-            {
-              "text": "l",
-              "meaning": "on",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "tegime",
-          "base": "tegema",
-          "parts": [
-            {
-              "text": "teg",
-              "meaning": "do, make"
-            },
-            {
-              "text": "ime",
-              "meaning": "we (past)",
-              "label": ["past", "1pl"]
-            }
-          ]
-        },
-        {
-          "text": "vorste",
-          "base": "vorst",
-          "parts": [
-            {
-              "text": "vorst",
-              "meaning": "sausage"
-            },
-            {
-              "text": "e",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
+              "text": "Pane",
+              "meaning": "put",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
             }
           ]
         },
@@ -1068,69 +161,45 @@
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
+          "text": "kohe",
+          "base": "kohe",
           "parts": [
             {
-              "text": "ja",
-              "meaning": "and"
+              "text": "kohe",
+              "meaning": "straight away"
             }
           ]
         },
         {
-          "text": "paprikaid",
-          "base": "paprika",
+          "text": "sügavkülmikusse",
+          "base": "sügavkülmik",
           "parts": [
             {
-              "text": "paprika",
-              "meaning": "pepper (vegetable)"
+              "text": "sügavkülmiku",
+              "meaning": "freezer"
             },
             {
-              "text": "id",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
             }
           ]
         }
       ],
-      "patterns": [
-        "conj-basic",
-        "present",
-        "case-where",
-        "part-object",
-        "plural",
-        "part-plural",
-        "past"
-      ],
-      "audio": "1e378219b9505340.mp3"
+      "patterns": ["present", "case-motion", "part-object", "imperative"]
     },
     {
-      "id": "u06-l08-s14",
-      "et": "Kas vorstid on grillil läbi? Ei, veel mitte.",
-      "en": "Are the sausages done on the grill? No, not yet.",
+      "id": "u06-l08-s04",
+      "et": "Veekeetja on laual, keeda vett!",
+      "en": "The kettle is on the table, boil some water!",
       "words": [
         {
-          "text": "Kas",
-          "base": "kas",
+          "text": "Veekeetja",
+          "base": "veekeetja",
           "parts": [
             {
-              "text": "Kas",
-              "meaning": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "text": "vorstid",
-          "base": "vorst",
-          "parts": [
-            {
-              "text": "vorsti",
-              "meaning": "sausage"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
+              "text": "Veekeetja",
+              "meaning": "kettle"
             }
           ]
         },
@@ -1147,12 +216,12 @@
           ]
         },
         {
-          "text": "grillil",
-          "base": "grill",
+          "text": "laual",
+          "base": "laud",
           "parts": [
             {
-              "text": "grilli",
-              "meaning": "grill"
+              "text": "laua",
+              "meaning": "table"
             },
             {
               "text": "l",
@@ -1162,12 +231,502 @@
           ]
         },
         {
-          "text": "läbi",
-          "base": "läbi",
+          "text": "keeda",
+          "base": "keetma",
           "parts": [
             {
-              "text": "läbi",
-              "meaning": "done, cooked through"
+              "text": "keeda",
+              "meaning": "boil",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "part-object", "imperative"]
+    },
+    {
+      "id": "u06-l08-s05",
+      "et": "Veekeetja keedab vee kiiresti.",
+      "en": "The kettle boils the water quickly.",
+      "words": [
+        {
+          "text": "Veekeetja",
+          "base": "veekeetja",
+          "parts": [
+            {
+              "text": "Veekeetja",
+              "meaning": "kettle"
+            }
+          ]
+        },
+        {
+          "text": "keedab",
+          "base": "keetma",
+          "parts": [
+            {
+              "text": "keeda",
+              "meaning": "boil"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vee",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "vee",
+              "meaning": "water (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "adverbs", "total-object"]
+    },
+    {
+      "id": "u06-l08-s06",
+      "et": "Valan veekeetjast vett tassi.",
+      "en": "I pour water from the kettle into a cup.",
+      "words": [
+        {
+          "text": "Valan",
+          "base": "valama",
+          "parts": [
+            {
+              "text": "Vala",
+              "meaning": "pour"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "veekeetjast",
+          "base": "veekeetja",
+          "parts": [
+            {
+              "text": "veekeetja",
+              "meaning": "kettle"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tassi",
+          "base": "tass",
+          "parts": [
+            {
+              "text": "tassi",
+              "meaning": "cup",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "short-illative"]
+    },
+    {
+      "id": "u06-l08-s07",
+      "et": "Supp on kastrulis, kaas on peal.",
+      "en": "The soup is in the saucepan, the lid is on.",
+      "words": [
+        {
+          "text": "Supp",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "Supp",
+              "meaning": "soup"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kastrulis",
+          "base": "kastrul",
+          "parts": [
+            {
+              "text": "kastruli",
+              "meaning": "saucepan"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kaas",
+          "base": "kaas",
+          "parts": [
+            {
+              "text": "kaas",
+              "meaning": "lid"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "peal",
+          "base": "peal",
+          "parts": [
+            {
+              "text": "peal",
+              "meaning": "on"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u06-l08-s08",
+      "et": "Palun pane kaas kastrulile!",
+      "en": "Please put the lid on the saucepan!",
+      "words": [
+        {
+          "text": "Palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "Palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        },
+        {
+          "text": "pane",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "kaas",
+          "base": "kaas",
+          "parts": [
+            {
+              "text": "kaas",
+              "meaning": "lid (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "kastrulile",
+          "base": "kastrul",
+          "parts": [
+            {
+              "text": "kastruli",
+              "meaning": "saucepan"
+            },
+            {
+              "text": "le",
+              "meaning": "onto",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "total-object", "imperative"]
+    },
+    {
+      "id": "u06-l08-s09",
+      "et": "Soojenda suppi väikeses kastrulis.",
+      "en": "Heat the soup in a small saucepan.",
+      "words": [
+        {
+          "text": "Soojenda",
+          "base": "soojendama",
+          "parts": [
+            {
+              "text": "Soojenda",
+              "meaning": "heat up",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "väikeses",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väikese",
+              "meaning": "small"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kastrulis",
+          "base": "kastrul",
+          "parts": [
+            {
+              "text": "kastruli",
+              "meaning": "saucepan"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "imperative"]
+    },
+    {
+      "id": "u06-l08-s10",
+      "et": "Ma soojendan piima ja valan selle tassi.",
+      "en": "I heat the milk and pour it into a cup.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "soojendan",
+          "base": "soojendama",
+          "parts": [
+            {
+              "text": "soojenda",
+              "meaning": "heat up"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "valan",
+          "base": "valama",
+          "parts": [
+            {
+              "text": "vala",
+              "meaning": "pour"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "it (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tassi",
+          "base": "tass",
+          "parts": [
+            {
+              "text": "tassi",
+              "meaning": "cup",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "short-illative",
+        "demonstratives",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u06-l08-s11",
+      "et": "Kas kaas on sahtlis? Ei, kaas on kapis.",
+      "en": "Is the lid in the drawer? No, the lid is in the cupboard.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "kaas",
+          "base": "kaas",
+          "parts": [
+            {
+              "text": "kaas",
+              "meaning": "lid"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sahtlis",
+          "base": "sahtel",
+          "parts": [
+            {
+              "text": "sahtli",
+              "meaning": "drawer"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         },
@@ -1182,41 +741,12 @@
           ]
         },
         {
-          "text": "veel",
-          "base": "veel",
+          "text": "kaas",
+          "base": "kaas",
           "parts": [
             {
-              "text": "veel",
-              "meaning": "yet, still"
-            }
-          ]
-        },
-        {
-          "text": "mitte",
-          "base": "mitte",
-          "parts": [
-            {
-              "text": "mitte",
-              "meaning": "not"
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "case-where", "plural"],
-      "audio": "5fd9651018389d4e.mp3"
-    },
-    {
-      "id": "u06-l08-s15",
-      "et": "Nüüd on vorstid läbi, head isu!",
-      "en": "Now the sausages are done, enjoy your meal!",
-      "words": [
-        {
-          "text": "Nüüd",
-          "base": "nüüd",
-          "parts": [
-            {
-              "text": "Nüüd",
-              "meaning": "now"
+              "text": "kaas",
+              "meaning": "lid"
             }
           ]
         },
@@ -1233,112 +763,34 @@
           ]
         },
         {
-          "text": "vorstid",
-          "base": "vorst",
+          "text": "kapis",
+          "base": "kapp",
           "parts": [
             {
-              "text": "vorsti",
-              "meaning": "sausage"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "läbi",
-          "base": "läbi",
-          "parts": [
-            {
-              "text": "läbi",
-              "meaning": "done, cooked through"
-            }
-          ]
-        },
-        {
-          "text": "head",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "hea",
-              "meaning": "good"
-            },
-            {
-              "text": "d",
-              "meaning": "(a wish)",
-              "label": ["part"]
-            }
-          ],
-          "phrase": "head isu"
-        },
-        {
-          "text": "isu",
-          "base": "isu",
-          "parts": [
-            {
-              "text": "isu",
-              "meaning": "appetite"
-            }
-          ],
-          "phrase": "head isu"
-        }
-      ],
-      "patterns": ["olema", "plural"],
-      "audio": "e7dd3b44b2940100.mp3"
-    },
-    {
-      "id": "u06-l08-s16",
-      "et": "Kahjuks unustasime kodus noad, kahvlid ja taldrikud.",
-      "en": "Unfortunately we forgot the knives, forks and plates at home.",
-      "words": [
-        {
-          "text": "Kahjuks",
-          "base": "kahjuks",
-          "parts": [
-            {
-              "text": "Kahjuks",
-              "meaning": "unfortunately"
-            }
-          ]
-        },
-        {
-          "text": "unustasime",
-          "base": "unustama",
-          "parts": [
-            {
-              "text": "unusta",
-              "meaning": "forget"
-            },
-            {
-              "text": "sime",
-              "meaning": "we (past)",
-              "label": ["past", "1pl"]
-            }
-          ]
-        },
-        {
-          "text": "kodus",
-          "base": "kodu",
-          "parts": [
-            {
-              "text": "kodu",
-              "meaning": "home"
+              "text": "kapi",
+              "meaning": "wardrobe, cupboard"
             },
             {
               "text": "s",
-              "meaning": "in, at",
+              "meaning": "in",
               "label": ["in"]
             }
           ]
-        },
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u06-l08-s12",
+      "et": "Noad, kahvlid ja lusikad on sahtlis.",
+      "en": "The knives, forks and spoons are in the drawer.",
+      "words": [
         {
-          "text": "noad",
+          "text": "Noad",
           "base": "nuga",
           "parts": [
             {
-              "text": "noa",
+              "text": "Noa",
               "meaning": "knife"
             },
             {
@@ -1374,181 +826,7 @@
           ]
         },
         {
-          "text": "taldrikud",
-          "base": "taldrik",
-          "parts": [
-            {
-              "text": "taldriku",
-              "meaning": "plate"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["conj-basic", "present", "case-where", "plural", "past"],
-      "audio": "224b1c14d4652eee.mp3"
-    },
-    {
-      "id": "u06-l08-s17",
-      "et": "Liha ei olnud läbi, aga vorstid maitsesid hästi.",
-      "en": "The meat wasn't done, but the sausages tasted good.",
-      "words": [
-        {
-          "text": "Liha",
-          "base": "liha",
-          "parts": [
-            {
-              "text": "Liha",
-              "meaning": "meat",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "ei",
-          "base": "ei",
-          "parts": [
-            {
-              "text": "ei",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "olnud",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "nud",
-              "meaning": "(past, after ei)",
-              "label": ["nud"]
-            }
-          ]
-        },
-        {
-          "text": "läbi",
-          "base": "läbi",
-          "parts": [
-            {
-              "text": "läbi",
-              "meaning": "done, cooked through"
-            }
-          ]
-        },
-        {
-          "text": "aga",
-          "base": "aga",
-          "parts": [
-            {
-              "text": "aga",
-              "meaning": "but"
-            }
-          ]
-        },
-        {
-          "text": "vorstid",
-          "base": "vorst",
-          "parts": [
-            {
-              "text": "vorsti",
-              "meaning": "sausage"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "maitsesid",
-          "base": "maitsma",
-          "parts": [
-            {
-              "text": "maitse",
-              "meaning": "taste"
-            },
-            {
-              "text": "sid",
-              "meaning": "they (past)",
-              "label": ["past", "3pl"]
-            }
-          ]
-        },
-        {
-          "text": "hästi",
-          "base": "hästi",
-          "parts": [
-            {
-              "text": "hästi",
-              "meaning": "well"
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "conj-basic", "present", "part-neg", "plural", "past", "neg-past"],
-      "audio": "6b6399a385425c4e.mp3"
-    },
-    {
-      "id": "u06-l08-s18",
-      "et": "Lapsed sõid jäätist lusikaga ja jõid mahla tassidest.",
-      "en": "The children ate ice cream with a spoon and drank juice from cups.",
-      "words": [
-        {
-          "text": "Lapsed",
-          "base": "laps",
-          "parts": [
-            {
-              "text": "Lapse",
-              "meaning": "child"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "sõid",
-          "base": "sööma",
-          "parts": [
-            {
-              "text": "sõ",
-              "meaning": "eat"
-            },
-            {
-              "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
-            }
-          ]
-        },
-        {
-          "text": "jäätist",
-          "base": "jäätis",
-          "parts": [
-            {
-              "text": "jäätis",
-              "meaning": "ice cream"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "lusikaga",
+          "text": "lusikad",
           "base": "lusikas",
           "parts": [
             {
@@ -1556,9 +834,169 @@
               "meaning": "spoon"
             },
             {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sahtlis",
+          "base": "sahtel",
+          "parts": [
+            {
+              "text": "sahtli",
+              "meaning": "drawer"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u06-l08-s13",
+      "et": "Lõikelaud on ka sahtlis.",
+      "en": "The chopping board is in the drawer too.",
+      "words": [
+        {
+          "text": "Lõikelaud",
+          "base": "lõikelaud",
+          "parts": [
+            {
+              "text": "Lõikelaud",
+              "meaning": "chopping board"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "sahtlis",
+          "base": "sahtel",
+          "parts": [
+            {
+              "text": "sahtli",
+              "meaning": "drawer"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u06-l08-s14",
+      "et": "Lõika sibul noaga lõikelaual.",
+      "en": "Cut the onion with a knife on the chopping board.",
+      "words": [
+        {
+          "text": "Lõika",
+          "base": "lõikama",
+          "parts": [
+            {
+              "text": "Lõika",
+              "meaning": "cut",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "sibul",
+          "base": "sibul",
+          "parts": [
+            {
+              "text": "sibul",
+              "meaning": "onion (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "noaga",
+          "base": "nuga",
+          "parts": [
+            {
+              "text": "noa",
+              "meaning": "knife"
+            },
+            {
               "text": "ga",
               "meaning": "with",
               "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "lõikelaual",
+          "base": "lõikelaud",
+          "parts": [
+            {
+              "text": "lõikelaua",
+              "meaning": "chopping board"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ga", "total-object", "imperative"]
+    },
+    {
+      "id": "u06-l08-s15",
+      "et": "Lõikelaud ja nuga on puhtad.",
+      "en": "The chopping board and the knife are clean.",
+      "words": [
+        {
+          "text": "Lõikelaud",
+          "base": "lõikelaud",
+          "parts": [
+            {
+              "text": "Lõikelaud",
+              "meaning": "chopping board"
             }
           ]
         },
@@ -1573,71 +1011,531 @@
           ]
         },
         {
-          "text": "jõid",
-          "base": "jooma",
+          "text": "nuga",
+          "base": "nuga",
           "parts": [
             {
-              "text": "jõ",
-              "meaning": "drink"
-            },
-            {
-              "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "text": "nuga",
+              "meaning": "knife"
             }
           ]
         },
         {
-          "text": "mahla",
-          "base": "mahl",
+          "text": "on",
+          "base": "olema",
           "parts": [
             {
-              "text": "mahla",
-              "meaning": "juice",
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "puhtad",
+          "base": "puhas",
+          "parts": [
+            {
+              "text": "puhta",
+              "meaning": "clean"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l08-s16",
+      "et": "Valan kulbiga suppi taldrikutesse.",
+      "en": "I ladle soup into the plates.",
+      "words": [
+        {
+          "text": "Valan",
+          "base": "valama",
+          "parts": [
+            {
+              "text": "Vala",
+              "meaning": "pour"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kulbiga",
+          "base": "kulp",
+          "parts": [
+            {
+              "text": "kulbi",
+              "meaning": "ladle"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
               "label": ["part"]
             }
           ]
         },
         {
-          "text": "tassidest",
-          "base": "tass",
+          "text": "taldrikutesse",
+          "base": "taldrik",
           "parts": [
             {
-              "text": "tassi",
-              "meaning": "cup"
+              "text": "taldriku",
+              "meaning": "plate"
             },
             {
-              "text": "dest",
-              "meaning": "from (plural)",
-              "label": ["pl", "el"]
+              "text": "tesse",
+              "meaning": "into (plural)",
+              "label": ["pl", "ill"]
             }
           ]
         }
       ],
-      "patterns": [
-        "conj-basic",
-        "present",
-        "case-motion",
-        "part-object",
-        "plural",
-        "ga",
-        "past",
-        "plural-cases"
+      "patterns": ["present", "case-motion", "part-object", "ga", "plural-cases"]
+    },
+    {
+      "id": "u06-l08-s17",
+      "et": "Kus on kulp? Kulp on sahtlis.",
+      "en": "Where's the ladle? The ladle is in the drawer.",
+      "words": [
+        {
+          "text": "Kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "Kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kulp",
+          "base": "kulp",
+          "parts": [
+            {
+              "text": "kulp",
+              "meaning": "ladle"
+            }
+          ]
+        },
+        {
+          "text": "Kulp",
+          "base": "kulp",
+          "parts": [
+            {
+              "text": "Kulp",
+              "meaning": "ladle"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sahtlis",
+          "base": "sahtel",
+          "parts": [
+            {
+              "text": "sahtli",
+              "meaning": "drawer"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
       ],
-      "audio": "99f81926efbfc61e.mp3"
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u06-l08-s18",
+      "et": "Suure kulbiga on lihtne suppi valada.",
+      "en": "It's easy to pour soup with a big ladle.",
+      "words": [
+        {
+          "text": "Suure",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "Suure",
+              "meaning": "big",
+              "label": ["gen"],
+              "note": "before -ga the adjective takes this form"
+            }
+          ]
+        },
+        {
+          "text": "kulbiga",
+          "base": "kulp",
+          "parts": [
+            {
+              "text": "kulbi",
+              "meaning": "ladle"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lihtne",
+          "base": "lihtne",
+          "parts": [
+            {
+              "text": "lihtne",
+              "meaning": "simple, easy"
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "valada",
+          "base": "valama",
+          "parts": [
+            {
+              "text": "vala",
+              "meaning": "pour"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "ga", "da-inf"]
     },
     {
       "id": "u06-l08-s19",
-      "et": "Pärast sööki pesime taldrikud, tassid ja lusikad.",
-      "en": "After the meal we washed the plates, cups and spoons.",
+      "et": "Sega munad ja piim vispliga.",
+      "en": "Mix the eggs and the milk with a whisk.",
       "words": [
         {
-          "text": "Pärast",
-          "base": "pärast",
+          "text": "Sega",
+          "base": "segama",
           "parts": [
             {
-              "text": "Pärast",
-              "meaning": "after"
+              "text": "Sega",
+              "meaning": "mix",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "munad",
+          "base": "muna",
+          "parts": [
+            {
+              "text": "muna",
+              "meaning": "eggs (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "piim",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piim",
+              "meaning": "milk"
+            }
+          ]
+        },
+        {
+          "text": "vispliga",
+          "base": "vispel",
+          "parts": [
+            {
+              "text": "vispli",
+              "meaning": "whisk"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "plural", "ga", "total-object", "imperative"]
+    },
+    {
+      "id": "u06-l08-s20",
+      "et": "Vispel on kausis, lõikelaud on laual.",
+      "en": "The whisk is in the bowl, the chopping board is on the table.",
+      "words": [
+        {
+          "text": "Vispel",
+          "base": "vispel",
+          "parts": [
+            {
+              "text": "Vispel",
+              "meaning": "whisk"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kausis",
+          "base": "kauss",
+          "parts": [
+            {
+              "text": "kausi",
+              "meaning": "bowl"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "lõikelaud",
+          "base": "lõikelaud",
+          "parts": [
+            {
+              "text": "lõikelaud",
+              "meaning": "chopping board"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "laual",
+          "base": "laud",
+          "parts": [
+            {
+              "text": "laua",
+              "meaning": "table"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u06-l08-s21",
+      "et": "Ma ostsin uue vispli ja kulbi.",
+      "en": "I bought a new whisk and a ladle.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vispli",
+          "base": "vispel",
+          "parts": [
+            {
+              "text": "vispli",
+              "meaning": "whisk (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kulbi",
+          "base": "kulp",
+          "parts": [
+            {
+              "text": "kulbi",
+              "meaning": "ladle (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "past", "total-object"]
+    },
+    {
+      "id": "u06-l08-s22",
+      "et": "Jahuta kook enne sööki külmkapis.",
+      "en": "Cool the cake in the fridge before the meal.",
+      "words": [
+        {
+          "text": "Jahuta",
+          "base": "jahutama",
+          "parts": [
+            {
+              "text": "Jahuta",
+              "meaning": "cool, chill",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "kook",
+          "base": "kook",
+          "parts": [
+            {
+              "text": "kook",
+              "meaning": "cake (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "enne",
+          "base": "enne",
+          "parts": [
+            {
+              "text": "enne",
+              "meaning": "before"
             }
           ]
         },
@@ -1653,172 +1551,143 @@
           ]
         },
         {
-          "text": "pesime",
-          "base": "pesema",
+          "text": "külmkapis",
+          "base": "külmkapp",
           "parts": [
             {
-              "text": "pes",
-              "meaning": "wash"
+              "text": "külmkapi",
+              "meaning": "fridge"
             },
             {
-              "text": "ime",
-              "meaning": "we (past)",
-              "label": ["past", "1pl"]
-            }
-          ]
-        },
-        {
-          "text": "taldrikud",
-          "base": "taldrik",
-          "parts": [
-            {
-              "text": "taldriku",
-              "meaning": "plates (whole object)"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "tassid",
-          "base": "tass",
-          "parts": [
-            {
-              "text": "tassi",
-              "meaning": "cup"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "lusikad",
-          "base": "lusikas",
-          "parts": [
-            {
-              "text": "lusika",
-              "meaning": "spoon"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "plural", "enne-parast", "past", "total-object"],
-      "audio": "677c92511e0daadb.mp3"
+      "patterns": ["present", "case-where", "enne-parast", "total-object", "imperative"]
     },
     {
-      "id": "u06-l08-s20",
-      "et": "Kõht oli täis ja kõik olid rõõmsad.",
-      "en": "We were full and everyone was happy.",
+      "id": "u06-l08-s23",
+      "et": "Ma jahutan mahla külmkapis.",
+      "en": "I'm chilling the juice in the fridge.",
       "words": [
         {
-          "text": "Kõht",
-          "base": "kõht",
+          "text": "Ma",
+          "base": "mina",
           "parts": [
             {
-              "text": "Kõht",
-              "meaning": "stomach, tummy"
+              "text": "Ma",
+              "meaning": "I"
             }
           ]
         },
         {
-          "text": "oli",
-          "base": "olema",
+          "text": "jahutan",
+          "base": "jahutama",
           "parts": [
             {
-              "text": "ol",
-              "meaning": "be"
+              "text": "jahuta",
+              "meaning": "cool, chill"
             },
             {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
             }
           ]
         },
         {
-          "text": "täis",
-          "base": "täis",
+          "text": "mahla",
+          "base": "mahl",
           "parts": [
             {
-              "text": "täis",
-              "meaning": "full"
+              "text": "mahla",
+              "meaning": "juice",
+              "label": ["part"]
             }
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
+          "text": "külmkapis",
+          "base": "külmkapp",
           "parts": [
             {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "kõik",
-          "base": "kõik",
-          "parts": [
-            {
-              "text": "kõik",
-              "meaning": "everything, all"
-            }
-          ]
-        },
-        {
-          "text": "olid",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ol",
-              "meaning": "be"
+              "text": "külmkapi",
+              "meaning": "fridge"
             },
             {
-              "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
-            }
-          ]
-        },
-        {
-          "text": "rõõmsad",
-          "base": "rõõmus",
-          "parts": [
-            {
-              "text": "rõõmsa",
-              "meaning": "happy, glad"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "plural", "past", "indefinite", "experiencer"],
-      "audio": "a1a9ceae126632d4.mp3"
+      "patterns": ["pronouns", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u06-l08-s24",
+      "et": "Soojenda supp, aga jahuta mahl.",
+      "en": "Heat the soup, but chill the juice.",
+      "words": [
+        {
+          "text": "Soojenda",
+          "base": "soojendama",
+          "parts": [
+            {
+              "text": "Soojenda",
+              "meaning": "heat up",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "supp",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supp",
+              "meaning": "soup (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "jahuta",
+          "base": "jahutama",
+          "parts": [
+            {
+              "text": "jahuta",
+              "meaning": "cool, chill",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "mahl",
+          "base": "mahl",
+          "parts": [
+            {
+              "text": "mahl",
+              "meaning": "juice (whole object)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "total-object", "imperative"]
     }
   ]
 }

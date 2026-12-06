@@ -1,0 +1,1633 @@
+{
+  "id": "u06-l12",
+  "sentences": [
+    {
+      "id": "u06-l12-s01",
+      "et": "Vorsti söön sinepi ja ketšupiga.",
+      "en": "I eat sausage with mustard and ketchup.",
+      "words": [
+        {
+          "text": "Vorsti",
+          "base": "vorst",
+          "parts": [
+            {
+              "text": "Vorsti",
+              "meaning": "sausage",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sinepi",
+          "base": "sinep",
+          "parts": [
+            {
+              "text": "sinepi",
+              "meaning": "mustard",
+              "label": ["gen"],
+              "note": "the -ga at the end of the list belongs to it too"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ketšupiga",
+          "base": "ketšup",
+          "parts": [
+            {
+              "text": "ketšupi",
+              "meaning": "ketchup"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l12-s02",
+      "et": "Lapsed söövad vorste ketšupiga.",
+      "en": "The children eat sausages with ketchup.",
+      "words": [
+        {
+          "text": "Lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "söövad",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "vorste",
+          "base": "vorst",
+          "parts": [
+            {
+              "text": "vorst",
+              "meaning": "sausage"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ketšupiga",
+          "base": "ketšup",
+          "parts": [
+            {
+              "text": "ketšupi",
+              "meaning": "ketchup"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "plural", "ga", "part-plural"]
+    },
+    {
+      "id": "u06-l12-s03",
+      "et": "See sinep on väga terav.",
+      "en": "This mustard is very hot.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "sinep",
+          "base": "sinep",
+          "parts": [
+            {
+              "text": "sinep",
+              "meaning": "mustard"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "terav",
+          "base": "terav",
+          "parts": [
+            {
+              "text": "terav",
+              "meaning": "hot (spicy), sharp"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l12-s04",
+      "et": "Ketšup ja majonees on külmkapis.",
+      "en": "The ketchup and mayonnaise are in the fridge.",
+      "words": [
+        {
+          "text": "Ketšup",
+          "base": "ketšup",
+          "parts": [
+            {
+              "text": "Ketšup",
+              "meaning": "ketchup"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "majonees",
+          "base": "majonees",
+          "parts": [
+            {
+              "text": "majonees",
+              "meaning": "mayonnaise"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "külmkapis",
+          "base": "külmkapp",
+          "parts": [
+            {
+              "text": "külmkapi",
+              "meaning": "fridge"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u06-l12-s05",
+      "et": "Salatisse panen ma majoneesi.",
+      "en": "I put mayonnaise in the salad.",
+      "words": [
+        {
+          "text": "Salatisse",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "Salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "majoneesi",
+          "base": "majonees",
+          "parts": [
+            {
+              "text": "majoneesi",
+              "meaning": "mayonnaise",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "part-object"]
+    },
+    {
+      "id": "u06-l12-s06",
+      "et": "Majonees, sinep ja äädikas on kapis.",
+      "en": "The mayonnaise, mustard and vinegar are in the cupboard.",
+      "words": [
+        {
+          "text": "Majonees",
+          "base": "majonees",
+          "parts": [
+            {
+              "text": "Majonees",
+              "meaning": "mayonnaise"
+            }
+          ]
+        },
+        {
+          "text": "sinep",
+          "base": "sinep",
+          "parts": [
+            {
+              "text": "sinep",
+              "meaning": "mustard"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "äädikas",
+          "base": "äädikas",
+          "parts": [
+            {
+              "text": "äädikas",
+              "meaning": "vinegar"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kapis",
+          "base": "kapp",
+          "parts": [
+            {
+              "text": "kapi",
+              "meaning": "wardrobe, cupboard"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u06-l12-s07",
+      "et": "Kurgid panen ma äädikasse.",
+      "en": "I put the cucumbers in vinegar.",
+      "words": [
+        {
+          "text": "Kurgid",
+          "base": "kurk",
+          "parts": [
+            {
+              "text": "Kurgi",
+              "meaning": "cucumber"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "äädikasse",
+          "base": "äädikas",
+          "parts": [
+            {
+              "text": "äädika",
+              "meaning": "vinegar"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "plural"]
+    },
+    {
+      "id": "u06-l12-s08",
+      "et": "Äädikas on väga hapu.",
+      "en": "Vinegar is very sour.",
+      "words": [
+        {
+          "text": "Äädikas",
+          "base": "äädikas",
+          "parts": [
+            {
+              "text": "Äädikas",
+              "meaning": "vinegar"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hapu",
+          "base": "hapu",
+          "parts": [
+            {
+              "text": "hapu",
+              "meaning": "sour"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l12-s09",
+      "et": "Lõika küüslauk ja sibul!",
+      "en": "Cut the garlic and the onion!",
+      "words": [
+        {
+          "text": "Lõika",
+          "base": "lõikama",
+          "parts": [
+            {
+              "text": "Lõika",
+              "meaning": "cut",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "küüslauk",
+          "base": "küüslauk",
+          "parts": [
+            {
+              "text": "küüslauk",
+              "meaning": "garlic (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sibul",
+          "base": "sibul",
+          "parts": [
+            {
+              "text": "sibul",
+              "meaning": "onion (whole object)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "total-object", "imperative"]
+    },
+    {
+      "id": "u06-l12-s10",
+      "et": "Küüslauk on natuke terav.",
+      "en": "Garlic is a bit hot.",
+      "words": [
+        {
+          "text": "Küüslauk",
+          "base": "küüslauk",
+          "parts": [
+            {
+              "text": "Küüslauk",
+              "meaning": "garlic"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "terav",
+          "base": "terav",
+          "parts": [
+            {
+              "text": "terav",
+              "meaning": "hot (spicy), sharp"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l12-s11",
+      "et": "Tšilli ja küüslauk on väga teravad.",
+      "en": "Chilli and garlic are very hot.",
+      "words": [
+        {
+          "text": "Tšilli",
+          "base": "tšilli",
+          "parts": [
+            {
+              "text": "Tšilli",
+              "meaning": "chilli"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "küüslauk",
+          "base": "küüslauk",
+          "parts": [
+            {
+              "text": "küüslauk",
+              "meaning": "garlic"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "teravad",
+          "base": "terav",
+          "parts": [
+            {
+              "text": "terava",
+              "meaning": "hot (spicy), sharp"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l12-s12",
+      "et": "Tilli ja peterselli panen salatisse.",
+      "en": "I put dill and parsley in the salad.",
+      "words": [
+        {
+          "text": "Tilli",
+          "base": "till",
+          "parts": [
+            {
+              "text": "Tilli",
+              "meaning": "dill",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "peterselli",
+          "base": "petersell",
+          "parts": [
+            {
+              "text": "peterselli",
+              "meaning": "parsley",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "salatisse",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "part-object"]
+    },
+    {
+      "id": "u06-l12-s13",
+      "et": "Till ja petersell on turul värsked.",
+      "en": "The dill and parsley at the market are fresh.",
+      "words": [
+        {
+          "text": "Till",
+          "base": "till",
+          "parts": [
+            {
+              "text": "Till",
+              "meaning": "dill"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "petersell",
+          "base": "petersell",
+          "parts": [
+            {
+              "text": "petersell",
+              "meaning": "parsley"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "turul",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "turu",
+              "meaning": "market"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "värsked",
+          "base": "värske",
+          "parts": [
+            {
+              "text": "värske",
+              "meaning": "fresh"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u06-l12-s14",
+      "et": "Kartulitele panen ma tilli.",
+      "en": "I put dill on the potatoes.",
+      "words": [
+        {
+          "text": "Kartulitele",
+          "base": "kartul",
+          "parts": [
+            {
+              "text": "Kartuli",
+              "meaning": "potato"
+            },
+            {
+              "text": "tele",
+              "meaning": "onto (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tilli",
+          "base": "till",
+          "parts": [
+            {
+              "text": "tilli",
+              "meaning": "dill",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "part-object", "plural-cases"]
+    },
+    {
+      "id": "u06-l12-s15",
+      "et": "Peterselli panen ma suppi.",
+      "en": "I put parsley in the soup.",
+      "words": [
+        {
+          "text": "Peterselli",
+          "base": "petersell",
+          "parts": [
+            {
+              "text": "Peterselli",
+              "meaning": "parsley",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object"]
+    },
+    {
+      "id": "u06-l12-s16",
+      "et": "Ingver ja tšilli on vürtsikad.",
+      "en": "Ginger and chilli are spicy.",
+      "words": [
+        {
+          "text": "Ingver",
+          "base": "ingver",
+          "parts": [
+            {
+              "text": "Ingver",
+              "meaning": "ginger"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tšilli",
+          "base": "tšilli",
+          "parts": [
+            {
+              "text": "tšilli",
+              "meaning": "chilli"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vürtsikad",
+          "base": "vürtsikas",
+          "parts": [
+            {
+              "text": "vürtsika",
+              "meaning": "spicy"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l12-s17",
+      "et": "Vürtsikas toit mulle ei meeldi.",
+      "en": "I don't like spicy food.",
+      "words": [
+        {
+          "text": "Vürtsikas",
+          "base": "vürtsikas",
+          "parts": [
+            {
+              "text": "Vürtsikas",
+              "meaning": "spicy"
+            }
+          ]
+        },
+        {
+          "text": "toit",
+          "base": "toit",
+          "parts": [
+            {
+              "text": "toit",
+              "meaning": "food"
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "meeldi",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "neg-verb", "meeldima"]
+    },
+    {
+      "id": "u06-l12-s18",
+      "et": "Teed joon ingveri ja sidruniga.",
+      "en": "I drink tea with ginger and lemon.",
+      "words": [
+        {
+          "text": "Teed",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "Tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ingveri",
+          "base": "ingver",
+          "parts": [
+            {
+              "text": "ingveri",
+              "meaning": "ginger",
+              "label": ["gen"],
+              "note": "the -ga at the end of the list belongs to it too"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sidruniga",
+          "base": "sidrun",
+          "parts": [
+            {
+              "text": "sidruni",
+              "meaning": "lemon"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "ga"]
+    },
+    {
+      "id": "u06-l12-s19",
+      "et": "Tšilli ja ingveriga supp on vürtsikas.",
+      "en": "Soup with chilli and ginger is spicy.",
+      "words": [
+        {
+          "text": "Tšilli",
+          "base": "tšilli",
+          "parts": [
+            {
+              "text": "Tšilli",
+              "meaning": "chilli"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ingveriga",
+          "base": "ingver",
+          "parts": [
+            {
+              "text": "ingveri",
+              "meaning": "ginger"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "supp",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supp",
+              "meaning": "soup"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vürtsikas",
+          "base": "vürtsikas",
+          "parts": [
+            {
+              "text": "vürtsikas",
+              "meaning": "spicy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "ga"]
+    },
+    {
+      "id": "u06-l12-s20",
+      "et": "Maitsesta liha soola ja pipraga.",
+      "en": "Season the meat with salt and pepper.",
+      "words": [
+        {
+          "text": "Maitsesta",
+          "base": "maitsestama",
+          "parts": [
+            {
+              "text": "Maitsesta",
+              "meaning": "season",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "liha",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "soola",
+          "base": "sool",
+          "parts": [
+            {
+              "text": "soola",
+              "meaning": "salt",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pipraga",
+          "base": "pipar",
+          "parts": [
+            {
+              "text": "pipra",
+              "meaning": "pepper"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ga", "imperative"]
+    },
+    {
+      "id": "u06-l12-s21",
+      "et": "Ma maitsestan salatit oliiviõliga.",
+      "en": "I dress the salad with olive oil.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "maitsestan",
+          "base": "maitsestama",
+          "parts": [
+            {
+              "text": "maitsesta",
+              "meaning": "season, dress"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "salatit",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "oliiviõliga",
+          "base": "oliiviõli",
+          "parts": [
+            {
+              "text": "oliiviõli",
+              "meaning": "olive oil"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l12-s22",
+      "et": "Salatis on oliivid ja juust.",
+      "en": "There are olives and cheese in the salad.",
+      "words": [
+        {
+          "text": "Salatis",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "Salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "oliivid",
+          "base": "oliiv",
+          "parts": [
+            {
+              "text": "oliivi",
+              "meaning": "olive"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "juust",
+          "base": "juust",
+          "parts": [
+            {
+              "text": "juust",
+              "meaning": "cheese"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u06-l12-s23",
+      "et": "Mulle ei meeldi oliivid.",
+      "en": "I don't like olives.",
+      "words": [
+        {
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "meeldi",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "oliivid",
+          "base": "oliiv",
+          "parts": [
+            {
+              "text": "oliivi",
+              "meaning": "olive"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "neg-verb", "plural", "meeldima"]
+    },
+    {
+      "id": "u06-l12-s24",
+      "et": "Oliiviõli ja oliivid on kallid.",
+      "en": "Olive oil and olives are expensive.",
+      "words": [
+        {
+          "text": "Oliiviõli",
+          "base": "oliiviõli",
+          "parts": [
+            {
+              "text": "Oliiviõli",
+              "meaning": "olive oil"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "oliivid",
+          "base": "oliiv",
+          "parts": [
+            {
+              "text": "oliivi",
+              "meaning": "olive"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kallid",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "kalli",
+              "meaning": "expensive"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l12-s25",
+      "et": "Maitsesta salatit oliiviõli ja soolaga.",
+      "en": "Season the salad with olive oil and salt.",
+      "words": [
+        {
+          "text": "Maitsesta",
+          "base": "maitsestama",
+          "parts": [
+            {
+              "text": "Maitsesta",
+              "meaning": "season",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "salatit",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "oliiviõli",
+          "base": "oliiviõli",
+          "parts": [
+            {
+              "text": "oliiviõli",
+              "meaning": "olive oil"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "soolaga",
+          "base": "sool",
+          "parts": [
+            {
+              "text": "soola",
+              "meaning": "salt"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ga", "imperative"]
+    }
+  ]
+}

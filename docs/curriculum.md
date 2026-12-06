@@ -1,6 +1,6 @@
 # The curriculum map
 
-The plan for every sentence from zero to the B1 exam: 12 units, 103 ladders, 2,026 sentences,
+The plan for every sentence from zero to the B1 exam: 12 units, 123 ladders, 2,532 sentences,
 about 2,500 words and 95 grammar patterns in teaching order. Content is written from this map in
 four batches (units 1-3, 4-6, 7-9, 10-12) that can be written at the same time and still fit
 together, because each batch knows exactly what the units before it taught (sections 4, 5 and 7).
@@ -80,16 +80,16 @@ Topics are the handbook's B1 topic blocks (section 4.2).
 | 1 | Mina ja minu pere: me and my family | Talking about yourself and others: introduce yourself, family make-up, origin, languages | S0, W1, L1, L3, R1 | 10 | 192 | 200 |
 | 2 | Kodu ja kodukoht: home and hometown | Daily life, home and hometown: describe your home and its surroundings, its pluses and minuses | R1, S1 | 9 | 174 | 210 |
 | 3 | Päev ja töö: my day and my work | Profession, job and work; daily life: describe your working day, ask and answer about jobs | S1, W1, L3 | 9 | 178 | 210 |
-| 4 | Vaba aeg: free time | Free time and entertainment: ask about plans and hobbies, tell about free-time events | S1, W1, W2, L3 | 9 | 180 | 220 |
-| 5 | Ostud ja teenused: shopping and services | Shopping and prices; services: shops, goods, prices, opening hours; phoning a service | R1, S2, L1 | 9 | 178 | 230 |
-| 6 | Toit: food and drink | Food and drink: places to eat, ordering, asking about a dish, recipes | S1, R3, L1 | 8 | 158 | 230 |
+| 4 | Vaba aeg: free time | Free time and entertainment: ask about plans and hobbies, tell about free-time events | S1, W1, W2, L3 | 13 | 276 | 220 |
+| 5 | Ostud ja teenused: shopping and services | Shopping and prices; services: shops, goods, prices, opening hours; phoning a service | R1, S2, L1 | 16 | 364 | 230 |
+| 6 | Toit: food and drink | Food and drink: places to eat, ordering, asking about a dish, recipes | S1, R3, L1 | 17 | 382 | 230 |
 | 7 | Tervis: health | Feeling and health: say you feel unwell, describe symptoms, see a doctor, healthy living | W2, R4, L4, S2 | 8 | 158 | 210 |
 | 8 | Reisimine: travel and transport | Travel, transport, sights; asking the way: plan trips, use transport, tell a travel story | S1, S2, L1, L2 | 9 | 178 | 220 |
 | 9 | Ilm ja loodus: weather and nature | Environment, places, nature, weather: seasons, forecasts, your region's nature | L1, R3, R4 | 8 | 158 | 210 |
 | 10 | Kool ja keeled: education and languages | Education; culture and languages, learning languages: your schooling, courses, describing people | L3, S2, W2 | 8 | 158 | 200 |
 | 11 | Eesti ja ühiskond: Estonia and society | Culture; people in society: Estonian history, holidays, culture, news, organisations | R2, R3, L2 | 8 | 158 | 200 |
 | 12 | Plaanid ja kogemused: plans and experiences | The B1 general scale: describe experiences, events, dreams and goals, and give reasons for opinions and plans | W2, S1 | 8 | 156 | 160 |
-| | **Total** | | | **103** | **2,026** | **2,500** |
+| | **Total** | | | **123** | **2,532** | **2,500** |
 
 ## 3. How grammar is sequenced
 
@@ -448,13 +448,22 @@ introduction.
 | Ladder | Title | Adds | Patterns | Sentences |
 |---|---|---|---|---|
 | u06-l01 | Hommikusöögiks söön putru | `-ks` for meals, purpose, a gift (`lõunaks, õhtusöögiks, kingiks`) | ks-for | 20 |
-| u06-l02 | Kohv piimaga või piimata? | `-ta`, `ilma … -ta`, against `-ga` | ta | 20 |
+| u06-l02 | Kohv piimaga või piimata? | `-ta`, `ilma … -ta`, against `-ga` | ta | 25 |
 | u06-l03 | Söö supp ära! | `ära` with a whole object (`sõin koogi ära, jõin tee ära`); the imperative with a nominative object | ara-done | 20 |
 | u06-l04 | Võta kaks muna | Recipe language: `keeda, prae, sega, lisa`; amounts | | 20 |
 | u06-l05 | Restoranis | `Mul on kõht tühi, mul on janu, kõht on täis`; booking a table, ordering, the bill, praise (`Väga maitsev!`) | experiencer | 20 |
 | u06-l06 | Salat tomatitest ja kurkidest | Plural cases (`tomatitest, köögiviljadega, lastele, poodides`); the card's `tööpäevadel, puhkepäevadel, tööleminekuks` | plural-cases | 20 |
 | u06-l07 | Mida sa eile sõid? | Past and negative past of food verbs (`sõin, jõin, keetsin, küpsetasin`) | | 20 |
-| u06-l08 | Teeme pikniku! (story) | The *Piknik* agreement as a dialogue: proposals, counter-proposals, agreement | | 18 |
+| u06-l08 | Köögis | Step ladder: kitchen things (`sügavkülmik, veekeetja, kastrul, kaas, sahtel, lõikelaud, kulp, vispel`; `valama, soojendama, jahutama`) | | 24 |
+| u06-l09 | Liha ja kala | Step ladder: meat and fish (`sink, peekon, viiner, hakkliha, frikadell, sealiha, veiseliha, lõhe, räim, heeringas, kilu, krevett`; `hautama`, `rasvane`) | | 25 |
+| u06-l10 | Pagariäris | Step ladder: bakery and cake shop (`pagariäri, kondiitriäri, rukkileib, saiake, kukkel, keeks, vahvel, kringel, kaneel, vanill, rosin, pärm`) | | 24 |
+| u06-l11 | Omlett ja müsli | Step ladder: breakfast, snacks, sweet drinks (`omlett, kaerahelbed, müsli, tatar, keefir, hapukoor, vahepala, krõps, limonaad, kissell, kompott`) | | 25 |
+| u06-l12 | Sinep ja küüslauk | Step ladder: condiments, herbs, spices (`sinep, ketšup, majonees, äädikas, küüslauk, tšilli, till, petersell, ingver, oliiviõli, oliiv`; `maitsestama`; `terav, vürtsikas`) | | 25 |
+| u06-l13 | Herned ja oad | Step ladder: more vegetables (`hernes, uba, mais, redis, peet, kõrvits, spinat, hapukurk`; `koorima`; `toores, mahe`) | | 25 |
+| u06-l14 | Arbuus ja melon | Step ladder: fruit and tastes (`vaarikas, kirss, ploom, arbuus, melon, ananass, kiivi, mandariin, greip, virsik`; `mahlane, mõru`) | | 22 |
+| u06-l15 | Toidukaart, palun! | Step ladder: in a restaurant (`ettekandja, toidukaart, joogikaart, eelroog, pearoog, tellimus, salvrätik, jootraha, kokteil, siider`; `serveerima, katma`) | | 25 |
+| u06-l16 | Supermarket ja kiirtoit | Step ladder: shop counter and fast food (`supermarket, lett, kilogramm, konserv, makaron, nuudel, kiirtoit, hamburger, friikartulid, pitsa, kebab`) | | 24 |
+| u06-l17 | Teeme pikniku! (story) | The *Piknik* agreement as a dialogue: proposals, counter-proposals, agreement | | 18 |
 
 ### Unit 7. Tervis: health
 
@@ -662,12 +671,12 @@ introduction.
 
 | Unit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ladders | 10 | 9 | 9 | 9 | 9 | 8 | 8 | 9 | 8 | 8 | 8 | 8 | 103 |
-| Sentences | 192 | 174 | 178 | 180 | 178 | 158 | 158 | 178 | 158 | 158 | 158 | 156 | 2,026 |
+| Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 8 | 9 | 8 | 8 | 8 | 8 | 123 |
+| Sentences | 192 | 174 | 178 | 276 | 364 | 382 | 158 | 178 | 158 | 158 | 158 | 156 | 2,532 |
 | New words | 200 | 210 | 210 | 220 | 230 | 230 | 210 | 220 | 210 | 200 | 200 | 160 | 2,500 |
 | Patterns | 22 | 11 | 11 | 11 | 9 | 5 | 4 | 5 | 2 | 5 | 5 | 5 | 95 |
 
-Batches: units 1-3: 544 sentences, 620 words; 4-6: 516, 680; 7-9: 494, 640; 10-12: 472, 560.
+Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,022, 680; 7-9: 494, 640; 10-12: 472, 560.
 
 ## 7. Rules for the four content batches
 

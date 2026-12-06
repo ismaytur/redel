@@ -1,0 +1,1506 @@
+{
+  "id": "u06-l14",
+  "sentences": [
+    {
+      "id": "u06-l14-s01",
+      "et": "Turul on vaarikad, kirsid ja ploomid.",
+      "en": "At the market there are raspberries, cherries and plums.",
+      "words": [
+        {
+          "text": "Turul",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "Turu",
+              "meaning": "market"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaarikad",
+          "base": "vaarikas",
+          "parts": [
+            {
+              "text": "vaarika",
+              "meaning": "raspberry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kirsid",
+          "base": "kirss",
+          "parts": [
+            {
+              "text": "kirsi",
+              "meaning": "cherry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ploomid",
+          "base": "ploom",
+          "parts": [
+            {
+              "text": "ploomi",
+              "meaning": "plum"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u06-l14-s02",
+      "et": "Vaarikad on magusad, kirsid on hapud.",
+      "en": "The raspberries are sweet, the cherries are sour.",
+      "words": [
+        {
+          "text": "Vaarikad",
+          "base": "vaarikas",
+          "parts": [
+            {
+              "text": "Vaarika",
+              "meaning": "raspberry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "magusad",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magusa",
+              "meaning": "sweet"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kirsid",
+          "base": "kirss",
+          "parts": [
+            {
+              "text": "kirsi",
+              "meaning": "cherry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hapud",
+          "base": "hapu",
+          "parts": [
+            {
+              "text": "hapu",
+              "meaning": "sour"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural"]
+    },
+    {
+      "id": "u06-l14-s03",
+      "et": "Ploomid ja kirsid on täna kallid.",
+      "en": "Plums and cherries are expensive today.",
+      "words": [
+        {
+          "text": "Ploomid",
+          "base": "ploom",
+          "parts": [
+            {
+              "text": "Ploomi",
+              "meaning": "plum"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kirsid",
+          "base": "kirss",
+          "parts": [
+            {
+              "text": "kirsi",
+              "meaning": "cherry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "kallid",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "kalli",
+              "meaning": "expensive"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l14-s04",
+      "et": "Ma teen vaarikatest ja ploomidest moosi.",
+      "en": "I make jam from raspberries and plums.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vaarikatest",
+          "base": "vaarikas",
+          "parts": [
+            {
+              "text": "vaarika",
+              "meaning": "raspberry"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ploomidest",
+          "base": "ploom",
+          "parts": [
+            {
+              "text": "ploomi",
+              "meaning": "plum"
+            },
+            {
+              "text": "dest",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "moosi",
+          "base": "moos",
+          "parts": [
+            {
+              "text": "moosi",
+              "meaning": "jam",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u06-l14-s05",
+      "et": "Arbuus ja melon on suured.",
+      "en": "The watermelon and the melon are big.",
+      "words": [
+        {
+          "text": "Arbuus",
+          "base": "arbuus",
+          "parts": [
+            {
+              "text": "Arbuus",
+              "meaning": "watermelon"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "melon",
+          "base": "melon",
+          "parts": [
+            {
+              "text": "melon",
+              "meaning": "melon"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suured",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l14-s06",
+      "et": "Arbuus on väga mahlane.",
+      "en": "The watermelon is very juicy.",
+      "words": [
+        {
+          "text": "Arbuus",
+          "base": "arbuus",
+          "parts": [
+            {
+              "text": "Arbuus",
+              "meaning": "watermelon"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "mahlane",
+          "base": "mahlane",
+          "parts": [
+            {
+              "text": "mahlane",
+              "meaning": "juicy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l14-s07",
+      "et": "Melon on magus ja mahlane.",
+      "en": "The melon is sweet and juicy.",
+      "words": [
+        {
+          "text": "Melon",
+          "base": "melon",
+          "parts": [
+            {
+              "text": "Melon",
+              "meaning": "melon"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "magus",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magus",
+              "meaning": "sweet"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mahlane",
+          "base": "mahlane",
+          "parts": [
+            {
+              "text": "mahlane",
+              "meaning": "juicy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u06-l14-s08",
+      "et": "Lõika arbuus ja melon tükkideks.",
+      "en": "Cut the watermelon and the melon into pieces.",
+      "words": [
+        {
+          "text": "Lõika",
+          "base": "lõikama",
+          "parts": [
+            {
+              "text": "Lõika",
+              "meaning": "cut",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "arbuus",
+          "base": "arbuus",
+          "parts": [
+            {
+              "text": "arbuus",
+              "meaning": "watermelon (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "melon",
+          "base": "melon",
+          "parts": [
+            {
+              "text": "melon",
+              "meaning": "melon (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "tükkideks",
+          "base": "tükk",
+          "parts": [
+            {
+              "text": "tükki",
+              "meaning": "piece"
+            },
+            {
+              "text": "deks",
+              "meaning": "into (plural)",
+              "label": ["pl", "tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "total-object", "imperative", "ks-for", "plural-cases"]
+    },
+    {
+      "id": "u06-l14-s09",
+      "et": "Ananass on täna kallis.",
+      "en": "Pineapple is expensive today.",
+      "words": [
+        {
+          "text": "Ananass",
+          "base": "ananass",
+          "parts": [
+            {
+              "text": "Ananass",
+              "meaning": "pineapple"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "kallis",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "kallis",
+              "meaning": "expensive"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l14-s10",
+      "et": "Ananassi lõikan ma noaga.",
+      "en": "I cut the pineapple with a knife.",
+      "words": [
+        {
+          "text": "Ananassi",
+          "base": "ananass",
+          "parts": [
+            {
+              "text": "Ananassi",
+              "meaning": "pineapple",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "lõikan",
+          "base": "lõikama",
+          "parts": [
+            {
+              "text": "lõika",
+              "meaning": "cut"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "noaga",
+          "base": "nuga",
+          "parts": [
+            {
+              "text": "noa",
+              "meaning": "knife"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l14-s11",
+      "et": "Ananass ja kiivi on salatis.",
+      "en": "There's pineapple and kiwi in the salad.",
+      "words": [
+        {
+          "text": "Ananass",
+          "base": "ananass",
+          "parts": [
+            {
+              "text": "Ananass",
+              "meaning": "pineapple"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kiivi",
+          "base": "kiivi",
+          "parts": [
+            {
+              "text": "kiivi",
+              "meaning": "kiwi"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "salatis",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u06-l14-s12",
+      "et": "Kiivi on roheline ja hapu.",
+      "en": "A kiwi is green and sour.",
+      "words": [
+        {
+          "text": "Kiivi",
+          "base": "kiivi",
+          "parts": [
+            {
+              "text": "Kiivi",
+              "meaning": "kiwi"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "roheline",
+          "base": "roheline",
+          "parts": [
+            {
+              "text": "roheline",
+              "meaning": "green"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hapu",
+          "base": "hapu",
+          "parts": [
+            {
+              "text": "hapu",
+              "meaning": "sour"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u06-l14-s13",
+      "et": "Lapsed söövad täna mandariine.",
+      "en": "The children are eating tangerines today.",
+      "words": [
+        {
+          "text": "Lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "söövad",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "mandariine",
+          "base": "mandariin",
+          "parts": [
+            {
+              "text": "mandariin",
+              "meaning": "tangerine"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l14-s14",
+      "et": "Mandariinid on magusad ja mahlased.",
+      "en": "Tangerines are sweet and juicy.",
+      "words": [
+        {
+          "text": "Mandariinid",
+          "base": "mandariin",
+          "parts": [
+            {
+              "text": "Mandariini",
+              "meaning": "tangerine"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "magusad",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magusa",
+              "meaning": "sweet"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mahlased",
+          "base": "mahlane",
+          "parts": [
+            {
+              "text": "mahlase",
+              "meaning": "juicy"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l14-s15",
+      "et": "Mandariin, greip ja apelsin on kausis.",
+      "en": "A tangerine, a grapefruit and an orange are in the bowl.",
+      "words": [
+        {
+          "text": "Mandariin",
+          "base": "mandariin",
+          "parts": [
+            {
+              "text": "Mandariin",
+              "meaning": "tangerine"
+            }
+          ]
+        },
+        {
+          "text": "greip",
+          "base": "greip",
+          "parts": [
+            {
+              "text": "greip",
+              "meaning": "grapefruit"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "apelsin",
+          "base": "apelsin",
+          "parts": [
+            {
+              "text": "apelsin",
+              "meaning": "orange"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kausis",
+          "base": "kauss",
+          "parts": [
+            {
+              "text": "kausi",
+              "meaning": "bowl"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u06-l14-s16",
+      "et": "Greip on natuke mõru.",
+      "en": "Grapefruit is a bit bitter.",
+      "words": [
+        {
+          "text": "Greip",
+          "base": "greip",
+          "parts": [
+            {
+              "text": "Greip",
+              "meaning": "grapefruit"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "mõru",
+          "base": "mõru",
+          "parts": [
+            {
+              "text": "mõru",
+              "meaning": "bitter"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l14-s17",
+      "et": "Mõru maitse mulle ei meeldi.",
+      "en": "I don't like a bitter taste.",
+      "words": [
+        {
+          "text": "Mõru",
+          "base": "mõru",
+          "parts": [
+            {
+              "text": "Mõru",
+              "meaning": "bitter"
+            }
+          ]
+        },
+        {
+          "text": "maitse",
+          "base": "maitse",
+          "parts": [
+            {
+              "text": "maitse",
+              "meaning": "taste"
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "meeldi",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "neg-verb", "meeldima"]
+    },
+    {
+      "id": "u06-l14-s18",
+      "et": "Greipi söön ma suhkruga.",
+      "en": "I eat grapefruit with sugar.",
+      "words": [
+        {
+          "text": "Greipi",
+          "base": "greip",
+          "parts": [
+            {
+              "text": "Greipi",
+              "meaning": "grapefruit",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "suhkruga",
+          "base": "suhkur",
+          "parts": [
+            {
+              "text": "suhkru",
+              "meaning": "sugar"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l14-s19",
+      "et": "Kohv ilma suhkruta on mõru.",
+      "en": "Coffee without sugar is bitter.",
+      "words": [
+        {
+          "text": "Kohv",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "Kohv",
+              "meaning": "coffee"
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "suhkruta",
+          "base": "suhkur",
+          "parts": [
+            {
+              "text": "suhkru",
+              "meaning": "sugar"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mõru",
+          "base": "mõru",
+          "parts": [
+            {
+              "text": "mõru",
+              "meaning": "bitter"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ta"]
+    },
+    {
+      "id": "u06-l14-s20",
+      "et": "Virsikud on pehmed ja magusad.",
+      "en": "Peaches are soft and sweet.",
+      "words": [
+        {
+          "text": "Virsikud",
+          "base": "virsik",
+          "parts": [
+            {
+              "text": "Virsiku",
+              "meaning": "peach"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pehmed",
+          "base": "pehme",
+          "parts": [
+            {
+              "text": "pehme",
+              "meaning": "soft"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "magusad",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magusa",
+              "meaning": "sweet"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural"]
+    },
+    {
+      "id": "u06-l14-s21",
+      "et": "Ma ostan kilo virsikuid ja kiivisid.",
+      "en": "I'm buying a kilo of peaches and kiwis.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kilo",
+          "base": "kilo",
+          "parts": [
+            {
+              "text": "kilo",
+              "meaning": "kilo"
+            }
+          ]
+        },
+        {
+          "text": "virsikuid",
+          "base": "virsik",
+          "parts": [
+            {
+              "text": "virsiku",
+              "meaning": "peach"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kiivisid",
+          "base": "kiivi",
+          "parts": [
+            {
+              "text": "kiivi",
+              "meaning": "kiwi"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "plural", "part-plural", "part-amount"]
+    },
+    {
+      "id": "u06-l14-s22",
+      "et": "Virsik on kollane ja punane.",
+      "en": "A peach is yellow and red.",
+      "words": [
+        {
+          "text": "Virsik",
+          "base": "virsik",
+          "parts": [
+            {
+              "text": "Virsik",
+              "meaning": "peach"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kollane",
+          "base": "kollane",
+          "parts": [
+            {
+              "text": "kollane",
+              "meaning": "yellow"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "punane",
+          "base": "punane",
+          "parts": [
+            {
+              "text": "punane",
+              "meaning": "red"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    }
+  ]
+}
