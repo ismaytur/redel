@@ -367,6 +367,31 @@ describe("Recall", () => {
     expect(document.querySelector(".grade--suggested")?.textContent).toContain("Good");
   });
 
+  it("Enter on an empty field shows the answer, so it can be revealed after saying it aloud", () => {
+    show("recall");
+    fireEvent.submit(screen.getByLabelText(/Type the Estonian/));
+    expect(document.querySelector(".card-et")?.textContent).toBe("Ma käin koolis.");
+    expect(document.querySelector(".compare")).toBeNull();
+    expect(screen.getByRole("group", { name: "How did it go?" })).toBeTruthy();
+  });
+
+  it("space after a Recall check takes the outlined grade: Again for a wrong answer", () => {
+    show("recall");
+    type("ma käin kolis");
+    fireEvent.click(button("Check"));
+    key(" ");
+    expect(onGrade).toHaveBeenCalledWith("again");
+  });
+
+  it("space after a Recall check that only lacks ä, õ, ö, ü marks takes Good", () => {
+    show("recall");
+    type("ma kain koolis");
+    fireEvent.click(button("Check"));
+    expect(document.querySelector(".grade--suggested")?.textContent).toContain("Good");
+    key(" ");
+    expect(onGrade).toHaveBeenCalledWith("good");
+  });
+
   it("Enter submits the typed answer", () => {
     show("recall");
     type("ma käin koolis");
@@ -435,6 +460,31 @@ describe("Recall", () => {
     fireEvent.click(button(/Show answer/));
     fireEvent.click(screen.getByText("käin", { selector: "button" }));
     expect(screen.getByRole("region", { name: "Parts of käin" }).textContent).toContain("-n = I");
+  });
+});
+
+describe("the sound checkbox", () => {
+  it("does not take the card's keys: 1, 2, 3 and r work while it has focus", () => {
+    show("read");
+    const box = screen.getByLabelText("Play sound by itself");
+    box.focus();
+    player.played = [];
+    fireEvent.keyDown(box, { key: "r" });
+    fireEvent.keyDown(box, { key: "1" });
+    fireEvent.keyDown(box, { key: "2" });
+    fireEvent.keyDown(box, { key: "3" });
+    expect(player.played).toHaveLength(1);
+    expect(onGrade.mock.calls.map((c) => c[0])).toEqual(["again", "good", "easy"]);
+  });
+
+  it("space on it toggles the box and does not grade", () => {
+    show("read");
+    const box = screen.getByLabelText("Play sound by itself");
+    const notStopped = fireEvent.keyDown(box, { key: " " });
+    const keyup = fireEvent.keyUp(box, { key: " " });
+    expect(notStopped).toBe(true);
+    expect(keyup).toBe(true);
+    expect(onGrade).not.toHaveBeenCalled();
   });
 });
 

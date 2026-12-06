@@ -1,5 +1,5 @@
 import { grade, type Grade, type Schedule } from "../srs/schedule.ts";
-import { INTERVAL_DAYS } from "../srs/rules.ts";
+import { daysBetween, localDate } from "../srs/days.ts";
 
 export const GRADES: readonly Grade[] = ["again", "good", "easy"];
 
@@ -14,7 +14,9 @@ export function intervalLabel(days: number): string {
 
 /** What each grade would schedule next for a sentence (undefined: a new one), as shown on the buttons. */
 export function nextIntervals(previous: Schedule | undefined): Record<Grade, string> {
+  const now = new Date();
+  // Read from the due date the scheduler gives, so a change to its rule shows here too.
   const label = (answer: Grade) =>
-    intervalLabel(INTERVAL_DAYS[grade(previous, answer, new Date()).box] ?? 0);
+    intervalLabel(daysBetween(localDate(now), grade(previous, answer, now).due));
   return { again: label("again"), good: label("good"), easy: label("easy") };
 }

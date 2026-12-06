@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { daysBetween } from "../srs/days.ts";
 import { INTERVAL_DAYS } from "../srs/rules.ts";
 import type { Schedule } from "../srs/schedule.ts";
 import { intervalLabel, nextIntervals } from "./interval.ts";
@@ -40,5 +41,14 @@ describe("nextIntervals", () => {
 
   it("stops at the top box", () => {
     expect(nextIntervals(at(7))).toEqual({ again: "today", good: "5 months", easy: "5 months" });
+  });
+});
+
+describe("daysBetween", () => {
+  it("counts calendar days across months, years and clock changes", () => {
+    expect(daysBetween("2027-03-01", "2027-03-01")).toBe(0);
+    expect(daysBetween("2027-01-31", "2027-03-01")).toBe(29);
+    expect(daysBetween("2027-03-13", "2027-03-15")).toBe(2);
+    expect(daysBetween("2027-12-31", "2028-03-01")).toBe(61);
   });
 });

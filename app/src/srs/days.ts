@@ -15,3 +15,14 @@ export function addDays(date: LocalDate, days: number): LocalDate {
   const t = new Date(Date.UTC(y, m - 1, d + days));
   return `${pad(t.getUTCFullYear(), 4)}-${pad(t.getUTCMonth() + 1)}-${pad(t.getUTCDate())}`;
 }
+
+/** Whole calendar days from one date to a later one. */
+export function daysBetween(from: LocalDate, to: LocalDate): number {
+  const ms = (date: LocalDate): number => {
+    const [y, m, d] = date.split("-").map(Number);
+    if (y === undefined || m === undefined || d === undefined)
+      throw new Error(`not a date: ${date}`);
+    return Date.UTC(y, m - 1, d);
+  };
+  return Math.round((ms(to) - ms(from)) / 86_400_000);
+}

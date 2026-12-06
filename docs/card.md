@@ -35,7 +35,7 @@ is given a sentence and a mode, and reports an answer.
 |---|---|---|
 | **Read** | The Estonian large, the English below, the sound plays once, the grade buttons | (nothing to reveal) |
 | **Listen** | The sound plays; Replay and 0.75×; the text is hidden | Show text: Estonian, English, parts, grade buttons |
-| **Recall** | The English; a field to type the Estonian, or say it aloud and Show answer | The Estonian, the letter-by-letter comparison, the sound (once), grade buttons |
+| **Recall** | The English; a field to type the Estonian, or say it aloud and Show answer (Enter on the empty field) | The Estonian, the letter-by-letter comparison, the sound (once), grade buttons |
 
 - **Tapping a word** opens its parts under the sentence: the base (`kool`), each part with its
   meaning (`kooli = school`, `-s = in`), a part's note (irregular), and whether the word is a name
@@ -52,7 +52,7 @@ is given a sentence and a mode, and reports an answer.
   nothing to listen to.
 - **Grade buttons** show the interval each grade would give, read from the scheduler (`grade()`):
   for a new sentence Again today, Good 1 day, Easy 3 days. After a Recall check the likely grade
-  is outlined: Good for an exact match, Again otherwise. The learner may choose any.
+  is outlined: Good for an exact match or one that only lacks ä, õ, ö, ü marks (the slip is named; a phone keyboard may not have them), Again otherwise. The learner may choose any.
 - **Flag**: "Flag this sentence" opens a note field; "Send flag" calls `onFlag`. It is always
   available, in every mode and before the answer.
 
@@ -77,10 +77,12 @@ gap and an extra; with a doubled letter the edit lands on the later one). The re
 
 | Key | Does |
 |---|---|
-| space | Shows the text or the answer (Listen, Recall); once the card is open to grade, Good |
+| space | Shows the text or the answer (Listen, Recall, when not typing); once the card is open to grade, Good, or after a Recall check the outlined grade |
+| Enter | In Recall, on the field: checks the typed answer, or shows the answer when the field is empty |
 | 1, 2, 3 | Again, Good, Easy (once the card is open to grade) |
 | r | Replay (in Recall, after the answer shows) |
 
-Keys belong to a text field while the learner types in it (the Recall answer, the flag note), and
-space belongs to a focused grade button or the flag form. Keys with ctrl, cmd or alt are left to
+Keys belong to a text field while the learner types in it (the Recall answer, the flag note); a
+checkbox is not a text field, so 1/2/3 and r work with it focused. Space belongs to a focused
+grade button, the sound checkbox or the flag form. Keys with ctrl, cmd or alt are left to
 the browser. On a touch screen the key hints are hidden. Recall opens with the field focused.

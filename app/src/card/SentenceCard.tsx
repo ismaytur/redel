@@ -96,8 +96,9 @@ function Card(props: SentenceCardProps) {
 
   const check = (event: Event) => {
     event.preventDefault();
-    if (typed.trim() === "") return;
-    reveal(compareAnswer(sentence.et, typed));
+    // Enter on an empty field shows the answer: the way to reveal it after saying it aloud.
+    if (typed.trim() === "") reveal();
+    else reveal(compareAnswer(sentence.et, typed));
   };
 
   const toggleAutoplay = () => {
@@ -106,9 +107,27 @@ function Card(props: SentenceCardProps) {
   };
 
   // The keys read the latest state through a ref, so the listeners are added once.
-  const latestRef = useRef({ revealed, mode, hasSound: url !== undefined, reveal, play, onGrade });
+  const suggested: Grade | undefined =
+    comparison === undefined ? undefined : comparison.status === "different" ? "again" : "good";
+  const latestRef = useRef({
+    revealed,
+    mode,
+    hasSound: url !== undefined,
+    suggested,
+    reveal,
+    play,
+    onGrade,
+  });
   useEffect(() => {
-    latestRef.current = { revealed, mode, hasSound: url !== undefined, reveal, play, onGrade };
+    latestRef.current = {
+      revealed,
+      mode,
+      hasSound: url !== undefined,
+      suggested,
+      reveal,
+      play,
+      onGrade,
+    };
   });
   useEffect(() => {
     const swallow = (event: KeyboardEvent) => {
@@ -116,12 +135,13 @@ function Card(props: SentenceCardProps) {
     };
     const onKey = (event: KeyboardEvent) => {
       if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return;
-      const { revealed, mode, hasSound, reveal, play, onGrade } = latestRef.current;
+      const { revealed, mode, hasSound, suggested, reveal, play, onGrade } = latestRef.current;
       if (isTyping(event.target)) return;
       const key = event.key.toLowerCase();
       if (key === " " && !leavesKeyToTarget(event)) {
         event.preventDefault();
-        if (revealed) onGrade("good");
+        // After a Recall check, space takes the outlined grade: a wrong answer is not Good.
+        if (revealed) onGrade(suggested ?? "good");
         else reveal();
       } else if (revealed && (key === "1" || key === "2" || key === "3")) {
         onGrade(GRADES[Number(key) - 1] ?? "good");
@@ -140,9 +160,6 @@ function Card(props: SentenceCardProps) {
   const word = openWord === undefined ? undefined : sentence.words[openWord];
   const soundVisible = mode !== "recall" || revealed;
   const message = soundVisible ? (url === undefined ? NO_AUDIO : soundNote) : undefined;
-  const suggested: Grade | undefined =
-    comparison === undefined ? undefined : comparison.status === "exact" ? "good" : "again";
-
   const sound = soundVisible && (
     <div class="card-sound">
       <div class="card-row">
@@ -220,7 +237,7 @@ function Card(props: SentenceCardProps) {
                 reveal();
               }}
             >
-              Show answer <kbd>space</kbd>
+              Show answer <kbd>enter</kbd>
             </button>
           </div>
         </form>
@@ -458,21 +475,34 @@ function Row({ label, cells }: { label: string; cells: readonly Cell[] }) {
   );
 }
 
+/** Input types that take no typing: the card's keys still work while one has focus. */
+const NOT_TEXT = new Set([
+  "checkbox",
+  "radio",
+  "button",
+  "submit",
+  "reset",
+  "range",
+  "color",
+  "file",
+  "image",
+]);
+
 /** True while the learner types into a field: keys belong to the field then. */
 function isTyping(target: EventTarget | null): boolean {
   return (
-    target instanceof HTMLInputElement ||
+    (target instanceof HTMLInputElement && !NOT_TEXT.has(target.type)) ||
     target instanceof HTMLTextAreaElement ||
     target instanceof HTMLSelectElement ||
     (target instanceof HTMLElement && target.isContentEditable)
   );
 }
 
-/** Space belongs to the flag form and to a focused grade button; elsewhere it is the card's key. */
+/** Space belongs to the flag form, a focused grade button and a focused checkbox; elsewhere it is the card's key. */
 function leavesKeyToTarget(event: KeyboardEvent): boolean {
   const target = event.target;
   return (
     target instanceof HTMLElement &&
-    (target.closest(".card-flag") !== null || target.matches(".grade"))
+    (target.closest(".card-flag") !== null || target.matches(".grade, input[type=checkbox]"))
   );
 }
