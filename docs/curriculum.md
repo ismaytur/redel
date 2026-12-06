@@ -167,7 +167,7 @@ content refers to them.
 | 53 | `conj-et` | That, in order to | `et` + a normal sentence: `Ma arvan, et see on hea mõte`; `et` + da-inf = in order to: `Helistan, et küsida…` | u04-l07 | P |
 | 54 | `conj-kui` | When, if | `kui` … (`siis`) …: `Kui ma olen vaba, (siis) ma loen`. | u04-l07 | P |
 | 55 | `suggest` | Making plans | `Lähme kinno!` `Kas sa tuled kaasa?` `Mis sa arvad?` `Hea mõte!` `Olen nõus.` `Kahjuks ma ei saa.` | u04-l08 | P |
-| 56 | `part-amount` | Amounts | After an amount the thing is partitive: `kilo õun-u`, `pudel vett`, `natuke aega`, `palju tööd`; `paar` and `mõni` + partitive singular (`paar päeva`), `mõned` + plural (`mõned inimesed`). | u05-l01 | P |
+| 56 | `part-amount` | Amounts | After an amount the thing is partitive: `kilo õun-u`, `pudel vett`, `natuke aega`, `palju tööd`; `paar` + partitive singular (`paar päeva`); `mõni` + nominative singular (`mõni päev`), `mõned` + nominative plural (`mõned inimesed`). | u05-l01 | P |
 | 57 | `vaja` | I need | `Mul on vaja` + a partitive or a da-inf: `Mul on vaja uut jopet`, `Mul on vaja minna`. | u05-l01 | P |
 | 58 | `total-object` | The whole object | A whole, finished object is genitive (plural nominative): `Ma ostan selle jope`, compare `Ma vaatan jopesid`; with the imperative it is nominative: `Osta see jope!` | u05-l02 | P |
 | 59 | `comparison` | -er, -est | Comparative `-m` + `kui`: `odava-m kui`; superlative `kõige` + comparative: `kõige odavam`; `parem` better. | u05-l04 | P |
@@ -304,7 +304,7 @@ introduction.
 - **Harno:** the card *Töö- ja puhkepäevad*, ten of its eleven questions (`Kuidas te tavaliselt
   tööle lähete? Kas teil on ka lõuna? Kui pikk see on? Mida te pärast tööd teete?`), with singular
   `tööpäeval`, `puhkepäeval` for the card's plurals, which return in unit 6 with `Kui kaua teil
-  tööleminekuks aega kulub?`; listening task 3 in the present (`Kellena Joel töötab?`; the
+  tööleminekuks aega kulub?`; listening task 3 in the present (`Kellena töötab Joel?`; the
   original past question is in unit 4); jobs from the role-play card *Tööbüroo* (`müüja, valvur,
   töö vahetustega`).
 - **Can produce:** answer the card's questions; describe a working day in order; say what you do,
