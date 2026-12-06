@@ -13,6 +13,7 @@ API_URL = "https://api.tartunlp.ai/text-to-speech/v2"
 TIMEOUT = 60  # seconds, per request
 RETRIES = 4  # after the first try
 BACKOFF = 2.0  # seconds, doubled each retry
+MAX_WAIT = 60.0  # seconds: the longest a Retry-After can make a run wait
 RETRY_STATUS = {408, 425, 429, 500, 502, 503, 504}
 
 
@@ -56,7 +57,7 @@ class Client:
                     raise SpeechError(f"the service answered {error.code}") from error
                 retry_after = error.headers.get("Retry-After", "")
                 if retry_after.isdigit():
-                    wait = max(wait, float(retry_after))
+                    wait = min(max(wait, float(retry_after)), MAX_WAIT)
                 failure = f"the service answered {error.code}"
             except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
                 failure = f"no answer from the service ({error})"

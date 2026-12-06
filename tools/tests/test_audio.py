@@ -94,6 +94,14 @@ def test_a_busy_service_is_retried_with_a_growing_wait(server: FakeSpeech) -> No
     assert sleeps == [0.01, 0.02, 0.04]
 
 
+def test_a_retry_after_longer_than_a_minute_is_capped(server: FakeSpeech) -> None:
+    server.retry_after = 86400
+    server.failures = [429]
+    sleeps: list[float] = []
+    client(server, sleeps).synthesize(Clip("Tere!", "mari"))
+    assert sleeps == [60.0]
+
+
 def test_the_client_gives_up_after_its_retries(server: FakeSpeech) -> None:
     server.failures = [503] * 10
     with pytest.raises(SpeechError, match="after 4 tries"):

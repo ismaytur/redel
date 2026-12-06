@@ -28,6 +28,7 @@ class FakeSpeech:
         self.failures: list[int] = []  # statuses to answer with before succeeding, in order
         self.fail_texts: set[str] = set()  # texts that always answer 400
         self.delay = 0.0
+        self.retry_after: int | None = None
         self.active = 0
         self.max_active = 0
         self._lock = threading.Lock()
@@ -41,6 +42,8 @@ class FakeSpeech:
                 self.send_response(status)
                 self.send_header("Content-Type", kind)
                 self.send_header("Content-Length", str(len(body)))
+                if status == 429 and outer.retry_after is not None:
+                    self.send_header("Retry-After", str(outer.retry_after))
                 self.end_headers()
                 self.wfile.write(body)
 
