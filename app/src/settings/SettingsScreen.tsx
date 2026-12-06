@@ -76,8 +76,8 @@ export function SettingsScreen({ progress, clock, change, reset }: SettingsScree
       <section class="danger" aria-labelledby="reset-title">
         <h2 id="reset-title">Reset progress</h2>
         <p>
-          Erases every sentence's schedule, your history and streak, flags on this device. Settings
-          stay. It cannot be undone.
+          Erases every sentence's schedule, your history and streak, and flags on this device.
+          Settings stay. It cannot be undone.
         </p>
         {confirming ? (
           <div role="alertdialog" aria-labelledby="reset-ask" class="confirm">
