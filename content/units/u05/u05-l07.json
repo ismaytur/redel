@@ -71,7 +71,8 @@
           "pattern": "indefinite",
           "text": "midagi = something, anything: keegi = someone, kõik = everyone, everything, muu = other; with ei: mitte keegi, mitte midagi."
         }
-      ]
+      ],
+      "audio": "49fd478b4bc790ff.mp3"
     },
     {
       "id": "u05-l07-s02",
@@ -145,7 +146,8 @@
           ]
         }
       ],
-      "patterns": ["ei-ole", "part-neg", "vaja", "indefinite"]
+      "patterns": ["ei-ole", "part-neg", "vaja", "indefinite"],
+      "audio": "3e9d61988eda2d5d.mp3"
     },
     {
       "id": "u05-l07-s03",
@@ -225,12 +227,13 @@
           ]
         }
       ],
-      "patterns": ["questions", "present", "part-object", "da-inf", "pron-cases"]
+      "patterns": ["questions", "present", "part-object", "da-inf", "pron-cases"],
+      "audio": "08fd897ae4ed84d1.mp3"
     },
     {
       "id": "u05-l07-s04",
-      "et": "Kas juuksur on täna vaba? Ei, keegi ei ole vaba.",
-      "en": "Is the hairdresser free today? No, nobody is free.",
+      "et": "Kas mõni juuksur on täna vaba? Ei, keegi pole vaba.",
+      "en": "Is any hairdresser free today? No, nobody is free.",
       "words": [
         {
           "text": "Kas",
@@ -239,6 +242,16 @@
             {
               "text": "Kas",
               "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "mõni",
+          "base": "mõni",
+          "parts": [
+            {
+              "text": "mõni",
+              "meaning": "some, any"
             }
           ]
         },
@@ -305,23 +318,14 @@
           ]
         },
         {
-          "text": "ei",
-          "base": "ei",
-          "parts": [
-            {
-              "text": "ei",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "ole",
+          "text": "pole",
           "base": "olema",
           "parts": [
             {
-              "text": "ole",
-              "meaning": "be",
-              "label": ["neg"]
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
             }
           ]
         },
@@ -336,7 +340,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "ei-ole", "indefinite"]
+      "patterns": ["olema", "ei-ole", "indefinite"],
+      "audio": "6693bde395ad05ed.mp3"
     },
     {
       "id": "u05-l07-s05",
@@ -449,7 +454,8 @@
         "plural",
         "mas",
         "part-plural"
-      ]
+      ],
+      "audio": "7fcd71b4616eb7ff.mp3"
     },
     {
       "id": "u05-l07-s06",
@@ -520,7 +526,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "comparison"]
+      "patterns": ["olema", "comparison"],
+      "audio": "bbef6f8d3213031c.mp3"
     },
     {
       "id": "u05-l07-s07",
@@ -635,7 +642,8 @@
         "part-plural",
         "past",
         "total-object"
-      ]
+      ],
+      "audio": "15a46f671c285f18.mp3"
     },
     {
       "id": "u05-l07-s08",
@@ -770,7 +778,8 @@
         "past",
         "comparison-equal",
         "indefinite"
-      ]
+      ],
+      "audio": "c2c40fbe683fd0e9.mp3"
     },
     {
       "id": "u05-l07-s09",
@@ -845,7 +854,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "questions", "mul-on"]
+      "patterns": ["olema", "questions", "mul-on"],
+      "audio": "f0edda66a796918c.mp3"
     },
     {
       "id": "u05-l07-s10",
@@ -942,7 +952,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "questions", "mul-on", "numbers"]
+      "patterns": ["olema", "questions", "mul-on", "numbers"],
+      "audio": "8ae795a28abcb958.mp3"
     },
     {
       "id": "u05-l07-s11",
@@ -1006,7 +1017,8 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "case-motion", "total-object"]
+      "patterns": ["present", "case-where", "case-motion", "total-object"],
+      "audio": "009c6b3a2d61a0f6.mp3"
     },
     {
       "id": "u05-l07-s12",
@@ -1098,7 +1110,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "mul-on", "short-illative", "vaja"]
+      "patterns": ["pronouns", "olema", "present", "mul-on", "short-illative", "vaja"],
+      "audio": "65feabf6ee1b6450.mp3"
     },
     {
       "id": "u05-l07-s13",
@@ -1173,7 +1186,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "conj-basic", "present", "part-object"]
+      "patterns": ["pronouns", "questions", "conj-basic", "present", "part-object"],
+      "audio": "89cb511303fbfc0e.mp3"
     },
     {
       "id": "u05-l07-s14",
@@ -1291,7 +1305,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "case-where", "numbers", "plural", "past", "indefinite"]
+      "patterns": ["olema", "present", "case-where", "numbers", "plural", "past", "indefinite"],
+      "audio": "11a88cc6b621a245.mp3"
     },
     {
       "id": "u05-l07-s15",
@@ -1396,7 +1411,16 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "part-object", "plural", "part-plural", "past", "indefinite"]
+      "patterns": [
+        "olema",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past",
+        "indefinite"
+      ],
+      "audio": "f3bdd4c7de07b30b.mp3"
     },
     {
       "id": "u05-l07-s16",
@@ -1509,7 +1533,8 @@
         "part-object",
         "plural",
         "part-plural"
-      ]
+      ],
+      "audio": "b6bf9cc1342000ea.mp3"
     },
     {
       "id": "u05-l07-s17",
@@ -1597,7 +1622,8 @@
         "da-inf",
         "total-object",
         "indefinite"
-      ]
+      ],
+      "audio": "870bc8d1531eeb2b.mp3"
     },
     {
       "id": "u05-l07-s18",
@@ -1697,7 +1723,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "part-neg", "time-l", "past", "neg-past", "indefinite"]
+      "patterns": ["olema", "case-where", "part-neg", "time-l", "past", "neg-past", "indefinite"],
+      "audio": "56939c8286e2d9ad.mp3"
     },
     {
       "id": "u05-l07-s19",
@@ -1760,7 +1787,8 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "da-inf"]
+      "patterns": ["present", "case-where", "da-inf"],
+      "audio": "7a74309d665bbe64.mp3"
     }
   ]
 }

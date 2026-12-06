@@ -87,7 +87,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "present", "case-motion", "part-object"]
+      "patterns": ["pronouns", "conj-basic", "present", "case-motion", "part-object"],
+      "audio": "631ebc0fa75caf13.mp3"
     },
     {
       "id": "u06-l06-s02",
@@ -188,7 +189,8 @@
           "pattern": "plural-cases",
           "text": "tomati-te-st = (made) of tomatoes: the plural genitive (tomatite) + the case ending."
         }
-      ]
+      ],
+      "audio": "c2a2c106c2655ce6.mp3"
     },
     {
       "id": "u06-l06-s03",
@@ -298,7 +300,8 @@
         "case-motion",
         "part-object",
         "plural-cases"
-      ]
+      ],
+      "audio": "6d849607bef5b5e5.mp3"
     },
     {
       "id": "u06-l06-s04",
@@ -389,7 +392,8 @@
         "case-motion",
         "part-object",
         "plural-cases"
-      ]
+      ],
+      "audio": "076a2099c2b9190a.mp3"
     },
     {
       "id": "u06-l06-s05",
@@ -452,7 +456,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "ga", "plural-cases"]
+      "patterns": ["pronouns", "present", "part-object", "ga", "plural-cases"],
+      "audio": "e35cebd0c97d999e.mp3"
     },
     {
       "id": "u06-l06-s06",
@@ -536,7 +541,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "present", "part-object", "ga", "plural-cases"]
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "ga", "plural-cases"],
+      "audio": "469672b73e0dc831.mp3"
     },
     {
       "id": "u06-l06-s07",
@@ -604,7 +610,8 @@
           ]
         }
       ],
-      "patterns": ["present", "part-object", "plural", "ga", "part-plural", "plural-cases"]
+      "patterns": ["present", "part-object", "plural", "ga", "part-plural", "plural-cases"],
+      "audio": "28d6afdcb07f9e95.mp3"
     },
     {
       "id": "u06-l06-s08",
@@ -716,7 +723,8 @@
         "plural",
         "part-plural",
         "plural-cases"
-      ]
+      ],
+      "audio": "46b4b6ec956e6b69.mp3"
     },
     {
       "id": "u06-l06-s09",
@@ -806,7 +814,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "plural", "comparison", "plural-cases"]
+      "patterns": ["olema", "case-where", "plural", "comparison", "plural-cases"],
+      "audio": "f3e31a5261042d1c.mp3"
     },
     {
       "id": "u06-l06-s10",
@@ -902,7 +911,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "plural", "ga"]
+      "patterns": ["olema", "conj-basic", "plural", "ga"],
+      "audio": "1645c42139c48150.mp3"
     },
     {
       "id": "u06-l06-s11",
@@ -982,7 +992,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "plural", "comparison", "dates", "plural-cases"]
+      "patterns": ["olema", "case-where", "plural", "comparison", "dates", "plural-cases"],
+      "audio": "9e3b3f50316edf53.mp3"
     },
     {
       "id": "u06-l06-s12",
@@ -1050,7 +1061,8 @@
           ]
         }
       ],
-      "patterns": ["compounds", "present", "case-where", "part-object", "time-l", "plural-cases"]
+      "patterns": ["compounds", "present", "case-where", "part-object", "time-l", "plural-cases"],
+      "audio": "5c14f51096bf13c7.mp3"
     },
     {
       "id": "u06-l06-s13",
@@ -1147,7 +1159,8 @@
         "part-object",
         "time-l",
         "plural-cases"
-      ]
+      ],
+      "audio": "ab12a4011a677665.mp3"
     },
     {
       "id": "u06-l06-s14",
@@ -1228,7 +1241,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "comparison", "plural-cases"]
+      "patterns": ["olema", "case-where", "comparison", "plural-cases"],
+      "audio": "74ab0fdcb0777044.mp3"
     },
     {
       "id": "u06-l06-s15",
@@ -1296,7 +1310,8 @@
           ]
         }
       ],
-      "patterns": ["compounds", "present", "case-where", "part-object", "time-l", "plural-cases"]
+      "patterns": ["compounds", "present", "case-where", "part-object", "time-l", "plural-cases"],
+      "audio": "cf3beca9e78137c7.mp3"
     },
     {
       "id": "u06-l06-s16",
@@ -1355,25 +1370,36 @@
           ]
         }
       ],
-      "patterns": ["present", "numbers", "part-number", "ks-for"]
+      "patterns": ["present", "numbers", "part-number", "ks-for"],
+      "audio": "fffb7b7285f8a778.mp3"
     },
     {
       "id": "u06-l06-s17",
-      "et": "Tööleminekuks joon kohvi ja söön kohupiima.",
+      "et": "Enne tööleminekut joon kohvi ja söön kohupiima.",
       "en": "Before going to work I drink coffee and eat curd cheese.",
       "words": [
         {
-          "text": "Tööleminekuks",
+          "text": "Enne",
+          "base": "enne",
+          "parts": [
+            {
+              "text": "Enne",
+              "meaning": "before"
+            }
+          ]
+        },
+        {
+          "text": "tööleminekut",
           "base": "tööleminek",
           "parts": [
             {
-              "text": "Töölemineku",
+              "text": "töölemineku",
               "meaning": "going to work"
             },
             {
-              "text": "ks",
-              "meaning": "for",
-              "label": ["tr"]
+              "text": "t",
+              "meaning": "(after enne)",
+              "label": ["part"]
             }
           ]
         },
@@ -1440,7 +1466,8 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object", "ks-for"]
+      "patterns": ["conj-basic", "present", "part-object", "enne-parast"],
+      "audio": "3349422ca1dcb35a.mp3"
     },
     {
       "id": "u06-l06-s18",
@@ -1562,7 +1589,8 @@
         "q-cases",
         "part-plural",
         "ks-for"
-      ]
+      ],
+      "audio": "3fbdf6eb00e01e9a.mp3"
     },
     {
       "id": "u06-l06-s19",
@@ -1661,7 +1689,8 @@
         "plural",
         "part-plural",
         "plural-cases"
-      ]
+      ],
+      "audio": "6f8049d6b6a2d7d0.mp3"
     },
     {
       "id": "u06-l06-s20",
@@ -1773,7 +1802,8 @@
         "plural",
         "part-plural",
         "plural-cases"
-      ]
+      ],
+      "audio": "9cd8546c7e7c6cf8.mp3"
     },
     {
       "id": "u06-l06-s21",
@@ -1863,7 +1893,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "part-object", "plural", "ga", "da-inf", "part-plural"]
+      "patterns": ["olema", "part-object", "plural", "ga", "da-inf", "part-plural"],
+      "audio": "baee430bcfee79a7.mp3"
     }
   ]
 }

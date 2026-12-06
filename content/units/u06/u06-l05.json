@@ -60,7 +60,8 @@
           "pattern": "experiencer",
           "text": "Mul on kõht tühi = I'm hungry: the person in -l (mul, sul, tal), then on and the state."
         }
-      ]
+      ],
+      "audio": "5181919b35a373b9.mp3"
     },
     {
       "id": "u06-l05-s02",
@@ -162,7 +163,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "mul-on", "experiencer"]
+      "patterns": ["olema", "conj-basic", "mul-on", "experiencer"],
+      "audio": "691eed4bb351ba4d.mp3"
     },
     {
       "id": "u06-l05-s03",
@@ -255,7 +257,8 @@
         "mul-on",
         "cond-polite",
         "experiencer"
-      ]
+      ],
+      "audio": "24bd7cb3b7014e29.mp3"
     },
     {
       "id": "u06-l05-s04",
@@ -365,7 +368,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "mul-on", "experiencer"]
+      "patterns": ["pronouns", "olema", "mul-on", "experiencer"],
+      "audio": "d2e41bd68e0147c0.mp3"
     },
     {
       "id": "u06-l05-s05",
@@ -444,7 +448,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "short-illative"]
+      "patterns": ["pronouns", "olema", "present", "short-illative"],
+      "audio": "f56a0c538505173a.mp3"
     },
     {
       "id": "u06-l05-s06",
@@ -542,7 +547,8 @@
         "da-inf",
         "total-object",
         "cond-polite"
-      ]
+      ],
+      "audio": "2d0646f197f019ee.mp3"
     },
     {
       "id": "u06-l05-s07",
@@ -606,7 +612,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "present", "total-object", "cond-polite"]
+      "patterns": ["pronouns", "questions", "present", "total-object", "cond-polite"],
+      "audio": "a707d01cbdbd8e10.mp3"
     },
     {
       "id": "u06-l05-s08",
@@ -710,12 +717,13 @@
         "pron-cases",
         "past",
         "total-object"
-      ]
+      ],
+      "audio": "baaf887bb8fffe84.mp3"
     },
     {
       "id": "u06-l05-s09",
-      "et": "Mida menüü täna pakub? Kala, kana ja praadi.",
-      "en": "What's on the menu today? Fish, chicken and roast.",
+      "et": "Mida restoran täna pakub? Menüüs on kala, kana ja praad.",
+      "en": "What does the restaurant offer today? On the menu there are fish, chicken and roast.",
       "words": [
         {
           "text": "Mida",
@@ -733,12 +741,12 @@
           ]
         },
         {
-          "text": "menüü",
-          "base": "menüü",
+          "text": "restoran",
+          "base": "restoran",
           "parts": [
             {
-              "text": "menüü",
-              "meaning": "menu"
+              "text": "restoran",
+              "meaning": "restaurant"
             }
           ]
         },
@@ -768,11 +776,38 @@
           ]
         },
         {
-          "text": "Kala",
+          "text": "Menüüs",
+          "base": "menüü",
+          "parts": [
+            {
+              "text": "Menüü",
+              "meaning": "menu"
+            },
+            {
+              "text": "s",
+              "meaning": "in, on",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kala",
           "base": "kala",
           "parts": [
             {
-              "text": "Kala",
+              "text": "kala",
               "meaning": "fish",
               "label": ["part"]
             }
@@ -800,18 +835,18 @@
           ]
         },
         {
-          "text": "praadi",
+          "text": "praad",
           "base": "praad",
           "parts": [
             {
-              "text": "praadi",
-              "meaning": "roast",
-              "label": ["part"]
+              "text": "praad",
+              "meaning": "roast"
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object", "q-cases"]
+      "patterns": ["olema", "conj-basic", "present", "case-where", "part-object", "q-cases"],
+      "audio": "fa4bed914f9f59c1.mp3"
     },
     {
       "id": "u06-l05-s10",
@@ -945,7 +980,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "part-object", "mul-on", "plural", "part-plural"]
+      "patterns": ["olema", "conj-basic", "part-object", "mul-on", "plural", "part-plural"],
+      "audio": "e37a35ffa1be4735.mp3"
     },
     {
       "id": "u06-l05-s11",
@@ -1031,7 +1067,8 @@
           "note": "palun = please (literally: I ask)"
         }
       ],
-      "patterns": ["conj-basic", "present", "numbers", "part-amount"]
+      "patterns": ["conj-basic", "present", "numbers", "part-amount"],
+      "audio": "92464b6b5f6bf928.mp3"
     },
     {
       "id": "u06-l05-s12",
@@ -1111,7 +1148,8 @@
           ]
         }
       ],
-      "patterns": ["olema"]
+      "patterns": ["olema"],
+      "audio": "29b4f6d5dfbe1338.mp3"
     },
     {
       "id": "u06-l05-s13",
@@ -1174,7 +1212,8 @@
           ]
         }
       ],
-      "patterns": ["present"]
+      "patterns": ["present"],
+      "audio": "aaeb6649d56ac5e6.mp3"
     },
     {
       "id": "u06-l05-s14",
@@ -1269,7 +1308,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "present"]
+      "patterns": ["olema", "conj-basic", "present"],
+      "audio": "92c8633dd0a34f07.mp3"
     },
     {
       "id": "u06-l05-s15",
@@ -1372,7 +1412,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "part-object"]
+      "patterns": ["olema", "conj-basic", "part-object"],
+      "audio": "cc906bf80701191c.mp3"
     },
     {
       "id": "u06-l05-s16",
@@ -1460,7 +1501,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "past"]
+      "patterns": ["olema", "conj-basic", "past"],
+      "audio": "f2e9c8490d4123e1.mp3"
     },
     {
       "id": "u06-l05-s17",
@@ -1570,7 +1612,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "mul-on", "past", "experiencer"]
+      "patterns": ["olema", "mul-on", "past", "experiencer"],
+      "audio": "40cb1265b4c93d8d.mp3"
     },
     {
       "id": "u06-l05-s18",
@@ -1666,7 +1709,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-neg", "total-object", "experiencer"]
+      "patterns": ["pronouns", "present", "part-neg", "total-object", "experiencer"],
+      "audio": "f02349e619124457.mp3"
     },
     {
       "id": "u06-l05-s19",
@@ -1740,7 +1784,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "total-object", "cond-polite"]
+      "patterns": ["pronouns", "present", "total-object", "cond-polite"],
+      "audio": "cc2b195a557586db.mp3"
     },
     {
       "id": "u06-l05-s20",
@@ -1829,7 +1874,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "past", "indefinite"]
+      "patterns": ["olema", "present", "past", "indefinite"],
+      "audio": "5630b3e41dceba29.mp3"
     },
     {
       "id": "u06-l05-s21",
@@ -1905,7 +1951,8 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "plural"]
+      "patterns": ["conj-basic", "plural"],
+      "audio": "0b448202650ccb08.mp3"
     }
   ]
 }
