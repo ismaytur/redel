@@ -1,0 +1,313 @@
+/* The sentence card: mobile first, every control 44px tall, readable at 360px. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.card-mode {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.card-et {
+  margin: 0;
+  font-size: var(--text-big);
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.card-en {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.card-en--prompt {
+  color: var(--text);
+  font-size: 1.4rem;
+}
+
+.card-hint,
+.card-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.btn {
+  min-height: var(--touch);
+  padding: 0 var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.btn--quiet {
+  border-color: transparent;
+  background: transparent;
+  color: var(--muted);
+}
+
+.btn:focus-visible,
+.word:focus-visible,
+.grade:focus-visible,
+.card a:focus-visible,
+.card input:focus-visible,
+.card textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+kbd {
+  margin-left: var(--space-1);
+  padding: 0 var(--space-1);
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font: 0.75rem var(--font);
+  opacity: 0.7;
+}
+
+/* Keys mean nothing on a touch screen. */
+@media (hover: none) {
+  kbd {
+    display: none;
+  }
+}
+
+.card-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.card-toggle input {
+  width: 20px;
+  height: 20px;
+}
+
+.card-sound {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.card-answer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.card label {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.card-answer input,
+.card-flag textarea {
+  width: 100%;
+  min-height: var(--touch);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.1rem;
+}
+
+/* A word is a tap target; the dotted line shows it opens. */
+.word {
+  display: inline-block;
+  min-height: var(--touch);
+  margin: 0;
+  padding: 0 2px;
+  border: 0;
+  border-bottom: 2px dotted var(--muted);
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.word[aria-expanded="true"] {
+  border-bottom: 2px solid var(--accent);
+  color: var(--accent);
+}
+
+.parts,
+.notes,
+.compare {
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.parts p,
+.notes p,
+.compare p {
+  margin: 0;
+}
+
+.parts-title {
+  margin-bottom: var(--space-2) !important;
+}
+
+.parts-base,
+.parts-extra {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.parts ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.parts li {
+  padding: var(--space-1) 0;
+}
+
+.part-text {
+  font-weight: 600;
+}
+
+.notes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: 0.95rem;
+}
+
+.notes a {
+  color: var(--accent);
+}
+
+.compare {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.compare-row {
+  display: flex;
+  gap: var(--space-3);
+  align-items: baseline;
+}
+
+.compare-label {
+  flex: none;
+  width: 3.5rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.compare-cells {
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+  overflow-wrap: anywhere;
+}
+
+/* Never colour alone: wrong is underlined, missing boxed, extra struck through. */
+.ch--wrong {
+  color: var(--bad);
+  background: var(--bad-bg);
+  text-decoration: underline;
+}
+
+.ch--missing {
+  color: var(--bad);
+  background: var(--bad-bg);
+  outline: 1px solid var(--bad);
+}
+
+.ch--extra {
+  color: var(--bad);
+  background: var(--bad-bg);
+  text-decoration: line-through;
+}
+
+.compare-slips {
+  margin: 0;
+  padding-left: var(--space-3);
+  font-size: 0.95rem;
+}
+
+.grades {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2);
+}
+
+.grade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.grade-name {
+  font-weight: 600;
+}
+
+.grade-interval {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.grade kbd {
+  margin: 0;
+  font-size: 0.7rem;
+}
+
+.grade--suggested {
+  border: 2px solid var(--accent);
+}
+
+.card-flag {
+  border-top: 1px solid var(--line);
+  padding-top: var(--space-2);
+}
+
+.card-flag form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}

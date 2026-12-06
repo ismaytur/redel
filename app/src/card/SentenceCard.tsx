@@ -1,0 +1,473 @@
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import type { Pattern, Sentence, Word } from "../content/schema.ts";
+import type { Grade, Mode, Schedule } from "../srs/schedule.ts";
+import {
+  contentAudioUrl,
+  createHtmlAudioPlayer,
+  type AudioPlayer,
+  type AudioUrl,
+} from "./audio.ts";
+import { compareAnswer, describeSlips, type Cell, type Comparison } from "./compare.ts";
+import { GRADES, nextIntervals } from "./interval.ts";
+import { loadAutoplay, saveAutoplay } from "./preferences.ts";
+import { splitSentence } from "./words.ts";
+import "./card.css";
+
+export interface SentenceCardProps {
+  sentence: Sentence;
+  /** How to show it. The card never changes it: the scheduler decides, R-pattern sentences included. */
+  mode: Mode;
+  /** The sentence's schedule, for the intervals on the grade buttons; undefined when it is new. */
+  schedule?: Schedule | undefined;
+  /** Pattern titles for the note that introduces a pattern. */
+  patterns?: ReadonlyMap<string, Pick<Pattern, "title">> | undefined;
+  /** Where a pattern's page is; defaults to #/patterns/<id>. */
+  patternHref?: ((id: string) => string) | undefined;
+  /** Where the audio file is; defaults to /audio/<file>. */
+  audioUrl?: AudioUrl | undefined;
+  /** Plays the sound; defaults to the browser's audio element. */
+  player?: AudioPlayer | undefined;
+  /** Speed of the sound that plays by itself; Replay is always 1 and Slow 0.75. */
+  speed?: 1 | 0.75 | undefined;
+  onGrade: (grade: Grade) => void;
+  onFlag: (note: string) => void;
+}
+
+const MODE_LABEL: Record<Mode, string> = { read: "Read", listen: "Listen", recall: "Recall" };
+const GRADE_LABEL: Record<Grade, string> = { again: "Again", good: "Good", easy: "Easy" };
+const NO_AUDIO = "There is no sound for this sentence yet.";
+const BLOCKED = "The browser held the sound back. Tap Replay to hear it.";
+const FAILED = "The sound would not play. Tap Replay to try again.";
+
+let sharedPlayer: AudioPlayer | undefined;
+const defaultPlayer = (): AudioPlayer => (sharedPlayer ??= createHtmlAudioPlayer());
+
+/** One sentence in one mode. The host gives each card its own `key` (sentence and mode). */
+export function SentenceCard(props: SentenceCardProps) {
+  return <Card key={`${props.sentence.id}:${props.mode}`} {...props} />;
+}
+
+function Card(props: SentenceCardProps) {
+  const { sentence, mode, schedule, onGrade, onFlag } = props;
+  const player = props.player ?? defaultPlayer();
+  const url = (props.audioUrl ?? contentAudioUrl)(sentence);
+  const [revealed, setRevealed] = useState(mode === "read" || (mode === "listen" && !url));
+  const [autoplay, setAutoplay] = useState(loadAutoplay);
+  const [soundNote, setSoundNote] = useState<string | undefined>(undefined);
+  const [typed, setTyped] = useState("");
+  const [comparison, setComparison] = useState<Comparison | undefined>(undefined);
+  const [openWord, setOpenWord] = useState<number | undefined>(undefined);
+  const [flag, setFlag] = useState<"closed" | "open" | "sent">("closed");
+  const [flagNote, setFlagNote] = useState("");
+  const intervals = useMemo(() => nextIntervals(schedule), [schedule]);
+
+  const play = (speed: number) => {
+    if (url === undefined) return;
+    setSoundNote(undefined);
+    player.play(url, speed).catch((error: unknown) => {
+      setSoundNote(
+        error instanceof DOMException && error.name === "NotAllowedError" ? BLOCKED : FAILED,
+      );
+    });
+  };
+
+  // Read plays once on opening (unless turned off), Listen always; Recall plays once the answer shows.
+  const soundNow = mode === "listen" || (mode === "read" && autoplay);
+  useEffect(() => {
+    if (soundNow) play(props.speed ?? 1);
+    return () => {
+      player.stop();
+    };
+    // Once per card: the host keys the card by sentence and mode.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const reveal = (answer?: Comparison) => {
+    setRevealed(true);
+    if (answer) setComparison(answer);
+    if (mode === "recall" && autoplay) play(props.speed ?? 1);
+  };
+
+  const check = (event: Event) => {
+    event.preventDefault();
+    if (typed.trim() === "") return;
+    reveal(compareAnswer(sentence.et, typed));
+  };
+
+  const toggleAutoplay = () => {
+    saveAutoplay(!autoplay);
+    setAutoplay(!autoplay);
+  };
+
+  // The keys read the latest state through a ref, so the listeners are added once.
+  const latestRef = useRef({ revealed, mode, hasSound: url !== undefined, reveal, play, onGrade });
+  useEffect(() => {
+    latestRef.current = { revealed, mode, hasSound: url !== undefined, reveal, play, onGrade };
+  });
+  useEffect(() => {
+    const swallow = (event: KeyboardEvent) => {
+      if (event.key === " " && !leavesKeyToTarget(event)) event.preventDefault();
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return;
+      const { revealed, mode, hasSound, reveal, play, onGrade } = latestRef.current;
+      if (isTyping(event.target)) return;
+      const key = event.key.toLowerCase();
+      if (key === " " && !leavesKeyToTarget(event)) {
+        event.preventDefault();
+        if (revealed) onGrade("good");
+        else reveal();
+      } else if (revealed && (key === "1" || key === "2" || key === "3")) {
+        onGrade(GRADES[Number(key) - 1] ?? "good");
+      } else if (key === "r" && hasSound && (revealed || mode !== "recall")) {
+        play(1);
+      }
+    };
+    addEventListener("keydown", onKey);
+    addEventListener("keyup", swallow);
+    return () => {
+      removeEventListener("keydown", onKey);
+      removeEventListener("keyup", swallow);
+    };
+  }, []);
+
+  const word = openWord === undefined ? undefined : sentence.words[openWord];
+  const soundVisible = mode !== "recall" || revealed;
+  const message = soundVisible ? (url === undefined ? NO_AUDIO : soundNote) : undefined;
+  const suggested: Grade | undefined =
+    comparison === undefined ? undefined : comparison.status === "exact" ? "good" : "again";
+
+  return (
+    <article class="card" data-mode={mode} aria-label={`${MODE_LABEL[mode]} card`}>
+      <p class="card-mode">{MODE_LABEL[mode]}</p>
+
+      {mode === "recall" && (
+        <p class="card-en card-en--prompt" lang="en">
+          {sentence.en}
+        </p>
+      )}
+
+      {mode === "recall" && !revealed && (
+        <form class="card-answer" onSubmit={check}>
+          <label for="card-typed">Type the Estonian, or say it aloud and show the answer</label>
+          <input
+            id="card-typed"
+            type="text"
+            lang="et"
+            value={typed}
+            autoFocus
+            autoCapitalize="off"
+            autoComplete="off"
+            autoCorrect="off"
+            spellcheck={false}
+            enterKeyHint="done"
+            onInput={(event) => {
+              setTyped(event.currentTarget.value);
+            }}
+          />
+          <div class="card-row">
+            <button type="submit" class="btn btn--primary" disabled={typed.trim() === ""}>
+              Check
+            </button>
+            <button
+              type="button"
+              class="btn"
+              onClick={() => {
+                reveal();
+              }}
+            >
+              Show answer <kbd>space</kbd>
+            </button>
+          </div>
+        </form>
+      )}
+
+      {mode === "listen" && !revealed && <p class="card-hint">Listen first. The text is hidden.</p>}
+
+      {soundVisible && (
+        <div class="card-sound">
+          <div class="card-row">
+            <button
+              type="button"
+              class="btn"
+              disabled={url === undefined}
+              onClick={() => {
+                play(1);
+              }}
+            >
+              Replay <kbd>r</kbd>
+            </button>
+            <button
+              type="button"
+              class="btn"
+              disabled={url === undefined}
+              onClick={() => {
+                play(0.75);
+              }}
+            >
+              Slow 0.75×
+            </button>
+            {mode !== "listen" && (
+              <label class="card-toggle">
+                <input type="checkbox" checked={autoplay} onChange={toggleAutoplay} />
+                Play sound by itself
+              </label>
+            )}
+          </div>
+          {message !== undefined && (
+            <p class="card-note" role="status">
+              {message}
+            </p>
+          )}
+        </div>
+      )}
+
+      {mode === "listen" && !revealed && (
+        <button
+          type="button"
+          class="btn btn--primary"
+          onClick={() => {
+            reveal();
+          }}
+        >
+          Show text <kbd>space</kbd>
+        </button>
+      )}
+
+      {revealed && (
+        <>
+          <p class="card-et" lang="et">
+            {splitSentence(sentence.et, sentence.words).map((piece, index) =>
+              piece.kind === "gap" ? (
+                piece.text
+              ) : (
+                <button
+                  key={index}
+                  type="button"
+                  class="word"
+                  aria-expanded={openWord === piece.index}
+                  onClick={() => {
+                    setOpenWord(openWord === piece.index ? undefined : piece.index);
+                  }}
+                >
+                  {sentence.words[piece.index]?.text}
+                </button>
+              ),
+            )}
+          </p>
+          {mode !== "recall" && (
+            <p class="card-en" lang="en">
+              {sentence.en}
+            </p>
+          )}
+          {word ? <WordParts word={word} /> : <p class="card-hint">Tap a word to see its parts.</p>}
+          {comparison && <Differences comparison={comparison} />}
+          <Notes sentence={sentence} patterns={props.patterns} href={props.patternHref} />
+
+          <div class="grades" role="group" aria-label="How did it go?">
+            {GRADES.map((answer, index) => (
+              <button
+                key={answer}
+                type="button"
+                class={`grade grade--${answer}${suggested === answer ? " grade--suggested" : ""}`}
+                onClick={() => {
+                  onGrade(answer);
+                }}
+              >
+                <span class="grade-name">{GRADE_LABEL[answer]}</span>
+                <span class="grade-interval">{intervals[answer]}</span>
+                <kbd>{index + 1}</kbd>
+              </button>
+            ))}
+          </div>
+        </>
+      )}
+
+      <div class="card-flag">
+        {flag === "closed" && (
+          <button
+            type="button"
+            class="btn btn--quiet"
+            onClick={() => {
+              setFlag("open");
+            }}
+          >
+            Flag this sentence
+          </button>
+        )}
+        {flag === "open" && (
+          <form
+            onSubmit={(event) => {
+              event.preventDefault();
+              onFlag(flagNote.trim());
+              setFlag("sent");
+            }}
+          >
+            <label for="card-flag-note">What looks wrong? (optional)</label>
+            <textarea
+              id="card-flag-note"
+              rows={2}
+              maxLength={500}
+              value={flagNote}
+              onInput={(event) => {
+                setFlagNote(event.currentTarget.value);
+              }}
+            />
+            <div class="card-row">
+              <button type="submit" class="btn btn--primary">
+                Send flag
+              </button>
+              <button
+                type="button"
+                class="btn"
+                onClick={() => {
+                  setFlag("closed");
+                }}
+              >
+                Cancel
+              </button>
+            </div>
+          </form>
+        )}
+        {flag === "sent" && (
+          <p class="card-note" role="status">
+            Flagged. It is kept for a later fix.
+          </p>
+        )}
+      </div>
+    </article>
+  );
+}
+
+function WordParts({ word }: { word: Word }) {
+  const showBase = word.base.toLowerCase() !== word.text.toLowerCase();
+  return (
+    <section class="parts" aria-label={`Parts of ${word.text}`}>
+      <p class="parts-title">
+        <strong lang="et">{word.text}</strong>
+        {showBase && (
+          <>
+            {" "}
+            <span class="parts-base">
+              base <span lang="et">{word.base}</span>
+            </span>
+          </>
+        )}
+      </p>
+      <ul>
+        {word.parts.map((part, index) => (
+          <li key={index}>
+            <span class="part-text" lang="et">
+              {index > 0 ? "-" : ""}
+              {part.text}
+            </span>{" "}
+            = {part.meaning}
+            {part.note !== undefined && <em> ({part.note})</em>}
+          </li>
+        ))}
+      </ul>
+      {word.name === true && <p class="parts-extra">A name.</p>}
+      {word.phrase !== undefined && (
+        <p class="parts-extra">
+          Part of the phrase “<span lang="et">{word.phrase}</span>”.
+        </p>
+      )}
+      {word.note !== undefined && <p class="parts-extra">{word.note}</p>}
+    </section>
+  );
+}
+
+function Notes(props: {
+  sentence: Sentence;
+  patterns: SentenceCardProps["patterns"];
+  href: SentenceCardProps["patternHref"];
+}) {
+  const notes = props.sentence.notes ?? [];
+  if (notes.length === 0) return null;
+  return (
+    <aside class="notes" aria-label="Notes">
+      {notes.map((note, index) => (
+        <p key={index}>
+          {note.pattern !== undefined && (
+            <>
+              New pattern:{" "}
+              <a href={(props.href ?? ((id) => `#/patterns/${id}`))(note.pattern)}>
+                {props.patterns?.get(note.pattern)?.title ?? note.pattern}
+              </a>
+              .{" "}
+            </>
+          )}
+          {note.text}
+        </p>
+      ))}
+    </aside>
+  );
+}
+
+const STATUS: Record<Comparison["status"], string> = {
+  exact: "Matches.",
+  diacritics: "Nearly: the letters are right, but some ä, õ, ö or ü are missing their marks.",
+  different: "Not quite. Marked letter by letter:",
+};
+
+function Differences({ comparison }: { comparison: Comparison }) {
+  return (
+    <section class="compare" aria-label="Your answer compared with the answer">
+      <p class="compare-status" role="status">
+        {STATUS[comparison.status]}
+      </p>
+      {comparison.status !== "exact" && (
+        <>
+          <Row label="You" cells={comparison.typed} />
+          <Row label="Answer" cells={comparison.expected} />
+          {comparison.slips.length > 0 && (
+            <ul class="compare-slips">
+              {describeSlips(comparison.slips).map((slip, index) => (
+                <li key={index}>{slip}</li>
+              ))}
+            </ul>
+          )}
+        </>
+      )}
+    </section>
+  );
+}
+
+const MARK_NAME = { ok: "", wrong: "wrong letter", missing: "missing", extra: "extra" } as const;
+
+function Row({ label, cells }: { label: string; cells: readonly Cell[] }) {
+  const spoken = cells
+    .map((cell) => (cell.mark === "ok" ? cell.char : `${cell.char} (${MARK_NAME[cell.mark]})`))
+    .join("");
+  return (
+    <p class="compare-row">
+      <span class="compare-label">{label}</span>
+      <span class="compare-cells" role="img" aria-label={`${label}: ${spoken}`} lang="et">
+        {cells.map((cell, index) => (
+          <span key={index} class={`ch ch--${cell.mark}`} aria-hidden="true">
+            {cell.char === " " && cell.mark !== "ok" ? "␣" : cell.char}
+          </span>
+        ))}
+      </span>
+    </p>
+  );
+}
+
+/** True while the learner types into a field: keys belong to the field then. */
+function isTyping(target: EventTarget | null): boolean {
+  return (
+    target instanceof HTMLInputElement ||
+    target instanceof HTMLTextAreaElement ||
+    target instanceof HTMLSelectElement ||
+    (target instanceof HTMLElement && target.isContentEditable)
+  );
+}
+
+/** Space belongs to the flag form and to a focused grade button; elsewhere it is the card's key. */
+function leavesKeyToTarget(event: KeyboardEvent): boolean {
+  const target = event.target;
+  return (
+    target instanceof HTMLElement &&
+    (target.closest(".card-flag") !== null || target.matches(".grade"))
+  );
+}

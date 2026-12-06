@@ -7,6 +7,11 @@
   --line: #e4e1d8;
   --accent: #1f5fbf;
   --on-accent: #ffffff;
+  --ok: #1b7a3d;
+  --ok-bg: #dff2e5;
+  --bad: #b3261e;
+  --bad-bg: #fbe3e1;
+  --text-big: 1.75rem;
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 16px;
@@ -27,5 +32,9 @@
     --line: #34332e;
     --accent: #7fb0ff;
     --on-accent: #0c1a33;
+    --ok: #6fd391;
+    --ok-bg: #173a24;
+    --bad: #ff9a92;
+    --bad-bg: #44201d;
   }
 }

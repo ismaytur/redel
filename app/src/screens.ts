@@ -7,8 +7,8 @@ export const SCREENS = [
 
 export type ScreenId = (typeof SCREENS)[number]["id"];
 
-/** The screen a location hash names; Today when it names none. */
+/** The screen a location hash names (`#/patterns/case-where` names Patterns); Today when none. */
 export function screenFromHash(hash: string): ScreenId {
-  const id = hash.replace(/^#\/?/, "");
+  const id = hash.replace(/^#\/?/, "").split("/")[0];
   return SCREENS.find((s) => s.id === id)?.id ?? "today";
 }
