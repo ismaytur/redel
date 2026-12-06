@@ -1,5 +1,5 @@
 import { cpSync, existsSync, createReadStream, statSync } from "node:fs";
-import { dirname, join, normalize, resolve } from "node:path";
+import { dirname, join, normalize, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import preact from "@preact/preset-vite";
 import type { Plugin } from "vite";
@@ -26,7 +26,7 @@ function contentAudio(): Plugin {
           return;
         }
         const file = normalize(join(audioDir, decodeURIComponent(path.slice(prefix.length))));
-        if (!file.startsWith(audioDir) || !existsSync(file) || !statSync(file).isFile()) {
+        if (!file.startsWith(audioDir + sep) || !existsSync(file) || !statSync(file).isFile()) {
           next();
           return;
         }
