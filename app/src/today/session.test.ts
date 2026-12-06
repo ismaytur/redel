@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { changeSetting, recordAnswer } from "../progress/record";
 import { emptyProgress, type Progress } from "../progress/schema";
 import type { CurriculumSentence } from "../srs/today";
-import { buildSession, examTaskDue } from "./session";
+import { buildSession } from "./session";
 
 const ids = (n: number) =>
   Array.from({ length: n }, (_, i): CurriculumSentence => ({
@@ -26,7 +26,7 @@ describe("building the day's session", () => {
   it("a fresh learner gets the day's limit of new sentences, in curriculum order", () => {
     const s = buildSession(emptyProgress(), ids(40), at(2027, 3, 1));
     expect(s.cards.map((c) => c.sentenceId)).toEqual(ids(15).map((x) => x.id));
-    expect(s).toMatchObject({ due: 0, fresh: 15, exam: false });
+    expect(s).toMatchObject({ due: 0, fresh: 15 });
   });
 
   it("due reviews come first, oldest first, then new sentences up to the limit", () => {
@@ -70,31 +70,12 @@ describe("building the day's session", () => {
   });
 });
 
-describe("the exam task", () => {
-  const date = "2027-08-10";
-  it("is not suggested more than five months before the exam date", () => {
-    expect(examTaskDue("2027-03-09", date)).toBe(false);
-  });
-  it("is suggested from five months before, to the exam day", () => {
-    expect(examTaskDue("2027-03-10", date)).toBe(true);
-    expect(examTaskDue("2027-08-10", date)).toBe(true);
-  });
-  it("is not suggested once the exam date has passed, or with no date", () => {
-    expect(examTaskDue("2027-08-11", date)).toBe(false);
-    expect(examTaskDue("2027-08-01", null)).toBe(false);
-  });
-
-  it("joins the session after the cards, once", () => {
-    const p = changeSetting(emptyProgress(), "examDate", date, at(2027, 3, 1));
-    expect(buildSession(p, ids(3), at(2027, 4, 1)).exam).toBe(true);
-    expect(buildSession(p, ids(3), at(2027, 2, 1)).exam).toBe(false);
-  });
-
-  it("makes a session of its own when there are no cards", () => {
-    const p = changeSetting(emptyProgress(), "examDate", date, at(2027, 3, 1));
-    const s = buildSession(p, [], at(2027, 4, 1));
-    expect(s.exam).toBe(true);
-    expect(s.empty).toBeUndefined();
+describe("the session", () => {
+  it("never includes an exam task, whatever the exam date", () => {
+    const p = changeSetting(emptyProgress(), "examDate", "2027-08-10", at(2027, 3, 1));
+    const s = buildSession(p, ids(3), at(2027, 4, 1));
+    expect(s).not.toHaveProperty("exam");
+    expect(buildSession(p, [], at(2027, 4, 1)).empty).toBe("no-content");
   });
 });
 

@@ -25,8 +25,7 @@ content to B1 ships inside it.
 ## What is in
 
 **Learning (daily)**
-- Today: one button (`docs/today.md`). Due reviews first, then the day's new sentences (a set number), then, once
-  the exam is near, one exam task. The mix follows the exam date set in Settings.
+- Today: one button (`docs/today.md`). Due reviews first, then the day's new sentences (a set number).
 - Sentence card in three modes: Read (text + audio + parts), Listen (audio first, then text),
   Recall (English shown; say or type the Estonian; typed answers are compared letter by letter,
   missing ä/õ/ö/ü marked).

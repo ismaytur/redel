@@ -24,10 +24,10 @@ afterEach(() => {
 });
 
 describe("Settings", () => {
-  it("starts at 15 new sentences a day, no exam date, normal speed", () => {
+  it("starts at 15 new sentences a day, normal speed", () => {
     open();
     expect(screen.getByLabelText<HTMLInputElement>("New sentences per day").value).toBe("15");
-    expect(screen.getByLabelText<HTMLInputElement>("Exam date").value).toBe("");
+    expect(screen.queryByLabelText("Exam date")).toBeNull();
     expect(screen.getByLabelText<HTMLInputElement>("Normal").checked).toBe(true);
   });
 
@@ -42,14 +42,6 @@ describe("Settings", () => {
     fireEvent.input(screen.getByLabelText("New sentences per day"), { target: { value: "99" } });
     expect(screen.getByText(/whole number from 0 to 50/)).toBeTruthy();
     expect(stored().settings.newPerDay.value).toBe(15);
-  });
-
-  it("saves the exam date, and an emptied field clears it", () => {
-    open();
-    fireEvent.input(screen.getByLabelText("Exam date"), { target: { value: "2027-08-10" } });
-    expect(stored().settings.examDate.value).toBe("2027-08-10");
-    fireEvent.input(screen.getByLabelText("Exam date"), { target: { value: "" } });
-    expect(stored().settings.examDate.value).toBeNull();
   });
 
   it("saves the default audio speed", () => {
