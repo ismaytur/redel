@@ -1,0 +1,2062 @@
+{
+  "id": "u04-l11",
+  "sentences": [
+    {
+      "id": "u04-l11-s01",
+      "et": "Ma kogun marke ja münte.",
+      "en": "I collect stamps and coins.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kogun",
+          "base": "koguma",
+          "parts": [
+            {
+              "text": "kogu",
+              "meaning": "collect"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "marke",
+          "base": "mark",
+          "parts": [
+            {
+              "text": "mark",
+              "meaning": "stamp"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "münte",
+          "base": "münt",
+          "parts": [
+            {
+              "text": "münt",
+              "meaning": "coin"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l11-s02",
+      "et": "Mul on suur kollektsioon, see on albumis.",
+      "en": "I have a big collection, it's in an album.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "kollektsioon",
+          "base": "kollektsioon",
+          "parts": [
+            {
+              "text": "kollektsioon",
+              "meaning": "collection"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "albumis",
+          "base": "album",
+          "parts": [
+            {
+              "text": "albumi",
+              "meaning": "album"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "mul-on"]
+    },
+    {
+      "id": "u04-l11-s03",
+      "et": "Albumis on palju vanu marke.",
+      "en": "There are lots of old stamps in the album.",
+      "words": [
+        {
+          "text": "Albumis",
+          "base": "album",
+          "parts": [
+            {
+              "text": "Albumi",
+              "meaning": "album"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vanu",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "van",
+              "meaning": "old"
+            },
+            {
+              "text": "u",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "marke",
+          "base": "mark",
+          "parts": [
+            {
+              "text": "mark",
+              "meaning": "stamp"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l11-s04",
+      "et": "Vanaisa kogus münte, tal oli ilus kollektsioon.",
+      "en": "Grandad collected coins, he had a beautiful collection.",
+      "words": [
+        {
+          "text": "Vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "Vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "kogus",
+          "base": "koguma",
+          "parts": [
+            {
+              "text": "kogu",
+              "meaning": "collect"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "münte",
+          "base": "münt",
+          "parts": [
+            {
+              "text": "münt",
+              "meaning": "coin"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "kollektsioon",
+          "base": "kollektsioon",
+          "parts": [
+            {
+              "text": "kollektsioon",
+              "meaning": "collection"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "compounds",
+        "present",
+        "part-object",
+        "mul-on",
+        "plural",
+        "part-plural",
+        "past"
+      ]
+    },
+    {
+      "id": "u04-l11-s05",
+      "et": "Minu kollektsioonis on sada münti ja tuhat marki.",
+      "en": "In my collection there are a hundred coins and a thousand stamps.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kollektsioonis",
+          "base": "kollektsioon",
+          "parts": [
+            {
+              "text": "kollektsiooni",
+              "meaning": "collection"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sada",
+          "base": "sada",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "hundred"
+            }
+          ]
+        },
+        {
+          "text": "münti",
+          "base": "münt",
+          "parts": [
+            {
+              "text": "münti",
+              "meaning": "coin",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tuhat",
+          "base": "tuhat",
+          "parts": [
+            {
+              "text": "tuhat",
+              "meaning": "thousand"
+            }
+          ]
+        },
+        {
+          "text": "marki",
+          "base": "mark",
+          "parts": [
+            {
+              "text": "marki",
+              "meaning": "stamp",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u04-l11-s06",
+      "et": "Sõber kogub fotosid, tal on palju albumeid.",
+      "en": "My friend collects photos, they have lots of albums.",
+      "words": [
+        {
+          "text": "Sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "Sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "kogub",
+          "base": "koguma",
+          "parts": [
+            {
+              "text": "kogu",
+              "meaning": "collect"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "fotosid",
+          "base": "foto",
+          "parts": [
+            {
+              "text": "foto",
+              "meaning": "photo"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "albumeid",
+          "base": "album",
+          "parts": [
+            {
+              "text": "albume",
+              "meaning": "album"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "part-object", "mul-on", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l11-s07",
+      "et": "Õhtul mängime perega kaardimänge.",
+      "en": "In the evening we play card games with the family.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "mängime",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "perega",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "kaardimänge",
+          "base": "kaardimäng",
+          "parts": [
+            {
+              "text": "kaardimäng",
+              "meaning": "card game"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "time-l", "plural", "ga", "part-plural"]
+    },
+    {
+      "id": "u04-l11-s08",
+      "et": "Vanaema armastab kaardimänge ja lauamänge.",
+      "en": "Grandma loves card games and board games.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "armastab",
+          "base": "armastama",
+          "parts": [
+            {
+              "text": "armasta",
+              "meaning": "love"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaardimänge",
+          "base": "kaardimäng",
+          "parts": [
+            {
+              "text": "kaardimäng",
+              "meaning": "card game"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lauamänge",
+          "base": "lauamäng",
+          "parts": [
+            {
+              "text": "lauamäng",
+              "meaning": "board game"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l11-s09",
+      "et": "Kaardimäng on tore, lauamängus on täringud ja nupud.",
+      "en": "Card games are fun, a board game has dice and counters.",
+      "words": [
+        {
+          "text": "Kaardimäng",
+          "base": "kaardimäng",
+          "parts": [
+            {
+              "text": "Kaardimäng",
+              "meaning": "card game"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        },
+        {
+          "text": "lauamängus",
+          "base": "lauamäng",
+          "parts": [
+            {
+              "text": "lauamängu",
+              "meaning": "board game"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täringud",
+          "base": "täring",
+          "parts": [
+            {
+              "text": "täringu",
+              "meaning": "dice"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nupud",
+          "base": "nupp",
+          "parts": [
+            {
+              "text": "nupu",
+              "meaning": "counter (in a game)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u04-l11-s10",
+      "et": "Ma viskan täringut ja vaatan oma nuppu.",
+      "en": "I throw the dice and look at my counter.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "viskan",
+          "base": "viskama",
+          "parts": [
+            {
+              "text": "viska",
+              "meaning": "throw"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "täringut",
+          "base": "täring",
+          "parts": [
+            {
+              "text": "täringu",
+              "meaning": "dice"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "nuppu",
+          "base": "nupp",
+          "parts": [
+            {
+              "text": "nuppu",
+              "meaning": "counter (in a game)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "oma"]
+    },
+    {
+      "id": "u04-l11-s11",
+      "et": "Kus on minu nupp? Ma ei näe seda.",
+      "en": "Where's my counter? I can't see it.",
+      "words": [
+        {
+          "text": "Kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "Kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nupp",
+          "base": "nupp",
+          "parts": [
+            {
+              "text": "nupp",
+              "meaning": "counter (in a game)"
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "näe",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näe",
+              "meaning": "see",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron", "neg-verb"]
+    },
+    {
+      "id": "u04-l11-s12",
+      "et": "Vend viskas täringut kaks korda.",
+      "en": "My brother threw the dice twice.",
+      "words": [
+        {
+          "text": "Vend",
+          "base": "vend",
+          "parts": [
+            {
+              "text": "Vend",
+              "meaning": "brother"
+            }
+          ]
+        },
+        {
+          "text": "viskas",
+          "base": "viskama",
+          "parts": [
+            {
+              "text": "viska",
+              "meaning": "throw"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "täringut",
+          "base": "täring",
+          "parts": [
+            {
+              "text": "täringu",
+              "meaning": "dice"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "numbers", "past"]
+    },
+    {
+      "id": "u04-l11-s13",
+      "et": "Vanaisa lahendab iga päev ristsõnu.",
+      "en": "Grandad does crosswords every day.",
+      "words": [
+        {
+          "text": "Vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "Vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "lahendab",
+          "base": "lahendama",
+          "parts": [
+            {
+              "text": "lahenda",
+              "meaning": "solve"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        },
+        {
+          "text": "ristsõnu",
+          "base": "ristsõna",
+          "parts": [
+            {
+              "text": "ristsõn",
+              "meaning": "crossword"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l11-s14",
+      "et": "Ristsõna on raske, aga ma lahendan seda.",
+      "en": "The crossword is hard, but I'm solving it.",
+      "words": [
+        {
+          "text": "Ristsõna",
+          "base": "ristsõna",
+          "parts": [
+            {
+              "text": "Ristsõna",
+              "meaning": "crossword"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lahendan",
+          "base": "lahendama",
+          "parts": [
+            {
+              "text": "lahenda",
+              "meaning": "solve"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present"]
+    },
+    {
+      "id": "u04-l11-s15",
+      "et": "Mulle meeldivad mõistatused ja ristsõnad.",
+      "en": "I like puzzles and crosswords.",
+      "words": [
+        {
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "meeldivad",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "mõistatused",
+          "base": "mõistatus",
+          "parts": [
+            {
+              "text": "mõistatuse",
+              "meaning": "riddle, puzzle"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ristsõnad",
+          "base": "ristsõna",
+          "parts": [
+            {
+              "text": "ristsõna",
+              "meaning": "crossword"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "plural", "meeldima"]
+    },
+    {
+      "id": "u04-l11-s16",
+      "et": "Laps lahendab mõistatust ja teeb puslet.",
+      "en": "The child is solving a riddle and doing a jigsaw puzzle.",
+      "words": [
+        {
+          "text": "Laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "lahendab",
+          "base": "lahendama",
+          "parts": [
+            {
+              "text": "lahenda",
+              "meaning": "solve"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mõistatust",
+          "base": "mõistatus",
+          "parts": [
+            {
+              "text": "mõistatus",
+              "meaning": "riddle, puzzle"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "puslet",
+          "base": "pusle",
+          "parts": [
+            {
+              "text": "pusle",
+              "meaning": "jigsaw puzzle"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u04-l11-s17",
+      "et": "Pusle on suur ja raske.",
+      "en": "The jigsaw is big and hard.",
+      "words": [
+        {
+          "text": "Pusle",
+          "base": "pusle",
+          "parts": [
+            {
+              "text": "Pusle",
+              "meaning": "jigsaw puzzle"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u04-l11-s18",
+      "et": "Ma tegin puslet kolm tundi.",
+      "en": "I did the jigsaw for three hours.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tegin",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teg",
+              "meaning": "do, make"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "puslet",
+          "base": "pusle",
+          "parts": [
+            {
+              "text": "pusle",
+              "meaning": "jigsaw puzzle"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "numbers", "part-number", "past"]
+    },
+    {
+      "id": "u04-l11-s19",
+      "et": "Mõistatus oli raske, aga ma teadsin vastust.",
+      "en": "The riddle was hard, but I knew the answer.",
+      "words": [
+        {
+          "text": "Mõistatus",
+          "base": "mõistatus",
+          "parts": [
+            {
+              "text": "Mõistatus",
+              "meaning": "riddle, puzzle"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "teadsin",
+          "base": "teadma",
+          "parts": [
+            {
+              "text": "tead",
+              "meaning": "know"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vastust",
+          "base": "vastus",
+          "parts": [
+            {
+              "text": "vastus",
+              "meaning": "answer"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "part-object", "past"]
+    },
+    {
+      "id": "u04-l11-s20",
+      "et": "Mu õde joonistab ja voolib savist.",
+      "en": "My sister draws and makes things from clay.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "joonistab",
+          "base": "joonistama",
+          "parts": [
+            {
+              "text": "joonista",
+              "meaning": "draw"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "voolib",
+          "base": "voolima",
+          "parts": [
+            {
+              "text": "vooli",
+              "meaning": "model, shape (clay)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "savist",
+          "base": "savi",
+          "parts": [
+            {
+              "text": "savi",
+              "meaning": "clay"
+            },
+            {
+              "text": "st",
+              "meaning": "from, out of",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "conj-basic", "present", "case-motion"]
+    },
+    {
+      "id": "u04-l11-s21",
+      "et": "Savi on pehme, ma voolin sellest kassi.",
+      "en": "Clay is soft, I'm making a cat from it.",
+      "words": [
+        {
+          "text": "Savi",
+          "base": "savi",
+          "parts": [
+            {
+              "text": "Savi",
+              "meaning": "clay"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pehme",
+          "base": "pehme",
+          "parts": [
+            {
+              "text": "pehme",
+              "meaning": "soft"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "voolin",
+          "base": "voolima",
+          "parts": [
+            {
+              "text": "vooli",
+              "meaning": "model, shape (clay)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sellest",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "kassi",
+          "base": "kass",
+          "parts": [
+            {
+              "text": "kassi",
+              "meaning": "cat",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "present",
+        "case-motion",
+        "part-object",
+        "demonstratives",
+        "st-about"
+      ]
+    },
+    {
+      "id": "u04-l11-s22",
+      "et": "Laps voolis savist koera.",
+      "en": "The child made a dog out of clay.",
+      "words": [
+        {
+          "text": "Laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "voolis",
+          "base": "voolima",
+          "parts": [
+            {
+              "text": "vooli",
+              "meaning": "model, shape (clay)"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "savist",
+          "base": "savi",
+          "parts": [
+            {
+              "text": "savi",
+              "meaning": "clay"
+            },
+            {
+              "text": "st",
+              "meaning": "from, out of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "koera",
+          "base": "koer",
+          "parts": [
+            {
+              "text": "koera",
+              "meaning": "dog",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "past"]
+    },
+    {
+      "id": "u04-l11-s23",
+      "et": "Ma maalin suure pintsliga.",
+      "en": "I paint with a big brush.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "maalin",
+          "base": "maalima",
+          "parts": [
+            {
+              "text": "maali",
+              "meaning": "paint"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "suure",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big",
+              "label": ["gen"],
+              "note": "before -ga the adjective takes this form"
+            }
+          ]
+        },
+        {
+          "text": "pintsliga",
+          "base": "pintsel",
+          "parts": [
+            {
+              "text": "pintsli",
+              "meaning": "brush"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "ga"]
+    },
+    {
+      "id": "u04-l11-s24",
+      "et": "Mul on kolm pintslit, üks on väga vana.",
+      "en": "I have three brushes, one is very old.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "pintslit",
+          "base": "pintsel",
+          "parts": [
+            {
+              "text": "pintsli",
+              "meaning": "brush"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "numbers", "part-number"]
+    },
+    {
+      "id": "u04-l11-s25",
+      "et": "Õde maalib väikese pintsliga.",
+      "en": "My sister paints with a small brush.",
+      "words": [
+        {
+          "text": "Õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "Õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "maalib",
+          "base": "maalima",
+          "parts": [
+            {
+              "text": "maali",
+              "meaning": "paint"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väikese",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väikese",
+              "meaning": "small",
+              "label": ["gen"],
+              "note": "before -ga the adjective takes this form"
+            }
+          ]
+        },
+        {
+          "text": "pintsliga",
+          "base": "pintsel",
+          "parts": [
+            {
+              "text": "pintsli",
+              "meaning": "brush"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "ga"]
+    }
+  ]
+}

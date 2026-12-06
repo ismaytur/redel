@@ -1,0 +1,1856 @@
+{
+  "id": "u04-l12",
+  "sentences": [
+    {
+      "id": "u04-l12-s01",
+      "et": "Pühapäeval käisime perega loomaaias.",
+      "en": "On Sunday we went to the zoo with the family.",
+      "words": [
+        {
+          "text": "Pühapäeval",
+          "base": "pühapäev",
+          "parts": [
+            {
+              "text": "Pühapäeva",
+              "meaning": "Sunday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käisime",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "perega",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "loomaaias",
+          "base": "loomaaed",
+          "parts": [
+            {
+              "text": "loomaaia",
+              "meaning": "zoo"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "time-l", "ga", "past"]
+    },
+    {
+      "id": "u04-l12-s02",
+      "et": "Loomaaias nägime elevanti, lõvi ja ahvi.",
+      "en": "At the zoo we saw an elephant, a lion and a monkey.",
+      "words": [
+        {
+          "text": "Loomaaias",
+          "base": "loomaaed",
+          "parts": [
+            {
+              "text": "Loomaaia",
+              "meaning": "zoo"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "nägime",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näg",
+              "meaning": "see"
+            },
+            {
+              "text": "ime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "elevanti",
+          "base": "elevant",
+          "parts": [
+            {
+              "text": "elevanti",
+              "meaning": "elephant",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "lõvi",
+          "base": "lõvi",
+          "parts": [
+            {
+              "text": "lõvi",
+              "meaning": "lion"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ahvi",
+          "base": "ahv",
+          "parts": [
+            {
+              "text": "ahvi",
+              "meaning": "monkey",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "past"]
+    },
+    {
+      "id": "u04-l12-s03",
+      "et": "Elevant oli suur, ahv oli naljakas.",
+      "en": "The elephant was big, the monkey was funny.",
+      "words": [
+        {
+          "text": "Elevant",
+          "base": "elevant",
+          "parts": [
+            {
+              "text": "Elevant",
+              "meaning": "elephant"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "ahv",
+          "base": "ahv",
+          "parts": [
+            {
+              "text": "ahv",
+              "meaning": "monkey"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "naljakas",
+          "base": "naljakas",
+          "parts": [
+            {
+              "text": "nalja",
+              "meaning": "joke"
+            },
+            {
+              "text": "kas",
+              "meaning": "-y"
+            }
+          ],
+          "note": "nalja-kas = funny"
+        }
+      ],
+      "patterns": ["olema", "past"]
+    },
+    {
+      "id": "u04-l12-s04",
+      "et": "Lõvi magas ja tiiger jalutas.",
+      "en": "The lion was sleeping and the tiger was walking around.",
+      "words": [
+        {
+          "text": "Lõvi",
+          "base": "lõvi",
+          "parts": [
+            {
+              "text": "Lõvi",
+              "meaning": "lion"
+            }
+          ]
+        },
+        {
+          "text": "magas",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tiiger",
+          "base": "tiiger",
+          "parts": [
+            {
+              "text": "tiiger",
+              "meaning": "tiger"
+            }
+          ]
+        },
+        {
+          "text": "jalutas",
+          "base": "jalutama",
+          "parts": [
+            {
+              "text": "jaluta",
+              "meaning": "walk"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "past"]
+    },
+    {
+      "id": "u04-l12-s05",
+      "et": "Lapsele meeldisid pingviinid ja kaelkirjak.",
+      "en": "The child liked the penguins and the giraffe.",
+      "words": [
+        {
+          "text": "Lapsele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "meeldisid",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "pingviinid",
+          "base": "pingviin",
+          "parts": [
+            {
+              "text": "pingviini",
+              "meaning": "penguin"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kaelkirjak",
+          "base": "kaelkirjak",
+          "parts": [
+            {
+              "text": "kaelkirjak",
+              "meaning": "giraffe"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "plural", "meeldima", "past"]
+    },
+    {
+      "id": "u04-l12-s06",
+      "et": "Kaelkirjak on väga pikk ja ilus.",
+      "en": "The giraffe is very tall and beautiful.",
+      "words": [
+        {
+          "text": "Kaelkirjak",
+          "base": "kaelkirjak",
+          "parts": [
+            {
+              "text": "Kaelkirjak",
+              "meaning": "giraffe"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u04-l12-s07",
+      "et": "Pingviinid ujusid ja lapsed naersid.",
+      "en": "The penguins swam and the children laughed.",
+      "words": [
+        {
+          "text": "Pingviinid",
+          "base": "pingviin",
+          "parts": [
+            {
+              "text": "Pingviini",
+              "meaning": "penguin"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ujusid",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "naersid",
+          "base": "naerma",
+          "parts": [
+            {
+              "text": "naer",
+              "meaning": "laugh"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "plural", "past"]
+    },
+    {
+      "id": "u04-l12-s08",
+      "et": "Ma pildistasin tiigrit ja kaelkirjakut uue kaameraga.",
+      "en": "I photographed the tiger and the giraffe with my new camera.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "pildistasin",
+          "base": "pildistama",
+          "parts": [
+            {
+              "text": "pildista",
+              "meaning": "take photos"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tiigrit",
+          "base": "tiiger",
+          "parts": [
+            {
+              "text": "tiigri",
+              "meaning": "tiger"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kaelkirjakut",
+          "base": "kaelkirjak",
+          "parts": [
+            {
+              "text": "kaelkirjaku",
+              "meaning": "giraffe"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kaameraga",
+          "base": "kaamera",
+          "parts": [
+            {
+              "text": "kaamera",
+              "meaning": "camera"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "ga", "past"]
+    },
+    {
+      "id": "u04-l12-s09",
+      "et": "Minu kaamera on uus, see teeb häid pilte.",
+      "en": "My camera is new, it takes good pictures.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kaamera",
+          "base": "kaamera",
+          "parts": [
+            {
+              "text": "kaamera",
+              "meaning": "camera"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "häid",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "häid",
+              "meaning": "good",
+              "label": ["pl", "part"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pilte",
+          "base": "pilt",
+          "parts": [
+            {
+              "text": "pilt",
+              "meaning": "picture"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l12-s10",
+      "et": "Ma tegin loomaaias kaameraga ka videot.",
+      "en": "I also filmed a video at the zoo with the camera.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tegin",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teg",
+              "meaning": "do, make"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "loomaaias",
+          "base": "loomaaed",
+          "parts": [
+            {
+              "text": "loomaaia",
+              "meaning": "zoo"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kaameraga",
+          "base": "kaamera",
+          "parts": [
+            {
+              "text": "kaamera",
+              "meaning": "camera"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "videot",
+          "base": "video",
+          "parts": [
+            {
+              "text": "video",
+              "meaning": "video"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-where", "part-object", "ga", "past"]
+    },
+    {
+      "id": "u04-l12-s11",
+      "et": "Video on naljakas, seal on ahv ja pingviin.",
+      "en": "The video is funny, there's a monkey and a penguin in it.",
+      "words": [
+        {
+          "text": "Video",
+          "base": "video",
+          "parts": [
+            {
+              "text": "Video",
+              "meaning": "video"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "naljakas",
+          "base": "naljakas",
+          "parts": [
+            {
+              "text": "nalja",
+              "meaning": "joke"
+            },
+            {
+              "text": "kas",
+              "meaning": "-y"
+            }
+          ],
+          "note": "nalja-kas = funny"
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ahv",
+          "base": "ahv",
+          "parts": [
+            {
+              "text": "ahv",
+              "meaning": "monkey"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pingviin",
+          "base": "pingviin",
+          "parts": [
+            {
+              "text": "pingviin",
+              "meaning": "penguin"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "place-adverbs"]
+    },
+    {
+      "id": "u04-l12-s12",
+      "et": "Laupäeval käisime perega tsirkuses.",
+      "en": "On Saturday we went to the circus with the family.",
+      "words": [
+        {
+          "text": "Laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "Laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käisime",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "perega",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "tsirkuses",
+          "base": "tsirkus",
+          "parts": [
+            {
+              "text": "tsirkuse",
+              "meaning": "circus"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "time-l", "ga", "past"]
+    },
+    {
+      "id": "u04-l12-s13",
+      "et": "Tsirkuses esinesid kloun ja akrobaadid.",
+      "en": "A clown and acrobats performed at the circus.",
+      "words": [
+        {
+          "text": "Tsirkuses",
+          "base": "tsirkus",
+          "parts": [
+            {
+              "text": "Tsirkuse",
+              "meaning": "circus"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "esinesid",
+          "base": "esinema",
+          "parts": [
+            {
+              "text": "esine",
+              "meaning": "perform"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kloun",
+          "base": "kloun",
+          "parts": [
+            {
+              "text": "kloun",
+              "meaning": "clown"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "akrobaadid",
+          "base": "akrobaat",
+          "parts": [
+            {
+              "text": "akrobaadi",
+              "meaning": "acrobat"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural", "past"]
+    },
+    {
+      "id": "u04-l12-s14",
+      "et": "Kloun oli väga naljakas, lapsed naersid.",
+      "en": "The clown was very funny, the children laughed.",
+      "words": [
+        {
+          "text": "Kloun",
+          "base": "kloun",
+          "parts": [
+            {
+              "text": "Kloun",
+              "meaning": "clown"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "naljakas",
+          "base": "naljakas",
+          "parts": [
+            {
+              "text": "nalja",
+              "meaning": "joke"
+            },
+            {
+              "text": "kas",
+              "meaning": "-y"
+            }
+          ],
+          "note": "nalja-kas = funny"
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "naersid",
+          "base": "naerma",
+          "parts": [
+            {
+              "text": "naer",
+              "meaning": "laugh"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "plural", "past"]
+    },
+    {
+      "id": "u04-l12-s15",
+      "et": "Akrobaat hüppas ja elevant tantsis.",
+      "en": "The acrobat jumped and the elephant danced.",
+      "words": [
+        {
+          "text": "Akrobaat",
+          "base": "akrobaat",
+          "parts": [
+            {
+              "text": "Akrobaat",
+              "meaning": "acrobat"
+            }
+          ]
+        },
+        {
+          "text": "hüppas",
+          "base": "hüppama",
+          "parts": [
+            {
+              "text": "hüppa",
+              "meaning": "jump"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "elevant",
+          "base": "elevant",
+          "parts": [
+            {
+              "text": "elevant",
+              "meaning": "elephant"
+            }
+          ]
+        },
+        {
+          "text": "tantsis",
+          "base": "tantsima",
+          "parts": [
+            {
+              "text": "tantsi",
+              "meaning": "dance"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "past"]
+    },
+    {
+      "id": "u04-l12-s16",
+      "et": "Tsirkuses esines ka elevant.",
+      "en": "An elephant performed at the circus too.",
+      "words": [
+        {
+          "text": "Tsirkuses",
+          "base": "tsirkus",
+          "parts": [
+            {
+              "text": "Tsirkuse",
+              "meaning": "circus"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "esines",
+          "base": "esinema",
+          "parts": [
+            {
+              "text": "esine",
+              "meaning": "perform"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "elevant",
+          "base": "elevant",
+          "parts": [
+            {
+              "text": "elevant",
+              "meaning": "elephant"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "past"]
+    },
+    {
+      "id": "u04-l12-s17",
+      "et": "Akrobaat ja kloun on ka minu videos.",
+      "en": "The acrobat and the clown are in my video too.",
+      "words": [
+        {
+          "text": "Akrobaat",
+          "base": "akrobaat",
+          "parts": [
+            {
+              "text": "Akrobaat",
+              "meaning": "acrobat"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kloun",
+          "base": "kloun",
+          "parts": [
+            {
+              "text": "kloun",
+              "meaning": "clown"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "videos",
+          "base": "video",
+          "parts": [
+            {
+              "text": "video",
+              "meaning": "video"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u04-l12-s18",
+      "et": "Lõvi ja tiiger ei esinenud.",
+      "en": "The lion and the tiger didn't perform.",
+      "words": [
+        {
+          "text": "Lõvi",
+          "base": "lõvi",
+          "parts": [
+            {
+              "text": "Lõvi",
+              "meaning": "lion"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tiiger",
+          "base": "tiiger",
+          "parts": [
+            {
+              "text": "tiiger",
+              "meaning": "tiger"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "esinenud",
+          "base": "esinema",
+          "parts": [
+            {
+              "text": "esine",
+              "meaning": "perform"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "neg-past"]
+    },
+    {
+      "id": "u04-l12-s19",
+      "et": "Pärast tsirkust läksime lõbustusparki.",
+      "en": "After the circus we went to the amusement park.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "tsirkust",
+          "base": "tsirkus",
+          "parts": [
+            {
+              "text": "tsirkus",
+              "meaning": "circus"
+            },
+            {
+              "text": "t",
+              "meaning": "(after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "läksime",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läksime",
+              "meaning": "went, we",
+              "label": ["past", "1pl"],
+              "note": "irregular: past of minema"
+            }
+          ]
+        },
+        {
+          "text": "lõbustusparki",
+          "base": "lõbustuspark",
+          "parts": [
+            {
+              "text": "lõbustusparki",
+              "meaning": "amusement park",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "short-illative", "enne-parast", "past"]
+    },
+    {
+      "id": "u04-l12-s20",
+      "et": "Lõbustuspargis on palju karusselle.",
+      "en": "There are lots of rides in the amusement park.",
+      "words": [
+        {
+          "text": "Lõbustuspargis",
+          "base": "lõbustuspark",
+          "parts": [
+            {
+              "text": "Lõbustuspargi",
+              "meaning": "amusement park"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "karusselle",
+          "base": "karussell",
+          "parts": [
+            {
+              "text": "karussell",
+              "meaning": "ride, merry-go-round"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l12-s21",
+      "et": "Karussellile oli pikk järjekord.",
+      "en": "There was a long queue for the ride.",
+      "words": [
+        {
+          "text": "Karussellile",
+          "base": "karussell",
+          "parts": [
+            {
+              "text": "Karusselli",
+              "meaning": "ride, merry-go-round"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "järjekord",
+          "base": "järjekord",
+          "parts": [
+            {
+              "text": "järjekord",
+              "meaning": "queue"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "past"]
+    },
+    {
+      "id": "u04-l12-s22",
+      "et": "Järjekorras ootasime kaua, aga see oli lõbus.",
+      "en": "We waited a long time in the queue, but it was fun.",
+      "words": [
+        {
+          "text": "Järjekorras",
+          "base": "järjekord",
+          "parts": [
+            {
+              "text": "Järjekorra",
+              "meaning": "queue"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ootasime",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "kaua",
+          "base": "kaua",
+          "parts": [
+            {
+              "text": "kaua",
+              "meaning": "long, for a long time"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõbus",
+          "base": "lõbus",
+          "parts": [
+            {
+              "text": "lõbus",
+              "meaning": "fun"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "case-where", "past"]
+    },
+    {
+      "id": "u04-l12-s23",
+      "et": "Karussellil sõitsid lapsed kolm korda.",
+      "en": "The children went on the ride three times.",
+      "words": [
+        {
+          "text": "Karussellil",
+          "base": "karussell",
+          "parts": [
+            {
+              "text": "Karusselli",
+              "meaning": "ride, merry-go-round"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "sõitsid",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "plural", "past"]
+    },
+    {
+      "id": "u04-l12-s24",
+      "et": "Lõbustuspark oli lõbus, aga järjekorrad olid pikad.",
+      "en": "The amusement park was fun, but the queues were long.",
+      "words": [
+        {
+          "text": "Lõbustuspark",
+          "base": "lõbustuspark",
+          "parts": [
+            {
+              "text": "Lõbustuspark",
+              "meaning": "amusement park"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõbus",
+          "base": "lõbus",
+          "parts": [
+            {
+              "text": "lõbus",
+              "meaning": "fun"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "järjekorrad",
+          "base": "järjekord",
+          "parts": [
+            {
+              "text": "järjekorra",
+              "meaning": "queue"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "pikad",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pika",
+              "meaning": "long"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural", "past"]
+    }
+  ]
+}

@@ -346,7 +346,7 @@ introduction.
   Austraalias?` (with the past, u04-l05); writing task 1A (water park questionnaire: `Kui tihti
   käite meie veekeskuses? Kellega koos käite veekeskuses?`); the speaking agreement task
   (suggest, discuss, agree); the personal-letter prompt's content (where you went, what you did,
-  why you liked it) in ladder 9.
+  why you liked it) in ladder 13.
 - **Can produce:** say what you like doing and how often; tell in the past what you did at the
   weekend and where you were born; suggest a plan, react and agree.
 - **Vocabulary:** 220 new words. Fields: sports, culture, hobbies, going out, friends, feelings
@@ -374,7 +374,11 @@ introduction.
 | u04-l06 | Ma ei käinud | `ei` + `-nud`; `Kas sa käisid…? — Ei, ma ei käinud` | neg-past | 20 |
 | u04-l07 | Ma arvan, et see on tore | `arvan/tean/ütlen, et…`; `et` + da-inf (`Tulin, et aidata`); `Kui ma olen vaba…`, `Kui ma olin laps…` | conj-et, conj-kui | 20 |
 | u04-l08 | Lähme kinno! | Suggest, react, agree; `võib-olla, kindlasti, kahju`; `Kui tore!` | suggest | 20 |
-| u04-l09 | Minu nädalavahetus (story) | Last weekend told in the past, shaped like writing task 2 | | 18 |
+| u04-l09 | Uisud, suusad ja rula | Step ladder: sports by place and kit (`uisud, suusad, kelk, rula, golf, poks`; `ronima, sõudma, purjetama, treenima`) | | 22 |
+| u04-l10 | Pall, värav ja võit | Step ladder: ball games and results (`pall, reket, võrk, värav, poolaeg, kohtunik, tulemus, võit, viik, karikas, medal, auhind`) | | 25 |
+| u04-l11 | Ma kogun marke | Step ladder: hobbies at home (`koguma, mark, münt, kollektsioon, kaardimäng, täring, ristsõna, mõistatus, pusle, savi, pintsel`) | | 25 |
+| u04-l12 | Loomaaias ja tsirkuses | Step ladder: a day out (`loomaaed, elevant, lõvi, ahv, tsirkus, kloun, akrobaat, lõbustuspark, karussell, järjekord, kaamera, video`) | | 24 |
+| u04-l13 | Minu nädalavahetus (story) | Last weekend told in the past, shaped like writing task 2 | | 18 |
 
 ### Unit 5. Ostud ja teenused: shopping and services
 

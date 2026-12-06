@@ -1,0 +1,2154 @@
+{
+  "id": "u04-l10",
+  "sentences": [
+    {
+      "id": "u04-l10-s01",
+      "et": "Mul on uus reket ja kolm palli.",
+      "en": "I have a new racket and three balls.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "reket",
+          "base": "reket",
+          "parts": [
+            {
+              "text": "reket",
+              "meaning": "racket"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "palli",
+          "base": "pall",
+          "parts": [
+            {
+              "text": "palli",
+              "meaning": "ball",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on", "numbers", "part-number"]
+    },
+    {
+      "id": "u04-l10-s02",
+      "et": "Ma löön palli reketiga.",
+      "en": "I hit the ball with the racket.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "löön",
+          "base": "lööma",
+          "parts": [
+            {
+              "text": "löö",
+              "meaning": "hit, kick"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "palli",
+          "base": "pall",
+          "parts": [
+            {
+              "text": "palli",
+              "meaning": "ball",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "reketiga",
+          "base": "reket",
+          "parts": [
+            {
+              "text": "reketi",
+              "meaning": "racket"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u04-l10-s03",
+      "et": "Sõber on osav, ta lööb palli väga hästi.",
+      "en": "My friend is skilful and hits the ball very well.",
+      "words": [
+        {
+          "text": "Sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "Sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "osav",
+          "base": "osav",
+          "parts": [
+            {
+              "text": "osav",
+              "meaning": "skilful"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "lööb",
+          "base": "lööma",
+          "parts": [
+            {
+              "text": "löö",
+              "meaning": "hit, kick"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palli",
+          "base": "pall",
+          "parts": [
+            {
+              "text": "palli",
+              "meaning": "ball",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object"]
+    },
+    {
+      "id": "u04-l10-s04",
+      "et": "Õde on osav tennises, tal on hea reket.",
+      "en": "My sister is good at tennis, she has a good racket.",
+      "words": [
+        {
+          "text": "Õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "Õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "osav",
+          "base": "osav",
+          "parts": [
+            {
+              "text": "osav",
+              "meaning": "skilful"
+            }
+          ]
+        },
+        {
+          "text": "tennises",
+          "base": "tennis",
+          "parts": [
+            {
+              "text": "tennise",
+              "meaning": "tennis"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "reket",
+          "base": "reket",
+          "parts": [
+            {
+              "text": "reket",
+              "meaning": "racket"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "mul-on"]
+    },
+    {
+      "id": "u04-l10-s05",
+      "et": "Võrkpallis on võrk kõrge.",
+      "en": "In volleyball the net is high.",
+      "words": [
+        {
+          "text": "Võrkpallis",
+          "base": "võrkpall",
+          "parts": [
+            {
+              "text": "Võrkpalli",
+              "meaning": "volleyball"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "võrk",
+          "base": "võrk",
+          "parts": [
+            {
+              "text": "võrk",
+              "meaning": "net"
+            }
+          ]
+        },
+        {
+          "text": "kõrge",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "kõrge",
+              "meaning": "high"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u04-l10-s06",
+      "et": "Võrkpallis peab võrgu juures palju hüppama.",
+      "en": "In volleyball you have to jump a lot at the net.",
+      "words": [
+        {
+          "text": "Võrkpallis",
+          "base": "võrkpall",
+          "parts": [
+            {
+              "text": "Võrkpalli",
+              "meaning": "volleyball"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "peab",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "võrgu",
+          "base": "võrk",
+          "parts": [
+            {
+              "text": "võrgu",
+              "meaning": "net",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "hüppama",
+          "base": "hüppama",
+          "parts": [
+            {
+              "text": "hüppa",
+              "meaning": "jump"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "postpositions", "ma-inf"]
+    },
+    {
+      "id": "u04-l10-s07",
+      "et": "Võrk on kõrge, aga ma hüppan hästi.",
+      "en": "The net is high, but I jump well.",
+      "words": [
+        {
+          "text": "Võrk",
+          "base": "võrk",
+          "parts": [
+            {
+              "text": "Võrk",
+              "meaning": "net"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõrge",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "kõrge",
+              "meaning": "high"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "hüppan",
+          "base": "hüppama",
+          "parts": [
+            {
+              "text": "hüppa",
+              "meaning": "jump"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present"]
+    },
+    {
+      "id": "u04-l10-s08",
+      "et": "Korvpallis peab hästi hüppama ja viskama.",
+      "en": "In basketball you have to jump and throw well.",
+      "words": [
+        {
+          "text": "Korvpallis",
+          "base": "korvpall",
+          "parts": [
+            {
+              "text": "Korvpalli",
+              "meaning": "basketball"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "peab",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        },
+        {
+          "text": "hüppama",
+          "base": "hüppama",
+          "parts": [
+            {
+              "text": "hüppa",
+              "meaning": "jump"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "viskama",
+          "base": "viskama",
+          "parts": [
+            {
+              "text": "viska",
+              "meaning": "throw"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "ma-inf"]
+    },
+    {
+      "id": "u04-l10-s09",
+      "et": "Sõbranna on osav, ta viskab palli hästi.",
+      "en": "My friend is skilful, she throws the ball well.",
+      "words": [
+        {
+          "text": "Sõbranna",
+          "base": "sõbranna",
+          "parts": [
+            {
+              "text": "Sõbranna",
+              "meaning": "(female) friend"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "osav",
+          "base": "osav",
+          "parts": [
+            {
+              "text": "osav",
+              "meaning": "skilful"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "viskab",
+          "base": "viskama",
+          "parts": [
+            {
+              "text": "viska",
+              "meaning": "throw"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palli",
+          "base": "pall",
+          "parts": [
+            {
+              "text": "palli",
+              "meaning": "ball",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object"]
+    },
+    {
+      "id": "u04-l10-s10",
+      "et": "Jalgpallis mängija palli ei viska, ta lööb seda.",
+      "en": "In football a player doesn't throw the ball, they kick it.",
+      "words": [
+        {
+          "text": "Jalgpallis",
+          "base": "jalgpall",
+          "parts": [
+            {
+              "text": "Jalgpalli",
+              "meaning": "football"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mängija",
+          "base": "mängija",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "ja",
+              "meaning": "one who"
+            }
+          ],
+          "note": "mängi-ja = player"
+        },
+        {
+          "text": "palli",
+          "base": "pall",
+          "parts": [
+            {
+              "text": "palli",
+              "meaning": "ball",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "viska",
+          "base": "viskama",
+          "parts": [
+            {
+              "text": "viska",
+              "meaning": "throw",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "lööb",
+          "base": "lööma",
+          "parts": [
+            {
+              "text": "löö",
+              "meaning": "hit, kick"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "neg-verb", "part-neg"]
+    },
+    {
+      "id": "u04-l10-s11",
+      "et": "Riiulil on minu auhind: karikas ja kaks medalit.",
+      "en": "On the shelf is my prize: a cup and two medals.",
+      "words": [
+        {
+          "text": "Riiulil",
+          "base": "riiul",
+          "parts": [
+            {
+              "text": "Riiuli",
+              "meaning": "shelf"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "auhind",
+          "base": "auhind",
+          "parts": [
+            {
+              "text": "auhind",
+              "meaning": "prize"
+            }
+          ]
+        },
+        {
+          "text": "karikas",
+          "base": "karikas",
+          "parts": [
+            {
+              "text": "karikas",
+              "meaning": "cup (prize)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "medalit",
+          "base": "medal",
+          "parts": [
+            {
+              "text": "medali",
+              "meaning": "medal"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u04-l10-s12",
+      "et": "Esimesel poolajal lõime kaks väravat.",
+      "en": "In the first half we scored two goals.",
+      "words": [
+        {
+          "text": "Esimesel",
+          "base": "esimene",
+          "parts": [
+            {
+              "text": "Esimese",
+              "meaning": "first"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "poolajal",
+          "base": "poolaeg",
+          "parts": [
+            {
+              "text": "poolaja",
+              "meaning": "half (of a game)"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "lõime",
+          "base": "lööma",
+          "parts": [
+            {
+              "text": "lõ",
+              "meaning": "hit, kick"
+            },
+            {
+              "text": "ime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "väravat",
+          "base": "värav",
+          "parts": [
+            {
+              "text": "värava",
+              "meaning": "goal"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "part-number", "ordinals", "past"]
+    },
+    {
+      "id": "u04-l10-s13",
+      "et": "Teisel poolajal me väravat ei löönud.",
+      "en": "In the second half we didn't score a goal.",
+      "words": [
+        {
+          "text": "Teisel",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "Teise",
+              "meaning": "second, other"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "poolajal",
+          "base": "poolaeg",
+          "parts": [
+            {
+              "text": "poolaja",
+              "meaning": "half (of a game)"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "väravat",
+          "base": "värav",
+          "parts": [
+            {
+              "text": "värava",
+              "meaning": "goal"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "löönud",
+          "base": "lööma",
+          "parts": [
+            {
+              "text": "löö",
+              "meaning": "hit, kick"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "part-neg", "ordinals", "neg-past"]
+    },
+    {
+      "id": "u04-l10-s14",
+      "et": "Kohtunik oli noor, aga väga hea.",
+      "en": "The referee was young, but very good.",
+      "words": [
+        {
+          "text": "Kohtunik",
+          "base": "kohtunik",
+          "parts": [
+            {
+              "text": "Kohtunik",
+              "meaning": "referee"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "noor",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noor",
+              "meaning": "young"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "past"]
+    },
+    {
+      "id": "u04-l10-s15",
+      "et": "Kohtunik vaatas kella ja poolaeg lõppes.",
+      "en": "The referee looked at the clock and the half ended.",
+      "words": [
+        {
+          "text": "Kohtunik",
+          "base": "kohtunik",
+          "parts": [
+            {
+              "text": "Kohtunik",
+              "meaning": "referee"
+            }
+          ]
+        },
+        {
+          "text": "vaatas",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kella",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kella",
+              "meaning": "clock",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "poolaeg",
+          "base": "poolaeg",
+          "parts": [
+            {
+              "text": "poolaeg",
+              "meaning": "half (of a game)"
+            }
+          ]
+        },
+        {
+          "text": "lõppes",
+          "base": "lõppema",
+          "parts": [
+            {
+              "text": "lõppe",
+              "meaning": "end"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "clock", "past"]
+    },
+    {
+      "id": "u04-l10-s16",
+      "et": "Mäng lõppes ja tulemus oli hea.",
+      "en": "The game ended and the result was good.",
+      "words": [
+        {
+          "text": "Mäng",
+          "base": "mäng",
+          "parts": [
+            {
+              "text": "Mäng",
+              "meaning": "game"
+            }
+          ]
+        },
+        {
+          "text": "lõppes",
+          "base": "lõppema",
+          "parts": [
+            {
+              "text": "lõppe",
+              "meaning": "end"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tulemus",
+          "base": "tulemus",
+          "parts": [
+            {
+              "text": "tulemus",
+              "meaning": "result"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "past"]
+    },
+    {
+      "id": "u04-l10-s17",
+      "et": "See oli meie meeskonna suur võit!",
+      "en": "It was a big win for our team!",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeskonna",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskonna",
+              "meaning": "team's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "võit",
+          "base": "võit",
+          "parts": [
+            {
+              "text": "võit",
+              "meaning": "win"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "past"]
+    },
+    {
+      "id": "u04-l10-s18",
+      "et": "Kohtunik ütles, et värav oli õige.",
+      "en": "The referee said that the goal was valid.",
+      "words": [
+        {
+          "text": "Kohtunik",
+          "base": "kohtunik",
+          "parts": [
+            {
+              "text": "Kohtunik",
+              "meaning": "referee"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "värav",
+          "base": "värav",
+          "parts": [
+            {
+              "text": "värav",
+              "meaning": "goal"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õige",
+          "base": "õige",
+          "parts": [
+            {
+              "text": "õige",
+              "meaning": "right, correct"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "past", "conj-et"]
+    },
+    {
+      "id": "u04-l10-s19",
+      "et": "Eelmisel nädalal oli tulemus viik.",
+      "en": "Last week the result was a draw.",
+      "words": [
+        {
+          "text": "Eelmisel",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "Eelmise",
+              "meaning": "last, previous"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "nädalal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tulemus",
+          "base": "tulemus",
+          "parts": [
+            {
+              "text": "tulemus",
+              "meaning": "result"
+            }
+          ]
+        },
+        {
+          "text": "viik",
+          "base": "viik",
+          "parts": [
+            {
+              "text": "viik",
+              "meaning": "draw (in a game)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "time-l", "mine-noun", "past"]
+    },
+    {
+      "id": "u04-l10-s20",
+      "et": "Viik ei ole halb tulemus.",
+      "en": "A draw isn't a bad result.",
+      "words": [
+        {
+          "text": "Viik",
+          "base": "viik",
+          "parts": [
+            {
+              "text": "Viik",
+              "meaning": "draw (in a game)"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        },
+        {
+          "text": "tulemus",
+          "base": "tulemus",
+          "parts": [
+            {
+              "text": "tulemus",
+              "meaning": "result"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole"]
+    },
+    {
+      "id": "u04-l10-s21",
+      "et": "Me ei võitnud, aga viik oli ka tore.",
+      "en": "We didn't win, but a draw was nice too.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "võitnud",
+          "base": "võitma",
+          "parts": [
+            {
+              "text": "võit",
+              "meaning": "win"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "viik",
+          "base": "viik",
+          "parts": [
+            {
+              "text": "viik",
+              "meaning": "draw (in a game)"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l10-s22",
+      "et": "Võit on alati tore, meil on hea meel.",
+      "en": "A win is always nice, we're glad.",
+      "words": [
+        {
+          "text": "Võit",
+          "base": "võit",
+          "parts": [
+            {
+              "text": "Võit",
+              "meaning": "win"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        },
+        {
+          "text": "meil",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "meel",
+          "base": "meel",
+          "parts": [
+            {
+              "text": "meel",
+              "meaning": "mind, mood"
+            }
+          ],
+          "note": "hea meel = gladness: Mul on hea meel = I'm glad"
+        }
+      ],
+      "patterns": ["olema", "mul-on"]
+    },
+    {
+      "id": "u04-l10-s23",
+      "et": "Pärast võitu on meie meeskonnal karikas ja medalid.",
+      "en": "After the win our team has a cup and medals.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "võitu",
+          "base": "võit",
+          "parts": [
+            {
+              "text": "võitu",
+              "meaning": "win",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeskonnal",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskonna",
+              "meaning": "team"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "karikas",
+          "base": "karikas",
+          "parts": [
+            {
+              "text": "karikas",
+              "meaning": "cup (prize)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "medalid",
+          "base": "medal",
+          "parts": [
+            {
+              "text": "medali",
+              "meaning": "medal"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "case-where", "plural", "enne-parast"]
+    },
+    {
+      "id": "u04-l10-s24",
+      "et": "Karikas on suur ja ilus, see on hea auhind.",
+      "en": "The cup is big and beautiful, it's a good prize.",
+      "words": [
+        {
+          "text": "Karikas",
+          "base": "karikas",
+          "parts": [
+            {
+              "text": "Karikas",
+              "meaning": "cup (prize)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "auhind",
+          "base": "auhind",
+          "parts": [
+            {
+              "text": "auhind",
+              "meaning": "prize"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u04-l10-s25",
+      "et": "Mul on kodus palju auhindu, see on ilus medal.",
+      "en": "I have lots of prizes at home, this is a beautiful medal.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "auhindu",
+          "base": "auhind",
+          "parts": [
+            {
+              "text": "auhind",
+              "meaning": "prize"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "medal",
+          "base": "medal",
+          "parts": [
+            {
+              "text": "medal",
+              "meaning": "medal"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "mul-on", "plural", "part-plural"]
+    }
+  ]
+}
