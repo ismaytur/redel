@@ -1623,8 +1623,8 @@
     },
     {
       "id": "u04-l09-s18",
-      "et": "Mul oli väga hea meel, seltskond oli tore.",
-      "en": "I was very glad, the company was nice.",
+      "et": "Mul oli väga hea meel, seltskond oli tore. Kõike head!",
+      "en": "I was very glad, the company was nice. All the best!",
       "words": [
         {
           "text": "Mul",
@@ -1721,6 +1721,34 @@
               "meaning": "nice, great"
             }
           ]
+        },
+        {
+          "text": "Kõike",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "Kõike",
+              "meaning": "everything",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "kõike head"
+        },
+        {
+          "text": "head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "kõike head"
         }
       ],
       "patterns": ["olema", "mul-on", "past"]

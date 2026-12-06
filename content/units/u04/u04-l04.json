@@ -1062,9 +1062,32 @@
     },
     {
       "id": "u04-l04-s11",
-      "et": "Mul on hea meel sind näha!",
-      "en": "I'm glad to see you!",
+      "et": "Palju õnne! Mul on hea meel sind näha!",
+      "en": "Happy birthday! I'm glad to see you!",
       "words": [
+        {
+          "text": "Palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "Palju",
+              "meaning": "much, a lot"
+            }
+          ],
+          "phrase": "palju õnne"
+        },
+        {
+          "text": "õnne",
+          "base": "õnn",
+          "parts": [
+            {
+              "text": "õnne",
+              "meaning": "luck, happiness",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "palju õnne"
+        },
         {
           "text": "Mul",
           "base": "mina",
