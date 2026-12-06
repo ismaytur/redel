@@ -1,0 +1,45 @@
+# Patterns and search
+
+The Patterns tab: every grammar pattern with its sentences, and a search across sentences and
+patterns. The code is `app/src/patterns/`; it reads the bundled content (`docs/content.md`) and the
+stored progress (`docs/progress.md`) and writes nothing.
+
+## The list
+
+`#/patterns`. Patterns in curriculum order (by the ladder that introduces them; within a ladder, the
+order of `patterns.json`), each a 44px link showing "*n* of *m* sentences learned". A sentence
+counts under every pattern it is tagged with (`patterns` in the ladder file). **Learned** means
+the sentence has reached Listen (`LISTEN_FROM_BOX`, `srs/rules.ts`): answered well on more than one
+day. `learned.ts` (`isLearned`, `summarisePatterns`) holds this.
+
+## A pattern's page
+
+`#/patterns/<id>`. The pattern's title, whether it is produced or recognised only, its explanation
+(`backticks` shown as code), then every sentence that uses it in curriculum order, with how many
+are learned. Each sentence is a `SentenceRow`: the Estonian with tappable words (a word opens its
+parts, the card's `WordParts`, so the display is the card's own), the English, a Play button when
+the sentence has audio, its notes, and a link to each pattern it uses. An unknown id says so and
+links back.
+
+## Search
+
+The box on the list page filters as you type; Escape clears it and `/` focuses it on a desktop
+keyboard. Results are the matching patterns, then the matching sentences (the first 50, with the
+total), each a `SentenceRow`.
+
+`search.ts` is pure and tested:
+
+- Text and query are **folded**: lowercase, accents removed (ä, õ, ö, ü, š, ž become plain
+  letters), punctuation read as spaces. So `käin` and `kain` find the same sentences, and either
+  typing finds either spelling.
+- A sentence is searched by its Estonian, its English and the base form of each word (`elama`
+  finds `elan`); a pattern by its title, explanation and id.
+- Every word of the query must match. A word scores 3 for a whole-word match, 2 at the start of a
+  word, 1 inside a word; results are ordered by total score, then curriculum order.
+- `buildIndex` folds everything once per curriculum; a search is then a scan of the folded words
+  (about a millisecond for 2,000 sentences; a test holds it under 25 ms).
+
+## Navigation
+
+`screens.ts` reads `#/patterns/<id>` with `patternIdFromHash`; `App` keeps the hash and scrolls to
+the top when it changes. The card's "New pattern" note already links to `#/patterns/<id>`.
