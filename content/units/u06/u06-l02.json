@@ -917,8 +917,8 @@
     },
     {
       "id": "u06-l02-s13",
-      "et": "Ma olen taimetoitlane, ma söön ilma lihata.",
-      "en": "I'm a vegetarian, I eat without meat.",
+      "et": "Ma olen taimetoitlane, ma ei söö liha.",
+      "en": "I'm a vegetarian, I don't eat meat.",
       "words": [
         {
           "text": "Ma",
@@ -966,48 +966,41 @@
           ]
         },
         {
-          "text": "söön",
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "söö",
           "base": "sööma",
           "parts": [
             {
               "text": "söö",
-              "meaning": "eat"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
+              "meaning": "eat",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
             }
           ]
         },
         {
-          "text": "ilma",
-          "base": "ilma",
-          "parts": [
-            {
-              "text": "ilma",
-              "meaning": "without (with -ta)"
-            }
-          ]
-        },
-        {
-          "text": "lihata",
+          "text": "liha",
           "base": "liha",
           "parts": [
             {
               "text": "liha",
-              "meaning": "meat"
-            },
-            {
-              "text": "ta",
-              "meaning": "without",
-              "label": ["ab"]
+              "meaning": "meat",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "ta"],
-      "audio": "d16da1cd6cee023b.mp3"
+      "patterns": ["pronouns", "olema", "part-neg", "imperative"],
+      "audio": "78d55ead0894db77.mp3"
     },
     {
       "id": "u06-l02-s14",
@@ -1158,7 +1151,7 @@
             },
             {
               "text": "u",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -1315,8 +1308,8 @@
     },
     {
       "id": "u06-l02-s17",
-      "et": "Selles kohvikus saab vett tasuta.",
-      "en": "In this café you can get water for free.",
+      "et": "Selles kohvikus saad vett tasuta.",
+      "en": "In this café you get water for free.",
       "words": [
         {
           "text": "Selles",
@@ -1349,17 +1342,17 @@
           ]
         },
         {
-          "text": "saab",
+          "text": "saad",
           "base": "saama",
           "parts": [
             {
               "text": "saa",
-              "meaning": "can"
+              "meaning": "get"
             },
             {
-              "text": "b",
-              "meaning": "he, she",
-              "label": ["3sg"]
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
             }
           ]
         },
@@ -1373,7 +1366,7 @@
             },
             {
               "text": "tt",
-              "meaning": "(after an amount)",
+              "meaning": "(some)",
               "label": ["part"]
             }
           ]
@@ -1384,7 +1377,7 @@
           "parts": [
             {
               "text": "tasu",
-              "meaning": "pay"
+              "meaning": "payment, fee"
             },
             {
               "text": "ta",
@@ -1395,7 +1388,7 @@
         }
       ],
       "patterns": ["present", "case-where", "part-object", "demonstratives", "ta"],
-      "audio": "88b8c819d7273784.mp3"
+      "audio": "4626b11d8316f093.mp3"
     },
     {
       "id": "u06-l02-s18",
@@ -1460,7 +1453,7 @@
           "parts": [
             {
               "text": "tasu",
-              "meaning": "pay"
+              "meaning": "payment, fee"
             },
             {
               "text": "ta",
@@ -1591,7 +1584,7 @@
           "parts": [
             {
               "text": "tasu",
-              "meaning": "pay"
+              "meaning": "payment, fee"
             },
             {
               "text": "ta",
@@ -1606,7 +1599,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -1685,7 +1678,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "get",
+              "meaning": "can",
               "label": ["neg"]
             }
           ]
@@ -1835,7 +1828,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "part-object", "ga", "past", "ta"],
+      "patterns": ["conj-basic", "case-where", "part-object", "ga", "past", "ta"],
       "audio": "735ea091577be7c9.mp3"
     },
     {

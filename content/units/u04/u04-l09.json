@@ -1522,8 +1522,8 @@
     },
     {
       "id": "u04-l09-s17",
-      "et": "Mu õde käib ronimas ja sõudmas.",
-      "en": "My sister goes climbing and rowing.",
+      "et": "Mu õde käib ronimas.",
+      "en": "My sister goes climbing.",
       "words": [
         {
           "text": "Mu",
@@ -1575,35 +1575,10 @@
               "label": ["mas"]
             }
           ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "sõudmas",
-          "base": "sõudma",
-          "parts": [
-            {
-              "text": "sõud",
-              "meaning": "row"
-            },
-            {
-              "text": "mas",
-              "meaning": "(go and) do",
-              "label": ["mas"]
-            }
-          ]
         }
       ],
-      "patterns": ["genitive-pron", "conj-basic", "present", "mas"],
-      "audio": "ecfa07a786adc2b0.mp3"
+      "patterns": ["genitive-pron", "present", "mas"],
+      "audio": "103c187234dcf834.mp3"
     },
     {
       "id": "u04-l09-s18",
@@ -1696,8 +1671,8 @@
     },
     {
       "id": "u04-l09-s19",
-      "et": "Nädalavahetusel käin sõbraga sõudmas ja purjetamas.",
-      "en": "At the weekend I go rowing and sailing with a friend.",
+      "et": "Nädalavahetusel käin sõbraga sõudmas.",
+      "en": "At the weekend I go rowing with a friend.",
       "words": [
         {
           "text": "Nädalavahetusel",
@@ -1758,14 +1733,152 @@
               "label": ["mas"]
             }
           ]
-        },
+        }
+      ],
+      "patterns": ["compounds", "present", "time-l", "ga", "mas"],
+      "audio": "645a87d0ed1e8070.mp3"
+    },
+    {
+      "id": "u04-l09-s20",
+      "et": "Me sõuame kaks tundi, see on raske.",
+      "en": "We row for two hours, it's hard.",
+      "words": [
         {
-          "text": "ja",
-          "base": "ja",
+          "text": "Me",
+          "base": "mina",
           "parts": [
             {
-              "text": "ja",
-              "meaning": "and"
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "sõuame",
+          "base": "sõudma",
+          "parts": [
+            {
+              "text": "sõua",
+              "meaning": "row"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "numbers", "part-number"],
+      "audio": "ab724d5f3d5419be.mp3"
+    },
+    {
+      "id": "u04-l09-s21",
+      "et": "Me käime sõbraga ka purjetamas.",
+      "en": "My friend and I also go sailing.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "käime",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "sõbraga",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõbra",
+              "meaning": "friend"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
             }
           ]
         },
@@ -1785,20 +1898,50 @@
           ]
         }
       ],
-      "patterns": ["compounds", "conj-basic", "present", "time-l", "ga", "mas"],
-      "audio": "c79fae7e8b651464.mp3"
+      "patterns": ["pronouns", "conj-basic", "present", "ga", "mas"],
+      "audio": "8357c9b185f4be96.mp3"
     },
     {
-      "id": "u04-l09-s20",
-      "et": "Purjetada ja ronida on põnev, sõuda on raske.",
-      "en": "Sailing and climbing are exciting, rowing is hard.",
+      "id": "u04-l09-s22",
+      "et": "Mulle meeldib purjetada ja ronida, aga mitte sõuda.",
+      "en": "I like sailing and climbing, but not rowing.",
       "words": [
         {
-          "text": "Purjetada",
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "meeldib",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "purjetada",
           "base": "purjetama",
           "parts": [
             {
-              "text": "Purjeta",
+              "text": "purjeta",
               "meaning": "sail"
             },
             {
@@ -1834,24 +1977,22 @@
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "aga",
+          "base": "aga",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "aga",
+              "meaning": "but"
             }
           ]
         },
         {
-          "text": "põnev",
-          "base": "põnev",
+          "text": "mitte",
+          "base": "mitte",
           "parts": [
             {
-              "text": "põnev",
-              "meaning": "exciting"
+              "text": "mitte",
+              "meaning": "not"
             }
           ]
         },
@@ -1869,35 +2010,13 @@
               "label": ["da"]
             }
           ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "raske",
-          "base": "raske",
-          "parts": [
-            {
-              "text": "raske",
-              "meaning": "hard, difficult"
-            }
-          ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "da-inf"],
-      "audio": "cea2e20b7d16d222.mp3"
+      "patterns": ["conj-basic", "present", "case-motion", "meeldima", "meeldib-da"],
+      "audio": "238c07a4709412ef.mp3"
     },
     {
-      "id": "u04-l09-s21",
+      "id": "u04-l09-s23",
       "et": "Eelmisel nädalal purjetasin esimest korda.",
       "en": "Last week I went sailing for the first time.",
       "words": [
@@ -1973,19 +2092,11 @@
           ]
         }
       ],
-      "patterns": [
-        "present",
-        "case-where",
-        "part-object",
-        "time-l",
-        "ordinals",
-        "mine-noun",
-        "past"
-      ],
-      "audio": "b0cf6a6be3979b9e.mp3"
+      "patterns": ["case-where", "part-object", "time-l", "ordinals", "past"],
+      "audio": "58e625b785152036.mp3"
     },
     {
-      "id": "u04-l09-s22",
+      "id": "u04-l09-s24",
       "et": "Ma treenin kaks korda nädalas jõusaalis.",
       "en": "I train twice a week at the gym.",
       "words": [
@@ -2068,7 +2179,7 @@
         }
       ],
       "patterns": ["pronouns", "present", "case-where", "numbers"],
-      "audio": "a83bb47c438dd4b1.mp3"
+      "audio": "bc94dee58e7acda6.mp3"
     }
   ]
 }

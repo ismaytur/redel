@@ -243,21 +243,13 @@
             },
             {
               "text": "tt",
-              "meaning": "(after an amount)",
+              "meaning": "(some)",
               "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "olema",
-        "present",
-        "part-object",
-        "mul-on",
-        "cond-polite",
-        "experiencer"
-      ],
+      "patterns": ["pronouns", "olema", "part-object", "mul-on", "cond-polite", "experiencer"],
       "audio": "24bd7cb3b7014e29.mp3"
     },
     {
@@ -540,7 +532,6 @@
       ],
       "patterns": [
         "pronouns",
-        "present",
         "case-where",
         "case-motion",
         "numbers",
@@ -612,7 +603,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "present", "total-object", "cond-polite"],
+      "patterns": ["pronouns", "questions", "total-object", "cond-polite"],
       "audio": "a707d01cbdbd8e10.mp3"
     },
     {
@@ -703,7 +694,7 @@
             },
             {
               "text": "tt",
-              "meaning": "(after an amount)",
+              "meaning": "(some)",
               "label": ["part"]
             }
           ]
@@ -711,7 +702,6 @@
       ],
       "patterns": [
         "conj-basic",
-        "present",
         "case-motion",
         "part-object",
         "pron-cases",
@@ -808,8 +798,7 @@
           "parts": [
             {
               "text": "kala",
-              "meaning": "fish",
-              "label": ["part"]
+              "meaning": "fish"
             }
           ]
         },
@@ -819,8 +808,7 @@
           "parts": [
             {
               "text": "kana",
-              "meaning": "chicken",
-              "label": ["part"]
+              "meaning": "chicken"
             }
           ]
         },
@@ -845,7 +833,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "present", "case-where", "part-object", "q-cases"],
+      "patterns": ["olema", "conj-basic", "present", "case-where", "q-cases"],
       "audio": "fa4bed914f9f59c1.mp3"
     },
     {
@@ -1313,17 +1301,17 @@
     },
     {
       "id": "u06-l05-s15",
-      "et": "Praadi maitse on hea, aga see on liiga soolane.",
+      "et": "Prae maitse on hea, aga see on liiga soolane.",
       "en": "The roast tastes good, but it's too salty.",
       "words": [
         {
-          "text": "Praadi",
+          "text": "Prae",
           "base": "praad",
           "parts": [
             {
-              "text": "Praadi",
+              "text": "Prae",
               "meaning": "roast",
-              "label": ["part"]
+              "label": ["gen"]
             }
           ]
         },
@@ -1412,8 +1400,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "part-object"],
-      "audio": "cc906bf80701191c.mp3"
+      "patterns": ["olema", "conj-basic"],
+      "audio": "cf9828a97b218297.mp3"
     },
     {
       "id": "u06-l05-s16",
@@ -1673,7 +1661,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -1709,7 +1697,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-neg", "total-object", "experiencer"],
+      "patterns": ["pronouns", "present", "part-object", "total-object"],
       "audio": "f02349e619124457.mp3"
     },
     {
@@ -1784,7 +1772,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "total-object", "cond-polite"],
+      "patterns": ["pronouns", "total-object", "cond-polite"],
       "audio": "cc2b195a557586db.mp3"
     },
     {

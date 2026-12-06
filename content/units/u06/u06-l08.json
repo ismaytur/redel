@@ -188,7 +188,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-motion", "part-object", "imperative"],
+      "patterns": ["case-motion", "part-object", "imperative"],
       "audio": "049c4fc06cf129be.mp3"
     },
     {
@@ -255,13 +255,13 @@
             },
             {
               "text": "tt",
-              "meaning": "(after an amount)",
+              "meaning": "(some)",
               "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "present", "case-where", "part-object", "imperative"],
+      "patterns": ["olema", "case-where", "part-object", "imperative"],
       "audio": "5030f297c96fdce2.mp3"
     },
     {
@@ -364,7 +364,7 @@
             },
             {
               "text": "tt",
-              "meaning": "(after an amount)",
+              "meaning": "(some)",
               "label": ["part"]
             }
           ]
@@ -584,7 +584,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "part-object", "imperative"],
+      "patterns": ["case-where", "part-object", "imperative"],
       "audio": "a5ce72bc38a619c1.mp3"
     },
     {
@@ -746,7 +746,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -996,7 +996,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "ga", "total-object", "imperative"],
+      "patterns": ["case-where", "ga", "total-object", "imperative"],
       "audio": "a632dac84ad85f2f.mp3"
     },
     {
@@ -1120,9 +1120,14 @@
               "meaning": "plate"
             },
             {
-              "text": "tesse",
-              "meaning": "into (plural)",
-              "label": ["pl", "ill"]
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
             }
           ]
         }
@@ -1360,7 +1365,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "plural", "ga", "total-object", "imperative"],
+      "patterns": ["conj-basic", "plural", "ga", "total-object", "imperative"],
       "audio": "ae953ef1eb71720a.mp3"
     },
     {
@@ -1520,7 +1525,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "present", "past", "total-object"],
+      "patterns": ["pronouns", "conj-basic", "past", "total-object"],
       "audio": "be66cad80722a121.mp3"
     },
     {
@@ -1587,7 +1592,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "enne-parast", "total-object", "imperative"],
+      "patterns": ["case-where", "enne-parast", "total-object", "imperative"],
       "audio": "c5ee2f83508185d3.mp3"
     },
     {
@@ -1710,7 +1715,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "total-object", "imperative"],
+      "patterns": ["conj-basic", "total-object", "imperative"],
       "audio": "c4365bc760c8ed3e.mp3"
     }
   ]

@@ -628,8 +628,8 @@
           "parts": [
             {
               "text": "juustu",
-              "meaning": "cheese",
-              "label": ["part"]
+              "meaning": "cheese (-ga on the last word covers it)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1458,7 +1458,7 @@
     },
     {
       "id": "u06-l01-s19",
-      "et": "Sünnipäevaks ostan tordi ja kommi.",
+      "et": "Sünnipäevaks ostan tordi ja komme.",
       "en": "For the birthday I'm buying a cake and sweets.",
       "words": [
         {
@@ -1513,19 +1513,31 @@
           ]
         },
         {
-          "text": "kommi",
+          "text": "komme",
           "base": "komm",
           "parts": [
             {
-              "text": "kommi",
-              "meaning": "sweets",
-              "label": ["part"]
+              "text": "komm",
+              "meaning": "sweet"
+            },
+            {
+              "text": "e",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object", "total-object", "ks-for"],
-      "audio": "f1b6b3428dbf958c.mp3"
+      "patterns": [
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "total-object",
+        "ks-for"
+      ],
+      "audio": "7afcaa65546a7454.mp3"
     },
     {
       "id": "u06-l01-s20",
@@ -1610,15 +1622,7 @@
           ]
         }
       ],
-      "patterns": [
-        "conj-basic",
-        "present",
-        "case-motion",
-        "part-object",
-        "past",
-        "total-object",
-        "ks-for"
-      ],
+      "patterns": ["conj-basic", "case-motion", "part-object", "past", "total-object", "ks-for"],
       "audio": "8e04608aa1b96bd1.mp3"
     },
     {
@@ -1710,7 +1714,6 @@
       ],
       "patterns": [
         "conj-basic",
-        "present",
         "case-motion",
         "part-object",
         "plural",

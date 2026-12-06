@@ -3,101 +3,6 @@
   "sentences": [
     {
       "id": "u04-l08-s01",
-      "et": "Lähme järgmisel laupäeval teatrisse! Hea mõte!",
-      "en": "Let's go to the theatre next Saturday! Good idea!",
-      "words": [
-        {
-          "text": "Lähme",
-          "base": "minema",
-          "parts": [
-            {
-              "text": "Läh",
-              "meaning": "go"
-            },
-            {
-              "text": "me",
-              "meaning": "we",
-              "label": ["1pl"]
-            }
-          ]
-        },
-        {
-          "text": "järgmisel",
-          "base": "järgmine",
-          "parts": [
-            {
-              "text": "järgmise",
-              "meaning": "next"
-            },
-            {
-              "text": "l",
-              "meaning": "on, at",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "laupäeval",
-          "base": "laupäev",
-          "parts": [
-            {
-              "text": "laupäeva",
-              "meaning": "Saturday"
-            },
-            {
-              "text": "l",
-              "meaning": "on",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "teatrisse",
-          "base": "teater",
-          "parts": [
-            {
-              "text": "teatri",
-              "meaning": "theatre"
-            },
-            {
-              "text": "sse",
-              "meaning": "into, to",
-              "label": ["ill"]
-            }
-          ]
-        },
-        {
-          "text": "Hea",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "Hea",
-              "meaning": "good"
-            }
-          ]
-        },
-        {
-          "text": "mõte",
-          "base": "mõte",
-          "parts": [
-            {
-              "text": "mõte",
-              "meaning": "idea, thought"
-            }
-          ]
-        }
-      ],
-      "patterns": ["present", "case-where", "case-motion", "time-l", "mine-noun", "suggest"],
-      "notes": [
-        {
-          "pattern": "suggest",
-          "text": "Lähme teatrisse! = Let's go to the theatre!: lähme (we go) makes a suggestion; answer Hea mõte!, Olen nõus or Kahjuks ma ei saa."
-        }
-      ],
-      "audio": "85b78da1838363b7.mp3"
-    },
-    {
-      "id": "u04-l08-s02",
       "et": "Lähme järgmisel laupäeval teatrisse! Kahjuks ma ei saa.",
       "en": "Let's go to the theatre next Saturday! Unfortunately I can't.",
       "words": [
@@ -197,7 +102,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "get",
+              "meaning": "can",
               "label": ["neg"]
             }
           ]
@@ -210,10 +115,89 @@
         "case-motion",
         "neg-verb",
         "time-l",
-        "mine-noun",
         "suggest"
       ],
-      "audio": "046a2920abc6ad00.mp3"
+      "notes": [
+        {
+          "pattern": "suggest",
+          "text": "Lähme teatrisse! = Let's go to the theatre!: lähme (we go) makes a suggestion; answer Hea mõte!, Olen nõus or Kahjuks ma ei saa."
+        }
+      ],
+      "audio": "f6eaf037a0034d19.mp3"
+    },
+    {
+      "id": "u04-l08-s02",
+      "et": "Lähme laupäeval teatrisse! Hea mõte!",
+      "en": "Let's go to the theatre on Saturday! Good idea!",
+      "words": [
+        {
+          "text": "Lähme",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "Läh",
+              "meaning": "go"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "teatrisse",
+          "base": "teater",
+          "parts": [
+            {
+              "text": "teatri",
+              "meaning": "theatre"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "Hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "Hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "mõte",
+          "base": "mõte",
+          "parts": [
+            {
+              "text": "mõte",
+              "meaning": "idea, thought"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "time-l", "suggest"],
+      "audio": "26c2f98fe4b57daf.mp3"
     },
     {
       "id": "u04-l08-s03",
@@ -461,7 +445,8 @@
           "parts": [
             {
               "text": "Anna",
-              "meaning": "Anna"
+              "meaning": "Anna's",
+              "label": ["gen"]
             }
           ]
         },
@@ -1100,8 +1085,8 @@
     },
     {
       "id": "u04-l08-s11",
-      "et": "Mul on kontserdile isegi kaks piletit. Kas sa tuled kaasa?",
-      "en": "I even have two tickets to the concert. Are you coming along?",
+      "et": "Mul on kontserdile kaks piletit. Kas sa tuled kaasa?",
+      "en": "I have two tickets to the concert. Are you coming along?",
       "words": [
         {
           "text": "Mul",
@@ -1142,16 +1127,6 @@
               "text": "le",
               "meaning": "to",
               "label": ["all"]
-            }
-          ]
-        },
-        {
-          "text": "isegi",
-          "base": "isegi",
-          "parts": [
-            {
-              "text": "isegi",
-              "meaning": "even"
             }
           ]
         },
@@ -1237,7 +1212,7 @@
         "part-number",
         "suggest"
       ],
-      "audio": "2e89774da2c60265.mp3"
+      "audio": "e4fc7c52ea3cdf6b.mp3"
     },
     {
       "id": "u04-l08-s12",
@@ -1381,8 +1356,8 @@
     },
     {
       "id": "u04-l08-s13",
-      "et": "Jah, kindlasti! Mul on väga hea meel!",
-      "en": "Yes, definitely! I'm very glad!",
+      "et": "Jah, kindlasti! Kui tore!",
+      "en": "Yes, definitely! How nice!",
       "words": [
         {
           "text": "Jah",
@@ -1405,71 +1380,33 @@
           ]
         },
         {
-          "text": "Mul",
-          "base": "mina",
+          "text": "Kui",
+          "base": "kui",
           "parts": [
             {
-              "text": "Mu",
-              "meaning": "I, me"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
+              "text": "Kui",
+              "meaning": "how"
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "tore",
+          "base": "tore",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "tore",
+              "meaning": "nice, great"
             }
           ]
-        },
-        {
-          "text": "väga",
-          "base": "väga",
-          "parts": [
-            {
-              "text": "väga",
-              "meaning": "very"
-            }
-          ]
-        },
-        {
-          "text": "hea",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "hea",
-              "meaning": "good"
-            }
-          ]
-        },
-        {
-          "text": "meel",
-          "base": "meel",
-          "parts": [
-            {
-              "text": "meel",
-              "meaning": "mind, mood"
-            }
-          ],
-          "note": "hea meel = gladness: Mul on hea meel = I'm glad"
         }
       ],
-      "patterns": ["olema", "mul-on", "suggest"],
-      "audio": "8fb807b577b15e9d.mp3"
+      "patterns": ["suggest"],
+      "audio": "b7644bc3f263232d.mp3"
     },
     {
       "id": "u04-l08-s14",
-      "et": "Kohtume kell kuus staadioni ees? Olgu, see sobib!",
-      "en": "Shall we meet at six in front of the stadium? OK, that suits me!",
+      "et": "Kohtume kell kuus staadioni ees? Olgu!",
+      "en": "Shall we meet at six in front of the stadium? OK!",
       "words": [
         {
           "text": "Kohtume",
@@ -1539,140 +1476,13 @@
             }
           ],
           "phrase": "olgu"
-        },
-        {
-          "text": "see",
-          "base": "see",
-          "parts": [
-            {
-              "text": "see",
-              "meaning": "this, it"
-            }
-          ]
-        },
-        {
-          "text": "sobib",
-          "base": "sobima",
-          "parts": [
-            {
-              "text": "sobi",
-              "meaning": "suit, fit"
-            },
-            {
-              "text": "b",
-              "meaning": "it",
-              "label": ["3sg"]
-            }
-          ]
         }
       ],
       "patterns": ["present", "numbers", "clock", "postpositions", "suggest"],
-      "audio": "5095aec207b479f0.mp3"
+      "audio": "becf913ba9be47ac.mp3"
     },
     {
       "id": "u04-l08-s15",
-      "et": "Lepime kokku kell viis kino ees? Jah, sobib!",
-      "en": "Shall we agree on five o'clock in front of the cinema? Yes, that suits me!",
-      "words": [
-        {
-          "text": "Lepime",
-          "base": "leppima",
-          "parts": [
-            {
-              "text": "Lepi",
-              "meaning": "agree"
-            },
-            {
-              "text": "me",
-              "meaning": "we",
-              "label": ["1pl"]
-            }
-          ],
-          "note": "kokku leppima = to agree on, arrange"
-        },
-        {
-          "text": "kokku",
-          "base": "kokku",
-          "parts": [
-            {
-              "text": "kokku",
-              "meaning": "together"
-            }
-          ],
-          "note": "kokku saama = to meet up"
-        },
-        {
-          "text": "kell",
-          "base": "kell",
-          "parts": [
-            {
-              "text": "kell",
-              "meaning": "clock, o'clock"
-            }
-          ]
-        },
-        {
-          "text": "viis",
-          "base": "viis",
-          "parts": [
-            {
-              "text": "viis",
-              "meaning": "five"
-            }
-          ]
-        },
-        {
-          "text": "kino",
-          "base": "kino",
-          "parts": [
-            {
-              "text": "kino",
-              "meaning": "cinema",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "ees",
-          "base": "ees",
-          "parts": [
-            {
-              "text": "ees",
-              "meaning": "in front of"
-            }
-          ]
-        },
-        {
-          "text": "Jah",
-          "base": "jah",
-          "parts": [
-            {
-              "text": "Jah",
-              "meaning": "yes"
-            }
-          ]
-        },
-        {
-          "text": "sobib",
-          "base": "sobima",
-          "parts": [
-            {
-              "text": "sobi",
-              "meaning": "suit, fit"
-            },
-            {
-              "text": "b",
-              "meaning": "it",
-              "label": ["3sg"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["present", "numbers", "clock", "postpositions", "suggest"],
-      "audio": "9487fbc76baea88d.mp3"
-    },
-    {
-      "id": "u04-l08-s16",
       "et": "Kohtume kell viis? Kahjuks see ei sobi mulle.",
       "en": "Shall we meet at five? Unfortunately that doesn't suit me.",
       "words": [
@@ -1777,10 +1587,206 @@
         "pron-cases",
         "suggest"
       ],
-      "audio": "e1076a1842d39afc.mp3"
+      "audio": "c9beeeff5ce5bbbf.mp3"
+    },
+    {
+      "id": "u04-l08-s16",
+      "et": "Kohtume kell kuus? Jah, see sobib mulle!",
+      "en": "Shall we meet at six? Yes, that suits me!",
+      "words": [
+        {
+          "text": "Kohtume",
+          "base": "kohtuma",
+          "parts": [
+            {
+              "text": "Kohtu",
+              "meaning": "meet"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kuus",
+          "base": "kuus",
+          "parts": [
+            {
+              "text": "kuus",
+              "meaning": "six"
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "sobib",
+          "base": "sobima",
+          "parts": [
+            {
+              "text": "sobi",
+              "meaning": "suit, fit"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "numbers", "clock", "pron-cases", "suggest"],
+      "audio": "cf65aa4d0ff603e1.mp3"
     },
     {
       "id": "u04-l08-s17",
+      "et": "Lepime kokku: kell viis kino ees? Jah, sobib!",
+      "en": "Let's agree: five o'clock in front of the cinema? Yes, that suits me!",
+      "words": [
+        {
+          "text": "Lepime",
+          "base": "leppima",
+          "parts": [
+            {
+              "text": "Lepi",
+              "meaning": "agree"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ],
+          "note": "kokku leppima = to agree on, arrange"
+        },
+        {
+          "text": "kokku",
+          "base": "kokku",
+          "parts": [
+            {
+              "text": "kokku",
+              "meaning": "together"
+            }
+          ],
+          "note": "kokku leppima = to agree on"
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "kino",
+          "base": "kino",
+          "parts": [
+            {
+              "text": "kino",
+              "meaning": "cinema",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ees",
+          "base": "ees",
+          "parts": [
+            {
+              "text": "ees",
+              "meaning": "in front of"
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "sobib",
+          "base": "sobima",
+          "parts": [
+            {
+              "text": "sobi",
+              "meaning": "suit, fit"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "clock", "postpositions", "suggest"],
+      "audio": "12191538624f9d6a.mp3"
+    },
+    {
+      "id": "u04-l08-s18",
       "et": "Järgmisel laupäeval toimub linnas lõbus üritus. Kas sa tuled kaasa?",
       "en": "Next Saturday there's a fun event in town. Are you coming along?",
       "words": [
@@ -1910,19 +1916,11 @@
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "questions",
-        "present",
-        "case-where",
-        "time-l",
-        "mine-noun",
-        "suggest"
-      ],
-      "audio": "e555acd2eae9300d.mp3"
+      "patterns": ["pronouns", "questions", "present", "case-where", "time-l", "suggest"],
+      "audio": "b3d8847efc9b69e9.mp3"
     },
     {
-      "id": "u04-l08-s18",
+      "id": "u04-l08-s19",
       "et": "Mis on ürituse kava? Kontsert ja tantsuõhtu.",
       "en": "What's the programme of the event? A concert and a dance evening.",
       "words": [
@@ -2006,10 +2004,10 @@
         }
       ],
       "patterns": ["olema", "conj-basic", "suggest"],
-      "audio": "ce335eb3aeb0b89b.mp3"
+      "audio": "63f805f508a56408.mp3"
     },
     {
-      "id": "u04-l08-s19",
+      "id": "u04-l08-s20",
       "et": "Kava on hea ja seltskond on tore. Lepime kokku!",
       "en": "The programme is good and the company is nice. Let's agree!",
       "words": [
@@ -2112,14 +2110,14 @@
               "meaning": "together"
             }
           ],
-          "note": "kokku saama = to meet up"
+          "note": "kokku leppima = to agree on"
         }
       ],
       "patterns": ["olema", "conj-basic", "present", "suggest"],
-      "audio": "9b93348534ce5282.mp3"
+      "audio": "a6ab9a6877f8aa38.mp3"
     },
     {
-      "id": "u04-l08-s20",
+      "id": "u04-l08-s21",
       "et": "Lepime kokku: kohtume järgmisel laupäeval kell kuus kino ees.",
       "en": "Let's agree: we meet next Saturday at six in front of the cinema.",
       "words": [
@@ -2148,7 +2146,7 @@
               "meaning": "together"
             }
           ],
-          "note": "kokku saama = to meet up"
+          "note": "kokku leppima = to agree on"
         },
         {
           "text": "kohtume",
@@ -2244,13 +2242,12 @@
         "clock",
         "time-l",
         "postpositions",
-        "mine-noun",
         "suggest"
       ],
-      "audio": "cd58f66669e278b4.mp3"
+      "audio": "836843596c8b3777.mp3"
     },
     {
-      "id": "u04-l08-s21",
+      "id": "u04-l08-s22",
       "et": "Vabandust, ma unustasin! Pole hullu, ma ootan!",
       "en": "Sorry, I forgot! No problem, I'll wait!",
       "words": [
@@ -2341,7 +2338,7 @@
         }
       ],
       "patterns": ["pronouns", "present", "past", "suggest"],
-      "audio": "01bd1af54c72ce14.mp3"
+      "audio": "226bc765d850b5bf.mp3"
     }
   ]
 }

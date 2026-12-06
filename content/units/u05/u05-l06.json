@@ -51,7 +51,7 @@
           ]
         }
       ],
-      "patterns": ["genitive-pron", "present", "short-illative", "imperative"],
+      "patterns": ["genitive-pron", "short-illative", "imperative"],
       "notes": [
         {
           "pattern": "imperative",
@@ -113,7 +113,7 @@
           ]
         }
       ],
-      "patterns": ["genitive-pron", "present", "short-illative", "imperative"],
+      "patterns": ["genitive-pron", "short-illative", "imperative"],
       "audio": "c5ec6b04fb074153.mp3"
     },
     {
@@ -184,7 +184,7 @@
           ]
         }
       ],
-      "patterns": ["genitive-pron", "present", "short-illative", "imperative"],
+      "patterns": ["genitive-pron", "short-illative", "imperative"],
       "audio": "e0c2bb35d8f76e60.mp3"
     },
     {
@@ -251,7 +251,7 @@
           ]
         }
       ],
-      "patterns": ["genitive-pron", "conj-basic", "present", "part-object", "imperative"],
+      "patterns": ["genitive-pron", "conj-basic", "part-object", "imperative"],
       "audio": "89d1c382f4595876.mp3"
     },
     {
@@ -444,7 +444,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-motion", "pron-cases", "imperative"],
+      "patterns": ["conj-basic", "case-motion", "pron-cases", "imperative"],
       "audio": "8c6803189ffb1dd7.mp3"
     },
     {
@@ -604,7 +604,7 @@
           ]
         }
       ],
-      "patterns": ["present", "neg-verb", "particle-verbs", "imperative"],
+      "patterns": ["neg-verb", "imperative"],
       "audio": "d2f1a792c2f178cb.mp3"
     },
     {
@@ -705,7 +705,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "neg-verb", "plural", "particle-verbs", "imperative"],
+      "patterns": ["olema", "neg-verb", "plural", "imperative"],
       "audio": "e105a912775a48a4.mp3"
     },
     {
@@ -873,7 +873,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "genitive-pron", "present", "case-motion", "imperative"],
+      "patterns": ["olema", "genitive-pron", "case-motion", "imperative"],
       "audio": "d4f8d7693d5d9220.mp3"
     },
     {
@@ -969,7 +969,6 @@
       ],
       "patterns": [
         "olema",
-        "present",
         "case-motion",
         "part-object",
         "mul-on",
@@ -1102,7 +1101,6 @@
       "patterns": [
         "olema",
         "genitive-pron",
-        "present",
         "case-where",
         "case-motion",
         "part-object",
@@ -1282,14 +1280,7 @@
           ]
         }
       ],
-      "patterns": [
-        "genitive-pron",
-        "present",
-        "case-motion",
-        "plural",
-        "total-object",
-        "imperative"
-      ],
+      "patterns": ["genitive-pron", "case-motion", "plural", "total-object", "imperative"],
       "audio": "d8cd2cd35ef15298.mp3"
     },
     {
@@ -1369,14 +1360,7 @@
           ]
         }
       ],
-      "patterns": [
-        "genitive-pron",
-        "conj-basic",
-        "present",
-        "short-illative",
-        "ma-inf",
-        "imperative"
-      ],
+      "patterns": ["genitive-pron", "conj-basic", "short-illative", "ma-inf", "imperative"],
       "audio": "f95f45f1263742de.mp3"
     },
     {
@@ -1450,7 +1434,7 @@
           ]
         }
       ],
-      "patterns": ["present", "part-object", "ga", "pron-cases", "imperative"],
+      "patterns": ["part-object", "ga", "pron-cases", "imperative"],
       "audio": "e6fd8701f8a6bcd4.mp3"
     },
     {
@@ -1638,7 +1622,7 @@
           ]
         }
       ],
-      "patterns": ["present", "short-illative", "plural", "oma", "total-object", "imperative"],
+      "patterns": ["short-illative", "plural", "oma", "total-object", "imperative"],
       "audio": "846eb9c0e6498ece.mp3"
     },
     {
@@ -1732,14 +1716,7 @@
           ]
         }
       ],
-      "patterns": [
-        "genitive-pron",
-        "conj-basic",
-        "present",
-        "case-where",
-        "part-object",
-        "imperative"
-      ],
+      "patterns": ["genitive-pron", "conj-basic", "case-where", "part-object", "imperative"],
       "audio": "2380419f7bfc5d22.mp3"
     },
     {
@@ -1773,11 +1750,11 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "can"
+              "meaning": "get, make"
             },
             {
               "text": "b",
-              "meaning": "he, she",
+              "meaning": "it",
               "label": ["3sg"]
             }
           ]
@@ -1908,6 +1885,91 @@
       ],
       "patterns": ["olema", "genitive-pron", "conj-basic", "plural", "comparison"],
       "audio": "995bbfffae8aee27.mp3"
+    },
+    {
+      "id": "u05-l06-s23",
+      "et": "Osta see jope, see on täna odavam!",
+      "en": "Buy this jacket, it's cheaper today!",
+      "words": [
+        {
+          "text": "Osta",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "Osta",
+              "meaning": "buy",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "jope",
+          "base": "jope",
+          "parts": [
+            {
+              "text": "jope",
+              "meaning": "jacket (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "total-object", "comparison", "imperative"],
+      "audio": "370c53c5a4c154b3.mp3"
     }
   ]
 }

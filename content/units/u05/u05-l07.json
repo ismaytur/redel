@@ -85,7 +85,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -303,7 +303,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -385,11 +385,16 @@
         },
         {
           "text": "kuus",
-          "base": "kuus",
+          "base": "kuu",
           "parts": [
             {
-              "text": "kuus",
-              "meaning": "six"
+              "text": "kuu",
+              "meaning": "month"
+            },
+            {
+              "text": "s",
+              "meaning": "a, per",
+              "label": ["in"]
             }
           ]
         },
@@ -448,8 +453,8 @@
       "patterns": [
         "pronouns",
         "present",
+        "case-where",
         "part-object",
-        "numbers",
         "postpositions",
         "plural",
         "mas",
@@ -511,7 +516,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -636,7 +641,6 @@
         "pronouns",
         "genitive-pron",
         "conj-basic",
-        "present",
         "part-object",
         "plural",
         "part-plural",
@@ -771,7 +775,6 @@
         "olema",
         "genitive-pron",
         "conj-basic",
-        "present",
         "part-object",
         "plural",
         "part-plural",
@@ -1105,12 +1108,21 @@
           "parts": [
             {
               "text": "sularaha",
-              "meaning": "cash"
+              "meaning": "cash",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "mul-on", "short-illative", "vaja"],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "present",
+        "part-object",
+        "mul-on",
+        "short-illative",
+        "vaja"
+      ],
       "audio": "65feabf6ee1b6450.mp3"
     },
     {
@@ -1305,7 +1317,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "case-where", "numbers", "plural", "past", "indefinite"],
+      "patterns": ["olema", "case-where", "numbers", "plural", "past", "indefinite"],
       "audio": "11a88cc6b621a245.mp3"
     },
     {
@@ -1359,7 +1371,7 @@
             },
             {
               "text": "e",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -1411,15 +1423,7 @@
           ]
         }
       ],
-      "patterns": [
-        "olema",
-        "present",
-        "part-object",
-        "plural",
-        "part-plural",
-        "past",
-        "indefinite"
-      ],
+      "patterns": ["olema", "part-object", "plural", "part-plural", "past", "indefinite"],
       "audio": "f3bdd4c7de07b30b.mp3"
     },
     {
@@ -1627,8 +1631,8 @@
     },
     {
       "id": "u05-l07-s18",
-      "et": "Töökojas ei olnud kedagi, kõik olid lõunal.",
-      "en": "There was nobody at the workshop, everyone was at lunch.",
+      "et": "Töökojas ei olnud mitte kedagi, kõik olid lõunal.",
+      "en": "There was nobody at all at the workshop, everyone was at lunch.",
       "words": [
         {
           "text": "Töökojas",
@@ -1671,6 +1675,16 @@
           ]
         },
         {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
           "text": "kedagi",
           "base": "keegi",
           "parts": [
@@ -1702,8 +1716,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1724,40 +1738,133 @@
         }
       ],
       "patterns": ["olema", "case-where", "part-neg", "time-l", "past", "neg-past", "indefinite"],
-      "audio": "56939c8286e2d9ad.mp3"
+      "audio": "cc3ac38a77485341.mp3"
     },
     {
       "id": "u05-l07-s19",
-      "et": "Pangas saab raha vahetada.",
-      "en": "You can change money at the bank.",
+      "et": "Kas veel midagi? Ei, aitäh, mitte midagi.",
+      "en": "Anything else? No, thank you, nothing at all.",
       "words": [
         {
-          "text": "Pangas",
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "midagi",
+          "base": "miski",
+          "parts": [
+            {
+              "text": "midagi",
+              "meaning": "something, anything",
+              "label": ["part"],
+              "note": "partitive of miski"
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "midagi",
+          "base": "miski",
+          "parts": [
+            {
+              "text": "midagi",
+              "meaning": "something, anything",
+              "label": ["part"],
+              "note": "partitive of miski"
+            }
+          ]
+        }
+      ],
+      "patterns": ["part-neg", "indefinite"],
+      "audio": "4cfbd028c446d22b.mp3"
+    },
+    {
+      "id": "u05-l07-s20",
+      "et": "Ma vahetan pangas raha.",
+      "en": "I change money at the bank.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vahetan",
+          "base": "vahetama",
+          "parts": [
+            {
+              "text": "vaheta",
+              "meaning": "change"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pangas",
           "base": "pank",
           "parts": [
             {
-              "text": "Panga",
+              "text": "panga",
               "meaning": "bank"
             },
             {
               "text": "s",
               "meaning": "in",
               "label": ["in"]
-            }
-          ]
-        },
-        {
-          "text": "saab",
-          "base": "saama",
-          "parts": [
-            {
-              "text": "saa",
-              "meaning": "can"
-            },
-            {
-              "text": "b",
-              "meaning": "he, she",
-              "label": ["3sg"]
             }
           ]
         },
@@ -1770,28 +1877,13 @@
               "meaning": "money"
             }
           ]
-        },
-        {
-          "text": "vahetada",
-          "base": "vahetama",
-          "parts": [
-            {
-              "text": "vaheta",
-              "meaning": "change"
-            },
-            {
-              "text": "da",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
         }
       ],
-      "patterns": ["present", "case-where", "da-inf"],
-      "audio": "7a74309d665bbe64.mp3"
+      "patterns": ["pronouns", "present", "case-where"],
+      "audio": "e48e5835c27c0e3e.mp3"
     },
     {
-      "id": "u05-l07-s20",
+      "id": "u05-l07-s21",
       "et": "Köögis on kraan katki, mul on vaja torumeest.",
       "en": "The tap in the kitchen is broken, I need a plumber.",
       "words": [
@@ -1896,10 +1988,10 @@
         }
       ],
       "patterns": ["olema", "case-where", "part-object", "mul-on", "vaja"],
-      "audio": "c12f0412cc1f71c4.mp3"
+      "audio": "ef6e350cc07c3f97.mp3"
     },
     {
-      "id": "u05-l07-s21",
+      "id": "u05-l07-s22",
       "et": "Torumees parandas kraani kiiresti.",
       "en": "The plumber repaired the tap quickly.",
       "words": [
@@ -1950,11 +2042,11 @@
           ]
         }
       ],
-      "patterns": ["present", "adverbs", "past", "total-object"],
-      "audio": "6c25366680a0d0be.mp3"
+      "patterns": ["adverbs", "past", "total-object"],
+      "audio": "6360d5856c9cc572.mp3"
     },
     {
-      "id": "u05-l07-s22",
+      "id": "u05-l07-s23",
       "et": "Kas keegi tunneb head elektrikut?",
       "en": "Does anyone know a good electrician?",
       "words": [
@@ -2025,10 +2117,10 @@
         }
       ],
       "patterns": ["questions", "present", "part-object", "indefinite"],
-      "audio": "ff8d01ff30508f7d.mp3"
+      "audio": "8fd402490c2f5421.mp3"
     },
     {
-      "id": "u05-l07-s23",
+      "id": "u05-l07-s24",
       "et": "Elektrik ja torumees tulevad homme.",
       "en": "The electrician and the plumber are coming tomorrow.",
       "words": [
@@ -2089,10 +2181,10 @@
         }
       ],
       "patterns": ["conj-basic", "present"],
-      "audio": "de02d257569d1400.mp3"
+      "audio": "b390c054908eddc3.mp3"
     },
     {
-      "id": "u05-l07-s24",
+      "id": "u05-l07-s25",
       "et": "Elektrik parandas lambi ja torumees kraani.",
       "en": "The electrician repaired the lamp and the plumber the tap.",
       "words": [
@@ -2164,8 +2256,8 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "past", "total-object"],
-      "audio": "9e57e77f8c3f5e96.mp3"
+      "patterns": ["conj-basic", "past", "total-object"],
+      "audio": "0a2e4bc8bddcb99e.mp3"
     }
   ]
 }

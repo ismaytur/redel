@@ -298,9 +298,14 @@
               "meaning": "potato"
             },
             {
-              "text": "tega",
-              "meaning": "with (plural)",
-              "label": ["pl", "kom"]
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         }
@@ -392,7 +397,7 @@
     {
       "id": "u06-l09-s06",
       "et": "Kotlettideks ostan poest hakkliha.",
-      "en": "To make meatballs I buy mince at the shop.",
+      "en": "To make cutlets I buy mince at the shop.",
       "words": [
         {
           "text": "Kotlettideks",
@@ -400,12 +405,17 @@
           "parts": [
             {
               "text": "Kotletti",
-              "meaning": "meatball"
+              "meaning": "cutlet"
             },
             {
-              "text": "deks",
-              "meaning": "for (plural)",
-              "label": ["pl", "tr"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
             }
           ]
         },
@@ -456,7 +466,7 @@
     {
       "id": "u06-l09-s07",
       "et": "Hakklihast teen kotlette või frikadelle.",
-      "en": "From mince I make meatballs or small soup meatballs.",
+      "en": "From mince I make cutlets or small soup cutlets.",
       "words": [
         {
           "text": "Hakklihast",
@@ -494,7 +504,7 @@
           "parts": [
             {
               "text": "kotlett",
-              "meaning": "meatball"
+              "meaning": "cutlet"
             },
             {
               "text": "e",
@@ -611,7 +621,7 @@
     {
       "id": "u06-l09-s09",
       "et": "Mulle meeldib supp frikadellidega.",
-      "en": "I like soup with meatballs.",
+      "en": "I like soup with cutlets.",
       "words": [
         {
           "text": "Mulle",
@@ -662,9 +672,14 @@
               "meaning": "soup meatball"
             },
             {
-              "text": "dega",
-              "meaning": "with (plural)",
-              "label": ["pl", "kom"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         }
@@ -928,9 +943,14 @@
               "meaning": "vegetable"
             },
             {
-              "text": "dega",
-              "meaning": "with (plural)",
-              "label": ["pl", "kom"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         },
@@ -956,7 +976,7 @@
           ]
         }
       ],
-      "patterns": ["present", "part-object", "ga", "imperative", "plural-cases"],
+      "patterns": ["part-object", "ga", "imperative", "plural-cases"],
       "audio": "1ef45fa2132132bb.mp3"
     },
     {
@@ -1436,7 +1456,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "ga", "past"],
+      "patterns": ["pronouns", "part-object", "ga", "past"],
       "audio": "a913a8f0cbc1ab4a.mp3"
     },
     {
@@ -1699,7 +1719,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },

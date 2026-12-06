@@ -410,9 +410,14 @@
               "meaning": "potato"
             },
             {
-              "text": "tega",
-              "meaning": "with (plural)",
-              "label": ["pl", "kom"]
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         }
@@ -812,7 +817,7 @@
           ]
         }
       ],
-      "patterns": ["genitive-pron", "present", "adverbs", "past"],
+      "patterns": ["genitive-pron", "adverbs", "past"],
       "audio": "734cf4194490c82c.mp3"
     },
     {
@@ -989,7 +994,7 @@
           ]
         }
       ],
-      "patterns": ["present", "part-object", "ga", "imperative"],
+      "patterns": ["part-object", "ga", "imperative"],
       "audio": "913253d8661aa2a0.mp3"
     },
     {
@@ -1128,9 +1133,14 @@
               "meaning": "glass"
             },
             {
-              "text": "dega",
-              "meaning": "with (plural)",
-              "label": ["pl", "kom"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         }
@@ -1289,7 +1299,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "plural", "total-object", "imperative"],
+      "patterns": ["conj-basic", "plural", "total-object", "imperative"],
       "audio": "3fc715d4ee052258.mp3"
     },
     {

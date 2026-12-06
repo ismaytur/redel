@@ -126,7 +126,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "cond-polite"],
+      "patterns": ["pronouns", "part-object", "cond-polite"],
       "notes": [
         {
           "pattern": "cond-polite",
@@ -196,7 +196,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "cond-polite"],
+      "patterns": ["pronouns", "part-object", "cond-polite"],
       "audio": "4071e648c8633f06.mp3"
     },
     {
@@ -272,7 +272,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "da-inf", "cond-polite"],
+      "patterns": ["pronouns", "part-object", "da-inf", "cond-polite"],
       "audio": "aa77d7a054401a7d.mp3"
     },
     {
@@ -358,7 +358,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "present", "part-object", "da-inf", "cond-polite"],
+      "patterns": ["pronouns", "questions", "part-object", "da-inf", "cond-polite"],
       "audio": "2a5aab0b2974af8f.mp3"
     },
     {
@@ -679,7 +679,6 @@
       "patterns": [
         "pronouns",
         "questions",
-        "present",
         "short-illative",
         "demonstratives",
         "da-inf",
@@ -760,7 +759,7 @@
           "parts": [
             {
               "text": "koti",
-              "meaning": "bag",
+              "meaning": "bag (whole object)",
               "label": ["gen"]
             }
           ]
@@ -785,10 +784,10 @@
         "pronouns",
         "questions",
         "conj-basic",
-        "present",
         "case-motion",
         "da-inf",
         "pron-cases",
+        "total-object",
         "cond-polite"
       ],
       "audio": "bdd4a076c425c982.mp3"
@@ -890,7 +889,6 @@
       "patterns": [
         "pronouns",
         "questions",
-        "present",
         "case-motion",
         "demonstratives",
         "da-inf",
@@ -1130,7 +1128,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion", "da-inf", "total-object", "cond-polite"],
+      "patterns": ["pronouns", "case-motion", "da-inf", "total-object", "cond-polite"],
       "audio": "d481a9a7726aa9b9.mp3"
     },
     {
@@ -1190,7 +1188,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "da-inf", "total-object", "cond-polite"],
+      "patterns": ["pronouns", "da-inf", "total-object", "cond-polite"],
       "audio": "1c7fb5fc350974b7.mp3"
     },
     {
@@ -1271,7 +1269,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "postpositions", "da-inf", "total-object", "cond-polite"],
+      "patterns": ["pronouns", "postpositions", "da-inf", "total-object", "cond-polite"],
       "audio": "439b4f9bb6c15a49.mp3"
     },
     {
@@ -1464,7 +1462,6 @@
       "patterns": [
         "pronouns",
         "questions",
-        "present",
         "case-motion",
         "ga",
         "da-inf",
@@ -1536,7 +1533,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-amount", "cond-polite"],
+      "patterns": ["pronouns", "part-amount", "cond-polite"],
       "audio": "39f456e5a3e79ed1.mp3"
     },
     {
@@ -1607,7 +1604,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "da-inf", "total-object", "cond-polite"],
+      "patterns": ["pronouns", "da-inf", "total-object", "cond-polite"],
       "audio": "abc1cd7bce60c157.mp3"
     },
     {
@@ -1666,7 +1663,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "da-inf", "cond-polite"],
+      "patterns": ["pronouns", "da-inf", "cond-polite"],
       "audio": "4d253bddbc60267f.mp3"
     },
     {
@@ -1740,7 +1737,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "present", "part-object", "da-inf", "cond-polite"],
+      "patterns": ["pronouns", "questions", "part-object", "da-inf", "cond-polite"],
       "audio": "f0dd58c59ab998c3.mp3"
     }
   ]

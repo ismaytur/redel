@@ -67,7 +67,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "time-l", "ga", "past"],
+      "patterns": ["case-where", "time-l", "ga", "past"],
       "audio": "5a63f67047229aa1.mp3"
     },
     {
@@ -148,7 +148,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "part-object", "past"],
+      "patterns": ["conj-basic", "case-where", "part-object", "past"],
       "audio": "6339378ec2757548.mp3"
     },
     {
@@ -301,7 +301,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "past"],
+      "patterns": ["conj-basic", "past"],
       "audio": "04ba767b691fe78d.mp3"
     },
     {
@@ -375,13 +375,13 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-motion", "plural", "meeldima", "past"],
+      "patterns": ["conj-basic", "case-motion", "plural", "meeldima", "past"],
       "audio": "904c512992b27f6a.mp3"
     },
     {
       "id": "u04-l12-s06",
-      "et": "Kaelkirjak on väga pikk ja ilus.",
-      "en": "The giraffe is very tall and beautiful.",
+      "et": "Kaelkirjak on väga pikk ja natuke imelik.",
+      "en": "The giraffe is very tall and a bit strange.",
       "words": [
         {
           "text": "Kaelkirjak",
@@ -436,18 +436,28 @@
           ]
         },
         {
-          "text": "ilus",
-          "base": "ilus",
+          "text": "natuke",
+          "base": "natuke",
           "parts": [
             {
-              "text": "ilus",
-              "meaning": "beautiful"
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "imelik",
+          "base": "imelik",
+          "parts": [
+            {
+              "text": "imelik",
+              "meaning": "strange"
             }
           ]
         }
       ],
       "patterns": ["olema", "conj-basic"],
-      "audio": "19a723cac02cedaa.mp3"
+      "audio": "e1dce507cecd4040.mp3"
     },
     {
       "id": "u04-l12-s07",
@@ -525,7 +535,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "plural", "past"],
+      "patterns": ["conj-basic", "plural", "past"],
       "audio": "2d59055a1febfd6f.mp3"
     },
     {
@@ -625,7 +635,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "present", "part-object", "ga", "past"],
+      "patterns": ["pronouns", "conj-basic", "part-object", "ga", "past"],
       "audio": "b34c0867cf38ceb2.mp3"
     },
     {
@@ -818,7 +828,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "present", "case-where", "part-object", "ga", "past"],
+      "patterns": ["pronouns", "conj-basic", "case-where", "part-object", "ga", "past"],
       "audio": "f10104d6b1d2e80a.mp3"
     },
     {
@@ -985,7 +995,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "time-l", "ga", "past"],
+      "patterns": ["case-where", "time-l", "ga", "past"],
       "audio": "53732d8271ff476f.mp3"
     },
     {
@@ -1059,7 +1069,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "plural", "past"],
+      "patterns": ["conj-basic", "case-where", "plural", "past"],
       "audio": "c7cf5d084fe7ad79.mp3"
     },
     {
@@ -1148,13 +1158,13 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "plural", "past"],
+      "patterns": ["olema", "plural", "past"],
       "audio": "2317e00784c7d342.mp3"
     },
     {
       "id": "u04-l12-s15",
-      "et": "Akrobaat hüppas ja elevant tantsis.",
-      "en": "The acrobat jumped and the elephant danced.",
+      "et": "Akrobaat hüppas ja elevant isegi tantsis!",
+      "en": "The acrobat jumped and the elephant even danced!",
       "words": [
         {
           "text": "Akrobaat",
@@ -1202,6 +1212,16 @@
           ]
         },
         {
+          "text": "isegi",
+          "base": "isegi",
+          "parts": [
+            {
+              "text": "isegi",
+              "meaning": "even"
+            }
+          ]
+        },
+        {
           "text": "tantsis",
           "base": "tantsima",
           "parts": [
@@ -1217,8 +1237,8 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "past"],
-      "audio": "9184a9150d95d86f.mp3"
+      "patterns": ["conj-basic", "past"],
+      "audio": "2ce9ee66cc75b68e.mp3"
     },
     {
       "id": "u04-l12-s16",
@@ -1276,7 +1296,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "past"],
+      "patterns": ["conj-basic", "case-where", "past"],
       "audio": "983dc17e257d1011.mp3"
     },
     {
@@ -1485,7 +1505,7 @@
           ]
         }
       ],
-      "patterns": ["present", "short-illative", "enne-parast", "past"],
+      "patterns": ["short-illative", "enne-parast", "past"],
       "audio": "e0106726df2e5100.mp3"
     },
     {
@@ -1699,7 +1719,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "present", "case-where", "past"],
+      "patterns": ["olema", "conj-basic", "case-where", "past"],
       "audio": "d62cee1dcdadb495.mp3"
     },
     {
@@ -1774,7 +1794,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "numbers", "plural", "past"],
+      "patterns": ["case-where", "numbers", "plural", "past"],
       "audio": "aa4e86897247b853.mp3"
     },
     {
@@ -1852,8 +1872,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1875,6 +1895,80 @@
       ],
       "patterns": ["olema", "conj-basic", "plural", "past"],
       "audio": "13e226acd06fec81.mp3"
+    },
+    {
+      "id": "u04-l12-s25",
+      "et": "Tsirkus toimub ka järgmisel laupäeval.",
+      "en": "The circus is on next Saturday too.",
+      "words": [
+        {
+          "text": "Tsirkus",
+          "base": "tsirkus",
+          "parts": [
+            {
+              "text": "Tsirkus",
+              "meaning": "circus"
+            }
+          ]
+        },
+        {
+          "text": "toimub",
+          "base": "toimuma",
+          "parts": [
+            {
+              "text": "toimu",
+              "meaning": "take place"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "järgmisel",
+          "base": "järgmine",
+          "parts": [
+            {
+              "text": "järgmise",
+              "meaning": "next"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "time-l"],
+      "audio": "5ee4b46889ceb6cc.mp3"
     }
   ]
 }

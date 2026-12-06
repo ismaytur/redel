@@ -340,16 +340,7 @@
           ]
         }
       ],
-      "patterns": [
-        "olema",
-        "compounds",
-        "present",
-        "part-object",
-        "mul-on",
-        "plural",
-        "part-plural",
-        "past"
-      ],
+      "patterns": ["olema", "compounds", "part-object", "mul-on", "plural", "part-plural", "past"],
       "audio": "114c4108cb7c7421.mp3"
     },
     {
@@ -1060,7 +1051,7 @@
           ]
         }
       ],
-      "patterns": ["present", "part-object", "numbers", "past"],
+      "patterns": ["part-object", "numbers", "past"],
       "audio": "b4c0d1d4a88b7686.mp3"
     },
     {
@@ -1516,7 +1507,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "numbers", "part-number", "past"],
+      "patterns": ["pronouns", "part-object", "numbers", "part-number", "past"],
       "audio": "9890fb80a18afc59.mp3"
     },
     {
@@ -1610,7 +1601,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic", "present", "part-object", "past"],
+      "patterns": ["pronouns", "olema", "conj-basic", "part-object", "past"],
       "audio": "03a963c698c4c4dd.mp3"
     },
     {
@@ -1855,7 +1846,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-motion", "part-object", "past"],
+      "patterns": ["case-motion", "part-object", "past"],
       "audio": "686313f50e318afe.mp3"
     },
     {

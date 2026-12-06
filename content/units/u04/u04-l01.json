@@ -1163,8 +1163,12 @@
           "base": "joonistamine",
           "parts": [
             {
-              "text": "joonistamis",
-              "meaning": "drawing"
+              "text": "joonista",
+              "meaning": "draw"
+            },
+            {
+              "text": "mis",
+              "meaning": "-ing"
             },
             {
               "text": "t",
@@ -1220,7 +1224,8 @@
           "parts": [
             {
               "text": "Kati",
-              "meaning": "Kati"
+              "meaning": "Kati's",
+              "label": ["gen"]
             }
           ]
         },
@@ -1300,7 +1305,8 @@
           "parts": [
             {
               "text": "Kati",
-              "meaning": "Kati"
+              "meaning": "Kati's",
+              "label": ["gen"]
             }
           ]
         },
@@ -1686,163 +1692,73 @@
     },
     {
       "id": "u04-l01-s18",
-      "et": "Liisa armastab ujumist ja jooksmist.",
-      "en": "Liisa loves swimming and running.",
+      "et": "Liisale meeldib hommikuti ujuda.",
+      "en": "Liisa likes to swim in the mornings.",
       "words": [
         {
-          "text": "Liisa",
+          "text": "Liisale",
           "base": "Liisa",
           "name": true,
           "parts": [
             {
               "text": "Liisa",
               "meaning": "Liisa"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
             }
           ]
         },
         {
-          "text": "armastab",
-          "base": "armastama",
+          "text": "meeldib",
+          "base": "meeldima",
           "parts": [
             {
-              "text": "armasta",
-              "meaning": "love"
+              "text": "meeldi",
+              "meaning": "please (be liked)"
             },
             {
               "text": "b",
-              "meaning": "he, she",
+              "meaning": "he, she, it",
               "label": ["3sg"]
             }
           ]
         },
         {
-          "text": "ujumist",
-          "base": "ujumine",
+          "text": "hommikuti",
+          "base": "hommikuti",
           "parts": [
             {
-              "text": "ujumis",
-              "meaning": "swimming"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
+              "text": "hommikuti",
+              "meaning": "in the mornings"
             }
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "jooksmist",
-          "base": "jooksmine",
-          "parts": [
-            {
-              "text": "jooksmis",
-              "meaning": "running"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["conj-basic", "present", "part-object", "mine-noun"],
-      "audio": "0346783a2b4394b9.mp3"
-    },
-    {
-      "id": "u04-l01-s19",
-      "et": "Liisa hobi on ujumine ja jooksmine.",
-      "en": "Liisa's hobby is swimming and running.",
-      "words": [
-        {
-          "text": "Liisa",
-          "base": "Liisa",
-          "name": true,
-          "parts": [
-            {
-              "text": "Liisa",
-              "meaning": "Liisa"
-            }
-          ]
-        },
-        {
-          "text": "hobi",
-          "base": "hobi",
-          "parts": [
-            {
-              "text": "hobi",
-              "meaning": "hobby"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "ujumine",
-          "base": "ujumine",
+          "text": "ujuda",
+          "base": "ujuma",
           "parts": [
             {
               "text": "uju",
               "meaning": "swim"
             },
             {
-              "text": "mine",
-              "meaning": "-ing (the activity)"
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "jooksmine",
-          "base": "jooksmine",
-          "parts": [
-            {
-              "text": "jooks",
-              "meaning": "run"
-            },
-            {
-              "text": "mine",
-              "meaning": "-ing (the activity)"
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "mine-noun"],
-      "audio": "402b2321f829ab60.mp3"
+      "patterns": ["present", "case-motion", "meeldima", "meeldib-da"],
+      "audio": "e196777b35392b53.mp3"
     },
     {
-      "id": "u04-l01-s20",
+      "id": "u04-l01-s19",
       "et": "Liisale meeldib hommikuti ujuda ja joosta.",
-      "en": "Liisa likes swimming and running in the mornings.",
+      "en": "Liisa likes to swim and run in the mornings.",
       "words": [
         {
           "text": "Liisale",
@@ -1924,10 +1840,166 @@
         }
       ],
       "patterns": ["conj-basic", "present", "case-motion", "meeldima", "meeldib-da"],
-      "audio": "e9e48c8d7c5c1f19.mp3"
+      "audio": "465e93ef8ac25ecc.mp3"
+    },
+    {
+      "id": "u04-l01-s20",
+      "et": "Liisa armastab ujumist ja jooksmist.",
+      "en": "Liisa loves swimming and running.",
+      "words": [
+        {
+          "text": "Liisa",
+          "base": "Liisa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisa",
+              "meaning": "Liisa"
+            }
+          ]
+        },
+        {
+          "text": "armastab",
+          "base": "armastama",
+          "parts": [
+            {
+              "text": "armasta",
+              "meaning": "love"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ujumist",
+          "base": "ujumine",
+          "parts": [
+            {
+              "text": "ujumis",
+              "meaning": "swimming"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jooksmist",
+          "base": "jooksmine",
+          "parts": [
+            {
+              "text": "jooksmis",
+              "meaning": "running"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "mine-noun"],
+      "audio": "f75ea18c9c4faeda.mp3"
     },
     {
       "id": "u04-l01-s21",
+      "et": "Liisa hobi on ujumine ja jooksmine.",
+      "en": "Liisa's hobby is swimming and running.",
+      "words": [
+        {
+          "text": "Liisa",
+          "base": "Liisa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisa",
+              "meaning": "Liisa's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hobi",
+          "base": "hobi",
+          "parts": [
+            {
+              "text": "hobi",
+              "meaning": "hobby"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ujumine",
+          "base": "ujumine",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jooksmine",
+          "base": "jooksmine",
+          "parts": [
+            {
+              "text": "jooks",
+              "meaning": "run"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mine-noun"],
+      "audio": "c3a6873a20df1db8.mp3"
+    },
+    {
+      "id": "u04-l01-s22",
       "et": "Liisale meeldib hommikuti õues joosta.",
       "en": "Liisa likes running outdoors in the mornings.",
       "words": [
@@ -1996,7 +2068,7 @@
         }
       ],
       "patterns": ["present", "case-motion", "meeldima", "meeldib-da"],
-      "audio": "2815537ff511605f.mp3"
+      "audio": "c34136d85bc9b515.mp3"
     }
   ]
 }

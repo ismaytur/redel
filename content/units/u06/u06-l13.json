@@ -804,7 +804,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "plural", "total-object", "imperative"],
+      "patterns": ["conj-basic", "plural", "total-object", "imperative"],
       "audio": "c4d5f6aff80a3b7a.mp3"
     },
     {
@@ -1056,14 +1056,19 @@
               "meaning": "piece"
             },
             {
-              "text": "deks",
-              "meaning": "into (plural)",
-              "label": ["pl", "tr"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ks",
+              "meaning": "into",
+              "label": ["tr"]
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "total-object", "imperative", "ks-for", "plural-cases"],
+      "patterns": ["conj-basic", "total-object", "imperative", "ks-for", "plural-cases"],
       "audio": "df4942e0bc225595.mp3"
     },
     {
@@ -1575,7 +1580,7 @@
             },
             {
               "text": "u",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]

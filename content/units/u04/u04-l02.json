@@ -409,8 +409,8 @@
     },
     {
       "id": "u04-l02-s06",
-      "et": "Liisa käib õhtuti sõbrannaga jõusaalis ja rühmaga joogas.",
-      "en": "In the evenings Liisa goes to the gym with a friend and to yoga with a group.",
+      "et": "Liisa käib õhtuti sõbrannaga jõusaalis ja joogas.",
+      "en": "In the evenings Liisa goes to the gym and to yoga with a friend.",
       "words": [
         {
           "text": "Liisa",
@@ -489,17 +489,54 @@
           ]
         },
         {
-          "text": "rühmaga",
-          "base": "rühm",
+          "text": "joogas",
+          "base": "jooga",
           "parts": [
             {
-              "text": "rühma",
-              "meaning": "group"
+              "text": "jooga",
+              "meaning": "yoga"
             },
             {
-              "text": "ga",
-              "meaning": "with",
-              "label": ["kom"]
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "ga"],
+      "audio": "e6d2666449d0ccd6.mp3"
+    },
+    {
+      "id": "u04-l02-s07",
+      "et": "Liisal on joogas väga tore rühm.",
+      "en": "Liisa has a very nice group at yoga.",
+      "words": [
+        {
+          "text": "Liisal",
+          "base": "Liisa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisa",
+              "meaning": "Liisa"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
@@ -517,13 +554,43 @@
               "label": ["in"]
             }
           ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        },
+        {
+          "text": "rühm",
+          "base": "rühm",
+          "parts": [
+            {
+              "text": "rühm",
+              "meaning": "group"
+            }
+          ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "ga"],
-      "audio": "3d54c2b343166665.mp3"
+      "patterns": ["olema", "case-where"],
+      "audio": "2b488c5ea1023b33.mp3"
     },
     {
-      "id": "u04-l02-s07",
+      "id": "u04-l02-s08",
       "et": "Liisa käib õhtuti sõbrannaga tennist mängimas.",
       "en": "Liisa goes to play tennis with a friend in the evenings.",
       "words": [
@@ -610,10 +677,10 @@
         }
       ],
       "patterns": ["present", "part-object", "ga", "mas"],
-      "audio": "d47880f7fc89bc7a.mp3"
+      "audio": "4a510b245fd892d4.mp3"
     },
     {
-      "id": "u04-l02-s08",
+      "id": "u04-l02-s09",
       "et": "Liisa käib õhtuti sõbrannaga tennist ja sulgpalli mängimas.",
       "en": "Liisa goes to play tennis and badminton with a friend in the evenings.",
       "words": [
@@ -721,10 +788,10 @@
         }
       ],
       "patterns": ["conj-basic", "present", "part-object", "ga", "mas"],
-      "audio": "30427912e85feb97.mp3"
+      "audio": "83fd496f26a5efba.mp3"
     },
     {
-      "id": "u04-l02-s09",
+      "id": "u04-l02-s10",
       "et": "Ma käin laupäeviti sõbrannaga tennist ja sulgpalli mängimas.",
       "en": "I go to play tennis and badminton with a friend on Saturdays.",
       "words": [
@@ -831,10 +898,10 @@
         }
       ],
       "patterns": ["pronouns", "conj-basic", "present", "part-object", "ga", "mas"],
-      "audio": "9aa403ef59e9e92b.mp3"
+      "audio": "c701ef6978801d6b.mp3"
     },
     {
-      "id": "u04-l02-s10",
+      "id": "u04-l02-s11",
       "et": "Ma käin laupäeviti sõbrannaga tantsutrennis.",
       "en": "I go to dance class with a friend on Saturdays.",
       "words": [
@@ -909,10 +976,10 @@
         }
       ],
       "patterns": ["pronouns", "present", "case-where", "ga"],
-      "audio": "748844f2008cb1e0.mp3"
+      "audio": "e4759d1ba4c2bd20.mp3"
     },
     {
-      "id": "u04-l02-s11",
+      "id": "u04-l02-s12",
       "et": "Ma käin laupäeviti sõbrannaga uisutamas.",
       "en": "I go skating with a friend on Saturdays.",
       "words": [
@@ -983,10 +1050,10 @@
         }
       ],
       "patterns": ["pronouns", "present", "ga", "mas"],
-      "audio": "3fdc089f4ad69495.mp3"
+      "audio": "906f5aa23689b3a3.mp3"
     },
     {
-      "id": "u04-l02-s12",
+      "id": "u04-l02-s13",
       "et": "Ma käin laupäeviti üksi uisutamas.",
       "en": "I go skating alone on Saturdays.",
       "words": [
@@ -1052,10 +1119,10 @@
         }
       ],
       "patterns": ["pronouns", "present", "mas"],
-      "audio": "0958d8f601a14cc6.mp3"
+      "audio": "8404d85934f7eab0.mp3"
     },
     {
-      "id": "u04-l02-s13",
+      "id": "u04-l02-s14",
       "et": "Kuidas te vaba aega veedate? Käin üksi uisutamas.",
       "en": "How do you spend your free time? I go skating alone.",
       "words": [
@@ -1086,7 +1153,8 @@
           "parts": [
             {
               "text": "vaba",
-              "meaning": "free"
+              "meaning": "free",
+              "label": ["part"]
             }
           ]
         },
@@ -1158,10 +1226,10 @@
         }
       ],
       "patterns": ["pronouns", "present", "part-object", "mas"],
-      "audio": "ba7e5aedf6ae19b8.mp3"
+      "audio": "d6ec5df559adbaf6.mp3"
     },
     {
-      "id": "u04-l02-s14",
+      "id": "u04-l02-s15",
       "et": "Kuidas te nädalavahetust veedate? Käin suusatamas.",
       "en": "How do you spend the weekend? I go skiing.",
       "words": [
@@ -1248,10 +1316,10 @@
         }
       ],
       "patterns": ["pronouns", "compounds", "present", "part-object", "mas"],
-      "audio": "a34d108d62e05794.mp3"
+      "audio": "fc63074c3a64094d.mp3"
     },
     {
-      "id": "u04-l02-s15",
+      "id": "u04-l02-s16",
       "et": "Kui tihti käite meie veekeskuses?",
       "en": "How often do you go to our water park?",
       "words": [
@@ -1318,10 +1386,10 @@
         }
       ],
       "patterns": ["questions", "genitive-pron", "present", "case-where"],
-      "audio": "885fe66353ff4e00.mp3"
+      "audio": "063ce070160dc15c.mp3"
     },
     {
-      "id": "u04-l02-s16",
+      "id": "u04-l02-s17",
       "et": "Kellega koos käite veekeskuses?",
       "en": "Who do you go to the water park with?",
       "words": [
@@ -1382,10 +1450,10 @@
         }
       ],
       "patterns": ["questions", "present", "case-where", "q-cases", "ga"],
-      "audio": "d023a77c6b6865a7.mp3"
+      "audio": "b47e6ea208fe8140.mp3"
     },
     {
-      "id": "u04-l02-s17",
+      "id": "u04-l02-s18",
       "et": "Käin veekeskuses koos sõbrannaga, mitte üksi.",
       "en": "I go to the water park with a friend, not alone.",
       "words": [
@@ -1466,10 +1534,10 @@
         }
       ],
       "patterns": ["present", "case-where", "ga"],
-      "audio": "884b62e63c491858.mp3"
+      "audio": "388664584a7bd83a.mp3"
     },
     {
-      "id": "u04-l02-s18",
+      "id": "u04-l02-s19",
       "et": "Kus käib Joel vabal ajal? Ujumas.",
       "en": "Where does Joel go in his free time? Swimming.",
       "words": [
@@ -1556,10 +1624,10 @@
         }
       ],
       "patterns": ["present", "case-where", "mas"],
-      "audio": "13144e5d6b8b1adb.mp3"
+      "audio": "2836c84820f3bfec.mp3"
     },
     {
-      "id": "u04-l02-s19",
+      "id": "u04-l02-s20",
       "et": "Joel käib pühapäeviti fotoaparaadiga linnas pildistamas.",
       "en": "On Sundays Joel goes taking photos in town with his camera.",
       "words": [
@@ -1646,10 +1714,10 @@
         }
       ],
       "patterns": ["present", "case-where", "ga", "mas"],
-      "audio": "777624c515a6247b.mp3"
+      "audio": "53490c4b61f8b859.mp3"
     },
     {
-      "id": "u04-l02-s20",
+      "id": "u04-l02-s21",
       "et": "Joel käib pühapäeviti fotoaparaadiga muuseumis pildistamas.",
       "en": "On Sundays Joel goes taking photos in the museum with his camera.",
       "words": [
@@ -1736,10 +1804,10 @@
         }
       ],
       "patterns": ["present", "case-where", "ga", "mas"],
-      "audio": "83504771c5979ec8.mp3"
+      "audio": "dfa59040a69fa84a.mp3"
     },
     {
-      "id": "u04-l02-s21",
+      "id": "u04-l02-s22",
       "et": "Joel käib pühapäeviti muuseumis ja näitusel pildistamas.",
       "en": "On Sundays Joel goes taking photos in the museum and at the exhibition.",
       "words": [
@@ -1836,7 +1904,7 @@
         }
       ],
       "patterns": ["conj-basic", "present", "case-where", "mas"],
-      "audio": "a24466b0a7ad10f1.mp3"
+      "audio": "80ee25c7564fa4ca.mp3"
     }
   ]
 }

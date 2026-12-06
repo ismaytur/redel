@@ -471,8 +471,8 @@
     },
     {
       "id": "u04-l07-s06",
-      "et": "Anna usub, et see seriaal on natuke imelik.",
-      "en": "Anna believes this series is a bit strange.",
+      "et": "Anna usub, et see seriaal on väga populaarne.",
+      "en": "Anna believes this series is very popular.",
       "words": [
         {
           "text": "Anna",
@@ -543,28 +543,28 @@
           ]
         },
         {
-          "text": "natuke",
-          "base": "natuke",
+          "text": "väga",
+          "base": "väga",
           "parts": [
             {
-              "text": "natuke",
-              "meaning": "a little"
+              "text": "väga",
+              "meaning": "very"
             }
           ]
         },
         {
-          "text": "imelik",
-          "base": "imelik",
+          "text": "populaarne",
+          "base": "populaarne",
           "parts": [
             {
-              "text": "imelik",
-              "meaning": "strange"
+              "text": "populaarne",
+              "meaning": "popular"
             }
           ]
         }
       ],
       "patterns": ["olema", "present", "conj-et"],
-      "audio": "9730de61853d44df.mp3"
+      "audio": "2dc5bd0b20926e4b.mp3"
     },
     {
       "id": "u04-l07-s07",
@@ -974,6 +974,107 @@
     },
     {
       "id": "u04-l07-s11",
+      "et": "Mulle tundub, et see film on natuke imelik.",
+      "en": "It seems to me that this film is a bit strange.",
+      "words": [
+        {
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "tundub",
+          "base": "tunduma",
+          "parts": [
+            {
+              "text": "tundu",
+              "meaning": "seem"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "film",
+          "base": "film",
+          "parts": [
+            {
+              "text": "film",
+              "meaning": "film"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "imelik",
+          "base": "imelik",
+          "parts": [
+            {
+              "text": "imelik",
+              "meaning": "strange"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-motion", "pron-cases", "conj-et"],
+      "audio": "0f6b376af5fc54c2.mp3"
+    },
+    {
+      "id": "u04-l07-s12",
       "et": "Ma usun, et meie meeskond võidab kindlasti.",
       "en": "I believe our team will definitely win.",
       "words": [
@@ -1060,12 +1161,12 @@
         }
       ],
       "patterns": ["pronouns", "genitive-pron", "present", "conj-et"],
-      "audio": "48d0369c44541cbd.mp3"
+      "audio": "cd9210d32df4a3c9.mp3"
     },
     {
-      "id": "u04-l07-s12",
-      "et": "Ma mõtlen, et Anna sündis Lätis.",
-      "en": "I think Anna was born in Latvia.",
+      "id": "u04-l07-s13",
+      "et": "Ma tean, et Anna sündis Lätis.",
+      "en": "I know that Anna was born in Latvia.",
       "words": [
         {
           "text": "Ma",
@@ -1078,12 +1179,12 @@
           ]
         },
         {
-          "text": "mõtlen",
-          "base": "mõtlema",
+          "text": "tean",
+          "base": "teadma",
           "parts": [
             {
-              "text": "mõtle",
-              "meaning": "think"
+              "text": "tea",
+              "meaning": "know"
             },
             {
               "text": "n",
@@ -1146,10 +1247,10 @@
         }
       ],
       "patterns": ["pronouns", "present", "case-where", "past", "conj-et"],
-      "audio": "71a8720e25ca5494.mp3"
+      "audio": "73496c0084e9deef.mp3"
     },
     {
-      "id": "u04-l07-s13",
+      "id": "u04-l07-s14",
       "et": "Ma tulin näitusele, et fotosid näha.",
       "en": "I came to the exhibition to see the photos.",
       "words": [
@@ -1199,7 +1300,7 @@
           "parts": [
             {
               "text": "et",
-              "meaning": "that"
+              "meaning": "(in order) to"
             }
           ]
         },
@@ -1233,7 +1334,6 @@
       ],
       "patterns": [
         "pronouns",
-        "present",
         "case-motion",
         "part-object",
         "plural",
@@ -1241,10 +1341,10 @@
         "past",
         "conj-et"
       ],
-      "audio": "2f393f49312d40a5.mp3"
+      "audio": "f61fc32b535b2970.mp3"
     },
     {
-      "id": "u04-l07-s14",
+      "id": "u04-l07-s15",
       "et": "Kui ma olen vaba, siis ma joonistan ja maalin.",
       "en": "When I'm free, I draw and paint.",
       "words": [
@@ -1361,10 +1461,10 @@
           "text": "kui = when, if: Kui ma olen vaba, (siis) ma loen; kui palju (how much) keeps its old meaning."
         }
       ],
-      "audio": "0714d3c035f9d8e7.mp3"
+      "audio": "953fc8ec7bee2a82.mp3"
     },
     {
-      "id": "u04-l07-s15",
+      "id": "u04-l07-s16",
       "et": "Kui ma olen vaba, siis ma lõõgastun kodus.",
       "en": "When I'm free, I relax at home.",
       "words": [
@@ -1465,248 +1565,10 @@
         }
       ],
       "patterns": ["pronouns", "olema", "present", "case-where", "conj-kui"],
-      "audio": "42ef5fc5f12d8139.mp3"
-    },
-    {
-      "id": "u04-l07-s16",
-      "et": "Kui ma olen õnnelik, siis ma kuulan mõnusat muusikat.",
-      "en": "When I'm happy, I listen to pleasant music.",
-      "words": [
-        {
-          "text": "Kui",
-          "base": "kui",
-          "parts": [
-            {
-              "text": "Kui",
-              "meaning": "when, if"
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "olen",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ole",
-              "meaning": "be"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "õnnelik",
-          "base": "õnnelik",
-          "parts": [
-            {
-              "text": "õnnelik",
-              "meaning": "happy"
-            }
-          ]
-        },
-        {
-          "text": "siis",
-          "base": "siis",
-          "parts": [
-            {
-              "text": "siis",
-              "meaning": "then"
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "kuulan",
-          "base": "kuulama",
-          "parts": [
-            {
-              "text": "kuula",
-              "meaning": "listen"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "mõnusat",
-          "base": "mõnus",
-          "parts": [
-            {
-              "text": "mõnusa",
-              "meaning": "nice, pleasant"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "muusikat",
-          "base": "muusika",
-          "parts": [
-            {
-              "text": "muusika",
-              "meaning": "music"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "olema", "present", "part-object", "conj-kui"],
-      "audio": "245f2acdc652bd54.mp3"
+      "audio": "0c5f5ed909b2b42f.mp3"
     },
     {
       "id": "u04-l07-s17",
-      "et": "Kui ma olen kurb, siis ma kuulan mõnusat muusikat.",
-      "en": "When I'm sad, I listen to pleasant music.",
-      "words": [
-        {
-          "text": "Kui",
-          "base": "kui",
-          "parts": [
-            {
-              "text": "Kui",
-              "meaning": "when, if"
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "olen",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ole",
-              "meaning": "be"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "kurb",
-          "base": "kurb",
-          "parts": [
-            {
-              "text": "kurb",
-              "meaning": "sad"
-            }
-          ]
-        },
-        {
-          "text": "siis",
-          "base": "siis",
-          "parts": [
-            {
-              "text": "siis",
-              "meaning": "then"
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "kuulan",
-          "base": "kuulama",
-          "parts": [
-            {
-              "text": "kuula",
-              "meaning": "listen"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "mõnusat",
-          "base": "mõnus",
-          "parts": [
-            {
-              "text": "mõnusa",
-              "meaning": "nice, pleasant"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "muusikat",
-          "base": "muusika",
-          "parts": [
-            {
-              "text": "muusika",
-              "meaning": "music"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "olema", "present", "part-object", "conj-kui"],
-      "audio": "26e9d7fa9f40f683.mp3"
-    },
-    {
-      "id": "u04-l07-s18",
       "et": "Kui ma olen õnnelik, siis ma isegi laulan ja tantsin.",
       "en": "When I'm happy, I even sing and dance.",
       "words": [
@@ -1827,10 +1689,248 @@
         }
       ],
       "patterns": ["pronouns", "olema", "conj-basic", "present", "conj-kui"],
-      "audio": "40da9dfaa27e4a3b.mp3"
+      "audio": "d99b890b37d1fa28.mp3"
+    },
+    {
+      "id": "u04-l07-s18",
+      "et": "Kui ma olen õnnelik, siis ma kuulan mõnusat muusikat.",
+      "en": "When I'm happy, I listen to pleasant music.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õnnelik",
+          "base": "õnnelik",
+          "parts": [
+            {
+              "text": "õnnelik",
+              "meaning": "happy"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kuulan",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "mõnusat",
+          "base": "mõnus",
+          "parts": [
+            {
+              "text": "mõnusa",
+              "meaning": "nice, pleasant"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "muusikat",
+          "base": "muusika",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object", "conj-kui"],
+      "audio": "c1464aa3b2657def.mp3"
     },
     {
       "id": "u04-l07-s19",
+      "et": "Kui ma olen kurb, siis ma kuulan mõnusat muusikat.",
+      "en": "When I'm sad, I listen to pleasant music.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kurb",
+          "base": "kurb",
+          "parts": [
+            {
+              "text": "kurb",
+              "meaning": "sad"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kuulan",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "mõnusat",
+          "base": "mõnus",
+          "parts": [
+            {
+              "text": "mõnusa",
+              "meaning": "nice, pleasant"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "muusikat",
+          "base": "muusika",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object", "conj-kui"],
+      "audio": "714609165f2b01bf.mp3"
+    },
+    {
+      "id": "u04-l07-s20",
       "et": "Kui ma olin laps, siis ma armastasin joonistamist ja maalimist.",
       "en": "When I was a child, I loved drawing and painting.",
       "words": [
@@ -1919,8 +2019,12 @@
           "base": "joonistamine",
           "parts": [
             {
-              "text": "joonistamis",
-              "meaning": "drawing"
+              "text": "joonista",
+              "meaning": "draw"
+            },
+            {
+              "text": "mis",
+              "meaning": "-ing"
             },
             {
               "text": "t",
@@ -1959,16 +2063,15 @@
         "pronouns",
         "olema",
         "conj-basic",
-        "present",
         "part-object",
         "mine-noun",
         "past",
         "conj-kui"
       ],
-      "audio": "ef854eba0f9008c0.mp3"
+      "audio": "760bce8b9d888ebd.mp3"
     },
     {
-      "id": "u04-l07-s20",
+      "id": "u04-l07-s21",
       "et": "Kui ma olin laps, siis ma mängisin huviringis trummi.",
       "en": "When I was a child, I played drums in a hobby club.",
       "words": [
@@ -2084,11 +2187,11 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "case-where", "part-object", "past", "conj-kui"],
-      "audio": "acea73721c1a3afa.mp3"
+      "patterns": ["pronouns", "olema", "case-where", "part-object", "past", "conj-kui"],
+      "audio": "19013c1860a7e448.mp3"
     },
     {
-      "id": "u04-l07-s21",
+      "id": "u04-l07-s22",
       "et": "Kui ma olin laps, siis ma käisin isaga suusatamas.",
       "en": "When I was a child, I went skiing with my father.",
       "words": [
@@ -2203,8 +2306,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "ga", "mas", "past", "conj-kui"],
-      "audio": "f6c2fbe83b09b6e1.mp3"
+      "patterns": ["pronouns", "olema", "ga", "mas", "past", "conj-kui"],
+      "audio": "d4d0848801ba8ae4.mp3"
     }
   ]
 }

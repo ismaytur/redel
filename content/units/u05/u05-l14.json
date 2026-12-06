@@ -303,7 +303,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-motion", "pron-cases", "past", "total-object"],
+      "patterns": ["case-motion", "pron-cases", "past", "total-object"],
       "audio": "b943a80b44d8d011.mp3"
     },
     {
@@ -435,7 +435,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-motion", "total-object", "imperative"],
+      "patterns": ["conj-basic", "case-motion", "total-object", "imperative"],
       "audio": "74561d192ae6c0b4.mp3"
     },
     {
@@ -547,7 +547,8 @@
           "parts": [
             {
               "text": "raha",
-              "meaning": "money"
+              "meaning": "money",
+              "label": ["part"]
             }
           ]
         },
@@ -587,7 +588,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "case-where", "past"],
+      "patterns": ["pronouns", "olema", "case-where", "past", "part-amount"],
       "audio": "9796d08f8465b398.mp3"
     },
     {
@@ -651,8 +652,8 @@
     },
     {
       "id": "u05-l14-s11",
-      "et": "Pangakaardiga saab poes maksta.",
-      "en": "You can pay with a bank card in the shop.",
+      "et": "Pangakaardiga saan ma poes maksta.",
+      "en": "I can pay with a bank card in the shop.",
       "words": [
         {
           "text": "Pangakaardiga",
@@ -670,7 +671,7 @@
           ]
         },
         {
-          "text": "saab",
+          "text": "saan",
           "base": "saama",
           "parts": [
             {
@@ -678,9 +679,19 @@
               "meaning": "can"
             },
             {
-              "text": "b",
-              "meaning": "he, she",
-              "label": ["3sg"]
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
             }
           ]
         },
@@ -715,8 +726,8 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "ga", "da-inf"],
-      "audio": "c54c9d027ffb4633.mp3"
+      "patterns": ["pronouns", "present", "case-where", "ga", "da-inf"],
+      "audio": "67dc833636981ad4.mp3"
     },
     {
       "id": "u05-l14-s12",
@@ -772,7 +783,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "short-illative", "past", "total-object"],
+      "patterns": ["pronouns", "short-illative", "past", "total-object"],
       "audio": "b9fc98ebc753c3c7.mp3"
     },
     {
@@ -975,7 +986,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic", "present", "mul-on", "past", "total-object"],
+      "patterns": ["pronouns", "olema", "conj-basic", "mul-on", "past", "total-object"],
       "audio": "4bf256e70cb789d9.mp3"
     },
     {
@@ -1288,7 +1299,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "genitive-pron", "present", "past", "total-object"],
+      "patterns": ["pronouns", "genitive-pron", "past", "total-object"],
       "audio": "9ab7e27e381d5d35.mp3"
     },
     {
@@ -1414,7 +1425,7 @@
           "parts": [
             {
               "text": "et",
-              "meaning": "that"
+              "meaning": "(in order) to"
             }
           ]
         },
@@ -1444,15 +1455,7 @@
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "present",
-        "case-motion",
-        "part-object",
-        "past",
-        "conj-et",
-        "total-object"
-      ],
+      "patterns": ["pronouns", "case-motion", "part-object", "past", "conj-et", "total-object"],
       "audio": "27e9e7d814684c18.mp3"
     },
     {
@@ -1582,12 +1585,13 @@
           "parts": [
             {
               "text": "raha",
-              "meaning": "money"
+              "meaning": "money",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["present", "neg-verb", "particle-verbs", "imperative"],
+      "patterns": ["neg-verb", "part-neg", "part-amount", "imperative"],
       "audio": "36c4e6c7e5dc672e.mp3"
     },
     {
@@ -1627,11 +1631,16 @@
         },
         {
           "text": "kuus",
-          "base": "kuus",
+          "base": "kuu",
           "parts": [
             {
-              "text": "kuus",
-              "meaning": "six"
+              "text": "kuu",
+              "meaning": "month"
+            },
+            {
+              "text": "s",
+              "meaning": "a, per",
+              "label": ["in"]
             }
           ]
         },
@@ -1651,7 +1660,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "present", "numbers"],
+      "patterns": ["pronouns", "questions", "present", "case-where"],
       "audio": "5dd92b0aee7fa3ca.mp3"
     }
   ]

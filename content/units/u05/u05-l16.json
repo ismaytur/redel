@@ -114,7 +114,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "get"
+              "meaning": "can"
             },
             {
               "text": "n",
@@ -156,8 +156,8 @@
     },
     {
       "id": "u05-l16-s03",
-      "et": "Ma helistan, et küsida, kas teil on vabu töökohti.",
-      "en": "I'm calling to ask whether you have any vacancies.",
+      "et": "Ma helistan, et küsida: kas teil on vabu töökohti?",
+      "en": "I'm calling to ask: do you have any vacancies?",
       "words": [
         {
           "text": "Ma",
@@ -190,7 +190,7 @@
           "parts": [
             {
               "text": "et",
-              "meaning": "that"
+              "meaning": "(in order) to"
             }
           ]
         },
@@ -280,6 +280,7 @@
       "patterns": [
         "pronouns",
         "olema",
+        "questions",
         "compounds",
         "present",
         "part-object",
@@ -288,7 +289,7 @@
         "part-plural",
         "conj-et"
       ],
-      "audio": "c8de8d8df640e2b9.mp3"
+      "audio": "a34b12a211697dd7.mp3"
     },
     {
       "id": "u05-l16-s04",
@@ -708,8 +709,8 @@
             },
             {
               "text": "d",
-              "meaning": "(a wish)",
-              "label": ["part"]
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         },
@@ -878,7 +879,6 @@
       "patterns": [
         "pronouns",
         "questions",
-        "present",
         "case-motion",
         "plural",
         "ga",
@@ -1003,8 +1003,8 @@
     },
     {
       "id": "u05-l16-s12",
-      "et": "Palk on paar tuhat eurot kuus, mitte vähem.",
-      "en": "The salary is a couple of thousand euros a month, not less.",
+      "et": "Palk on paar tuhat eurot kuus.",
+      "en": "The salary is a couple of thousand euros a month.",
       "words": [
         {
           "text": "Palk",
@@ -1065,41 +1065,26 @@
         },
         {
           "text": "kuus",
-          "base": "kuus",
+          "base": "kuu",
           "parts": [
             {
-              "text": "kuus",
-              "meaning": "six"
-            }
-          ]
-        },
-        {
-          "text": "mitte",
-          "base": "mitte",
-          "parts": [
+              "text": "kuu",
+              "meaning": "month"
+            },
             {
-              "text": "mitte",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "vähem",
-          "base": "vähem",
-          "parts": [
-            {
-              "text": "vähem",
-              "meaning": "less"
+              "text": "s",
+              "meaning": "a, per",
+              "label": ["in"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "numbers", "part-number"],
-      "audio": "1b2f152780a3c7f6.mp3"
+      "patterns": ["olema", "case-where", "numbers", "part-number"],
+      "audio": "1e94c8e20dfadabe.mp3"
     },
     {
       "id": "u05-l16-s13",
-      "et": "Kas ma peaksin saatma oma CV?",
+      "et": "Kas ma peaksin oma CV saatma?",
       "en": "Should I send my CV?",
       "words": [
         {
@@ -1138,21 +1123,6 @@
           ]
         },
         {
-          "text": "saatma",
-          "base": "saatma",
-          "parts": [
-            {
-              "text": "saat",
-              "meaning": "send"
-            },
-            {
-              "text": "ma",
-              "meaning": "to",
-              "label": ["ma"]
-            }
-          ]
-        },
-        {
           "text": "oma",
           "base": "oma",
           "parts": [
@@ -1171,18 +1141,25 @@
               "meaning": "CV (whole object)"
             }
           ]
+        },
+        {
+          "text": "saatma",
+          "base": "saatma",
+          "parts": [
+            {
+              "text": "saat",
+              "meaning": "send"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "questions",
-        "present",
-        "oma",
-        "ma-inf",
-        "total-object",
-        "cond-polite"
-      ],
-      "audio": "f471b7105d0a6ba2.mp3"
+      "patterns": ["pronouns", "questions", "oma", "ma-inf", "total-object", "cond-polite"],
+      "audio": "a399ab3c05b699df.mp3"
     },
     {
       "id": "u05-l16-s14",
@@ -1340,7 +1317,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "present", "case-where", "da-inf", "cond-polite"],
+      "patterns": ["pronouns", "questions", "case-where", "da-inf", "cond-polite"],
       "audio": "a7ab6026446b1608.mp3"
     },
     {
@@ -1505,7 +1482,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -1628,7 +1605,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -1871,7 +1848,6 @@
       ],
       "patterns": [
         "pronouns",
-        "present",
         "case-where",
         "case-motion",
         "time-l",

@@ -88,7 +88,6 @@
       ],
       "patterns": [
         "conj-basic",
-        "present",
         "case-motion",
         "numbers",
         "part-number",
@@ -184,7 +183,6 @@
       ],
       "patterns": [
         "conj-basic",
-        "present",
         "case-motion",
         "numbers",
         "part-number",
@@ -284,7 +282,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "numbers", "part-number", "part-amount", "imperative"],
+      "patterns": ["conj-basic", "numbers", "part-number", "part-amount", "imperative"],
       "audio": "638e533990c71c13.mp3"
     },
     {
@@ -375,22 +373,12 @@
           "parts": [
             {
               "text": "jahu",
-              "meaning": "flour",
-              "label": ["part"]
+              "meaning": "flour"
             }
           ]
         }
       ],
-      "patterns": [
-        "conj-basic",
-        "present",
-        "case-where",
-        "part-object",
-        "plural",
-        "ga",
-        "total-object",
-        "imperative"
-      ],
+      "patterns": ["conj-basic", "case-where", "plural", "ga", "total-object", "imperative"],
       "audio": "a20f9bf4b1686a1a.mp3"
     },
     {
@@ -456,8 +444,7 @@
           "parts": [
             {
               "text": "jahu",
-              "meaning": "flour",
-              "label": ["part"]
+              "meaning": "flour"
             }
           ]
         },
@@ -499,7 +486,6 @@
       ],
       "patterns": [
         "conj-basic",
-        "present",
         "case-where",
         "plural",
         "part-amount",
@@ -583,7 +569,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "short-illative", "part-amount", "imperative"],
+      "patterns": ["conj-basic", "short-illative", "part-amount", "imperative"],
       "audio": "58f9fe1288ff2dc5.mp3"
     },
     {
@@ -660,12 +646,13 @@
             {
               "text": "d",
               "meaning": "(object)",
-              "label": ["part"]
+              "label": ["part"],
+              "note": "või also means \"or\""
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-motion", "part-amount", "imperative"],
+      "patterns": ["conj-basic", "case-motion", "part-amount", "imperative"],
       "audio": "7beafd49784c778d.mp3"
     },
     {
@@ -731,7 +718,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "plural", "total-object", "imperative"],
+      "patterns": ["case-where", "plural", "total-object", "imperative"],
       "audio": "7c1c45b9be44e90a.mp3"
     },
     {
@@ -863,15 +850,7 @@
           ]
         }
       ],
-      "patterns": [
-        "conj-basic",
-        "present",
-        "part-object",
-        "plural",
-        "ga",
-        "part-plural",
-        "imperative"
-      ],
+      "patterns": ["conj-basic", "part-object", "plural", "ga", "part-plural", "imperative"],
       "audio": "4917923902a83e90.mp3"
     },
     {
@@ -1044,7 +1023,6 @@
       ],
       "patterns": [
         "conj-basic",
-        "present",
         "case-where",
         "part-object",
         "plural",
@@ -1126,7 +1104,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "ga", "total-object", "imperative"],
+      "patterns": ["conj-basic", "ga", "total-object", "imperative"],
       "audio": "76b1883f8e0ee191.mp3"
     },
     {
@@ -1217,7 +1195,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "ga", "total-object", "imperative"],
+      "patterns": ["conj-basic", "case-where", "ga", "total-object", "imperative"],
       "audio": "cd6b81e86581f62d.mp3"
     },
     {
@@ -1289,7 +1267,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "short-illative", "total-object", "imperative"],
+      "patterns": ["conj-basic", "short-illative", "total-object", "imperative"],
       "audio": "519f13a99b839179.mp3"
     },
     {
@@ -1367,7 +1345,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "short-illative", "part-amount", "imperative"],
+      "patterns": ["conj-basic", "short-illative", "part-amount", "imperative"],
       "audio": "a44b94b51e709689.mp3"
     },
     {
@@ -1462,7 +1440,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "part-object", "imperative"],
+      "patterns": ["olema", "part-object", "imperative"],
       "audio": "bae718e00ce70dcc.mp3"
     },
     {
@@ -1509,7 +1487,8 @@
           "parts": [
             {
               "text": "ema",
-              "meaning": "mother"
+              "meaning": "mother's",
+              "label": ["gen"]
             }
           ]
         },
@@ -1538,7 +1517,8 @@
           "parts": [
             {
               "text": "Ema",
-              "meaning": "mother"
+              "meaning": "mother's",
+              "label": ["gen"]
             }
           ]
         },
@@ -1633,7 +1613,7 @@
             },
             {
               "text": "st",
-              "meaning": "about",
+              "meaning": "from, out of",
               "label": ["el"]
             }
           ]
@@ -1659,11 +1639,11 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "can"
+              "meaning": "get, make"
             },
             {
               "text": "b",
-              "meaning": "he, she",
+              "meaning": "it",
               "label": ["3sg"]
             }
           ]
@@ -1694,14 +1674,7 @@
           ]
         }
       ],
-      "patterns": [
-        "present",
-        "case-motion",
-        "numbers",
-        "part-number",
-        "demonstratives",
-        "st-about"
-      ],
+      "patterns": ["present", "case-motion", "numbers", "part-number", "demonstratives"],
       "audio": "287b48303b902875.mp3"
     },
     {

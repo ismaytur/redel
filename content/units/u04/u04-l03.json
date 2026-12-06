@@ -772,7 +772,7 @@
             },
             {
               "text": "e",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -942,7 +942,7 @@
     },
     {
       "id": "u04-l03-s11",
-      "et": "Peeter vaatab teleris jalgpalli, korvpalli ja võrkpalli.",
+      "et": "Peeter vaatab telerist jalgpalli, korvpalli ja võrkpalli.",
       "en": "Peeter watches football, basketball and volleyball on TV.",
       "words": [
         {
@@ -972,7 +972,7 @@
           ]
         },
         {
-          "text": "teleris",
+          "text": "telerist",
           "base": "teler",
           "parts": [
             {
@@ -980,9 +980,9 @@
               "meaning": "TV"
             },
             {
-              "text": "s",
-              "meaning": "on",
-              "label": ["in"]
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         },
@@ -1030,12 +1030,12 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "part-object"],
-      "audio": "5da3cd60ebf5c833.mp3"
+      "patterns": ["conj-basic", "present", "case-motion", "part-object"],
+      "audio": "32d94996ab16d934.mp3"
     },
     {
       "id": "u04-l03-s12",
-      "et": "Peeter vaatab teleris palju mänge ja võistlusi.",
+      "et": "Peeter vaatab telerist palju mänge ja võistlusi.",
       "en": "Peeter watches a lot of games and competitions on TV.",
       "words": [
         {
@@ -1065,7 +1065,7 @@
           ]
         },
         {
-          "text": "teleris",
+          "text": "telerist",
           "base": "teler",
           "parts": [
             {
@@ -1073,9 +1073,9 @@
               "meaning": "TV"
             },
             {
-              "text": "s",
-              "meaning": "on",
-              "label": ["in"]
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         },
@@ -1124,14 +1124,14 @@
             },
             {
               "text": "i",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "part-plural"],
-      "audio": "9743269cf3fa32f9.mp3"
+      "patterns": ["conj-basic", "present", "case-motion", "part-object", "plural", "part-plural"],
+      "audio": "0ae723013e93dbea.mp3"
     },
     {
       "id": "u04-l03-s13",
@@ -1184,7 +1184,7 @@
             },
             {
               "text": "id",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -1209,7 +1209,7 @@
             },
             {
               "text": "i",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -1220,8 +1220,8 @@
     },
     {
       "id": "u04-l03-s14",
-      "et": "Linnas toimub laupäeviti palju üritusi ja võistlusi.",
-      "en": "Many events and competitions take place in town on Saturdays.",
+      "et": "Linnas on laupäeviti palju üritusi ja võistlusi.",
+      "en": "There are many events and competitions in town on Saturdays.",
       "words": [
         {
           "text": "Linnas",
@@ -1239,17 +1239,14 @@
           ]
         },
         {
-          "text": "toimub",
-          "base": "toimuma",
+          "text": "on",
+          "base": "olema",
           "parts": [
             {
-              "text": "toimu",
-              "meaning": "take place"
-            },
-            {
-              "text": "b",
-              "meaning": "it",
-              "label": ["3sg"]
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
@@ -1283,7 +1280,7 @@
             },
             {
               "text": "i",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -1308,14 +1305,14 @@
             },
             {
               "text": "i",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "part-plural"],
-      "audio": "0ff65f3f7d3d45e2.mp3"
+      "patterns": ["olema", "conj-basic", "case-where", "part-object", "plural", "part-plural"],
+      "audio": "10379d569b985e6d.mp3"
     },
     {
       "id": "u04-l03-s15",
@@ -1832,7 +1829,7 @@
             },
             {
               "text": "i",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -1905,7 +1902,7 @@
             },
             {
               "text": "i",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -1930,7 +1927,7 @@
             },
             {
               "text": "i",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -2006,7 +2003,7 @@
             },
             {
               "text": "e",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -2031,7 +2028,7 @@
             },
             {
               "text": "e",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]

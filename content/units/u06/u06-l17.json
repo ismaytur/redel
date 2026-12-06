@@ -45,9 +45,14 @@
               "meaning": "friend"
             },
             {
-              "text": "dega",
-              "meaning": "with (plural)",
-              "label": ["pl", "kom"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         },
@@ -952,8 +957,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1093,15 +1098,7 @@
           ]
         }
       ],
-      "patterns": [
-        "conj-basic",
-        "present",
-        "case-where",
-        "part-object",
-        "plural",
-        "part-plural",
-        "past"
-      ],
+      "patterns": ["conj-basic", "case-where", "part-object", "plural", "part-plural", "past"],
       "audio": "1e378219b9505340.mp3"
     },
     {
@@ -1177,7 +1174,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -1389,7 +1386,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "plural", "past"],
+      "patterns": ["conj-basic", "case-where", "plural", "past"],
       "audio": "224b1c14d4652eee.mp3"
     },
     {
@@ -1403,8 +1400,7 @@
           "parts": [
             {
               "text": "Liha",
-              "meaning": "meat",
-              "label": ["part"]
+              "meaning": "meat"
             }
           ]
         },
@@ -1494,7 +1490,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "present", "part-neg", "plural", "past", "neg-past"],
+      "patterns": ["olema", "conj-basic", "plural", "past", "neg-past"],
       "audio": "6b6399a385425c4e.mp3"
     },
     {
@@ -1527,8 +1523,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1582,8 +1578,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1607,16 +1603,20 @@
               "meaning": "cup"
             },
             {
-              "text": "dest",
-              "meaning": "from (plural)",
-              "label": ["pl", "el"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         }
       ],
       "patterns": [
         "conj-basic",
-        "present",
         "case-motion",
         "part-object",
         "plural",
@@ -1723,21 +1723,26 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "plural", "enne-parast", "past", "total-object"],
+      "patterns": ["conj-basic", "plural", "enne-parast", "past", "total-object"],
       "audio": "677c92511e0daadb.mp3"
     },
     {
       "id": "u06-l17-s20",
-      "et": "Kõht oli täis ja kõik olid rõõmsad.",
-      "en": "We were full and everyone was happy.",
+      "et": "Kõigil oli kõht täis ja kõik olid rõõmsad.",
+      "en": "Everyone was full and everyone was happy.",
       "words": [
         {
-          "text": "Kõht",
-          "base": "kõht",
+          "text": "Kõigil",
+          "base": "kõik",
           "parts": [
             {
-              "text": "Kõht",
-              "meaning": "stomach, tummy"
+              "text": "Kõigi",
+              "meaning": "all, everyone"
+            },
+            {
+              "text": "l",
+              "meaning": "on, (have)",
+              "label": ["pl", "ad"]
             }
           ]
         },
@@ -1753,6 +1758,16 @@
               "text": "i",
               "meaning": "he, she, it (past)",
               "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõht",
+          "base": "kõht",
+          "parts": [
+            {
+              "text": "kõht",
+              "meaning": "stomach, tummy"
             }
           ]
         },
@@ -1796,8 +1811,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1817,8 +1832,17 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "plural", "past", "indefinite", "experiencer"],
-      "audio": "a1a9ceae126632d4.mp3"
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "plural",
+        "past",
+        "indefinite",
+        "experiencer",
+        "plural-cases"
+      ],
+      "audio": "fdb48c6e5123b5e5.mp3"
     }
   ]
 }

@@ -341,7 +341,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "part-object", "mine-noun", "imperative"],
+      "patterns": ["olema", "part-object", "mine-noun", "imperative"],
       "audio": "fe7b31756ad4825f.mp3"
     },
     {
@@ -520,7 +520,6 @@
       "patterns": [
         "pronouns",
         "olema",
-        "present",
         "case-where",
         "case-motion",
         "part-neg",
@@ -737,7 +736,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -842,8 +841,8 @@
     },
     {
       "id": "u05-l12-s12",
-      "et": "Kassapidaja küsib, kas mul on kilekotti vaja.",
-      "en": "The cashier asks whether I need a plastic bag.",
+      "et": "Kassapidaja küsib: kas teil on kilekotti vaja?",
+      "en": "The cashier asks: do you need a plastic bag?",
       "words": [
         {
           "text": "Kassapidaja",
@@ -881,17 +880,17 @@
           ]
         },
         {
-          "text": "mul",
-          "base": "mina",
+          "text": "teil",
+          "base": "sina",
           "parts": [
             {
-              "text": "mu",
-              "meaning": "I, me"
+              "text": "tei",
+              "meaning": "you (plural, polite)"
             },
             {
               "text": "l",
               "meaning": "at",
-              "label": ["ad"]
+              "label": ["pl", "ad"]
             }
           ]
         },
@@ -929,8 +928,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "part-object", "mul-on", "vaja"],
-      "audio": "dda530d8a9056cfd.mp3"
+      "patterns": ["olema", "questions", "present", "part-object", "mul-on", "vaja"],
+      "audio": "84456d9a46e73d1d.mp3"
     },
     {
       "id": "u05-l12-s13",
@@ -943,7 +942,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -1367,7 +1366,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-motion", "pron-cases", "past", "total-object"],
+      "patterns": ["conj-basic", "case-motion", "pron-cases", "past", "total-object"],
       "audio": "c6d7ec7380d8c224.mp3"
     },
     {
@@ -1467,7 +1466,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "get"
+              "meaning": "can"
             },
             {
               "text": "n",
@@ -1699,7 +1698,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "numbers", "part-number", "short-illative", "past"],
+      "patterns": ["pronouns", "numbers", "part-number", "short-illative", "past"],
       "audio": "5c413002f27684a3.mp3"
     },
     {

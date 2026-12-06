@@ -310,9 +310,14 @@
               "meaning": "raspberry"
             },
             {
-              "text": "test",
-              "meaning": "from (plural)",
-              "label": ["pl", "el"]
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         },
@@ -335,9 +340,14 @@
               "meaning": "plum"
             },
             {
-              "text": "dest",
-              "meaning": "from (plural)",
-              "label": ["pl", "el"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         },
@@ -597,14 +607,19 @@
               "meaning": "piece"
             },
             {
-              "text": "deks",
-              "meaning": "into (plural)",
-              "label": ["pl", "tr"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ks",
+              "meaning": "into",
+              "label": ["tr"]
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "total-object", "imperative", "ks-for", "plural-cases"],
+      "patterns": ["conj-basic", "total-object", "imperative", "ks-for", "plural-cases"],
       "audio": "b2ee121c7a3f6d8f.mp3"
     },
     {

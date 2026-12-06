@@ -568,7 +568,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "total-object", "imperative"],
+      "patterns": ["conj-basic", "total-object", "imperative"],
       "audio": "bfbcfdb5eed902ea.mp3"
     },
     {
@@ -864,9 +864,14 @@
               "meaning": "potato"
             },
             {
-              "text": "tele",
-              "meaning": "onto (plural)",
-              "label": ["pl", "all"]
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "onto",
+              "label": ["all"]
             }
           ]
         },
@@ -1314,7 +1319,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object", "ga", "imperative"],
+      "patterns": ["conj-basic", "part-object", "ga", "imperative"],
       "audio": "b7d21541a089f4f7.mp3"
     },
     {
@@ -1651,7 +1656,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object", "ga", "imperative"],
+      "patterns": ["conj-basic", "part-object", "ga", "imperative"],
       "audio": "f0ed59ae665da521.mp3"
     }
   ]

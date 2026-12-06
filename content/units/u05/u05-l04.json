@@ -106,7 +106,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -194,7 +194,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -276,7 +276,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -358,7 +358,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -454,7 +454,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -585,7 +585,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -1039,7 +1039,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "as"
             }
           ]
         },
@@ -1126,7 +1126,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "as"
             }
           ]
         },
@@ -1237,7 +1237,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -1341,7 +1341,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -1720,8 +1720,8 @@
     },
     {
       "id": "u05-l04-s20",
-      "et": "Ma ostan turult rohkem õunu ja vähem leiba.",
-      "en": "I buy more apples and less bread at the market.",
+      "et": "Ma ostan turult rohkem õunu.",
+      "en": "I buy more apples at the market.",
       "words": [
         {
           "text": "Ma",
@@ -1783,18 +1783,57 @@
             },
             {
               "text": "u",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "plural", "part-plural", "part-amount"],
+      "audio": "1d700e5de2858fcd.mp3"
+    },
+    {
+      "id": "u05-l04-s21",
+      "et": "Ma ostan poest vähem leiba.",
+      "en": "I buy less bread at the shop.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
             }
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
+          "text": "ostan",
+          "base": "ostma",
           "parts": [
             {
-              "text": "ja",
-              "meaning": "and"
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poest",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         },
@@ -1820,20 +1859,12 @@
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "conj-basic",
-        "present",
-        "case-motion",
-        "plural",
-        "part-plural",
-        "part-amount"
-      ],
-      "audio": "b02290c7fc79759a.mp3"
+      "patterns": ["pronouns", "present", "case-motion", "part-amount"],
+      "audio": "38ab85edf680fd87.mp3"
     },
     {
-      "id": "u05-l04-s21",
-      "et": "Kas mul on ka soodustus? Jah, kümme protsenti.",
+      "id": "u05-l04-s22",
+      "et": "Kas ma saan ka soodustust? Jah, kümme protsenti.",
       "en": "Do I get a discount too? Yes, ten percent.",
       "words": [
         {
@@ -1847,29 +1878,27 @@
           ]
         },
         {
-          "text": "mul",
+          "text": "ma",
           "base": "mina",
           "parts": [
             {
-              "text": "mu",
-              "meaning": "I, me"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
+              "text": "ma",
+              "meaning": "I"
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "saan",
+          "base": "saama",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "saa",
+              "meaning": "get"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
             }
           ]
         },
@@ -1884,12 +1913,17 @@
           ]
         },
         {
-          "text": "soodustus",
+          "text": "soodustust",
           "base": "soodustus",
           "parts": [
             {
               "text": "soodustus",
               "meaning": "discount"
+            },
+            {
+              "text": "t",
+              "meaning": "(after an amount)",
+              "label": ["part"]
             }
           ]
         },
@@ -1925,11 +1959,11 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "mul-on", "numbers", "part-number"],
-      "audio": "62bcf821faa673aa.mp3"
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "numbers", "part-number"],
+      "audio": "14c37c5dfbda7713.mp3"
     },
     {
-      "id": "u05-l04-s22",
+      "id": "u05-l04-s23",
       "et": "Pensionäril on kakskümmend protsenti soodustust.",
       "en": "A pensioner gets a twenty percent discount.",
       "words": [
@@ -1998,7 +2032,7 @@
         }
       ],
       "patterns": ["olema", "case-where", "numbers", "part-number"],
-      "audio": "5ceb3e8267e73d70.mp3"
+      "audio": "1a55dff7fe7b9d93.mp3"
     }
   ]
 }

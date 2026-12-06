@@ -97,9 +97,14 @@
               "meaning": "egg"
             },
             {
-              "text": "dest",
-              "meaning": "from (plural)",
-              "label": ["pl", "el"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         },
@@ -249,9 +254,14 @@
               "meaning": "oat flake"
             },
             {
-              "text": "test",
-              "meaning": "from (plural)",
-              "label": ["pl", "el"]
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         }
@@ -1504,7 +1514,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-neg", "imperative"],
+      "patterns": ["pronouns", "part-neg", "imperative"],
       "audio": "112b50805edd0234.mp3"
     },
     {
@@ -1675,9 +1685,14 @@
               "meaning": "apple"
             },
             {
-              "text": "test",
-              "meaning": "from (plural)",
-              "label": ["pl", "el"]
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         },
@@ -1712,9 +1727,14 @@
               "meaning": "berry"
             },
             {
-              "text": "dest",
-              "meaning": "from (plural)",
-              "label": ["pl", "el"]
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         }

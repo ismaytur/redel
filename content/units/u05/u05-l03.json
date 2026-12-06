@@ -982,7 +982,7 @@
           "parts": [
             {
               "text": "teis",
-              "meaning": "second"
+              "meaning": "another (also: second)"
             },
             {
               "text": "t",
@@ -1934,8 +1934,8 @@
     },
     {
       "id": "u05-l03-s23",
-      "et": "Müüja mõõdab, mis suurus mul on.",
-      "en": "The shop assistant measures what size I am.",
+      "et": "Müüja mõõdab mind proovikabiinis.",
+      "en": "The shop assistant measures me in the fitting room.",
       "words": [
         {
           "text": "Müüja",
@@ -1963,55 +1963,35 @@
           ]
         },
         {
-          "text": "mis",
-          "base": "mis",
-          "parts": [
-            {
-              "text": "mis",
-              "meaning": "what"
-            }
-          ]
-        },
-        {
-          "text": "suurus",
-          "base": "suurus",
-          "parts": [
-            {
-              "text": "suurus",
-              "meaning": "size"
-            }
-          ]
-        },
-        {
-          "text": "mul",
+          "text": "mind",
           "base": "mina",
           "parts": [
             {
-              "text": "mu",
-              "meaning": "I, me"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "proovikabiinis",
+          "base": "proovikabiin",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "proovikabiini",
+              "meaning": "fitting room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "present", "mul-on", "person-words"],
-      "audio": "f60c06d20f7d7f5d.mp3"
+      "patterns": ["present", "case-where", "part-object", "person-words", "pron-cases"],
+      "audio": "07cefe74bafc3df1.mp3"
     },
     {
       "id": "u05-l03-s24",
@@ -2168,7 +2148,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "part-object", "past"],
+      "patterns": ["pronouns", "olema", "part-object", "past"],
       "audio": "c133b0496ce82e5f.mp3"
     }
   ]

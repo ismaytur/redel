@@ -354,7 +354,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "demonstratives", "past", "total-object"],
+      "patterns": ["pronouns", "demonstratives", "past", "total-object"],
       "audio": "8b176b2bea625bf6.mp3"
     },
     {
@@ -420,7 +420,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "past", "total-object"],
+      "patterns": ["pronouns", "past", "total-object"],
       "audio": "b51cafc4fbbda90d.mp3"
     },
     {
@@ -486,7 +486,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "past", "total-object"],
+      "patterns": ["pronouns", "past", "total-object"],
       "audio": "84414fb584f5e9d3.mp3"
     },
     {
@@ -546,7 +546,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "part-object", "past"],
+      "patterns": ["pronouns", "case-where", "part-object", "past"],
       "audio": "506a177710b9c1f6.mp3"
     },
     {
@@ -645,7 +645,6 @@
       "patterns": [
         "pronouns",
         "conj-basic",
-        "present",
         "case-where",
         "part-object",
         "demonstratives",
@@ -758,7 +757,6 @@
       "patterns": [
         "pronouns",
         "conj-basic",
-        "present",
         "case-where",
         "part-object",
         "plural",
@@ -889,7 +887,6 @@
       "patterns": [
         "pronouns",
         "conj-basic",
-        "present",
         "case-where",
         "part-neg",
         "plural",
@@ -975,7 +972,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "plural", "past", "total-object"],
+      "patterns": ["pronouns", "case-where", "plural", "past", "total-object"],
       "audio": "4f217232243a46db.mp3"
     },
     {
@@ -1094,16 +1091,7 @@
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "conj-basic",
-        "present",
-        "case-where",
-        "plural",
-        "ga",
-        "past",
-        "total-object"
-      ],
+      "patterns": ["pronouns", "conj-basic", "case-where", "plural", "ga", "past", "total-object"],
       "audio": "b1f708c7619f5cec.mp3"
     },
     {
@@ -1192,7 +1180,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "ga", "past"],
+      "patterns": ["pronouns", "case-where", "ga", "past"],
       "audio": "79915c713c504100.mp3"
     },
     {
@@ -1614,7 +1602,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion", "past", "total-object"],
+      "patterns": ["pronouns", "case-motion", "past", "total-object"],
       "audio": "452363e61de13fe2.mp3"
     },
     {
@@ -1685,7 +1673,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion", "past", "total-object"],
+      "patterns": ["pronouns", "case-motion", "past", "total-object"],
       "audio": "f05c9583b60151da.mp3"
     },
     {
@@ -1754,14 +1742,7 @@
           ]
         }
       ],
-      "patterns": [
-        "present",
-        "case-motion",
-        "short-illative",
-        "pron-cases",
-        "past",
-        "total-object"
-      ],
+      "patterns": ["case-motion", "short-illative", "pron-cases", "past", "total-object"],
       "audio": "1a4457c3129967d8.mp3"
     },
     {
@@ -1872,15 +1853,7 @@
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "olema",
-        "present",
-        "short-illative",
-        "particle-verbs",
-        "past",
-        "total-object"
-      ],
+      "patterns": ["pronouns", "olema", "short-illative", "particle-verbs", "past", "total-object"],
       "audio": "37726e39ff2afab4.mp3"
     }
   ]

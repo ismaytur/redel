@@ -280,7 +280,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion", "numbers", "part-number", "past"],
+      "patterns": ["pronouns", "case-motion", "numbers", "part-number", "past"],
       "audio": "29ded49df804b1b2.mp3"
     },
     {
@@ -525,7 +525,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "part-object", "past"],
+      "patterns": ["case-where", "part-object", "past"],
       "audio": "f3fda0145b829de3.mp3"
     },
     {
@@ -596,7 +596,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "past", "total-object"],
+      "patterns": ["conj-basic", "case-where", "past", "total-object"],
       "audio": "4f164c0228d96c58.mp3"
     },
     {
@@ -921,7 +921,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "how"
+              "meaning": "than"
             }
           ]
         },
@@ -1718,6 +1718,83 @@
       ],
       "patterns": ["olema", "case-where"],
       "audio": "cec82dcbab39a95e.mp3"
+    },
+    {
+      "id": "u05-l15-s25",
+      "et": "Täna on allahindlus, me maksame vähem!",
+      "en": "There's a sale today, we pay less!",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "allahindlus",
+          "base": "allahindlus",
+          "parts": [
+            {
+              "text": "allahindlus",
+              "meaning": "sale, discount"
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "maksame",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "pay"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "vähem",
+          "base": "vähem",
+          "parts": [
+            {
+              "text": "vähem",
+              "meaning": "less"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present"],
+      "audio": "0fb767f7becb0084.mp3"
     }
   ]
 }

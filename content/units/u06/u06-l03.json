@@ -169,7 +169,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "particle-verbs", "past", "total-object", "ara-done"],
+      "patterns": ["pronouns", "particle-verbs", "past", "total-object", "ara-done"],
       "audio": "0c93cf82fad8c67e.mp3"
     },
     {
@@ -224,7 +224,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "particle-verbs", "past", "total-object", "ara-done"],
+      "patterns": ["pronouns", "particle-verbs", "past", "total-object", "ara-done"],
       "audio": "7118d0f864907166.mp3"
     },
     {
@@ -300,15 +300,7 @@
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "conj-basic",
-        "present",
-        "particle-verbs",
-        "past",
-        "total-object",
-        "ara-done"
-      ],
+      "patterns": ["pronouns", "conj-basic", "particle-verbs", "past", "total-object", "ara-done"],
       "audio": "9b2b0acb8823d808.mp3"
     },
     {
@@ -360,7 +352,7 @@
           ]
         }
       ],
-      "patterns": ["present", "particle-verbs", "past", "total-object", "ara-done"],
+      "patterns": ["particle-verbs", "past", "total-object", "ara-done"],
       "audio": "43f961c823567808.mp3"
     },
     {
@@ -411,7 +403,7 @@
           ]
         }
       ],
-      "patterns": ["present", "oma", "particle-verbs", "total-object", "imperative", "ara-done"],
+      "patterns": ["oma", "particle-verbs", "total-object", "imperative", "ara-done"],
       "audio": "5c17415fee522031.mp3"
     },
     {
@@ -472,14 +464,7 @@
           ]
         }
       ],
-      "patterns": [
-        "conj-basic",
-        "present",
-        "particle-verbs",
-        "total-object",
-        "imperative",
-        "ara-done"
-      ],
+      "patterns": ["conj-basic", "particle-verbs", "total-object", "imperative", "ara-done"],
       "audio": "ec40695918736b32.mp3"
     },
     {
@@ -530,7 +515,7 @@
           ]
         }
       ],
-      "patterns": ["present", "oma", "particle-verbs", "total-object", "imperative", "ara-done"],
+      "patterns": ["oma", "particle-verbs", "total-object", "imperative", "ara-done"],
       "audio": "5de7400e0ddf6c2d.mp3"
     },
     {
@@ -603,7 +588,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "particle-verbs", "total-object", "imperative", "ara-done"],
+      "patterns": ["olema", "particle-verbs", "total-object", "imperative", "ara-done"],
       "audio": "ea93e30daf8e195b.mp3"
     },
     {
@@ -699,7 +684,6 @@
       "patterns": [
         "olema",
         "conj-basic",
-        "present",
         "particle-verbs",
         "total-object",
         "imperative",
@@ -800,7 +784,6 @@
       "patterns": [
         "olema",
         "conj-basic",
-        "present",
         "particle-verbs",
         "total-object",
         "imperative",
@@ -866,14 +849,7 @@
           ]
         }
       ],
-      "patterns": [
-        "conj-basic",
-        "present",
-        "particle-verbs",
-        "total-object",
-        "imperative",
-        "ara-done"
-      ],
+      "patterns": ["conj-basic", "particle-verbs", "total-object", "imperative", "ara-done"],
       "audio": "57008a295897fdbd.mp3"
     },
     {
@@ -961,15 +937,7 @@
           ]
         }
       ],
-      "patterns": [
-        "olema",
-        "present",
-        "plural",
-        "particle-verbs",
-        "total-object",
-        "imperative",
-        "ara-done"
-      ],
+      "patterns": ["olema", "plural", "particle-verbs", "total-object", "imperative", "ara-done"],
       "audio": "346b912cd5c1c8ab.mp3"
     },
     {
@@ -1062,8 +1030,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1285,7 +1253,6 @@
         "questions",
         "genitive-pron",
         "conj-basic",
-        "present",
         "plural",
         "particle-verbs",
         "past",
@@ -1357,7 +1324,6 @@
       "patterns": [
         "questions",
         "genitive-pron",
-        "present",
         "particle-verbs",
         "past",
         "total-object",
@@ -1459,7 +1425,6 @@
       "patterns": [
         "pronouns",
         "conj-basic",
-        "present",
         "plural",
         "particle-verbs",
         "past",
@@ -1563,7 +1528,6 @@
       "patterns": [
         "pronouns",
         "conj-basic",
-        "present",
         "plural",
         "particle-verbs",
         "past",

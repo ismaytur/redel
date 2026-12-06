@@ -62,7 +62,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "past"],
+      "patterns": ["pronouns", "case-where", "past"],
       "audio": "be81af689775e4fc.mp3"
     },
     {
@@ -216,7 +216,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -256,7 +256,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "past", "neg-past"],
+      "patterns": ["pronouns", "case-where", "past", "neg-past"],
       "audio": "9f5771be1941d343.mp3"
     },
     {
@@ -330,7 +330,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -370,7 +370,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "mas", "past", "neg-past"],
+      "patterns": ["pronouns", "mas", "past", "neg-past"],
       "audio": "c63da88fec1e9a42.mp3"
     },
     {
@@ -444,12 +444,12 @@
           "parts": [
             {
               "text": "Ammu",
-              "meaning": "long ago"
+              "meaning": "long ago, for a long time"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "past"],
+      "patterns": ["pronouns", "case-where", "past"],
       "audio": "0f8df79eb7613543.mp3"
     },
     {
@@ -527,12 +527,12 @@
           "parts": [
             {
               "text": "Ammu",
-              "meaning": "long ago"
+              "meaning": "long ago, for a long time"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "past"],
+      "patterns": ["pronouns", "case-where", "past"],
       "audio": "70555940d2630360.mp3"
     },
     {
@@ -637,7 +637,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "neg-verb", "past"],
+      "patterns": ["pronouns", "case-where", "neg-verb", "past"],
       "audio": "2e335fe2a2fe359c.mp3"
     },
     {
@@ -975,7 +975,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "present", "case-motion", "past", "neg-past"],
+      "patterns": ["pronouns", "questions", "case-motion", "past", "neg-past"],
       "audio": "16234211e82b936f.mp3"
     },
     {
@@ -1078,7 +1078,7 @@
             },
             {
               "text": "i",
-              "meaning": "(after palju, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -1088,7 +1088,6 @@
         "pronouns",
         "olema",
         "questions",
-        "present",
         "case-where",
         "part-object",
         "plural",
@@ -1099,8 +1098,8 @@
     },
     {
       "id": "u04-l06-s12",
-      "et": "Jah, pidu oli lõbus, seltskond oli tore. Kahju!",
-      "en": "Yes, the party was fun, the company was nice. What a pity!",
+      "et": "Jah, pidu oli väga lõbus!",
+      "en": "Yes, the party was great fun!",
       "words": [
         {
           "text": "Jah",
@@ -1138,6 +1137,16 @@
           ]
         },
         {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
           "text": "lõbus",
           "base": "lõbus",
           "parts": [
@@ -1146,55 +1155,10 @@
               "meaning": "fun"
             }
           ]
-        },
-        {
-          "text": "seltskond",
-          "base": "seltskond",
-          "parts": [
-            {
-              "text": "seltskond",
-              "meaning": "company (people)"
-            }
-          ]
-        },
-        {
-          "text": "oli",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
-            }
-          ]
-        },
-        {
-          "text": "tore",
-          "base": "tore",
-          "parts": [
-            {
-              "text": "tore",
-              "meaning": "nice, great"
-            }
-          ]
-        },
-        {
-          "text": "Kahju",
-          "base": "kahju",
-          "parts": [
-            {
-              "text": "Kahju",
-              "meaning": "pity"
-            }
-          ]
         }
       ],
       "patterns": ["olema", "past"],
-      "audio": "30019fc8cb61df02.mp3"
+      "audio": "e53d48a117997456.mp3"
     },
     {
       "id": "u04-l06-s13",
@@ -1291,11 +1255,125 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion", "part-neg", "past", "neg-past"],
+      "patterns": ["pronouns", "case-motion", "part-neg", "past", "neg-past"],
       "audio": "296f57e7de3d7cd2.mp3"
     },
     {
       "id": "u04-l06-s14",
+      "et": "Peol oli tore seltskond, aga sind ei olnud.",
+      "en": "The party had nice company, but you weren't there.",
+      "words": [
+        {
+          "text": "Peol",
+          "base": "pidu",
+          "parts": [
+            {
+              "text": "Peo",
+              "meaning": "party"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        },
+        {
+          "text": "seltskond",
+          "base": "seltskond",
+          "parts": [
+            {
+              "text": "seltskond",
+              "meaning": "company (people)"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-neg",
+        "pron-cases",
+        "past",
+        "neg-past"
+      ],
+      "audio": "d49a5bb691ccf60e.mp3"
+    },
+    {
+      "id": "u04-l06-s15",
       "et": "Peeter ei mänginud möödunud nädalal võrkpalli, sest ta oli tööl.",
       "en": "Peeter didn't play volleyball last week because he was at work.",
       "words": [
@@ -1432,10 +1510,10 @@
         "past",
         "neg-past"
       ],
-      "audio": "345cbb33145da23e.mp3"
+      "audio": "de32a109293c4ff6.mp3"
     },
     {
-      "id": "u04-l06-s15",
+      "id": "u04-l06-s16",
       "et": "Meie meeskond ei mänginud eile hästi, fännid olid kurvad.",
       "en": "Our team didn't play well yesterday, the fans were sad.",
       "words": [
@@ -1530,8 +1608,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1552,189 +1630,10 @@
         }
       ],
       "patterns": ["olema", "genitive-pron", "plural", "past", "neg-past"],
-      "audio": "a7f4ebca446f5610.mp3"
-    },
-    {
-      "id": "u04-l06-s16",
-      "et": "Meie meeskond ei võitnud? Kahju! Ma ei usu!",
-      "en": "Our team didn't win? What a pity! I can't believe it!",
-      "words": [
-        {
-          "text": "Meie",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Meie",
-              "meaning": "our",
-              "label": ["pl", "gen"]
-            }
-          ]
-        },
-        {
-          "text": "meeskond",
-          "base": "meeskond",
-          "parts": [
-            {
-              "text": "meeskond",
-              "meaning": "team"
-            }
-          ]
-        },
-        {
-          "text": "ei",
-          "base": "ei",
-          "parts": [
-            {
-              "text": "ei",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "võitnud",
-          "base": "võitma",
-          "parts": [
-            {
-              "text": "võit",
-              "meaning": "win"
-            },
-            {
-              "text": "nud",
-              "meaning": "(past, after ei)",
-              "label": ["nud"]
-            }
-          ]
-        },
-        {
-          "text": "Kahju",
-          "base": "kahju",
-          "parts": [
-            {
-              "text": "Kahju",
-              "meaning": "pity"
-            }
-          ]
-        },
-        {
-          "text": "Ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "ei",
-          "base": "ei",
-          "parts": [
-            {
-              "text": "ei",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "usu",
-          "base": "uskuma",
-          "parts": [
-            {
-              "text": "usu",
-              "meaning": "believe",
-              "label": ["neg"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "genitive-pron", "neg-verb", "neg-past"],
-      "audio": "d796273c0babd571.mp3"
+      "audio": "d18fe4a2c6cb1a54.mp3"
     },
     {
       "id": "u04-l06-s17",
-      "et": "Peeter on meie meeskonnas hea mängija.",
-      "en": "Peeter is a good player in our team.",
-      "words": [
-        {
-          "text": "Peeter",
-          "base": "Peeter",
-          "name": true,
-          "parts": [
-            {
-              "text": "Peeter",
-              "meaning": "Peeter"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "meie",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "meie",
-              "meaning": "our",
-              "label": ["pl", "gen"]
-            }
-          ]
-        },
-        {
-          "text": "meeskonnas",
-          "base": "meeskond",
-          "parts": [
-            {
-              "text": "meeskonna",
-              "meaning": "team"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        },
-        {
-          "text": "hea",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "hea",
-              "meaning": "good"
-            }
-          ]
-        },
-        {
-          "text": "mängija",
-          "base": "mängija",
-          "parts": [
-            {
-              "text": "mängi",
-              "meaning": "play"
-            },
-            {
-              "text": "ja",
-              "meaning": "one who"
-            }
-          ],
-          "note": "mängi-ja = player"
-        }
-      ],
-      "patterns": ["olema", "genitive-pron", "case-where"],
-      "audio": "1395885668ceab8e.mp3"
-    },
-    {
-      "id": "u04-l06-s18",
       "et": "Kas teie meeskond võitis möödunud nädalal? Ei, me ei võitnud.",
       "en": "Did your team win last week? No, we didn't.",
       "words": [
@@ -1815,7 +1714,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -1856,11 +1755,247 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "genitive-pron", "present", "time-l", "past", "neg-past"],
-      "audio": "5b66a344211c66a7.mp3"
+      "patterns": ["pronouns", "genitive-pron", "time-l", "past", "neg-past"],
+      "audio": "c110a540b20bcbd9.mp3"
+    },
+    {
+      "id": "u04-l06-s18",
+      "et": "Meie meeskond ei võitnud? Kahju!",
+      "en": "Our team didn't win? What a pity!",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeskond",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskond",
+              "meaning": "team"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "võitnud",
+          "base": "võitma",
+          "parts": [
+            {
+              "text": "võit",
+              "meaning": "win"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "Kahju",
+          "base": "kahju",
+          "parts": [
+            {
+              "text": "Kahju",
+              "meaning": "pity"
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "neg-past"],
+      "audio": "cc4b82737a9014c5.mp3"
     },
     {
       "id": "u04-l06-s19",
+      "et": "Peeter ei tulnud trenni? Ma ei usu!",
+      "en": "Peeter didn't come to training? I don't believe it!",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tulnud",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "trenni",
+          "base": "trenn",
+          "parts": [
+            {
+              "text": "trenni",
+              "meaning": "to training",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "usu",
+          "base": "uskuma",
+          "parts": [
+            {
+              "text": "usu",
+              "meaning": "believe",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "short-illative", "neg-past"],
+      "audio": "2123f37e25731a8b.mp3"
+    },
+    {
+      "id": "u04-l06-s20",
+      "et": "Peeter on meie meeskonnas hea mängija.",
+      "en": "Peeter is a good player in our team.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeskonnas",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskonna",
+              "meaning": "team"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "mängija",
+          "base": "mängija",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "ja",
+              "meaning": "one who"
+            }
+          ],
+          "note": "mängi-ja = player"
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where"],
+      "audio": "0ed6823d02b0cd8e.mp3"
+    },
+    {
+      "id": "u04-l06-s21",
       "et": "Kas sa nägid eile mängu? Ei, ma ei näinud.",
       "en": "Did you see the game yesterday? No, I didn't.",
       "words": [
@@ -1926,7 +2061,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -1963,11 +2098,11 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-neg", "past", "neg-past"],
-      "audio": "d02e883cc17cef13.mp3"
+      "patterns": ["pronouns", "part-neg", "past", "neg-past"],
+      "audio": "154ec746ee90d106.mp3"
     },
     {
-      "id": "u04-l06-s20",
+      "id": "u04-l06-s22",
       "et": "Kas võistlus oli põnev? Ei, see ei olnud.",
       "en": "Was the competition exciting? No, it wasn't.",
       "words": [
@@ -2022,7 +2157,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -2063,10 +2198,10 @@
         }
       ],
       "patterns": ["olema", "past", "neg-past"],
-      "audio": "62dc0a3158ee5b87.mp3"
+      "audio": "1f8b42702fa68510.mp3"
     },
     {
-      "id": "u04-l06-s21",
+      "id": "u04-l06-s23",
       "et": "Kas fännid olid rõõmsad? Ei, nad olid kurvad.",
       "en": "Were the fans happy? No, they were sad.",
       "words": [
@@ -2105,8 +2240,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -2131,7 +2266,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -2157,8 +2292,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -2179,7 +2314,7 @@
         }
       ],
       "patterns": ["pronouns", "olema", "plural", "past"],
-      "audio": "2ef89e19088ad677.mp3"
+      "audio": "a5a6e04701ae5786.mp3"
     }
   ]
 }

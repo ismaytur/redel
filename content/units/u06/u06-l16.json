@@ -351,7 +351,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-motion", "part-object", "person-words", "past"],
+      "patterns": ["case-motion", "part-object", "person-words", "past"],
       "audio": "89e3c3b075d0c667.mp3"
     },
     {
@@ -1071,7 +1071,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-neg", "imperative"],
+      "patterns": ["pronouns", "part-neg", "imperative"],
       "audio": "02bb0a439d97b88f.mp3"
     },
     {
@@ -1284,9 +1284,14 @@
               "meaning": "chip (fried potato)"
             },
             {
-              "text": "tega",
-              "meaning": "with (plural)",
-              "label": ["pl", "kom"]
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         },
@@ -1384,7 +1389,7 @@
           ]
         }
       ],
-      "patterns": ["present", "short-illative", "total-object", "imperative"],
+      "patterns": ["short-illative", "total-object", "imperative"],
       "audio": "51914cbc98cd1cbb.mp3"
     },
     {

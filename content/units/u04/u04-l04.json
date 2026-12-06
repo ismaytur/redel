@@ -958,7 +958,7 @@
           "parts": [
             {
               "text": "ammu",
-              "meaning": "long ago"
+              "meaning": "long ago, for a long time"
             }
           ]
         }
@@ -1073,7 +1073,7 @@
     {
       "id": "u04-l04-s11",
       "et": "Palju õnne! Mul on hea meel sind näha!",
-      "en": "Happy birthday! I'm glad to see you!",
+      "en": "Congratulations! I'm glad to see you!",
       "words": [
         {
           "text": "Palju",
@@ -1337,7 +1337,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
@@ -1389,7 +1389,7 @@
           ]
         }
       ],
-      "patterns": ["present", "part-neg", "pron-cases"],
+      "patterns": ["present", "part-object", "pron-cases"],
       "audio": "24f4b1afcf481f27.mp3"
     },
     {
@@ -1426,7 +1426,8 @@
           "parts": [
             {
               "text": "Anna",
-              "meaning": "Anna"
+              "meaning": "Anna's",
+              "label": ["gen"]
             }
           ]
         },
@@ -2262,6 +2263,105 @@
         "st-about"
       ],
       "audio": "75ec99ed764e876f.mp3"
+    },
+    {
+      "id": "u04-l04-s23",
+      "et": "Millest sa mõtled? Ma mõtlen oma hobist.",
+      "en": "What are you thinking about? I'm thinking about my hobby.",
+      "words": [
+        {
+          "text": "Millest",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mille",
+              "meaning": "what"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "mõtled",
+          "base": "mõtlema",
+          "parts": [
+            {
+              "text": "mõtle",
+              "meaning": "think"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mõtlen",
+          "base": "mõtlema",
+          "parts": [
+            {
+              "text": "mõtle",
+              "meaning": "think"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "hobist",
+          "base": "hobi",
+          "parts": [
+            {
+              "text": "hobi",
+              "meaning": "hobby"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "oma", "q-cases", "st-about"],
+      "audio": "10def87c3a90565a.mp3"
     }
   ]
 }

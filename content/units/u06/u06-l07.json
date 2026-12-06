@@ -79,7 +79,7 @@
           ]
         }
       ],
-      "patterns": ["compounds", "conj-basic", "present", "part-object", "past", "ks-for"],
+      "patterns": ["compounds", "conj-basic", "part-object", "past", "ks-for"],
       "audio": "def71061126ad2f2.mp3"
     },
     {
@@ -139,7 +139,7 @@
           ]
         }
       ],
-      "patterns": ["compounds", "present", "part-object", "past", "ks-for"],
+      "patterns": ["compounds", "part-object", "past", "ks-for"],
       "audio": "bae24be018202ac0.mp3"
     },
     {
@@ -232,7 +232,6 @@
       ],
       "patterns": [
         "conj-basic",
-        "present",
         "demonstratives",
         "particle-verbs",
         "past",
@@ -293,7 +292,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "past"],
+      "patterns": ["pronouns", "part-object", "past"],
       "audio": "102375c9fdd146b0.mp3"
     },
     {
@@ -363,7 +362,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural", "past"],
+      "patterns": ["conj-basic", "part-object", "plural", "part-plural", "past"],
       "audio": "a3dd8627e9a9f023.mp3"
     },
     {
@@ -443,7 +442,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-motion", "time-l", "past", "total-object", "ks-for"],
+      "patterns": ["case-motion", "time-l", "past", "total-object", "ks-for"],
       "audio": "067e747069c2ce51.mp3"
     },
     {
@@ -543,7 +542,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "q-cases", "past", "ks-for"],
+      "patterns": ["pronouns", "part-object", "q-cases", "past", "ks-for"],
       "audio": "76a0a4b5ecd9bb08.mp3"
     },
     {
@@ -642,7 +641,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "q-cases", "past"],
+      "patterns": ["pronouns", "part-object", "q-cases", "past"],
       "audio": "3cf89b60f1b505ed.mp3"
     },
     {
@@ -737,7 +736,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-neg", "past", "neg-past"],
+      "patterns": ["pronouns", "part-neg", "past", "neg-past"],
       "audio": "461171eb67c64715.mp3"
     },
     {
@@ -980,7 +979,7 @@
             },
             {
               "text": "tt",
-              "meaning": "(after an amount)",
+              "meaning": "(some)",
               "label": ["part"]
             }
           ]
@@ -1026,13 +1025,13 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "mul-on", "past", "part-amount", "experiencer"],
+      "patterns": ["pronouns", "olema", "mul-on", "past", "part-amount", "experiencer"],
       "audio": "e7888acaa660aae2.mp3"
     },
     {
       "id": "u06-l07-s13",
-      "et": "Mida ema palus tuua? Leiba ja piima.",
-      "en": "What did mum ask to bring? Bread and milk.",
+      "et": "Mida palub naine tuua? Leiba ja piima.",
+      "en": "What does the woman ask to bring? Bread and milk.",
       "words": [
         {
           "text": "Mida",
@@ -1050,27 +1049,27 @@
           ]
         },
         {
-          "text": "ema",
-          "base": "ema",
-          "parts": [
-            {
-              "text": "ema",
-              "meaning": "mother"
-            }
-          ]
-        },
-        {
-          "text": "palus",
+          "text": "palub",
           "base": "paluma",
           "parts": [
             {
               "text": "palu",
-              "meaning": "ask (for)"
+              "meaning": "ask"
             },
             {
-              "text": "s",
-              "meaning": "he, she (past)",
-              "label": ["past", "3sg"]
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "naine",
+          "base": "naine",
+          "parts": [
+            {
+              "text": "naine",
+              "meaning": "woman, wife"
             }
           ]
         },
@@ -1119,12 +1118,12 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object", "q-cases", "da-inf", "past"],
-      "audio": "44a9749428b9e1c2.mp3"
+      "patterns": ["conj-basic", "present", "part-object", "q-cases", "da-inf"],
+      "audio": "780c23a896391e07.mp3"
     },
     {
       "id": "u06-l07-s14",
-      "et": "Ema palus mul tuua leiba, piima ja mune.",
+      "et": "Ema palus mind tuua leiba, piima ja mune.",
       "en": "Mum asked me to bring bread, milk and eggs.",
       "words": [
         {
@@ -1153,17 +1152,14 @@
           ]
         },
         {
-          "text": "mul",
+          "text": "mind",
           "base": "mina",
           "parts": [
             {
-              "text": "mu",
-              "meaning": "I, me"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
             }
           ]
         },
@@ -1229,14 +1225,14 @@
       ],
       "patterns": [
         "conj-basic",
-        "present",
         "part-object",
         "plural",
         "da-inf",
         "part-plural",
+        "pron-cases",
         "past"
       ],
-      "audio": "7c7d699c359b7209.mp3"
+      "audio": "ce7e329b52fbaa4a.mp3"
     },
     {
       "id": "u06-l07-s15",
@@ -1300,8 +1296,8 @@
           "parts": [
             {
               "text": "piima",
-              "meaning": "milk",
-              "label": ["part"]
+              "meaning": "milk (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1331,16 +1327,7 @@
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "conj-basic",
-        "present",
-        "case-motion",
-        "part-object",
-        "plural",
-        "past",
-        "total-object"
-      ],
+      "patterns": ["pronouns", "conj-basic", "case-motion", "plural", "past", "total-object"],
       "audio": "59ed939b6f431793.mp3"
     },
     {
@@ -1462,7 +1449,6 @@
       "patterns": [
         "pronouns",
         "conj-basic",
-        "present",
         "case-where",
         "case-motion",
         "plural",
@@ -1474,7 +1460,7 @@
     {
       "id": "u06-l07-s17",
       "et": "Ma tegin kotlette ja kastet.",
-      "en": "I made meatballs and sauce.",
+      "en": "I made cutlets and sauce.",
       "words": [
         {
           "text": "Ma",
@@ -1507,7 +1493,7 @@
           "parts": [
             {
               "text": "kotlett",
-              "meaning": "meatball"
+              "meaning": "cutlet"
             },
             {
               "text": "e",
@@ -1542,21 +1528,13 @@
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "conj-basic",
-        "present",
-        "part-object",
-        "plural",
-        "part-plural",
-        "past"
-      ],
+      "patterns": ["pronouns", "conj-basic", "part-object", "plural", "part-plural", "past"],
       "audio": "7108a23ba6213855.mp3"
     },
     {
       "id": "u06-l07-s18",
       "et": "Kaste oli natuke soolane, aga kotletid olid maitsvad.",
-      "en": "The sauce was a bit salty, but the meatballs were tasty.",
+      "en": "The sauce was a bit salty, but the cutlets were tasty.",
       "words": [
         {
           "text": "Kaste",
@@ -1619,7 +1597,7 @@
           "parts": [
             {
               "text": "kotleti",
-              "meaning": "meatball"
+              "meaning": "cutlet"
             },
             {
               "text": "d",
@@ -1638,8 +1616,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1665,7 +1643,7 @@
     {
       "id": "u06-l07-s19",
       "et": "Kotletid ja kaste olid hea maitsega, toit oli kuum.",
-      "en": "The meatballs and the sauce tasted good, the food was hot.",
+      "en": "The cutlets and the sauce tasted good, the food was hot.",
       "words": [
         {
           "text": "Kotletid",
@@ -1712,8 +1690,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1878,7 +1856,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "past"],
+      "patterns": ["pronouns", "olema", "past"],
       "audio": "f2a2e1b3b0f76aaa.mp3"
     }
   ]
