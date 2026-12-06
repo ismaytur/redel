@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/preact";
+import { cleanup, render, screen, within } from "@testing-library/preact";
 import { afterEach, describe, expect, it } from "vitest";
 import { App } from "./App";
 import { SCREENS, screenFromHash } from "./screens";
@@ -11,7 +11,9 @@ afterEach(() => {
 describe("app shell", () => {
   it("bottom navigation offers Today, Patterns, Exam and Progress, in that order", () => {
     render(<App />);
-    const links = screen.getAllByRole("link").map((a) => a.textContent);
+    const links = within(screen.getByRole("navigation"))
+      .getAllByRole("link")
+      .map((a) => a.textContent);
     expect(links).toEqual(["Today", "Patterns", "Exam", "Progress"]);
   });
 
@@ -31,5 +33,12 @@ describe("app shell", () => {
 
   it("an unknown hash opens Today", () => {
     expect(screenFromHash("#/nowhere")).toBe("today");
+  });
+});
+
+describe("settings", () => {
+  it("is reached from Today, not from the bottom navigation, and opens from its hash", () => {
+    expect(screenFromHash("#/settings")).toBe("settings");
+    expect(SCREENS.map((s) => s.id)).not.toContain("settings");
   });
 });

@@ -17,5 +17,5 @@ export const RECALL_FROM_BOX = 4;
 export const AGAIN_GAP = 3;
 
 /** New sentences per day until the learner changes it in Settings, and the range allowed. */
-export const DEFAULT_NEW_PER_DAY = 10;
+export const DEFAULT_NEW_PER_DAY = 15;
 export const MAX_NEW_PER_DAY = 50;

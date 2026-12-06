@@ -7,6 +7,7 @@ import {
   recordAnswer,
   recordMock,
   recordTime,
+  resetProgress,
   todayCards,
 } from "./record";
 import { emptyProgress } from "./schema";
@@ -88,5 +89,24 @@ describe("settings, flags and mocks", () => {
   it("a mock result is kept as given", () => {
     const result = { id: "m1", at: nine.toISOString(), paper: "mock-1", scores: { reading: 20 } };
     expect(recordMock(emptyProgress(), result).mocks).toEqual([result]);
+  });
+});
+
+describe("resetting progress", () => {
+  it("wipes schedules, history, flags and mocks but keeps the settings", () => {
+    let p = recordAnswer(emptyProgress(), "s1", "good", nine, "phone");
+    p = flagSentence(p, "s1", "odd", nine);
+    p = changeSetting(p, "newPerDay", 7, nine);
+    const reset = resetProgress(p);
+    expect(reset.schedules).toEqual({});
+    expect(reset.log).toEqual({});
+    expect(reset.flags).toEqual([]);
+    expect(reset.settings.newPerDay.value).toBe(7);
+  });
+});
+
+describe("defaults", () => {
+  it("a new learner gets 15 new sentences a day", () => {
+    expect(emptyProgress().settings.newPerDay.value).toBe(15);
   });
 });

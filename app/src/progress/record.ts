@@ -1,7 +1,13 @@
 import { localDate, type LocalDate } from "../srs/days";
 import { grade, type Grade } from "../srs/schedule";
 import { planToday, type Card, type CurriculumSentence } from "../srs/today";
-import type { DayCounts, MockResult, Progress, Settings } from "./schema";
+import {
+  emptyProgress,
+  type DayCounts,
+  type MockResult,
+  type Progress,
+  type Settings,
+} from "./schema";
 
 const ZERO: DayCounts = { reviews: 0, new: 0, seconds: 0 };
 
@@ -96,4 +102,9 @@ export function flagSentence(
 /** Progress with a mock exam result added. */
 export function recordMock(progress: Progress, result: MockResult): Progress {
   return { ...progress, mocks: [...progress.mocks, result] };
+}
+
+/** Progress with everything learned wiped, the settings kept: schedules, history, flags, mocks. */
+export function resetProgress(progress: Progress): Progress {
+  return { ...emptyProgress(), settings: progress.settings };
 }

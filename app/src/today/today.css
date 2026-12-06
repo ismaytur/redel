@@ -1,0 +1,64 @@
+/* Today: the home, the session around the card, the summary. */
+.today {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.today h1 {
+  margin: 0;
+}
+
+.today-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.today-head h1 {
+  margin: 0;
+}
+
+.today-settings {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch);
+  padding: 0 var(--space-2);
+  color: var(--accent);
+}
+
+.today-streak,
+.today-plan {
+  margin: 0;
+}
+
+.today-streak strong {
+  font-size: var(--text-big);
+}
+
+.today-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+}
+
+.today-counts strong {
+  color: var(--text);
+  font-size: 1.25rem;
+}
+
+.today-progress {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.today-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

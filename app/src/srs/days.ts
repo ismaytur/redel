@@ -26,3 +26,14 @@ export function daysBetween(from: LocalDate, to: LocalDate): number {
   };
   return Math.round((ms(to) - ms(from)) / 86_400_000);
 }
+
+/** The date `months` after `date`, by the calendar; a day the month lacks becomes its last day. */
+export function addMonths(date: LocalDate, months: number): LocalDate {
+  const [y, m, d] = date.split("-").map(Number);
+  if (y === undefined || m === undefined || d === undefined) throw new Error(`not a date: ${date}`);
+  const index = y * 12 + (m - 1) + months;
+  const year = Math.floor(index / 12);
+  const month = index - year * 12;
+  const lastDay = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
+  return `${pad(year, 4)}-${pad(month + 1)}-${pad(Math.min(d, lastDay))}`;
+}

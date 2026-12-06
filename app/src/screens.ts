@@ -5,10 +5,13 @@ export const SCREENS = [
   { id: "progress", label: "Progress" },
 ] as const;
 
-export type ScreenId = (typeof SCREENS)[number]["id"];
+/** Settings is reached from Today, not from the bottom navigation. */
+export const SETTINGS_SCREEN = { id: "settings", label: "Settings" } as const;
+
+export type ScreenId = (typeof SCREENS)[number]["id"] | typeof SETTINGS_SCREEN.id;
 
 /** The screen a location hash names (`#/patterns/case-where` names Patterns); Today when none. */
 export function screenFromHash(hash: string): ScreenId {
   const id = hash.replace(/^#\/?/, "").split("/")[0];
-  return SCREENS.find((s) => s.id === id)?.id ?? "today";
+  return [...SCREENS, SETTINGS_SCREEN].find((s) => s.id === id)?.id ?? "today";
 }

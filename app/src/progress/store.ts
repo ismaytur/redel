@@ -55,3 +55,10 @@ export function deviceId(storage: KeyValueStorage, makeId: () => string): string
   storage.setItem(DEVICE_KEY, id);
   return id;
 }
+
+/** Stores progress as it is, without merging the stored copy in: for a reset, which merging would undo. */
+export function replaceProgress(storage: KeyValueStorage, progress: Progress): Progress {
+  const valid = checkProgress(progress);
+  storage.setItem(PROGRESS_KEY, JSON.stringify(valid));
+  return valid;
+}

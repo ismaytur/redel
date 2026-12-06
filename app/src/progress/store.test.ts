@@ -8,6 +8,7 @@ import {
   UNREADABLE_PREFIX,
   deviceId,
   loadProgress,
+  replaceProgress,
   saveProgress,
   type KeyValueStorage,
 } from "./store";
@@ -157,5 +158,22 @@ describe("export and import", () => {
 
   it("a file that is not Redel progress is refused", () => {
     expect(() => importProgress(emptyProgress(), '{"hello": 1}')).toThrow(/not a Redel/);
+  });
+});
+
+describe("replacing progress", () => {
+  it("stores the given progress without merging the stored copy back in", () => {
+    const storage = memoryStorage();
+    saveProgress(storage, recordAnswer(emptyProgress(), "s1", "good", nine, "phone"), nine);
+    replaceProgress(storage, emptyProgress());
+    expect(loadProgress(storage, nine).progress.schedules).toEqual({});
+  });
+
+  it("refuses progress that would not load back and keeps the stored copy", () => {
+    const storage = memoryStorage();
+    saveProgress(storage, recordAnswer(emptyProgress(), "s1", "good", nine, "phone"), nine);
+    const bad = changeSetting(emptyProgress(), "newPerDay", 60, nine);
+    expect(() => replaceProgress(storage, bad)).toThrow(ProgressError);
+    expect(Object.keys(loadProgress(storage, nine).progress.schedules)).toEqual(["s1"]);
   });
 });
