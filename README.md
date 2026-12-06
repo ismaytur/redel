@@ -7,6 +7,7 @@ format.
 - What it is and isn't: `docs/product.md`
 - The exam: `docs/exam.md`
 - The content format and its check: `docs/content.md`
+- Scheduling and stored progress: `docs/progress.md`
 - How work is done: `CLAUDE.md`
 
 ## Setup

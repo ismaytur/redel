@@ -14,22 +14,23 @@ concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
 
-# `./redel` puts the tools and caches here; mise-action installs mise and the pinned tools into
-# the same folder. Each action is pinned by its commit (a tag can be moved), its version beside it.
-env:
-  REDEL_TOOLS: ${{ github.workspace }}/../redel-tools
-  REDEL_CACHE: ${{ github.workspace }}/../redel-cache
-  MISE_TRUSTED_CONFIG_PATHS: ${{ github.workspace }}
-
+# Each action is pinned by its commit (a tag can be moved), its version beside it.
 jobs:
   check:
     name: Install and check
     runs-on: ubuntu-24.04
+    env:
+      MISE_TRUSTED_CONFIG_PATHS: ${{ github.workspace }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0 # the whole history: gitleaks scans every commit
           persist-credentials: false
+      # `./redel` puts the tools and caches here; mise-action installs mise and the pinned tools
+      # into the same folder. Absolute, outside the checkout: mise-action's cache refuses '..'.
+      - run: |
+          echo "REDEL_TOOLS=$RUNNER_TEMP/redel-tools" >> "$GITHUB_ENV"
+          echo "REDEL_CACHE=$RUNNER_TEMP/redel-cache" >> "$GITHUB_ENV"
       - uses: jdx/mise-action@08ae2a091c038e1e05ec6f5115dc5c69d5a2a6b8 # v5.1.2
         with:
           version: 2026.11.15 # the mise this was tested with

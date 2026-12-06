@@ -1,0 +1,17 @@
+/** A calendar day in the learner's local time zone, written YYYY-MM-DD. */
+export type LocalDate = string;
+
+const pad = (n: number, width = 2) => String(n).padStart(width, "0");
+
+/** The local calendar date of an instant: a day ends at the learner's midnight, not UTC's. */
+export function localDate(now: Date): LocalDate {
+  return `${pad(now.getFullYear(), 4)}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+
+/** The date `days` after `date`, by the calendar (no clock time, so no daylight-saving jumps). */
+export function addDays(date: LocalDate, days: number): LocalDate {
+  const [y, m, d] = date.split("-").map(Number);
+  if (y === undefined || m === undefined || d === undefined) throw new Error(`not a date: ${date}`);
+  const t = new Date(Date.UTC(y, m - 1, d + days));
+  return `${pad(t.getUTCFullYear(), 4)}-${pad(t.getUTCMonth() + 1)}-${pad(t.getUTCDate())}`;
+}
