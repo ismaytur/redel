@@ -1,0 +1,76 @@
+/* Progress: the figures, the bars, the flagged list. */
+.progress-view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.progress-view h1,
+.progress-view h2,
+.progress-view p {
+  margin: 0;
+}
+
+.progress-view h2 {
+  font-size: 1.1rem;
+  margin-bottom: var(--space-2);
+}
+
+.figures,
+.units,
+.flagged {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.figures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  color: var(--muted);
+}
+
+.figures strong {
+  color: var(--text);
+  font-size: var(--text-big);
+}
+
+.units li {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr 5rem;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch);
+}
+
+.unit-count {
+  text-align: right;
+  color: var(--muted);
+}
+
+.bar {
+  height: 10px;
+  border-radius: 5px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: var(--accent);
+}
+
+.flagged li {
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.flag-et {
+  font-weight: 600;
+}
+
+.flag-en,
+.flag-note {
+  color: var(--muted);
+}

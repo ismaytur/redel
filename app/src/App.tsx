@@ -4,6 +4,7 @@ import type { Curriculum } from "./content/load";
 import type { KeyValueStorage } from "./progress/store";
 import { deviceId } from "./progress/store";
 import { SETTINGS_SCREEN, SCREENS, screenFromHash, type ScreenId } from "./screens";
+import { ProgressScreen } from "./progress-view/ProgressScreen";
 import { SettingsScreen } from "./settings/SettingsScreen";
 import { TodayScreen } from "./today/TodayScreen";
 import { useProgress, type Clock } from "./useProgress";
@@ -61,7 +62,10 @@ export function App({
             reset={handle.reset}
           />
         )}
-        {screen !== "today" && screen !== "settings" && (
+        {screen === "progress" && (
+          <ProgressScreen progress={handle.progress} curriculum={content} clock={clock} />
+        )}
+        {screen !== "today" && screen !== "settings" && screen !== "progress" && (
           <>
             <h1>{current.label}</h1>
             <p class="empty">Nothing here yet.</p>
