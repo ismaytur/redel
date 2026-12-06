@@ -1,0 +1,267 @@
+{
+  "patterns": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "patterns": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+            "title": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            "explanation": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            "kind": {
+              "type": "string",
+              "enum": ["P", "R"],
+              "description": "P: produced (Recall); R: recognised only."
+            },
+            "ladder": {
+              "type": "string",
+              "pattern": "^u\\d{2}-l\\d{2}$",
+              "description": "The ladder that introduces it."
+            }
+          },
+          "required": ["id", "title", "explanation", "kind", "ladder"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["patterns"],
+    "additionalProperties": false
+  },
+  "unit": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "id": { "type": "string", "pattern": "^u\\d{2}$" },
+      "title": {
+        "type": "string",
+        "pattern": "^\\S(?:.*\\S)?$",
+        "description": "The Estonian title."
+      },
+      "english": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+      "wordTarget": {
+        "type": "integer",
+        "exclusiveMinimum": 0,
+        "maximum": 9007199254740991,
+        "description": "New words the unit brings."
+      },
+      "length": {
+        "type": "object",
+        "properties": {
+          "min": { "type": "integer", "exclusiveMinimum": 0, "maximum": 9007199254740991 },
+          "max": { "type": "integer", "exclusiveMinimum": 0, "maximum": 9007199254740991 }
+        },
+        "required": ["min", "max"],
+        "additionalProperties": false,
+        "description": "Words per sentence."
+      },
+      "phrases": {
+        "type": "array",
+        "items": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+        "description": "The fixed phrases this unit may introduce."
+      },
+      "anchors": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "field": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            "words": {
+              "minItems": 1,
+              "type": "array",
+              "items": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" }
+            }
+          },
+          "required": ["field", "words"],
+          "additionalProperties": false
+        }
+      },
+      "ladders": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "string", "pattern": "^u\\d{2}-l\\d{2}$" },
+            "title": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            "kind": { "type": "string", "enum": ["step", "story"] },
+            "sentences": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991,
+              "description": "The sentence target."
+            }
+          },
+          "required": ["id", "title", "kind", "sentences"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["id", "title", "english", "wordTarget", "length", "phrases", "anchors", "ladders"],
+    "additionalProperties": false
+  },
+  "ladder": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "id": { "type": "string", "pattern": "^u\\d{2}-l\\d{2}$" },
+      "sentences": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "string", "pattern": "^u\\d{2}-l\\d{2}-s\\d{2}$" },
+            "et": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            "en": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            "words": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "pattern": "^\\S(?:.*\\S)?$",
+                    "description": "The word as it stands in the sentence."
+                  },
+                  "base": {
+                    "type": "string",
+                    "pattern": "^\\S(?:.*\\S)?$",
+                    "description": "Its Vabamorf lemma: 'kool' for 'koolis', 'olema' for 'olen'."
+                  },
+                  "parts": {
+                    "minItems": 1,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "text": {
+                          "type": "string",
+                          "pattern": "^\\S(?:.*\\S)?$",
+                          "description": "The letters of this part; a word's parts joined spell the word."
+                        },
+                        "meaning": {
+                          "type": "string",
+                          "pattern": "^\\S(?:.*\\S)?$",
+                          "description": "Plain English: 'in', 'I', 'school'."
+                        },
+                        "label": {
+                          "description": "The grammar this part carries.",
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "enum": [
+                              "sg",
+                              "pl",
+                              "nom",
+                              "gen",
+                              "part",
+                              "ill",
+                              "in",
+                              "el",
+                              "all",
+                              "ad",
+                              "abl",
+                              "tr",
+                              "ter",
+                              "es",
+                              "ab",
+                              "kom",
+                              "1sg",
+                              "2sg",
+                              "3sg",
+                              "1pl",
+                              "2pl",
+                              "3pl",
+                              "pres",
+                              "past",
+                              "cond",
+                              "imp",
+                              "quot",
+                              "imps",
+                              "neg",
+                              "da",
+                              "ma",
+                              "mas",
+                              "mast",
+                              "maks",
+                              "mata",
+                              "tama",
+                              "des",
+                              "nud",
+                              "tud",
+                              "v",
+                              "tav",
+                              "comp",
+                              "super",
+                              "gi"
+                            ]
+                          }
+                        },
+                        "note": {
+                          "description": "For example 'irregular'.",
+                          "type": "string",
+                          "pattern": "^\\S(?:.*\\S)?$"
+                        }
+                      },
+                      "required": ["text", "meaning"],
+                      "additionalProperties": false
+                    }
+                  },
+                  "name": {
+                    "description": "A proper name: not counted as a word.",
+                    "type": "boolean",
+                    "const": true
+                  },
+                  "phrase": {
+                    "description": "The fixed phrase this word belongs to, as the unit lists it.",
+                    "type": "string",
+                    "pattern": "^\\S(?:.*\\S)?$"
+                  },
+                  "note": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" }
+                },
+                "required": ["text", "base", "parts"],
+                "additionalProperties": false
+              }
+            },
+            "patterns": {
+              "type": "array",
+              "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+              "description": "Every pattern the sentence uses."
+            },
+            "notes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "pattern": {
+                    "description": "The pattern this note introduces.",
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                  },
+                  "text": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" }
+                },
+                "required": ["text"],
+                "additionalProperties": false
+              }
+            },
+            "audio": {
+              "description": "The file in content/audio/; written by the audio generator.",
+              "type": "string",
+              "pattern": "^\\S(?:.*\\S)?$"
+            }
+          },
+          "required": ["id", "et", "en", "words", "patterns"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["id", "sentences"],
+    "additionalProperties": false
+  }
+}

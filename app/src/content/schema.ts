@@ -1,0 +1,149 @@
+// The content format: the one source for the app's loader and, as JSON Schema, the Python check.
+import { z } from "zod";
+
+export const UNIT_ID = /^u\d{2}$/;
+export const LADDER_ID = /^u\d{2}-l\d{2}$/;
+export const SENTENCE_ID = /^u\d{2}-l\d{2}-s\d{2}$/;
+export const PATTERN_ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+// Not empty, no space at either end.
+const text = z.string().regex(/^\S(?:.*\S)?$/);
+const patternId = z.string().regex(PATTERN_ID);
+const ladderId = z.string().regex(LADDER_ID);
+
+/** The grammar a part claims; the check matches these against Vabamorf's form codes. */
+export const LABELS = [
+  // number
+  "sg",
+  "pl",
+  // case
+  "nom",
+  "gen",
+  "part",
+  "ill",
+  "in",
+  "el",
+  "all",
+  "ad",
+  "abl",
+  "tr",
+  "ter",
+  "es",
+  "ab",
+  "kom",
+  // person
+  "1sg",
+  "2sg",
+  "3sg",
+  "1pl",
+  "2pl",
+  "3pl",
+  // tense, mood, voice, negation
+  "pres",
+  "past",
+  "cond",
+  "imp",
+  "quot",
+  "imps",
+  "neg",
+  // infinitives and participles
+  "da",
+  "ma",
+  "mas",
+  "mast",
+  "maks",
+  "mata",
+  "tama",
+  "des",
+  "nud",
+  "tud",
+  "v",
+  "tav",
+  // comparison and the -gi/-ki clitic
+  "comp",
+  "super",
+  "gi",
+] as const;
+export const Label = z.enum(LABELS);
+export type Label = z.infer<typeof Label>;
+
+export const Part = z.strictObject({
+  text: text.describe("The letters of this part; a word's parts joined spell the word."),
+  meaning: text.describe("Plain English: 'in', 'I', 'school'."),
+  label: z.array(Label).min(1).optional().describe("The grammar this part carries."),
+  note: text.optional().describe("For example 'irregular'."),
+});
+export type Part = z.infer<typeof Part>;
+
+export const Word = z.strictObject({
+  text: text.describe("The word as it stands in the sentence."),
+  base: text.describe("Its Vabamorf lemma: 'kool' for 'koolis', 'olema' for 'olen'."),
+  parts: z.array(Part).min(1),
+  name: z.literal(true).optional().describe("A proper name: not counted as a word."),
+  phrase: text.optional().describe("The fixed phrase this word belongs to, as the unit lists it."),
+  note: text.optional(),
+});
+export type Word = z.infer<typeof Word>;
+
+export const SentenceNote = z.strictObject({
+  pattern: patternId.optional().describe("The pattern this note introduces."),
+  text,
+});
+
+export const Sentence = z.strictObject({
+  id: z.string().regex(SENTENCE_ID),
+  et: text,
+  en: text,
+  words: z.array(Word).min(1),
+  patterns: z.array(patternId).describe("Every pattern the sentence uses."),
+  notes: z.array(SentenceNote).optional(),
+  audio: text.optional().describe("The file in content/audio/; written by the audio generator."),
+});
+export type Sentence = z.infer<typeof Sentence>;
+
+export const LadderFile = z.strictObject({
+  id: ladderId,
+  sentences: z.array(Sentence).min(1),
+});
+export type LadderFile = z.infer<typeof LadderFile>;
+
+export const LadderPlan = z.strictObject({
+  id: ladderId,
+  title: text,
+  kind: z.enum(["step", "story"]),
+  sentences: z.int().positive().describe("The sentence target."),
+});
+export type LadderPlan = z.infer<typeof LadderPlan>;
+
+export const UnitFile = z.strictObject({
+  id: z.string().regex(UNIT_ID),
+  title: text.describe("The Estonian title."),
+  english: text,
+  wordTarget: z.int().positive().describe("New words the unit brings."),
+  length: z
+    .strictObject({ min: z.int().positive(), max: z.int().positive() })
+    .describe("Words per sentence."),
+  phrases: z.array(text).describe("The fixed phrases this unit may introduce."),
+  anchors: z.array(z.strictObject({ field: text, words: z.array(text).min(1) })),
+  ladders: z.array(LadderPlan).min(1),
+});
+export type UnitFile = z.infer<typeof UnitFile>;
+
+export const Pattern = z.strictObject({
+  id: patternId,
+  title: text,
+  explanation: text,
+  kind: z.enum(["P", "R"]).describe("P: produced (Recall); R: recognised only."),
+  ladder: ladderId.describe("The ladder that introduces it."),
+});
+export type Pattern = z.infer<typeof Pattern>;
+
+export const PatternsFile = z.strictObject({ patterns: z.array(Pattern).min(1) });
+export type PatternsFile = z.infer<typeof PatternsFile>;
+
+/** The three file kinds, by the key the generated JSON Schema file uses. */
+export const CONTENT_FILES = {
+  patterns: PatternsFile,
+  unit: UnitFile,
+  ladder: LadderFile,
+} as const;
