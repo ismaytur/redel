@@ -1,0 +1,1728 @@
+{
+  "id": "u03-l05",
+  "sentences": [
+    {
+      "id": "u03-l05-s01",
+      "et": "Pean riietuma ja tööle minema.",
+      "en": "I have to get dressed and go to work.",
+      "words": [
+        {
+          "text": "Pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "Pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "riietuma",
+          "base": "riietuma",
+          "parts": [
+            {
+              "text": "riietu",
+              "meaning": "get dressed"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "minema",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "ma-inf"],
+      "notes": [
+        {
+          "pattern": "ma-inf",
+          "text": "pean minema = I have to go: after pidama, minema, tulema, hakkama the second verb takes -ma."
+        }
+      ]
+    },
+    {
+      "id": "u03-l05-s02",
+      "et": "Pean vara üles tõusma ja kiirustama.",
+      "en": "I have to get up early and hurry.",
+      "words": [
+        {
+          "text": "Pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "Pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vara",
+          "base": "vara",
+          "parts": [
+            {
+              "text": "vara",
+              "meaning": "early"
+            }
+          ]
+        },
+        {
+          "text": "üles",
+          "base": "üles",
+          "parts": [
+            {
+              "text": "üles",
+              "meaning": "up"
+            }
+          ]
+        },
+        {
+          "text": "tõusma",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõus",
+              "meaning": "get up"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kiirustama",
+          "base": "kiirustama",
+          "parts": [
+            {
+              "text": "kiirusta",
+              "meaning": "hurry"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "particle-verbs", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s03",
+      "et": "Kell kaksteist on lõunasöök, lähen sööma.",
+      "en": "At twelve there is lunch, I go to eat.",
+      "words": [
+        {
+          "text": "Kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "Kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kaksteist",
+          "base": "kaksteist",
+          "parts": [
+            {
+              "text": "kaksteist",
+              "meaning": "twelve"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lõunasöök",
+          "base": "lõunasöök",
+          "parts": [
+            {
+              "text": "lõunasöök",
+              "meaning": "lunch"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sööma",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "present", "numbers", "clock", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s04",
+      "et": "Sekretär tuleb ka sööma, lõunaaeg on lühike.",
+      "en": "The secretary comes to eat too, the lunch break is short.",
+      "words": [
+        {
+          "text": "Sekretär",
+          "base": "sekretär",
+          "parts": [
+            {
+              "text": "Sekretär",
+              "meaning": "secretary"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "sööma",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "lõunaaeg",
+          "base": "lõunaaeg",
+          "parts": [
+            {
+              "text": "lõunaaeg",
+              "meaning": "lunch break, lunchtime"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lühike",
+          "base": "lühike",
+          "parts": [
+            {
+              "text": "lühike",
+              "meaning": "short"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s05",
+      "et": "Kell üheksa algab tööaeg, alustan kohe.",
+      "en": "At nine working hours begin, I start straight away.",
+      "words": [
+        {
+          "text": "Kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "Kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "üheksa",
+          "base": "üheksa",
+          "parts": [
+            {
+              "text": "üheksa",
+              "meaning": "nine"
+            }
+          ]
+        },
+        {
+          "text": "algab",
+          "base": "algama",
+          "parts": [
+            {
+              "text": "alga",
+              "meaning": "begin"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööaeg",
+          "base": "tööaeg",
+          "parts": [
+            {
+              "text": "tööaeg",
+              "meaning": "working hours"
+            }
+          ]
+        },
+        {
+          "text": "alustan",
+          "base": "alustama",
+          "parts": [
+            {
+              "text": "alusta",
+              "meaning": "start"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "clock"]
+    },
+    {
+      "id": "u03-l05-s06",
+      "et": "Hommikune koosolek kestab pool tundi.",
+      "en": "The morning meeting lasts half an hour.",
+      "words": [
+        {
+          "text": "Hommikune",
+          "base": "hommikune",
+          "parts": [
+            {
+              "text": "Hommikune",
+              "meaning": "morning (adj)"
+            }
+          ]
+        },
+        {
+          "text": "koosolek",
+          "base": "koosolek",
+          "parts": [
+            {
+              "text": "koosolek",
+              "meaning": "meeting"
+            }
+          ]
+        },
+        {
+          "text": "kestab",
+          "base": "kestma",
+          "parts": [
+            {
+              "text": "kesta",
+              "meaning": "last"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pool",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "pool",
+              "meaning": "half"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object"]
+    },
+    {
+      "id": "u03-l05-s07",
+      "et": "Koosolek lõpeb, siis lähen ära.",
+      "en": "The meeting ends, then I leave.",
+      "words": [
+        {
+          "text": "Koosolek",
+          "base": "koosolek",
+          "parts": [
+            {
+              "text": "Koosolek",
+              "meaning": "meeting"
+            }
+          ]
+        },
+        {
+          "text": "lõpeb",
+          "base": "lõppema",
+          "parts": [
+            {
+              "text": "lõpe",
+              "meaning": "end"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "away"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "particle-verbs"]
+    },
+    {
+      "id": "u03-l05-s08",
+      "et": "Autojuht hakkab taksoga sõitma.",
+      "en": "The driver is starting to drive a taxi.",
+      "words": [
+        {
+          "text": "Autojuht",
+          "base": "autojuht",
+          "parts": [
+            {
+              "text": "Autojuht",
+              "meaning": "driver"
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "taksoga",
+          "base": "takso",
+          "parts": [
+            {
+              "text": "takso",
+              "meaning": "taxi"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sõitma",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "ga", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s09",
+      "et": "Õhtul pean koristama, triikima ja pesu pesema.",
+      "en": "In the evening I have to tidy up, iron and do the laundry.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "koristama",
+          "base": "koristama",
+          "parts": [
+            {
+              "text": "korista",
+              "meaning": "tidy, clean"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "triikima",
+          "base": "triikima",
+          "parts": [
+            {
+              "text": "triiki",
+              "meaning": "iron"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pesu",
+          "base": "pesu",
+          "parts": [
+            {
+              "text": "pesu",
+              "meaning": "laundry"
+            }
+          ]
+        },
+        {
+          "text": "pesema",
+          "base": "pesema",
+          "parts": [
+            {
+              "text": "pese",
+              "meaning": "wash"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "time-l", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s10",
+      "et": "Kati ei lähe kunagi hilja magama.",
+      "en": "Kati never goes to bed late.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "lähe",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "label": ["neg"],
+              "note": "from minema"
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "hilja",
+          "base": "hilja",
+          "parts": [
+            {
+              "text": "hilja",
+              "meaning": "late"
+            }
+          ]
+        },
+        {
+          "text": "magama",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["neg-verb", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s11",
+      "et": "Täna algab projekti lihtne osa.",
+      "en": "Today the easy part of the project starts.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "algab",
+          "base": "algama",
+          "parts": [
+            {
+              "text": "alga",
+              "meaning": "begin"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "projekti",
+          "base": "projekt",
+          "parts": [
+            {
+              "text": "projekti",
+              "meaning": "project",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lihtne",
+          "base": "lihtne",
+          "parts": [
+            {
+              "text": "lihtne",
+              "meaning": "simple, easy"
+            }
+          ]
+        },
+        {
+          "text": "osa",
+          "base": "osa",
+          "parts": [
+            {
+              "text": "osa",
+              "meaning": "part"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present"]
+    },
+    {
+      "id": "u03-l05-s12",
+      "et": "Fail on suur, pean kaua ootama.",
+      "en": "The file is big, I have to wait a long time.",
+      "words": [
+        {
+          "text": "Fail",
+          "base": "fail",
+          "parts": [
+            {
+              "text": "Fail",
+              "meaning": "file"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaua",
+          "base": "kaua",
+          "parts": [
+            {
+              "text": "kaua",
+              "meaning": "long, for a long time"
+            }
+          ]
+        },
+        {
+          "text": "ootama",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s13",
+      "et": "Projekti algus on homme, lõpp reedel.",
+      "en": "The project starts tomorrow and ends on Friday.",
+      "words": [
+        {
+          "text": "Projekti",
+          "base": "projekt",
+          "parts": [
+            {
+              "text": "Projekti",
+              "meaning": "project",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "algus",
+          "base": "algus",
+          "parts": [
+            {
+              "text": "algus",
+              "meaning": "beginning, start"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "lõpp",
+          "base": "lõpp",
+          "parts": [
+            {
+              "text": "lõpp",
+              "meaning": "end"
+            }
+          ]
+        },
+        {
+          "text": "reedel",
+          "base": "reede",
+          "parts": [
+            {
+              "text": "reede",
+              "meaning": "Friday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "time-l"]
+    },
+    {
+      "id": "u03-l05-s14",
+      "et": "Mul on probleem, pean õiget vastust otsima.",
+      "en": "I have a problem, I have to look for the right answer.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "probleem",
+          "base": "probleem",
+          "parts": [
+            {
+              "text": "probleem",
+              "meaning": "problem"
+            }
+          ]
+        },
+        {
+          "text": "pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õiget",
+          "base": "õige",
+          "parts": [
+            {
+              "text": "õige",
+              "meaning": "right, correct"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vastust",
+          "base": "vastus",
+          "parts": [
+            {
+              "text": "vastus",
+              "meaning": "answer"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "otsima",
+          "base": "otsima",
+          "parts": [
+            {
+              "text": "otsi",
+              "meaning": "look for"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "part-object", "mul-on", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s15",
+      "et": "Pean märkmikku kirjutama ja kirjale vastama.",
+      "en": "I have to write in my notebook and answer the letter.",
+      "words": [
+        {
+          "text": "Pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "Pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "märkmikku",
+          "base": "märkmik",
+          "parts": [
+            {
+              "text": "märkmikku",
+              "meaning": "notebook",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "kirjutama",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kirjale",
+          "base": "kiri",
+          "parts": [
+            {
+              "text": "kirja",
+              "meaning": "letter"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "vastama",
+          "base": "vastama",
+          "parts": [
+            {
+              "text": "vasta",
+              "meaning": "answer"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "short-illative", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s16",
+      "et": "Palk on oluline, palgapäev on reedel.",
+      "en": "The pay is important, payday is on Friday.",
+      "words": [
+        {
+          "text": "Palk",
+          "base": "palk",
+          "parts": [
+            {
+              "text": "Palk",
+              "meaning": "pay, salary"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "oluline",
+          "base": "oluline",
+          "parts": [
+            {
+              "text": "oluline",
+              "meaning": "important"
+            }
+          ]
+        },
+        {
+          "text": "palgapäev",
+          "base": "palgapäev",
+          "parts": [
+            {
+              "text": "palgapäev",
+              "meaning": "payday"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "reedel",
+          "base": "reede",
+          "parts": [
+            {
+              "text": "reede",
+              "meaning": "Friday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "time-l"]
+    },
+    {
+      "id": "u03-l05-s17",
+      "et": "Valvur ja politseinik hakkavad öösel töötama.",
+      "en": "The guard and the police officer start working at night.",
+      "words": [
+        {
+          "text": "Valvur",
+          "base": "valvur",
+          "parts": [
+            {
+              "text": "Valvur",
+              "meaning": "security guard"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "politseinik",
+          "base": "politseinik",
+          "parts": [
+            {
+              "text": "politseinik",
+              "meaning": "police officer"
+            }
+          ]
+        },
+        {
+          "text": "hakkavad",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "töötama",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s18",
+      "et": "Kohvimasin ei tööta kunagi, pean teed jooma.",
+      "en": "The coffee machine never works, I have to drink tea.",
+      "words": [
+        {
+          "text": "Kohvimasin",
+          "base": "kohvimasin",
+          "parts": [
+            {
+              "text": "Kohvimasin",
+              "meaning": "coffee machine"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tööta",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "tea"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "jooma",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "neg-verb", "part-neg", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s19",
+      "et": "Palgapäeval lõpetan vara, lähen välja sööma.",
+      "en": "On payday I finish early and go out to eat.",
+      "words": [
+        {
+          "text": "Palgapäeval",
+          "base": "palgapäev",
+          "parts": [
+            {
+              "text": "Palgapäeva",
+              "meaning": "payday"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "lõpetan",
+          "base": "lõpetama",
+          "parts": [
+            {
+              "text": "lõpeta",
+              "meaning": "finish"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vara",
+          "base": "vara",
+          "parts": [
+            {
+              "text": "vara",
+              "meaning": "early"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "välja",
+          "base": "välja",
+          "parts": [
+            {
+              "text": "välja",
+              "meaning": "out"
+            }
+          ]
+        },
+        {
+          "text": "sööma",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "particle-verbs", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s20",
+      "et": "Lähen kolleegiga lõunatama, Anna tuleb aitama.",
+      "en": "I go to have lunch with a colleague, Anna comes to help.",
+      "words": [
+        {
+          "text": "Lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "Lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kolleegiga",
+          "base": "kolleeg",
+          "parts": [
+            {
+              "text": "kolleegi",
+              "meaning": "colleague"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "lõunatama",
+          "base": "lõunatama",
+          "parts": [
+            {
+              "text": "lõunata",
+              "meaning": "have lunch"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "aitama",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aita",
+              "meaning": "help"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "ga", "ma-inf"]
+    },
+    {
+      "id": "u03-l05-s21",
+      "et": "Pean dokumenti printima ja uuesti alustama.",
+      "en": "I have to print the document and start again.",
+      "words": [
+        {
+          "text": "Pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "Pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "dokumenti",
+          "base": "dokument",
+          "parts": [
+            {
+              "text": "dokumenti",
+              "meaning": "document",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "printima",
+          "base": "printima",
+          "parts": [
+            {
+              "text": "printi",
+              "meaning": "print"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "uuesti",
+          "base": "uuesti",
+          "parts": [
+            {
+              "text": "uuesti",
+              "meaning": "again, anew"
+            }
+          ]
+        },
+        {
+          "text": "alustama",
+          "base": "alustama",
+          "parts": [
+            {
+              "text": "alusta",
+              "meaning": "start"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ma-inf"]
+    }
+  ]
+}

@@ -1,0 +1,1666 @@
+{
+  "id": "u03-l01",
+  "sentences": [
+    {
+      "id": "u03-l01-s01",
+      "et": "Ärkan alati kell seitse.",
+      "en": "I always wake up at seven.",
+      "words": [
+        {
+          "text": "Ärkan",
+          "base": "ärkama",
+          "parts": [
+            {
+              "text": "Ärka",
+              "meaning": "wake up"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "seitse",
+          "base": "seitse",
+          "parts": [
+            {
+              "text": "seitse",
+              "meaning": "seven"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "clock"]
+    },
+    {
+      "id": "u03-l01-s02",
+      "et": "Äratuskell heliseb, tõusen kohe üles.",
+      "en": "The alarm clock rings, I get up straight away.",
+      "words": [
+        {
+          "text": "Äratuskell",
+          "base": "äratuskell",
+          "parts": [
+            {
+              "text": "Äratuskell",
+              "meaning": "alarm clock"
+            }
+          ]
+        },
+        {
+          "text": "heliseb",
+          "base": "helisema",
+          "parts": [
+            {
+              "text": "helise",
+              "meaning": "ring"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tõusen",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõuse",
+              "meaning": "get up"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        },
+        {
+          "text": "üles",
+          "base": "üles",
+          "parts": [
+            {
+              "text": "üles",
+              "meaning": "up"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "particle-verbs"],
+      "notes": [
+        {
+          "pattern": "particle-verbs",
+          "text": "tõuse-n üles = I get up: a particle (üles, välja, tagasi, ära) changes the verb's meaning and comes after it."
+        }
+      ]
+    },
+    {
+      "id": "u03-l01-s03",
+      "et": "Kõigepealt käin duši all, siis riietun.",
+      "en": "First I take a shower, then I get dressed.",
+      "words": [
+        {
+          "text": "Kõigepealt",
+          "base": "kõigepealt",
+          "parts": [
+            {
+              "text": "Kõigepealt",
+              "meaning": "first"
+            }
+          ]
+        },
+        {
+          "text": "käin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "duši",
+          "base": "dušš",
+          "parts": [
+            {
+              "text": "duši",
+              "meaning": "shower",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "all",
+          "base": "all",
+          "parts": [
+            {
+              "text": "all",
+              "meaning": "under"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "riietun",
+          "base": "riietuma",
+          "parts": [
+            {
+              "text": "riietu",
+              "meaning": "get dressed"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "postpositions"]
+    },
+    {
+      "id": "u03-l01-s04",
+      "et": "Hommikul söön hommikusööki ja joon hommikukohvi.",
+      "en": "In the morning I eat breakfast and drink my morning coffee.",
+      "words": [
+        {
+          "text": "Hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "Hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hommikusööki",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "hommikusööki",
+              "meaning": "breakfast",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hommikukohvi",
+          "base": "hommikukohv",
+          "parts": [
+            {
+              "text": "hommikukohvi",
+              "meaning": "morning coffee",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "time-l"]
+    },
+    {
+      "id": "u03-l01-s05",
+      "et": "Kati sööb ikka hommikusööki, Mart mitte.",
+      "en": "Kati always eats breakfast, Mart doesn't.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "sööb",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ikka",
+          "base": "ikka",
+          "parts": [
+            {
+              "text": "ikka",
+              "meaning": "still"
+            }
+          ]
+        },
+        {
+          "text": "hommikusööki",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "hommikusööki",
+              "meaning": "breakfast",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "part-neg"]
+    },
+    {
+      "id": "u03-l01-s06",
+      "et": "Mart magab kaua, äratuskell ei ärata.",
+      "en": "Mart sleeps long, the alarm clock doesn't wake him.",
+      "words": [
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "magab",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaua",
+          "base": "kaua",
+          "parts": [
+            {
+              "text": "kaua",
+              "meaning": "long, for a long time"
+            }
+          ]
+        },
+        {
+          "text": "äratuskell",
+          "base": "äratuskell",
+          "parts": [
+            {
+              "text": "äratuskell",
+              "meaning": "alarm clock"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ärata",
+          "base": "äratama",
+          "parts": [
+            {
+              "text": "ärata",
+              "meaning": "wake (someone)",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "neg-verb"]
+    },
+    {
+      "id": "u03-l01-s07",
+      "et": "Mart ei tõuse kunagi kohe üles.",
+      "en": "Mart never gets up straight away.",
+      "words": [
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tõuse",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõuse",
+              "meaning": "get up",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        },
+        {
+          "text": "üles",
+          "base": "üles",
+          "parts": [
+            {
+              "text": "üles",
+              "meaning": "up"
+            }
+          ]
+        }
+      ],
+      "patterns": ["neg-verb", "particle-verbs"]
+    },
+    {
+      "id": "u03-l01-s08",
+      "et": "Panen kohvi ja teed lauale.",
+      "en": "I put coffee and tea on the table.",
+      "words": [
+        {
+          "text": "Panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "Pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "tea"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "lauale",
+          "base": "laud",
+          "parts": [
+            {
+              "text": "laua",
+              "meaning": "table"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "part-object"]
+    },
+    {
+      "id": "u03-l01-s09",
+      "et": "Telefon heliseb, see on ülemuse kõne.",
+      "en": "The phone rings, it's the boss's call.",
+      "words": [
+        {
+          "text": "Telefon",
+          "base": "telefon",
+          "parts": [
+            {
+              "text": "Telefon",
+              "meaning": "phone"
+            }
+          ]
+        },
+        {
+          "text": "heliseb",
+          "base": "helisema",
+          "parts": [
+            {
+              "text": "helise",
+              "meaning": "ring"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ülemuse",
+          "base": "ülemus",
+          "parts": [
+            {
+              "text": "ülemuse",
+              "meaning": "boss",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõne",
+          "base": "kõne",
+          "parts": [
+            {
+              "text": "kõne",
+              "meaning": "call"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present"]
+    },
+    {
+      "id": "u03-l01-s10",
+      "et": "Hommikune kohv on kiire, hommikusöök lühike.",
+      "en": "The morning coffee is quick, breakfast short.",
+      "words": [
+        {
+          "text": "Hommikune",
+          "base": "hommikune",
+          "parts": [
+            {
+              "text": "Hommikune",
+              "meaning": "morning (adj)"
+            }
+          ]
+        },
+        {
+          "text": "kohv",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohv",
+              "meaning": "coffee"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kiire",
+          "base": "kiire",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast, busy"
+            }
+          ]
+        },
+        {
+          "text": "hommikusöök",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "hommikusöök",
+              "meaning": "breakfast"
+            }
+          ]
+        },
+        {
+          "text": "lühike",
+          "base": "lühike",
+          "parts": [
+            {
+              "text": "lühike",
+              "meaning": "short"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds"]
+    },
+    {
+      "id": "u03-l01-s11",
+      "et": "Lahkun kodust alati vara, varsti tuleb buss.",
+      "en": "I always leave home early, the bus comes soon.",
+      "words": [
+        {
+          "text": "Lahkun",
+          "base": "lahkuma",
+          "parts": [
+            {
+              "text": "Lahku",
+              "meaning": "leave"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kodust",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "vara",
+          "base": "vara",
+          "parts": [
+            {
+              "text": "vara",
+              "meaning": "early"
+            }
+          ]
+        },
+        {
+          "text": "varsti",
+          "base": "varsti",
+          "parts": [
+            {
+              "text": "varsti",
+              "meaning": "soon"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "buss",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "buss",
+              "meaning": "bus"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion"]
+    },
+    {
+      "id": "u03-l01-s12",
+      "et": "Jõuan kontorisse ja lähen töölaua juurde.",
+      "en": "I get to the office and go to my desk.",
+      "words": [
+        {
+          "text": "Jõuan",
+          "base": "jõudma",
+          "parts": [
+            {
+              "text": "Jõua",
+              "meaning": "get to, arrive"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kontorisse",
+          "base": "kontor",
+          "parts": [
+            {
+              "text": "kontori",
+              "meaning": "office"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "töölaua",
+          "base": "töölaud",
+          "parts": [
+            {
+              "text": "töölaua",
+              "meaning": "desk",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "postpositions"]
+    },
+    {
+      "id": "u03-l01-s13",
+      "et": "Lõunal söön lõunasööki, siis töötan jälle.",
+      "en": "At lunchtime I eat lunch, then I work again.",
+      "words": [
+        {
+          "text": "Lõunal",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "Lõuna",
+              "meaning": "lunch, lunch break"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõunasööki",
+          "base": "lõunasöök",
+          "parts": [
+            {
+              "text": "lõunasööki",
+              "meaning": "lunch",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "töötan",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "part-object", "time-l"]
+    },
+    {
+      "id": "u03-l01-s14",
+      "et": "Kell viis lähen ära, tulen koju tagasi.",
+      "en": "At five I leave and come back home.",
+      "words": [
+        {
+          "text": "Kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "Kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "away"
+            }
+          ]
+        },
+        {
+          "text": "tulen",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "clock", "short-illative", "particle-verbs"]
+    },
+    {
+      "id": "u03-l01-s15",
+      "et": "Peeter lahkub vara ja tuleb hilja tagasi.",
+      "en": "Peeter leaves early and comes back late.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "lahkub",
+          "base": "lahkuma",
+          "parts": [
+            {
+              "text": "lahku",
+              "meaning": "leave"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vara",
+          "base": "vara",
+          "parts": [
+            {
+              "text": "vara",
+              "meaning": "early"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hilja",
+          "base": "hilja",
+          "parts": [
+            {
+              "text": "hilja",
+              "meaning": "late"
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "particle-verbs"]
+    },
+    {
+      "id": "u03-l01-s16",
+      "et": "Õhtul söön õhtusööki ja vaatan telerit.",
+      "en": "In the evening I eat dinner and watch TV.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtusööki",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "õhtusööki",
+              "meaning": "dinner",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "telerit",
+          "base": "teler",
+          "parts": [
+            {
+              "text": "teleri",
+              "meaning": "TV"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "time-l"]
+    },
+    {
+      "id": "u03-l01-s17",
+      "et": "Siis koristan, triigin ja puhkan.",
+      "en": "Then I tidy up, iron and rest.",
+      "words": [
+        {
+          "text": "Siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "Siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "koristan",
+          "base": "koristama",
+          "parts": [
+            {
+              "text": "korista",
+              "meaning": "tidy, clean"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "triigin",
+          "base": "triikima",
+          "parts": [
+            {
+              "text": "triigi",
+              "meaning": "iron"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "puhkan",
+          "base": "puhkama",
+          "parts": [
+            {
+              "text": "puhka",
+              "meaning": "rest"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present"]
+    },
+    {
+      "id": "u03-l01-s18",
+      "et": "Vahel kuulan raadiot, harva loen raamatut.",
+      "en": "Sometimes I listen to the radio, rarely I read a book.",
+      "words": [
+        {
+          "text": "Vahel",
+          "base": "vahel",
+          "parts": [
+            {
+              "text": "Vahel",
+              "meaning": "sometimes"
+            }
+          ]
+        },
+        {
+          "text": "kuulan",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "raadiot",
+          "base": "raadio",
+          "parts": [
+            {
+              "text": "raadio",
+              "meaning": "radio"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "harva",
+          "base": "harva",
+          "parts": [
+            {
+              "text": "harva",
+              "meaning": "rarely"
+            }
+          ]
+        },
+        {
+          "text": "loen",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "loe",
+              "meaning": "read"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "raamatut",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamatu",
+              "meaning": "book"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object"]
+    },
+    {
+      "id": "u03-l01-s19",
+      "et": "Õhtune raadio on huvitav, teler igav.",
+      "en": "The evening radio is interesting, TV boring.",
+      "words": [
+        {
+          "text": "Õhtune",
+          "base": "õhtune",
+          "parts": [
+            {
+              "text": "Õhtune",
+              "meaning": "evening (adj)"
+            }
+          ]
+        },
+        {
+          "text": "raadio",
+          "base": "raadio",
+          "parts": [
+            {
+              "text": "raadio",
+              "meaning": "radio"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "huvitav",
+          "base": "huvitav",
+          "parts": [
+            {
+              "text": "huvitav",
+              "meaning": "interesting"
+            }
+          ]
+        },
+        {
+          "text": "teler",
+          "base": "teler",
+          "parts": [
+            {
+              "text": "teler",
+              "meaning": "TV"
+            }
+          ]
+        },
+        {
+          "text": "igav",
+          "base": "igav",
+          "parts": [
+            {
+              "text": "igav",
+              "meaning": "boring"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u03-l01-s20",
+      "et": "Laupäeval pesen pesu ja koristan jälle.",
+      "en": "On Saturday I do the laundry and tidy up again.",
+      "words": [
+        {
+          "text": "Laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "Laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "pesen",
+          "base": "pesema",
+          "parts": [
+            {
+              "text": "pese",
+              "meaning": "wash"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pesu",
+          "base": "pesu",
+          "parts": [
+            {
+              "text": "pesu",
+              "meaning": "laundry"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "koristan",
+          "base": "koristama",
+          "parts": [
+            {
+              "text": "korista",
+              "meaning": "tidy, clean"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "time-l"]
+    },
+    {
+      "id": "u03-l01-s21",
+      "et": "Pühapäeval riietun hilja ja lähen välja.",
+      "en": "On Sunday I get dressed late and go out.",
+      "words": [
+        {
+          "text": "Pühapäeval",
+          "base": "pühapäev",
+          "parts": [
+            {
+              "text": "Pühapäeva",
+              "meaning": "Sunday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "riietun",
+          "base": "riietuma",
+          "parts": [
+            {
+              "text": "riietu",
+              "meaning": "get dressed"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hilja",
+          "base": "hilja",
+          "parts": [
+            {
+              "text": "hilja",
+              "meaning": "late"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "välja",
+          "base": "välja",
+          "parts": [
+            {
+              "text": "välja",
+              "meaning": "out"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "time-l", "particle-verbs"]
+    }
+  ]
+}
