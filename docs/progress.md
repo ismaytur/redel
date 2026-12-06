@@ -70,7 +70,9 @@ mocks      [ { id, at, paper, scores: { reading?, listening?, writing?, speaking
 - **settings**: each setting carries the instant it was last changed. Defaults carry the epoch.
 - **device id**: a random id made once per browser and kept apart from the document (key
   `redel.device`). It names the device's counters in the log and is not personal data.
-- Instants are UTC ISO strings (`2027-03-01T08:00:00.000Z`); dates are local `YYYY-MM-DD`.
+- Instants are UTC ISO strings in exactly one form, with milliseconds and `Z`
+  (`2027-03-01T08:00:00.000Z`), so comparing them as text compares them in time; any other form is
+  refused. Dates are local `YYYY-MM-DD`.
 
 **Versions and migrations.** The document carries its version. On load, an older document is
 upgraded one version at a time by `MIGRATIONS` in `app/src/progress/migrate.ts`, then validated.
@@ -78,9 +80,12 @@ A change to the format bumps `PROGRESS_VERSION` and adds the step from the previ
 are never edited. A document from a newer version is refused, not cut down to fit.
 
 **In the browser** the document lives in localStorage under `redel.progress` and is saved after
-each change. A stored copy that cannot be read (damaged, or written by a newer version) is first
-copied to `redel.progress.unreadable.<instant>`, then the app starts from empty progress and says
-so; nothing is overwritten unread.
+each change. Saving checks the document first: one that would not load back (a setting out of
+range, an empty id) is refused with an error and the stored copy stays the last good one. Saving
+merges with the stored copy before writing, so two tabs on one device keep each other's answers;
+the app carries on with what was saved. A stored copy that cannot be read (damaged, or written by
+a newer version) is copied once to `redel.progress.unreadable.<instant>` and replaced by empty
+progress, and the app says so; nothing is overwritten unread.
 
 ## Merging two copies
 
@@ -99,8 +104,9 @@ merged in any order and any number of times and end the same.
 
 **Sync.** The hosting provides a `SyncRemote` (`app/src/progress/sync.ts`): `pull` returns the
 stored document or null, `push` stores one. `syncWith` pulls, merges the remote copy into the
-local one and pushes the merge; the app then merges that into what it holds and saves. A remote
-copy that cannot be read is never overwritten: sync stops with an error.
+local one and pushes the merge; the app then saves it (saving merges it into what is stored). A
+remote copy that cannot be read, or a merge that would not load back, is never pushed: sync stops
+with an error.
 
 **Export and import.** Export writes the document as a JSON file. Import reads one (migrating it
 if old) and merges it into the current progress, so an import never loses anything.
