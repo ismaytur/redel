@@ -31,8 +31,7 @@ interface Tally {
 
 type Run =
   | { step: "home" }
-  | { step: "cards"; queue: Card[]; exam: boolean; shownAt: number; tally: Tally }
-  | { step: "exam"; tally: Tally }
+  | { step: "cards"; queue: Card[]; shownAt: number; tally: Tally }
   | { step: "summary"; tally: Tally };
 
 const EMPTY_TEXT: Record<EmptyReason, string> = {
@@ -43,7 +42,7 @@ const EMPTY_TEXT: Record<EmptyReason, string> = {
 
 const minutes = (seconds: number) => Math.round(seconds / 60);
 
-/** Today: the streak and counts, Start, then the session's cards, an exam task, the summary. */
+/** Today: the streak and counts, Start, then the session's cards, the summary. */
 export function TodayScreen(props: TodayScreenProps) {
   const { progress, curriculum, clock, device, change } = props;
   const [run, setRun] = useState<Run>({ step: "home" });
@@ -56,11 +55,9 @@ export function TodayScreen(props: TodayScreenProps) {
       setRun({
         step: "cards",
         queue,
-        exam: session.exam,
         shownAt: clock().getTime(),
         tally: { fresh: 0, reviews: 0, again: 0, seconds: 0 },
       });
-    else setRun({ step: "exam", tally: { fresh: 0, reviews: 0, again: 0, seconds: 0 } });
   };
 
   if (run.step === "home") {
@@ -85,32 +82,6 @@ export function TodayScreen(props: TodayScreenProps) {
     );
   }
 
-  if (run.step === "exam") {
-    return (
-      <div class="today">
-        <h1>Exam task</h1>
-        <p>
-          Your exam is coming up. Today's exam task is waiting in the Exam tab: do it, then come
-          back.
-        </p>
-        <div class="today-actions">
-          <a class="button button--primary" href="#/exam">
-            Open Exam
-          </a>
-          <button
-            type="button"
-            class="button"
-            onClick={() => {
-              setRun({ step: "summary", tally: run.tally });
-            }}
-          >
-            Finish
-          </button>
-        </div>
-      </div>
-    );
-  }
-
   const [card] = run.queue;
   const sentence = card && curriculum.sentences.get(card.sentenceId);
   if (!card || !sentence) return null; // the queue is never empty here: onGrade moves on first
@@ -129,7 +100,7 @@ export function TodayScreen(props: TodayScreenProps) {
       seconds: run.tally.seconds + seconds,
     };
     if (queue.length > 0) setRun({ ...run, queue, shownAt: now.getTime(), tally });
-    else setRun(run.exam ? { step: "exam", tally } : { step: "summary", tally });
+    else setRun({ step: "summary", tally });
   };
 
   return (
@@ -208,7 +179,6 @@ function planText(session: Session): string {
   const parts: string[] = [];
   if (session.due > 0) parts.push(`${String(session.due)} to review`);
   if (session.fresh > 0) parts.push(`${String(session.fresh)} new`);
-  if (session.exam) parts.push("an exam task");
   return parts.join(", ");
 }
 

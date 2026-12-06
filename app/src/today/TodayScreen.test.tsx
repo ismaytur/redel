@@ -147,28 +147,13 @@ describe("a session", () => {
 });
 
 describe("the exam task", () => {
-  it("comes after the cards, from five months before the exam date, and links to Exam", () => {
+  it("is not offered, whatever the exam date", () => {
     saveProgress(storage, changeSetting(emptyProgress(), "examDate", "2027-07-20", now), now);
     open(1);
-    expect(screen.getByText("1 new, an exam task")).toBeTruthy();
+    expect(screen.getByText("1 new")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Start" }));
     fireEvent.click(screen.getByRole("button", { name: /Good/ }));
-    expect(screen.getByRole("heading", { name: "Exam task" })).toBeTruthy();
-    expect(screen.getByRole("link", { name: "Open Exam" }).getAttribute("href")).toBe("#/exam");
-    fireEvent.click(screen.getByRole("button", { name: "Finish" }));
     expect(screen.getByRole("heading", { name: "Done for now" })).toBeTruthy();
-  });
-
-  it("is not offered earlier than that", () => {
-    saveProgress(storage, changeSetting(emptyProgress(), "examDate", "2027-08-20", now), now);
-    open(1);
-    expect(screen.queryByText(/exam task/)).toBeNull();
-  });
-
-  it("alone makes a session when nothing else is left", () => {
-    saveProgress(storage, changeSetting(emptyProgress(), "examDate", "2027-07-20", now), now);
-    open(0);
-    fireEvent.click(screen.getByRole("button", { name: "Start" }));
-    expect(screen.getByRole("heading", { name: "Exam task" })).toBeTruthy();
+    expect(screen.queryByRole("link", { name: "Open Exam" })).toBeNull();
   });
 });

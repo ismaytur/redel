@@ -4,7 +4,7 @@ import type { Progress } from "../progress/schema";
 import { MAX_NEW_PER_DAY } from "../srs/rules";
 import type { Clock } from "../useProgress";
 import "./settings.css";
-import { parseExamDate, parseNewPerDay } from "./validate";
+import { parseNewPerDay } from "./validate";
 
 export interface SettingsScreenProps {
   progress: Progress;
@@ -15,10 +15,9 @@ export interface SettingsScreenProps {
 
 /** The settings, each saved as soon as it is valid; reset asks for confirmation in the page. */
 export function SettingsScreen({ progress, clock, change, reset }: SettingsScreenProps) {
-  const { newPerDay, examDate, audioSpeed } = progress.settings;
+  const { newPerDay, audioSpeed } = progress.settings;
   const [perDay, setPerDay] = useState(String(newPerDay.value));
   const [perDayError, setPerDayError] = useState(false);
-  const [dateError, setDateError] = useState(false);
   const [confirming, setConfirming] = useState(false);
   const [wasReset, setWasReset] = useState(false);
 
@@ -56,27 +55,6 @@ export function SettingsScreen({ progress, clock, change, reset }: SettingsScree
         </p>
       </div>
 
-      <div class="field">
-        <label for="exam-date">Exam date</label>
-        <input
-          id="exam-date"
-          type="date"
-          value={examDate.value ?? ""}
-          aria-invalid={dateError}
-          aria-describedby="exam-date-help"
-          onInput={(event) => {
-            const value = parseExamDate(event.currentTarget.value);
-            setDateError(value === undefined);
-            if (value !== undefined) change((p) => changeSetting(p, "examDate", value, clock()));
-          }}
-        />
-        <p id="exam-date-help" class={dateError ? "field-help field-help--bad" : "field-help"}>
-          {dateError
-            ? "That is not a date."
-            : "From five months before it, a day ends with an exam task. Empty for none."}
-        </p>
-      </div>
-
       <fieldset class="field">
         <legend>Audio speed</legend>
         {([1, 0.75] as const).map((speed) => (
@@ -98,8 +76,8 @@ export function SettingsScreen({ progress, clock, change, reset }: SettingsScree
       <section class="danger" aria-labelledby="reset-title">
         <h2 id="reset-title">Reset progress</h2>
         <p>
-          Erases every sentence's schedule, your history and streak, flags and mock scores on this
-          device. Settings stay. It cannot be undone.
+          Erases every sentence's schedule, your history and streak, flags on this device. Settings
+          stay. It cannot be undone.
         </p>
         {confirming ? (
           <div role="alertdialog" aria-labelledby="reset-ask" class="confirm">
