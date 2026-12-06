@@ -7,7 +7,7 @@ everything ships finished: content, tests, docs.
 
 ## Where things are
 - `app/`: the web app (Vite, Preact, TypeScript strict).
-- `content/`: the curriculum, units, ladders, patterns and exam tasks, as data. `content/audio/`:
+- `content/`: the curriculum, units, ladders and patterns, as data. `content/audio/`:
   the generated audio.
 - `tools/`: the content check (Python, EstNLTK) and the audio generator.
 - `exam-materials/harno/`: the official sample tasks and recordings.
