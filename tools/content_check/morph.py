@@ -15,6 +15,7 @@ class Reading:
     partofspeech: str
     form: str
     clitic: str
+    ending: str  # Vabamorf's ending: "s" for koolis, "0" for none (koju, on)
 
     @property
     def features(self) -> list[Features]:
@@ -53,7 +54,7 @@ class Morph:
     def _read(analyzer: VabamorfAnalyzer, word: str) -> tuple[Reading, ...]:
         return tuple(
             dict.fromkeys(
-                Reading(a["lemma"], a["partofspeech"], a["form"], a["clitic"])
+                Reading(a["lemma"], a["partofspeech"], a["form"], a["clitic"], a["ending"])
                 for a in analyzer.analyze_token(word)
             )
         )

@@ -2,7 +2,7 @@
 
 import json
 
-from content_check.labels import ORDER, VERB_FORMS, form_features, matches
+from content_check.labels import ORDER, PATTERN_SIGNS, VERB_FORMS, form_features, matches
 from content_check.load import SCHEMA_FILE
 from content_check.morph import Morph
 
@@ -15,6 +15,13 @@ def _schema_labels() -> list[str]:
 
 def test_the_check_knows_exactly_the_formats_labels() -> None:
     assert _schema_labels() == ORDER
+
+
+def test_every_pattern_a_label_shows_is_in_patterns_json() -> None:
+    path = SCHEMA_FILE.parents[2] / "content" / "patterns.json"
+    ids = {p["id"] for p in json.loads(path.read_text(encoding="utf-8"))["patterns"]}
+    for _, options in PATTERN_SIGNS:
+        assert set(options) <= ids, set(options) - ids
 
 
 def test_every_form_code_reads_in_the_vocabulary() -> None:

@@ -218,6 +218,79 @@ def test_a_names_labels_are_checked_too(fixture: Fixture) -> None:
     only(fixture, "vabamorf-label")
 
 
+def _koolis(*parts: Json) -> object:
+    return lambda s: word(s, "koolis").update(parts=list(parts))
+
+
+def test_a_label_on_the_stem_is_refused(fixture: Fixture) -> None:
+    fixture.sentence(
+        4,
+        _koolis(
+            {"text": "kooli", "meaning": "school", "label": ["in"]}, {"text": "s", "meaning": "in"}
+        ),
+    )
+    [message] = only(fixture, "vabamorf-parts")
+    assert (
+        'word "koolis": the labelled parts spell "koolis", but Vabamorf\'s ending is "s"' in message
+    )
+
+
+def test_a_word_cut_away_from_its_ending_is_refused(fixture: Fixture) -> None:
+    fixture.sentence(
+        4,
+        _koolis(
+            {"text": "koo", "meaning": "school"}, {"text": "lis", "meaning": "in", "label": ["in"]}
+        ),
+    )
+    [message] = only(fixture, "vabamorf-parts")
+    assert 'the labelled parts spell "lis", but Vabamorf\'s ending is "s"' in message
+
+
+def test_a_regular_form_left_whole_without_a_note_is_refused(fixture: Fixture) -> None:
+    fixture.sentence(4, _koolis({"text": "koolis", "meaning": "in school", "label": ["in"]}))
+    [message] = only(fixture, "vabamorf-parts")
+    assert 'is one part, but Vabamorf reads a stem and the ending "s"' in message
+
+
+def test_an_irregular_form_is_one_part_with_a_note(fixture: Fixture) -> None:
+    fixture.sentence(4, lambda s: word(s, "koju")["parts"][0].pop("note"))
+    assert fixture.problems() == []  # no ending: one part carries the label
+    fixture.sentence(
+        4,
+        lambda s: word(s, "koju").update(
+            parts=[
+                {"text": "ko", "meaning": "home"},
+                {"text": "ju", "meaning": "to", "label": ["ill"]},
+            ]
+        ),
+    )
+    [message] = only(fixture, "vabamorf-parts")
+    assert "has no ending in Vabamorf's reading (adt), so it is one part" in message
+
+
+def test_the_clitic_is_its_own_last_part(fixture: Fixture) -> None:
+    def ongi(sentence: Json) -> None:
+        sentence["et"] = "Anna ongi koolis, ma lähen koju."
+        word(sentence, "on").update(
+            text="ongi",
+            parts=[
+                {"text": "on", "meaning": "is", "label": ["3sg"], "note": "irregular"},
+                {"text": "gi", "meaning": "indeed", "label": ["gi"]},
+            ],
+        )
+
+    fixture.sentence(4, ongi)
+    assert fixture.problems() == []
+    fixture.sentence(
+        4,
+        lambda s: word(s, "ongi").update(
+            parts=[{"text": "ongi", "meaning": "is indeed", "label": ["3sg", "gi"]}]
+        ),
+    )
+    [message] = only(fixture, "vabamorf-parts")
+    assert 'word "ongi": its clitic "gi" belongs in a last part labelled gi' in message
+
+
 # Fixed phrases and anchor words
 
 

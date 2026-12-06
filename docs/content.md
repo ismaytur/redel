@@ -94,6 +94,19 @@ every marked label of that reading must be on some part. The plain singular, nom
 present (`sg`, `nom`, `pres`) are unmarked: they may be left out. So `maja` needs no label,
 `kooli-s` needs `in` on `-s`, `toa-d` needs `pl`, `ela-b` needs `3sg`.
 
+The labels also sit where Vabamorf cuts the word. Vabamorf gives each reading an ending (`koolis`
+→ `s`, `koolides` → `des`, `olen` → `n`, `korrake` → `ke`; none for `koju`, `on`, `kooli`):
+
+- With an ending, the parts from the first labelled part to the end spell exactly the ending, and
+  no part before them carries a label: `kooli` + `s`[in], `kooli` + `de`[pl] + `s`[in]. Not
+  `kooli`[in] + `s`, not `koo` + `lis`[in], not `koolis`[in] in one part.
+- With no ending, the word is one part carrying the label: `kooli`[part] (school, as object),
+  `on`[3sg]. Where the form is irregular (`koju`, `on`), the part has a note saying so.
+- One part with a note (an irregular form: `läksin`, `mind`, `midagi`) may carry any label: the
+  note says it isn't cut.
+- The `-gi`/`-ki` clitic is its own last part, labelled `gi`: `on` + `gi`.
+- `comp` and `super` are derivation, not endings: `odava` + `m`[comp] + `s`[in] is right.
+
 | Label | Means | Vabamorf form code |
 | --- | --- | --- |
 | `sg`, `pl` | singular, plural | `sg …`, `pl …` |
@@ -140,7 +153,8 @@ What Vabamorf reads, which writers need to know:
   order (only spaces and punctuation between them).
 - **Vabamorf** (EstNLTK 1.7.4, no guessing for plain words): a form Vabamorf doesn't know, with
   the speller's suggestion; a base that isn't one of its lemmas; labels that fit none of its
-  readings; a name it doesn't read as that name.
+  readings; labelled parts that don't cut the word at Vabamorf's ending (above); a name it
+  doesn't read as that name.
 - **Patterns**: a tag that isn't a pattern; a sentence tagged with a pattern before the pattern's
   ladder; a written ladder that doesn't use a pattern it introduces; the first sentence with a
   pattern without its note, or the note on another sentence; a word whose labels show a pattern
@@ -165,8 +179,9 @@ content/units/u01/u01-l01.json, sentence u01-l01-s04, word "koolis": has parts l
 but Vabamorf reads it (base kool) only as: sg+in (sg in)
 ```
 
-Vabamorf's readings are cached by word form within a run; 2,000 sentences take about 1.5 s plus
-3 s to load EstNLTK (a test holds the check under 10 s). It runs in `./redel check`.
+Vabamorf's readings are cached by word form within a run. Vabamorf reads about 4,500 distinct
+forms in half a second, and the rules over 2,000 sentences take a second or two, plus about 3 s
+to load EstNLTK; tests hold both under 10 s. It runs in `./redel check`.
 
 The rules are tested in `tools/tests/`: a 5-sentence fixture ladder that passes
 (`tools/tests/fixtures/content/`), and one break of it per rule.

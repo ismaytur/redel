@@ -325,13 +325,57 @@ def vabamorf(s: Placed, morph: Morph) -> Iterator[Problem]:
                 )
                 continue
         claimed = _claimed(word)
-        if not any(matches(claimed, f) for r in candidates for f in r.features):
+        fitting = [r for r in candidates if any(matches(claimed, f) for f in r.features)]
+        if not fitting:
             yield s.problem(
                 f"has parts labelled {describe(claimed)}, but Vabamorf reads it (base {base}) only as: "
                 f"{_readings_text(candidates)}",
                 "vabamorf-label",
                 wtext,
             )
+            continue
+        cuts = [_cut_problem(word["parts"], r) for r in fitting]
+        if all(cuts):
+            yield s.problem(str(cuts[0]), "vabamorf-parts", wtext)
+
+
+# Labels that don't sit on the ending: comparison is derivation (Vabamorf's ending for `suurem`
+# is 0), and the -gi/-ki clitic follows the ending.
+NOT_ENDING = frozenset({"comp", "super", "gi"})
+
+
+def _cut_problem(parts: list[dict[str, Any]], reading: Reading) -> str | None:
+    """Why the parts don't cut the word where Vabamorf's ending is, or None if they do. A word
+    that is one part with a note (an irregular form) may carry any label."""
+    if len(parts) == 1 and "note" in parts[0]:
+        return None
+    if reading.clitic:
+        last = parts[-1]
+        if last.get("label") != ["gi"] or last["text"].lower() != reading.clitic:
+            return f'its clitic "{reading.clitic}" belongs in a last part labelled gi'
+        parts = parts[:-1]
+        if len(parts) == 1 and "note" in parts[0]:
+            return None
+    first = next((i for i, p in enumerate(parts) if set(p.get("label", [])) - NOT_ENDING), None)
+    ending = "" if reading.ending == "0" else reading.ending
+    if not ending:
+        if first is None or len(parts) == 1:
+            return None
+        return (
+            f"has no ending in Vabamorf's reading ({reading.form}), so it is one part carrying "
+            "its label (with a note if it is irregular)"
+        )
+    if first is None:
+        return None
+    tail = "".join(p["text"] for p in parts[first:])
+    if tail.lower() == ending.lower():
+        return None
+    if len(parts) == 1:
+        return (
+            f'is one part, but Vabamorf reads a stem and the ending "{ending}": split it there, '
+            "or, if it is irregular, keep it whole with a note"
+        )
+    return f'the labelled parts spell "{tail}", but Vabamorf\'s ending is "{ending}"'
 
 
 def phrases(s: Placed, course: Course) -> Iterator[Problem]:

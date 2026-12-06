@@ -6,10 +6,14 @@ import time
 from pathlib import Path
 
 import pytest
+from estnltk.vabamorf.morf import synthesize
 
 from content_check.__main__ import main
+from content_check.morph import Morph
 
 from .conftest import FIXTURE
+
+REPO = Path(__file__).resolve().parents[2]
 
 
 def test_a_passing_check_says_so_and_exits_0(capsys: pytest.CaptureFixture[str]) -> None:
@@ -29,8 +33,30 @@ def test_a_failing_check_lists_problems_and_exits_1(
     assert "content check failed: 1 problems" in out
 
 
+def test_vabamorf_reads_thousands_of_distinct_forms_in_seconds(morph: Morph) -> None:
+    """Every anchor word in three case forms: uncached, as a full course's words would be."""
+    anchors = {
+        word
+        for path in (REPO / "content" / "units").glob("*/unit.json")
+        for field in json.loads(path.read_text(encoding="utf-8"))["anchors"]
+        for word in field["words"]
+    }
+    forms = set(anchors)
+    for anchor in anchors:
+        for form in ("sg in", "pl p", "sg ad"):
+            forms.update(synthesize(anchor, form))
+    fresh = Morph()
+    started = time.perf_counter()
+    for form in forms:
+        fresh.readings(form)
+    took = time.perf_counter() - started
+    assert len(forms) > 3000
+    assert took < 10, f"{took:.1f} s for {len(forms)} forms"
+
+
 def test_two_thousand_sentences_check_in_seconds(tmp_path: Path) -> None:
-    """A course-sized load (80 ladders of 25) stays fast enough for every commit."""
+    """The rules over a course-sized load (80 ladders of 25). Its words repeat, so this times the
+    rules; the test above times Vabamorf itself."""
     root = tmp_path / "content"
     shutil.copytree(FIXTURE, root)
     unit_path = root / "units" / "u01" / "unit.json"
