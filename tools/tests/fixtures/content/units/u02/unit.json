@@ -1,0 +1,10 @@
+{
+  "id": "u02",
+  "title": "Kodu",
+  "english": "home",
+  "wordTarget": 10,
+  "length": { "min": 2, "max": 7 },
+  "phrases": ["tere tulemast"],
+  "anchors": [{ "field": "Home", "words": ["maja", "tuba"] }],
+  "ladders": [{ "id": "u02-l01", "title": "Minu kodu", "kind": "story", "sentences": 5 }]
+}

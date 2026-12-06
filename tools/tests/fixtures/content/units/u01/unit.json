@@ -1,0 +1,13 @@
+{
+  "id": "u01",
+  "title": "Tere",
+  "english": "hello",
+  "wordTarget": 10,
+  "length": { "min": 2, "max": 7 },
+  "phrases": ["tere hommikust", "palun korrake"],
+  "anchors": [{ "field": "Words", "words": ["mina", "olema", "elama", "kus", "kool", "kodu"] }],
+  "ladders": [
+    { "id": "u01-l01", "title": "Tere hommikust!", "kind": "step", "sentences": 5 },
+    { "id": "u01-l02", "title": "Minu päev", "kind": "story", "sentences": 5 }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "u01-l01",
+  "sentences": [
+    {
+      "id": "u01-l01-s01",
+      "et": "Tere hommikust! Mina olen Anna.",
+      "en": "Good morning! I am Anna.",
+      "words": [
+        {
+          "text": "Tere",
+          "base": "tere",
+          "phrase": "tere hommikust",
+          "parts": [{ "text": "Tere", "meaning": "hello" }]
+        },
+        {
+          "text": "hommikust",
+          "base": "hommik",
+          "phrase": "tere hommikust",
+          "parts": [
+            { "text": "hommiku", "meaning": "morning" },
+            { "text": "st", "meaning": "from", "label": ["el"] }
+          ]
+        },
+        { "text": "Mina", "base": "mina", "parts": [{ "text": "Mina", "meaning": "I" }] },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            { "text": "ole", "meaning": "be" },
+            { "text": "n", "meaning": "I", "label": ["1sg"] }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [{ "text": "Anna", "meaning": "Anna" }]
+        }
+      ],
+      "patterns": ["olema"],
+      "notes": [{ "pattern": "olema", "text": "olen = I am: the ending -n says who." }],
+      "audio": "u01-l01-s01.mp3"
+    },
+    {
+      "id": "u01-l01-s02",
+      "et": "Kus sa elad?",
+      "en": "Where do you live?",
+      "words": [
+        { "text": "Kus", "base": "kus", "parts": [{ "text": "Kus", "meaning": "where" }] },
+        { "text": "sa", "base": "sina", "parts": [{ "text": "sa", "meaning": "you" }] },
+        {
+          "text": "elad",
+          "base": "elama",
+          "parts": [
+            { "text": "ela", "meaning": "live" },
+            { "text": "d", "meaning": "you", "label": ["2sg"] }
+          ]
+        }
+      ],
+      "patterns": ["questions"],
+      "notes": [{ "pattern": "questions", "text": "A question word starts the question; no kas." }],
+      "audio": "u01-l01-s02.mp3"
+    },
+    {
+      "id": "u01-l01-s03",
+      "et": "Ma elan Tallinnas.",
+      "en": "I live in Tallinn.",
+      "words": [
+        { "text": "Ma", "base": "mina", "parts": [{ "text": "Ma", "meaning": "I" }] },
+        {
+          "text": "elan",
+          "base": "elama",
+          "parts": [
+            { "text": "ela", "meaning": "live" },
+            { "text": "n", "meaning": "I", "label": ["1sg"] }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            { "text": "Tallinna", "meaning": "Tallinn" },
+            { "text": "s", "meaning": "in", "label": ["in"] }
+          ]
+        }
+      ],
+      "patterns": ["case-where"],
+      "notes": [{ "pattern": "case-where", "text": "-s = in, on the genitive stem: Tallinna-s." }],
+      "audio": "u01-l01-s03.mp3"
+    },
+    {
+      "id": "u01-l01-s04",
+      "et": "Anna on koolis, ma lähen koju.",
+      "en": "Anna is at school, I am going home.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [{ "text": "Anna", "meaning": "Anna" }]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [{ "text": "on", "meaning": "is", "label": ["3sg"], "note": "irregular" }]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            { "text": "kooli", "meaning": "school" },
+            { "text": "s", "meaning": "in", "label": ["in"] }
+          ]
+        },
+        { "text": "ma", "base": "mina", "parts": [{ "text": "ma", "meaning": "I" }] },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            { "text": "lähe", "meaning": "go", "note": "irregular stem of minema" },
+            { "text": "n", "meaning": "I", "label": ["1sg"] }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [{ "text": "koju", "meaning": "to home", "label": ["ill"], "note": "irregular" }]
+        }
+      ],
+      "patterns": ["olema", "case-where"],
+      "audio": "u01-l01-s04.mp3"
+    },
+    {
+      "id": "u01-l01-s05",
+      "et": "Palun korrake!",
+      "en": "Please repeat!",
+      "words": [
+        {
+          "text": "Palun",
+          "base": "paluma",
+          "phrase": "palun korrake",
+          "parts": [
+            { "text": "Palu", "meaning": "ask" },
+            { "text": "n", "meaning": "I", "label": ["1sg"] }
+          ]
+        },
+        {
+          "text": "korrake",
+          "base": "kordama",
+          "phrase": "palun korrake",
+          "parts": [
+            { "text": "korra", "meaning": "repeat" },
+            { "text": "ke", "meaning": "you all, do!", "label": ["imp", "2pl"] }
+          ]
+        }
+      ],
+      "patterns": [],
+      "audio": "u01-l01-s05.mp3"
+    }
+  ]
+}

@@ -14,8 +14,8 @@ description = "Set up this checkout: the tools and the locked installs"
 run = [{ task = "install" }]
 
 [tasks.install]
-description = "The locked install of the workspace's packages (pnpm install --frozen-lockfile)"
-run = "pnpm install --frozen-lockfile"
+description = "The locked installs: the workspace's packages, and tools/'s Python packages"
+run = ["pnpm install --frozen-lockfile", "uv sync --project tools --locked"]
 
 [tasks.exec]
 description = "Runs a command with the pinned tools on PATH: ./redel exec pnpm why preact"
@@ -35,20 +35,33 @@ description = "Serves the built app (run build first)"
 run = "pnpm --filter @redel/app preview"
 
 [tasks.lint]
-description = "ESLint (strict, type-aware, no warnings) and Prettier's check"
-run = ["pnpm exec eslint . --max-warnings 0", "pnpm exec prettier --check ."]
+description = "ESLint (strict, type-aware, no warnings), Prettier's check, Ruff over tools/"
+run = [
+  "pnpm exec eslint . --max-warnings 0",
+  "pnpm exec prettier --check .",
+  "uv run --project tools --locked ruff check tools",
+  "uv run --project tools --locked ruff format --check tools",
+]
 
 [tasks.format]
-description = "Rewrites files in Prettier's format"
-run = "pnpm exec prettier --write ."
+description = "Rewrites files in Prettier's format, and tools/'s Python in Ruff's"
+run = [
+  "pnpm exec prettier --write .",
+  "uv run --project tools --locked ruff check --fix tools",
+  "uv run --project tools --locked ruff format tools",
+]
 
 [tasks.types]
 description = "TypeScript over the app and the tooling files"
 run = ["pnpm --filter @redel/app typecheck", "pnpm exec tsc -p tsconfig.json"]
 
 [tasks.test]
-description = "Vitest over the app, and the wrapper's test"
-run = ["pnpm --filter @redel/app test", { task = "test:wrapper" }]
+description = "Vitest over the app, pytest over tools/, and the wrapper's test"
+run = ["pnpm --filter @redel/app test", { task = "test:tools" }, { task = "test:wrapper" }]
+
+[tasks."test:tools"]
+description = "pytest over tools/: the content check's rules, each with a failing fixture"
+run = "uv run --project tools --locked pytest tools -q"
 
 [tasks."test:wrapper"]
 description = "./redel's choice of tool and cache folders, in scratch repositories"
@@ -59,13 +72,31 @@ description = "gitleaks over the history HEAD holds: a secret in any commit fail
 # --log-opts limits it to HEAD's history, so other branches in the clone don't decide this one.
 run = "gitleaks git --redact --verbose --no-banner --log-opts='--full-history HEAD' ."
 
+[tasks."content:check"]
+description = "The content check over content/: format, parts, Vabamorf, the curriculum's rules"
+env = { PYTHONPATH = "tools" }
+run = "uv run --project tools --locked python -m content_check content --curriculum docs/curriculum.md"
+
+[tasks."content:curriculum"]
+description = "Writes content/patterns.json and the unit files from docs/curriculum.md"
+env = { PYTHONPATH = "tools" }
+run = [
+  "uv run --project tools --locked python -m content_check.curriculum docs/curriculum.md content",
+  "pnpm exec prettier --log-level warn --write content/patterns.json content/units/*/unit.json",
+]
+
+[tasks."content:schema"]
+description = "Writes the content format's JSON Schema (from app/src/content/schema.ts) for the check"
+run = "node app/src/content/write-schema.ts"
+
 [tasks.check]
-description = "Every check, in order, stopping at the first failure (content:check joins later)"
+description = "Every check, in order, stopping at the first failure"
 run = [
   { task = "install" },
   { task = "lint" },
   { task = "types" },
   { task = "test" },
+  { task = "content:check" },
   { task = "build" },
   { task = "check:secrets" },
 ]

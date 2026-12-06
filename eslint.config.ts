@@ -8,7 +8,7 @@ export default defineConfig(
   globalIgnores([
     "**/dist/",
     "**/coverage/",
-    ".venv/",
+    "**/.venv/",
     ".claude/worktrees/",
     "docs/",
     "exam-materials/",
