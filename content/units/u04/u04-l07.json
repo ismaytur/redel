@@ -1,0 +1,2189 @@
+{
+  "id": "u04-l07",
+  "sentences": [
+    {
+      "id": "u04-l07-s01",
+      "et": "See komöödia on tõesti tore.",
+      "en": "This comedy is really nice.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "komöödia",
+          "base": "komöödia",
+          "parts": [
+            {
+              "text": "komöödia",
+              "meaning": "comedy"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tõesti",
+          "base": "tõesti",
+          "parts": [
+            {
+              "text": "tõesti",
+              "meaning": "really, truly"
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u04-l07-s02",
+      "et": "Ma arvan, et see komöödia on tõesti tore.",
+      "en": "I think this comedy is really nice.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "arvan",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think (have an opinion)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "komöödia",
+          "base": "komöödia",
+          "parts": [
+            {
+              "text": "komöödia",
+              "meaning": "comedy"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tõesti",
+          "base": "tõesti",
+          "parts": [
+            {
+              "text": "tõesti",
+              "meaning": "really, truly"
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "conj-et"],
+      "notes": [
+        {
+          "pattern": "conj-et",
+          "text": "et = that: Ma arvan, et … joins a whole sentence; et + the da-form means in order to."
+        }
+      ]
+    },
+    {
+      "id": "u04-l07-s03",
+      "et": "Ma arvan, et see komöödia on tõesti naljakas.",
+      "en": "I think this comedy is really funny.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "arvan",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think (have an opinion)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "komöödia",
+          "base": "komöödia",
+          "parts": [
+            {
+              "text": "komöödia",
+              "meaning": "comedy"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tõesti",
+          "base": "tõesti",
+          "parts": [
+            {
+              "text": "tõesti",
+              "meaning": "really, truly"
+            }
+          ]
+        },
+        {
+          "text": "naljakas",
+          "base": "naljakas",
+          "parts": [
+            {
+              "text": "nalja",
+              "meaning": "joke"
+            },
+            {
+              "text": "kas",
+              "meaning": "-y"
+            }
+          ],
+          "note": "nalja-kas = funny"
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s04",
+      "et": "Anna arvab, et see komöödia on tõesti naljakas.",
+      "en": "Anna thinks this comedy is really funny.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "arvab",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think (have an opinion)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "komöödia",
+          "base": "komöödia",
+          "parts": [
+            {
+              "text": "komöödia",
+              "meaning": "comedy"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tõesti",
+          "base": "tõesti",
+          "parts": [
+            {
+              "text": "tõesti",
+              "meaning": "really, truly"
+            }
+          ]
+        },
+        {
+          "text": "naljakas",
+          "base": "naljakas",
+          "parts": [
+            {
+              "text": "nalja",
+              "meaning": "joke"
+            },
+            {
+              "text": "kas",
+              "meaning": "-y"
+            }
+          ],
+          "note": "nalja-kas = funny"
+        }
+      ],
+      "patterns": ["olema", "present", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s05",
+      "et": "Anna arvab, et see seriaal on tõesti naljakas.",
+      "en": "Anna thinks this series is really funny.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "arvab",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think (have an opinion)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "seriaal",
+          "base": "seriaal",
+          "parts": [
+            {
+              "text": "seriaal",
+              "meaning": "series (TV)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tõesti",
+          "base": "tõesti",
+          "parts": [
+            {
+              "text": "tõesti",
+              "meaning": "really, truly"
+            }
+          ]
+        },
+        {
+          "text": "naljakas",
+          "base": "naljakas",
+          "parts": [
+            {
+              "text": "nalja",
+              "meaning": "joke"
+            },
+            {
+              "text": "kas",
+              "meaning": "-y"
+            }
+          ],
+          "note": "nalja-kas = funny"
+        }
+      ],
+      "patterns": ["olema", "present", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s06",
+      "et": "Anna usub, et see seriaal on natuke imelik.",
+      "en": "Anna believes this series is a bit strange.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "usub",
+          "base": "uskuma",
+          "parts": [
+            {
+              "text": "usu",
+              "meaning": "believe"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "seriaal",
+          "base": "seriaal",
+          "parts": [
+            {
+              "text": "seriaal",
+              "meaning": "series (TV)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "imelik",
+          "base": "imelik",
+          "parts": [
+            {
+              "text": "imelik",
+              "meaning": "strange"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s07",
+      "et": "Anna ütleb, et see seriaal on natuke imelik.",
+      "en": "Anna says this series is a bit strange.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "ütleb",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "seriaal",
+          "base": "seriaal",
+          "parts": [
+            {
+              "text": "seriaal",
+              "meaning": "series (TV)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "imelik",
+          "base": "imelik",
+          "parts": [
+            {
+              "text": "imelik",
+              "meaning": "strange"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s08",
+      "et": "Ma olen nõus, et see seriaal on tõesti põnev.",
+      "en": "I agree that this series is really exciting.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "nõus",
+          "base": "nõus",
+          "parts": [
+            {
+              "text": "nõus",
+              "meaning": "agreed, willing"
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "seriaal",
+          "base": "seriaal",
+          "parts": [
+            {
+              "text": "seriaal",
+              "meaning": "series (TV)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tõesti",
+          "base": "tõesti",
+          "parts": [
+            {
+              "text": "tõesti",
+              "meaning": "really, truly"
+            }
+          ]
+        },
+        {
+          "text": "põnev",
+          "base": "põnev",
+          "parts": [
+            {
+              "text": "põnev",
+              "meaning": "exciting"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s09",
+      "et": "Mulle tundub, et see seriaal on tõesti põnev.",
+      "en": "It seems to me that this series is really exciting.",
+      "words": [
+        {
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "tundub",
+          "base": "tunduma",
+          "parts": [
+            {
+              "text": "tundu",
+              "meaning": "seem"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "seriaal",
+          "base": "seriaal",
+          "parts": [
+            {
+              "text": "seriaal",
+              "meaning": "series (TV)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tõesti",
+          "base": "tõesti",
+          "parts": [
+            {
+              "text": "tõesti",
+              "meaning": "really, truly"
+            }
+          ]
+        },
+        {
+          "text": "põnev",
+          "base": "põnev",
+          "parts": [
+            {
+              "text": "põnev",
+              "meaning": "exciting"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-motion", "pron-cases", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s10",
+      "et": "Mulle tundub, et see seriaal on sinu lemmik.",
+      "en": "It seems to me that this series is your favourite.",
+      "words": [
+        {
+          "text": "Mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "tundub",
+          "base": "tunduma",
+          "parts": [
+            {
+              "text": "tundu",
+              "meaning": "seem"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "seriaal",
+          "base": "seriaal",
+          "parts": [
+            {
+              "text": "seriaal",
+              "meaning": "series (TV)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lemmik",
+          "base": "lemmik",
+          "parts": [
+            {
+              "text": "lemmik",
+              "meaning": "favourite"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "present", "case-motion", "pron-cases", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s11",
+      "et": "Ma usun, et meie meeskond võidab kindlasti.",
+      "en": "I believe our team will definitely win.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "usun",
+          "base": "uskuma",
+          "parts": [
+            {
+              "text": "usu",
+              "meaning": "believe"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeskond",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskond",
+              "meaning": "team"
+            }
+          ]
+        },
+        {
+          "text": "võidab",
+          "base": "võitma",
+          "parts": [
+            {
+              "text": "võida",
+              "meaning": "win"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kindlasti",
+          "base": "kindlasti",
+          "parts": [
+            {
+              "text": "kindlasti",
+              "meaning": "definitely, for sure"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "present", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s12",
+      "et": "Ma mõtlen, et Anna sündis Lätis.",
+      "en": "I think Anna was born in Latvia.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mõtlen",
+          "base": "mõtlema",
+          "parts": [
+            {
+              "text": "mõtle",
+              "meaning": "think"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "sündis",
+          "base": "sündima",
+          "parts": [
+            {
+              "text": "sündi",
+              "meaning": "be born"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Lätis",
+          "base": "Läti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Läti",
+              "meaning": "Latvia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "past", "conj-et"]
+    },
+    {
+      "id": "u04-l07-s13",
+      "et": "Ma tulin näitusele, et fotosid näha.",
+      "en": "I came to the exhibition to see the photos.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tulin",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "näitusele",
+          "base": "näitus",
+          "parts": [
+            {
+              "text": "näituse",
+              "meaning": "exhibition"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "fotosid",
+          "base": "foto",
+          "parts": [
+            {
+              "text": "foto",
+              "meaning": "photo"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "näha",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näha",
+              "meaning": "see",
+              "label": ["da"],
+              "note": "irregular: the da-form of nägema"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past",
+        "conj-et"
+      ]
+    },
+    {
+      "id": "u04-l07-s14",
+      "et": "Kui ma olen vaba, siis ma joonistan ja maalin.",
+      "en": "When I'm free, I draw and paint.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vaba",
+          "base": "vaba",
+          "parts": [
+            {
+              "text": "vaba",
+              "meaning": "free"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joonistan",
+          "base": "joonistama",
+          "parts": [
+            {
+              "text": "joonista",
+              "meaning": "draw"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "maalin",
+          "base": "maalima",
+          "parts": [
+            {
+              "text": "maali",
+              "meaning": "paint"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "conj-kui"],
+      "notes": [
+        {
+          "pattern": "conj-kui",
+          "text": "kui = when, if: Kui ma olen vaba, (siis) ma loen; kui palju (how much) keeps its old meaning."
+        }
+      ]
+    },
+    {
+      "id": "u04-l07-s15",
+      "et": "Kui ma olen vaba, siis ma lõõgastun kodus.",
+      "en": "When I'm free, I relax at home.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vaba",
+          "base": "vaba",
+          "parts": [
+            {
+              "text": "vaba",
+              "meaning": "free"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lõõgastun",
+          "base": "lõõgastuma",
+          "parts": [
+            {
+              "text": "lõõgastu",
+              "meaning": "relax"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "case-where", "conj-kui"]
+    },
+    {
+      "id": "u04-l07-s16",
+      "et": "Kui ma olen õnnelik, siis ma kuulan mõnusat muusikat.",
+      "en": "When I'm happy, I listen to pleasant music.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õnnelik",
+          "base": "õnnelik",
+          "parts": [
+            {
+              "text": "õnnelik",
+              "meaning": "happy"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kuulan",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "mõnusat",
+          "base": "mõnus",
+          "parts": [
+            {
+              "text": "mõnusa",
+              "meaning": "nice, pleasant"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "muusikat",
+          "base": "muusika",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object", "conj-kui"]
+    },
+    {
+      "id": "u04-l07-s17",
+      "et": "Kui ma olen kurb, siis ma kuulan mõnusat muusikat.",
+      "en": "When I'm sad, I listen to pleasant music.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kurb",
+          "base": "kurb",
+          "parts": [
+            {
+              "text": "kurb",
+              "meaning": "sad"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kuulan",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "mõnusat",
+          "base": "mõnus",
+          "parts": [
+            {
+              "text": "mõnusa",
+              "meaning": "nice, pleasant"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "muusikat",
+          "base": "muusika",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object", "conj-kui"]
+    },
+    {
+      "id": "u04-l07-s18",
+      "et": "Kui ma olen õnnelik, siis ma isegi laulan ja tantsin.",
+      "en": "When I'm happy, I even sing and dance.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õnnelik",
+          "base": "õnnelik",
+          "parts": [
+            {
+              "text": "õnnelik",
+              "meaning": "happy"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "isegi",
+          "base": "isegi",
+          "parts": [
+            {
+              "text": "isegi",
+              "meaning": "even"
+            }
+          ]
+        },
+        {
+          "text": "laulan",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laula",
+              "meaning": "sing"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tantsin",
+          "base": "tantsima",
+          "parts": [
+            {
+              "text": "tantsi",
+              "meaning": "dance"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "conj-kui"]
+    },
+    {
+      "id": "u04-l07-s19",
+      "et": "Kui ma olin laps, siis ma armastasin joonistamist ja maalimist.",
+      "en": "When I was a child, I loved drawing and painting.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "armastasin",
+          "base": "armastama",
+          "parts": [
+            {
+              "text": "armasta",
+              "meaning": "love"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "joonistamist",
+          "base": "joonistamine",
+          "parts": [
+            {
+              "text": "joonistamis",
+              "meaning": "drawing"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "maalimist",
+          "base": "maalimine",
+          "parts": [
+            {
+              "text": "maalimis",
+              "meaning": "painting"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-basic",
+        "present",
+        "part-object",
+        "mine-noun",
+        "past",
+        "conj-kui"
+      ]
+    },
+    {
+      "id": "u04-l07-s20",
+      "et": "Kui ma olin laps, siis ma mängisin huviringis trummi.",
+      "en": "When I was a child, I played drums in a hobby club.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mängisin",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "huviringis",
+          "base": "huviring",
+          "parts": [
+            {
+              "text": "huvi",
+              "meaning": "interest"
+            },
+            {
+              "text": "ringi",
+              "meaning": "circle"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "huvi-ring = a hobby club, after-school club"
+        },
+        {
+          "text": "trummi",
+          "base": "trumm",
+          "parts": [
+            {
+              "text": "trummi",
+              "meaning": "drum",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "case-where", "part-object", "past", "conj-kui"]
+    },
+    {
+      "id": "u04-l07-s21",
+      "et": "Kui ma olin laps, siis ma käisin isaga suusatamas.",
+      "en": "When I was a child, I went skiing with my father.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "käisin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "isaga",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "isa",
+              "meaning": "father"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "suusatamas",
+          "base": "suusatama",
+          "parts": [
+            {
+              "text": "suusata",
+              "meaning": "ski"
+            },
+            {
+              "text": "mas",
+              "meaning": "(out) doing",
+              "label": ["mas"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "ga", "mas", "past", "conj-kui"]
+    }
+  ]
+}

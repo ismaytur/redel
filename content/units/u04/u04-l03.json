@@ -1,0 +1,2023 @@
+{
+  "id": "u04-l03",
+  "sentences": [
+    {
+      "id": "u04-l03-s01",
+      "et": "Ma vaatan õhtul filmi.",
+      "en": "I watch a film in the evening.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "filmi",
+          "base": "film",
+          "parts": [
+            {
+              "text": "filmi",
+              "meaning": "film",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "time-l"]
+    },
+    {
+      "id": "u04-l03-s02",
+      "et": "Ma vaatan õhtul filme.",
+      "en": "I watch films in the evening.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "filme",
+          "base": "film",
+          "parts": [
+            {
+              "text": "film",
+              "meaning": "film"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "time-l", "plural", "part-plural"],
+      "notes": [
+        {
+          "pattern": "part-plural",
+          "text": "film-e = films (object): a plural object takes the plural partitive (filme, raamatuid, sõpru); learn it with each noun."
+        }
+      ]
+    },
+    {
+      "id": "u04-l03-s03",
+      "et": "Ma vaatan õhtul filme ja seriaale.",
+      "en": "I watch films and series in the evening.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "filme",
+          "base": "film",
+          "parts": [
+            {
+              "text": "film",
+              "meaning": "film"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "seriaale",
+          "base": "seriaal",
+          "parts": [
+            {
+              "text": "seriaal",
+              "meaning": "series (TV)"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "time-l",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u04-l03-s04",
+      "et": "Ma vaatan õhtul komöödiaid ja seriaale.",
+      "en": "I watch comedies and series in the evening.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "komöödiaid",
+          "base": "komöödia",
+          "parts": [
+            {
+              "text": "komöödia",
+              "meaning": "comedy"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "seriaale",
+          "base": "seriaal",
+          "parts": [
+            {
+              "text": "seriaal",
+              "meaning": "series (TV)"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "time-l",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u04-l03-s05",
+      "et": "Ma vaatan õhtul komöödiaid ja krimifilme.",
+      "en": "I watch comedies and crime films in the evening.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "komöödiaid",
+          "base": "komöödia",
+          "parts": [
+            {
+              "text": "komöödia",
+              "meaning": "comedy"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "krimifilme",
+          "base": "krimifilm",
+          "parts": [
+            {
+              "text": "krimi",
+              "meaning": "crime"
+            },
+            {
+              "text": "film",
+              "meaning": "film"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "time-l",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u04-l03-s06",
+      "et": "Peeter vaatab õhtul komöödiaid ja krimifilme.",
+      "en": "Peeter watches comedies and crime films in the evening.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "vaatab",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "komöödiaid",
+          "base": "komöödia",
+          "parts": [
+            {
+              "text": "komöödia",
+              "meaning": "comedy"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "krimifilme",
+          "base": "krimifilm",
+          "parts": [
+            {
+              "text": "krimi",
+              "meaning": "crime"
+            },
+            {
+              "text": "film",
+              "meaning": "film"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s07",
+      "et": "Kati vaatab õhtul krimifilme ja mängib mänge.",
+      "en": "In the evening Kati watches crime films and plays games.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "vaatab",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "krimifilme",
+          "base": "krimifilm",
+          "parts": [
+            {
+              "text": "krimi",
+              "meaning": "crime"
+            },
+            {
+              "text": "film",
+              "meaning": "film"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mängib",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mänge",
+          "base": "mäng",
+          "parts": [
+            {
+              "text": "mäng",
+              "meaning": "game"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s08",
+      "et": "Kati mängib õhtul malet ja lauamänge.",
+      "en": "Kati plays chess and board games in the evening.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "mängib",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "malet",
+          "base": "male",
+          "parts": [
+            {
+              "text": "male",
+              "meaning": "chess"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lauamänge",
+          "base": "lauamäng",
+          "parts": [
+            {
+              "text": "lauamäng",
+              "meaning": "board game"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s09",
+      "et": "Peetril on palju huve: male, lauamängud, ujumine ja pildistamine.",
+      "en": "Peeter has many interests: chess, board games, swimming and photography.",
+      "words": [
+        {
+          "text": "Peetril",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peetri",
+              "meaning": "Peeter"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "huve",
+          "base": "huvi",
+          "parts": [
+            {
+              "text": "huv",
+              "meaning": "interest"
+            },
+            {
+              "text": "e",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "male",
+          "base": "male",
+          "parts": [
+            {
+              "text": "male",
+              "meaning": "chess"
+            }
+          ]
+        },
+        {
+          "text": "lauamängud",
+          "base": "lauamäng",
+          "parts": [
+            {
+              "text": "lauamängu",
+              "meaning": "board game"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ujumine",
+          "base": "ujumine",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pildistamine",
+          "base": "pildistamine",
+          "parts": [
+            {
+              "text": "pildista",
+              "meaning": "take photos"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "plural",
+        "mine-noun",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u04-l03-s10",
+      "et": "Peeter mängib laupäeviti jalgpalli, korvpalli ja võrkpalli.",
+      "en": "Peeter plays football, basketball and volleyball on Saturdays.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "mängib",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeviti",
+          "base": "laupäeviti",
+          "parts": [
+            {
+              "text": "laupäeviti",
+              "meaning": "on Saturdays"
+            }
+          ]
+        },
+        {
+          "text": "jalgpalli",
+          "base": "jalgpall",
+          "parts": [
+            {
+              "text": "jalgpalli",
+              "meaning": "football",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "korvpalli",
+          "base": "korvpall",
+          "parts": [
+            {
+              "text": "korvpalli",
+              "meaning": "basketball",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "võrkpalli",
+          "base": "võrkpall",
+          "parts": [
+            {
+              "text": "võrkpalli",
+              "meaning": "volleyball",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u04-l03-s11",
+      "et": "Peeter vaatab teleris jalgpalli, korvpalli ja võrkpalli.",
+      "en": "Peeter watches football, basketball and volleyball on TV.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "vaatab",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "teleris",
+          "base": "teler",
+          "parts": [
+            {
+              "text": "teleri",
+              "meaning": "TV"
+            },
+            {
+              "text": "s",
+              "meaning": "on",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jalgpalli",
+          "base": "jalgpall",
+          "parts": [
+            {
+              "text": "jalgpalli",
+              "meaning": "football",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "korvpalli",
+          "base": "korvpall",
+          "parts": [
+            {
+              "text": "korvpalli",
+              "meaning": "basketball",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "võrkpalli",
+          "base": "võrkpall",
+          "parts": [
+            {
+              "text": "võrkpalli",
+              "meaning": "volleyball",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u04-l03-s12",
+      "et": "Peeter vaatab teleris palju mänge ja võistlusi.",
+      "en": "Peeter watches a lot of games and competitions on TV.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "vaatab",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "teleris",
+          "base": "teler",
+          "parts": [
+            {
+              "text": "teleri",
+              "meaning": "TV"
+            },
+            {
+              "text": "s",
+              "meaning": "on",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "mänge",
+          "base": "mäng",
+          "parts": [
+            {
+              "text": "mäng",
+              "meaning": "game"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "võistlusi",
+          "base": "võistlus",
+          "parts": [
+            {
+              "text": "võistlus",
+              "meaning": "competition"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s13",
+      "et": "Peeter tunneb palju mängijaid ja meeskondi.",
+      "en": "Peeter knows many players and teams.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "tunneb",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tunne",
+              "meaning": "know (a person)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "mängijaid",
+          "base": "mängija",
+          "parts": [
+            {
+              "text": "mängija",
+              "meaning": "player"
+            },
+            {
+              "text": "id",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "meeskondi",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskond",
+              "meaning": "team"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s14",
+      "et": "Linnas toimub laupäeviti palju üritusi ja võistlusi.",
+      "en": "Many events and competitions take place in town on Saturdays.",
+      "words": [
+        {
+          "text": "Linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "Linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "toimub",
+          "base": "toimuma",
+          "parts": [
+            {
+              "text": "toimu",
+              "meaning": "take place"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeviti",
+          "base": "laupäeviti",
+          "parts": [
+            {
+              "text": "laupäeviti",
+              "meaning": "on Saturdays"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "üritusi",
+          "base": "üritus",
+          "parts": [
+            {
+              "text": "üritus",
+              "meaning": "event"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "võistlusi",
+          "base": "võistlus",
+          "parts": [
+            {
+              "text": "võistlus",
+              "meaning": "competition"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s15",
+      "et": "Kati kuulab laule ja vaatab vanu fotosid.",
+      "en": "Kati listens to songs and looks at old photos.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "kuulab",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "laule",
+          "base": "laul",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "song"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vaatab",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vanu",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "van",
+              "meaning": "old"
+            },
+            {
+              "text": "u",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "fotosid",
+          "base": "foto",
+          "parts": [
+            {
+              "text": "foto",
+              "meaning": "photo"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s16",
+      "et": "Kati joonistab ja maalib huviringis ilusaid pilte.",
+      "en": "Kati draws and paints beautiful pictures in a hobby club.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "joonistab",
+          "base": "joonistama",
+          "parts": [
+            {
+              "text": "joonista",
+              "meaning": "draw"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "maalib",
+          "base": "maalima",
+          "parts": [
+            {
+              "text": "maali",
+              "meaning": "paint"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "huviringis",
+          "base": "huviring",
+          "parts": [
+            {
+              "text": "huvi",
+              "meaning": "interest"
+            },
+            {
+              "text": "ringi",
+              "meaning": "circle"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "huvi-ring = a hobby club, after-school club"
+        },
+        {
+          "text": "ilusaid",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "pilte",
+          "base": "pilt",
+          "parts": [
+            {
+              "text": "pilt",
+              "meaning": "picture"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s17",
+      "et": "Mari teeb käsitööd, ta koob ja õmbleb ilusaid asju.",
+      "en": "Mari does handicrafts: she knits and sews beautiful things.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "käsitööd",
+          "base": "käsitöö",
+          "parts": [
+            {
+              "text": "käsitöö",
+              "meaning": "handicrafts"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "koob",
+          "base": "kuduma",
+          "parts": [
+            {
+              "text": "koob",
+              "meaning": "knits",
+              "label": ["3sg"],
+              "note": "irregular: kuduma, koob"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "õmbleb",
+          "base": "õmblema",
+          "parts": [
+            {
+              "text": "õmble",
+              "meaning": "sew"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilusaid",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "asju",
+          "base": "asi",
+          "parts": [
+            {
+              "text": "asj",
+              "meaning": "thing"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s18",
+      "et": "Peeter kutsub laupäeval sõpru ja tuttavaid külla.",
+      "en": "On Saturday Peeter invites friends and acquaintances over.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "kutsub",
+          "base": "kutsuma",
+          "parts": [
+            {
+              "text": "kutsu",
+              "meaning": "invite"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "sõpru",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõpru",
+              "meaning": "friend",
+              "label": ["pl", "part"],
+              "note": "irregular: sõber, sõpru"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tuttavaid",
+          "base": "tuttav",
+          "parts": [
+            {
+              "text": "tuttava",
+              "meaning": "acquaintance"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "külla",
+          "base": "küla",
+          "parts": [
+            {
+              "text": "külla",
+              "meaning": "on a visit",
+              "label": ["ill"],
+              "note": "külla minema / kutsuma = to visit / invite over"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "part-object",
+        "time-l",
+        "short-illative",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u04-l03-s19",
+      "et": "Peeter kutsub sünnipäevale palju külalisi.",
+      "en": "Peeter invites a lot of guests to his birthday.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "kutsub",
+          "base": "kutsuma",
+          "parts": [
+            {
+              "text": "kutsu",
+              "meaning": "invite"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sünnipäevale",
+          "base": "sünnipäev",
+          "parts": [
+            {
+              "text": "sünnipäeva",
+              "meaning": "birthday"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "külalisi",
+          "base": "külaline",
+          "parts": [
+            {
+              "text": "külalis",
+              "meaning": "guest"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s20",
+      "et": "Peetri sünnipäeval on palju külalisi ja kingitusi.",
+      "en": "At Peeter's birthday there are many guests and presents.",
+      "words": [
+        {
+          "text": "Peetri",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peetri",
+              "meaning": "Peeter's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sünnipäeval",
+          "base": "sünnipäev",
+          "parts": [
+            {
+              "text": "sünnipäeva",
+              "meaning": "birthday"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "külalisi",
+          "base": "külaline",
+          "parts": [
+            {
+              "text": "külalis",
+              "meaning": "guest"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kingitusi",
+          "base": "kingitus",
+          "parts": [
+            {
+              "text": "kingitus",
+              "meaning": "present, gift"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u04-l03-s21",
+      "et": "Festivalil on palju populaarseid bände ja fänne.",
+      "en": "There are a lot of popular bands and fans at the festival.",
+      "words": [
+        {
+          "text": "Festivalil",
+          "base": "festival",
+          "parts": [
+            {
+              "text": "Festivali",
+              "meaning": "festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "populaarseid",
+          "base": "populaarne",
+          "parts": [
+            {
+              "text": "populaarse",
+              "meaning": "popular"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "bände",
+          "base": "bänd",
+          "parts": [
+            {
+              "text": "bänd",
+              "meaning": "band"
+            },
+            {
+              "text": "e",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "fänne",
+          "base": "fänn",
+          "parts": [
+            {
+              "text": "fänn",
+              "meaning": "fan"
+            },
+            {
+              "text": "e",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-object", "plural", "part-plural"]
+    }
+  ]
+}

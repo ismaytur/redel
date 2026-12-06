@@ -1,0 +1,2141 @@
+{
+  "id": "u04-l05",
+  "sentences": [
+    {
+      "id": "u04-l05-s01",
+      "et": "Ma käin laupäeval sõbrannaga kontserdil.",
+      "en": "On Saturday I'm going to a concert with a friend.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "käin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "sõbrannaga",
+          "base": "sõbranna",
+          "parts": [
+            {
+              "text": "sõbranna",
+              "meaning": "(female) friend"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "kontserdil",
+          "base": "kontsert",
+          "parts": [
+            {
+              "text": "kontserdi",
+              "meaning": "concert"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "time-l", "ga"]
+    },
+    {
+      "id": "u04-l05-s02",
+      "et": "Ma käisin laupäeval sõbrannaga kontserdil.",
+      "en": "On Saturday I went to a concert with a friend.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "käisin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "sõbrannaga",
+          "base": "sõbranna",
+          "parts": [
+            {
+              "text": "sõbranna",
+              "meaning": "(female) friend"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "kontserdil",
+          "base": "kontsert",
+          "parts": [
+            {
+              "text": "kontserdi",
+              "meaning": "concert"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "time-l", "ga", "past"],
+      "notes": [
+        {
+          "pattern": "past",
+          "text": "käi-sin = I went: -si- or -i- before the person ending makes the past (käisin, käisid, käis, käisime, käisite, käisid)."
+        }
+      ]
+    },
+    {
+      "id": "u04-l05-s03",
+      "et": "Ma käisin eile sõbrannaga kontserdil.",
+      "en": "Yesterday I went to a concert with a friend.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "käisin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "sõbrannaga",
+          "base": "sõbranna",
+          "parts": [
+            {
+              "text": "sõbranna",
+              "meaning": "(female) friend"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "kontserdil",
+          "base": "kontsert",
+          "parts": [
+            {
+              "text": "kontserdi",
+              "meaning": "concert"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "ga", "past"]
+    },
+    {
+      "id": "u04-l05-s04",
+      "et": "Ma käisin eile sõbrannaga muusikafestivalil.",
+      "en": "Yesterday I went to a music festival with a friend.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "käisin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "sõbrannaga",
+          "base": "sõbranna",
+          "parts": [
+            {
+              "text": "sõbranna",
+              "meaning": "(female) friend"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "muusikafestivalil",
+          "base": "muusikafestival",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            },
+            {
+              "text": "festivali",
+              "meaning": "festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "ga", "past"]
+    },
+    {
+      "id": "u04-l05-s05",
+      "et": "Ma olin eile sõbrannaga muusikafestivalil.",
+      "en": "Yesterday I was at a music festival with a friend.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "sõbrannaga",
+          "base": "sõbranna",
+          "parts": [
+            {
+              "text": "sõbranna",
+              "meaning": "(female) friend"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "muusikafestivalil",
+          "base": "muusikafestival",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            },
+            {
+              "text": "festivali",
+              "meaning": "festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "ga", "past"]
+    },
+    {
+      "id": "u04-l05-s06",
+      "et": "Ma olin üleeile sõbrannaga muusikafestivalil.",
+      "en": "The day before yesterday I was at a music festival with a friend.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "üleeile",
+          "base": "üleeile",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over"
+            },
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ],
+          "note": "the day before yesterday"
+        },
+        {
+          "text": "sõbrannaga",
+          "base": "sõbranna",
+          "parts": [
+            {
+              "text": "sõbranna",
+              "meaning": "(female) friend"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "muusikafestivalil",
+          "base": "muusikafestival",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            },
+            {
+              "text": "festivali",
+              "meaning": "festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "ga", "past"]
+    },
+    {
+      "id": "u04-l05-s07",
+      "et": "Ma nautisin üleeile muusikafestivali väga.",
+      "en": "The day before yesterday I really enjoyed the music festival.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "nautisin",
+          "base": "nautima",
+          "parts": [
+            {
+              "text": "nauti",
+              "meaning": "enjoy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "üleeile",
+          "base": "üleeile",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over"
+            },
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ],
+          "note": "the day before yesterday"
+        },
+        {
+          "text": "muusikafestivali",
+          "base": "muusikafestival",
+          "parts": [
+            {
+              "text": "muusikafestivali",
+              "meaning": "music festival",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "past"]
+    },
+    {
+      "id": "u04-l05-s08",
+      "et": "Ma nautisin eelmisel nädalal muusikafestivali väga.",
+      "en": "Last week I really enjoyed the music festival.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "nautisin",
+          "base": "nautima",
+          "parts": [
+            {
+              "text": "nauti",
+              "meaning": "enjoy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eelmisel",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "eelmise",
+              "meaning": "last, previous"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "nädalal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "muusikafestivali",
+          "base": "muusikafestival",
+          "parts": [
+            {
+              "text": "muusikafestivali",
+              "meaning": "music festival",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-where",
+        "part-object",
+        "time-l",
+        "mine-noun",
+        "past"
+      ]
+    },
+    {
+      "id": "u04-l05-s09",
+      "et": "Festivalil esines eelmisel nädalal palju populaarseid bände.",
+      "en": "A lot of popular bands played at the festival last week.",
+      "words": [
+        {
+          "text": "Festivalil",
+          "base": "festival",
+          "parts": [
+            {
+              "text": "Festivali",
+              "meaning": "festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "esines",
+          "base": "esinema",
+          "parts": [
+            {
+              "text": "esine",
+              "meaning": "perform"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "eelmisel",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "eelmise",
+              "meaning": "last, previous"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "nädalal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "populaarseid",
+          "base": "populaarne",
+          "parts": [
+            {
+              "text": "populaarse",
+              "meaning": "popular"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "bände",
+          "base": "bänd",
+          "parts": [
+            {
+              "text": "bänd",
+              "meaning": "band"
+            },
+            {
+              "text": "e",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "present",
+        "case-where",
+        "part-object",
+        "time-l",
+        "plural",
+        "mine-noun",
+        "part-plural",
+        "past"
+      ]
+    },
+    {
+      "id": "u04-l05-s10",
+      "et": "Festivalil esinesid ka orkester ja Mari koor.",
+      "en": "An orchestra and Mari's choir also performed at the festival.",
+      "words": [
+        {
+          "text": "Festivalil",
+          "base": "festival",
+          "parts": [
+            {
+              "text": "Festivali",
+              "meaning": "festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "esinesid",
+          "base": "esinema",
+          "parts": [
+            {
+              "text": "esine",
+              "meaning": "perform"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "orkester",
+          "base": "orkester",
+          "parts": [
+            {
+              "text": "orkester",
+              "meaning": "orchestra"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "koor",
+          "base": "koor",
+          "parts": [
+            {
+              "text": "koor",
+              "meaning": "choir"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "past"]
+    },
+    {
+      "id": "u04-l05-s11",
+      "et": "Orkester mängis klassikalist muusikat ja publik oli rõõmus.",
+      "en": "The orchestra played classical music and the audience was happy.",
+      "words": [
+        {
+          "text": "Orkester",
+          "base": "orkester",
+          "parts": [
+            {
+              "text": "Orkester",
+              "meaning": "orchestra"
+            }
+          ]
+        },
+        {
+          "text": "mängis",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "klassikalist",
+          "base": "klassikaline",
+          "parts": [
+            {
+              "text": "klassikalis",
+              "meaning": "classical"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "muusikat",
+          "base": "muusika",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "publik",
+          "base": "publik",
+          "parts": [
+            {
+              "text": "publik",
+              "meaning": "audience"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "rõõmus",
+          "base": "rõõmus",
+          "parts": [
+            {
+              "text": "rõõmus",
+              "meaning": "happy, glad"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "part-object", "past"]
+    },
+    {
+      "id": "u04-l05-s12",
+      "et": "Orkester, koor ja solist esinesid hästi, publik plaksutas kaua.",
+      "en": "The orchestra, the choir and the soloist performed well, the audience clapped for a long time.",
+      "words": [
+        {
+          "text": "Orkester",
+          "base": "orkester",
+          "parts": [
+            {
+              "text": "Orkester",
+              "meaning": "orchestra"
+            }
+          ]
+        },
+        {
+          "text": "koor",
+          "base": "koor",
+          "parts": [
+            {
+              "text": "koor",
+              "meaning": "choir"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "solist",
+          "base": "solist",
+          "parts": [
+            {
+              "text": "solist",
+              "meaning": "soloist"
+            }
+          ]
+        },
+        {
+          "text": "esinesid",
+          "base": "esinema",
+          "parts": [
+            {
+              "text": "esine",
+              "meaning": "perform"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        },
+        {
+          "text": "publik",
+          "base": "publik",
+          "parts": [
+            {
+              "text": "publik",
+              "meaning": "audience"
+            }
+          ]
+        },
+        {
+          "text": "plaksutas",
+          "base": "plaksutama",
+          "parts": [
+            {
+              "text": "plaksuta",
+              "meaning": "clap"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaua",
+          "base": "kaua",
+          "parts": [
+            {
+              "text": "kaua",
+              "meaning": "long, for a long time"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "past"]
+    },
+    {
+      "id": "u04-l05-s13",
+      "et": "Solist laulis ilusaid laule ja publik plaksutas kaua.",
+      "en": "The soloist sang beautiful songs and the audience clapped for a long time.",
+      "words": [
+        {
+          "text": "Solist",
+          "base": "solist",
+          "parts": [
+            {
+              "text": "Solist",
+              "meaning": "soloist"
+            }
+          ]
+        },
+        {
+          "text": "laulis",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "sing"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilusaid",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "laule",
+          "base": "laul",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "song"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "publik",
+          "base": "publik",
+          "parts": [
+            {
+              "text": "publik",
+              "meaning": "audience"
+            }
+          ]
+        },
+        {
+          "text": "plaksutas",
+          "base": "plaksutama",
+          "parts": [
+            {
+              "text": "plaksuta",
+              "meaning": "clap"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaua",
+          "base": "kaua",
+          "parts": [
+            {
+              "text": "kaua",
+              "meaning": "long, for a long time"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural", "past"]
+    },
+    {
+      "id": "u04-l05-s14",
+      "et": "Solist laulis hästi, aga koor tundus natuke imelik.",
+      "en": "The soloist sang well, but the choir seemed a bit strange.",
+      "words": [
+        {
+          "text": "Solist",
+          "base": "solist",
+          "parts": [
+            {
+              "text": "Solist",
+              "meaning": "soloist"
+            }
+          ]
+        },
+        {
+          "text": "laulis",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "sing"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "koor",
+          "base": "koor",
+          "parts": [
+            {
+              "text": "koor",
+              "meaning": "choir"
+            }
+          ]
+        },
+        {
+          "text": "tundus",
+          "base": "tunduma",
+          "parts": [
+            {
+              "text": "tundu",
+              "meaning": "seem"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "imelik",
+          "base": "imelik",
+          "parts": [
+            {
+              "text": "imelik",
+              "meaning": "strange"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "past"]
+    },
+    {
+      "id": "u04-l05-s15",
+      "et": "Pärast kontserti läksin tuttavaga tantsuõhtule.",
+      "en": "After the concert I went to a dance with someone I know.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "kontserti",
+          "base": "kontsert",
+          "parts": [
+            {
+              "text": "kontserti",
+              "meaning": "concert",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "läksin",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läksin",
+              "meaning": "went, I",
+              "label": ["past", "1sg"],
+              "note": "irregular: past of minema"
+            }
+          ]
+        },
+        {
+          "text": "tuttavaga",
+          "base": "tuttav",
+          "parts": [
+            {
+              "text": "tuttava",
+              "meaning": "acquaintance"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "tantsuõhtule",
+          "base": "tantsuõhtu",
+          "parts": [
+            {
+              "text": "tantsu",
+              "meaning": "dance"
+            },
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "ga", "enne-parast", "past"]
+    },
+    {
+      "id": "u04-l05-s16",
+      "et": "Tantsuõhtul me tantsisime ja naersime palju.",
+      "en": "At the dance evening we danced and laughed a lot.",
+      "words": [
+        {
+          "text": "Tantsuõhtul",
+          "base": "tantsuõhtu",
+          "parts": [
+            {
+              "text": "Tantsu",
+              "meaning": "dance"
+            },
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tantsisime",
+          "base": "tantsima",
+          "parts": [
+            {
+              "text": "tantsi",
+              "meaning": "dance"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "naersime",
+          "base": "naerma",
+          "parts": [
+            {
+              "text": "naer",
+              "meaning": "laugh"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-where", "past"]
+    },
+    {
+      "id": "u04-l05-s17",
+      "et": "Me naersime ja nautisime seda õhtut.",
+      "en": "We laughed and enjoyed the evening.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "naersime",
+          "base": "naerma",
+          "parts": [
+            {
+              "text": "naer",
+              "meaning": "laugh"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nautisime",
+          "base": "nautima",
+          "parts": [
+            {
+              "text": "nauti",
+              "meaning": "enjoy"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "õhtut",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "past"]
+    },
+    {
+      "id": "u04-l05-s18",
+      "et": "Mis eile juhtus? Ma ei mäleta!",
+      "en": "What happened yesterday? I don't remember!",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "juhtus",
+          "base": "juhtuma",
+          "parts": [
+            {
+              "text": "juhtu",
+              "meaning": "happen"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "mäleta",
+          "base": "mäletama",
+          "parts": [
+            {
+              "text": "mäleta",
+              "meaning": "remember",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "neg-verb", "past"]
+    },
+    {
+      "id": "u04-l05-s19",
+      "et": "Ma nägin möödunud nädalal esimest korda Eesti filmi.",
+      "en": "Last week I saw an Estonian film for the first time.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "nägin",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näg",
+              "meaning": "see"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "möödunud",
+          "base": "möödunud",
+          "parts": [
+            {
+              "text": "möödunud",
+              "meaning": "last, past"
+            }
+          ]
+        },
+        {
+          "text": "nädalal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "esimest",
+          "base": "esimene",
+          "parts": [
+            {
+              "text": "esimes",
+              "meaning": "first"
+            },
+            {
+              "text": "t",
+              "meaning": "(the time: partitive)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonian",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "filmi",
+          "base": "film",
+          "parts": [
+            {
+              "text": "filmi",
+              "meaning": "film",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "time-l", "ordinals", "past"]
+    },
+    {
+      "id": "u04-l05-s20",
+      "et": "Ma nägin kaks aastat tagasi esimest korda Eesti filmi.",
+      "en": "Two years ago I saw an Estonian film for the first time.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "nägin",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näg",
+              "meaning": "see"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        },
+        {
+          "text": "esimest",
+          "base": "esimene",
+          "parts": [
+            {
+              "text": "esimes",
+              "meaning": "first"
+            },
+            {
+              "text": "t",
+              "meaning": "(the time: partitive)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonian",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "filmi",
+          "base": "film",
+          "parts": [
+            {
+              "text": "filmi",
+              "meaning": "film",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "part-object",
+        "numbers",
+        "part-number",
+        "ordinals",
+        "particle-verbs",
+        "past"
+      ],
+      "notes": [
+        {
+          "text": "tagasi = back (unit 3) also means ago after a length of time: kaks aastat tagasi."
+        }
+      ]
+    },
+    {
+      "id": "u04-l05-s21",
+      "et": "Ma sündisin Lätis, aga elan nüüd Tallinnas.",
+      "en": "I was born in Latvia, but now I live in Tallinn.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sündisin",
+          "base": "sündima",
+          "parts": [
+            {
+              "text": "sündi",
+              "meaning": "be born"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Lätis",
+          "base": "Läti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Läti",
+              "meaning": "Latvia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "elan",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "nüüd",
+          "base": "nüüd",
+          "parts": [
+            {
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-where", "past"]
+    },
+    {
+      "id": "u04-l05-s22",
+      "et": "Ma sündisin Lätis, aga kolisin kaks aastat tagasi Tallinnasse.",
+      "en": "I was born in Latvia, but two years ago I moved to Tallinn.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sündisin",
+          "base": "sündima",
+          "parts": [
+            {
+              "text": "sündi",
+              "meaning": "be born"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Lätis",
+          "base": "Läti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Läti",
+              "meaning": "Latvia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "kolisin",
+          "base": "kolima",
+          "parts": [
+            {
+              "text": "koli",
+              "meaning": "move (house)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        },
+        {
+          "text": "Tallinnasse",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-where",
+        "case-motion",
+        "numbers",
+        "part-number",
+        "particle-verbs",
+        "past"
+      ]
+    },
+    {
+      "id": "u04-l05-s23",
+      "et": "Kellena töötas Joel Austraalias? Bussijuhina.",
+      "en": "What did Joel work as in Australia? As a bus driver.",
+      "words": [
+        {
+          "text": "Kellena",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kelle",
+              "meaning": "who"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        },
+        {
+          "text": "töötas",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Joel",
+          "base": "Joel",
+          "name": true,
+          "parts": [
+            {
+              "text": "Joel",
+              "meaning": "Joel"
+            }
+          ]
+        },
+        {
+          "text": "Austraalias",
+          "base": "Austraalia",
+          "name": true,
+          "parts": [
+            {
+              "text": "Austraalia",
+              "meaning": "Australia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Bussijuhina",
+          "base": "bussijuht",
+          "parts": [
+            {
+              "text": "Bussijuhi",
+              "meaning": "bus driver"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "q-cases", "na", "past"]
+    }
+  ]
+}

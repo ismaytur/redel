@@ -1,0 +1,1729 @@
+{
+  "id": "u04-l09",
+  "sentences": [
+    {
+      "id": "u04-l09-s01",
+      "et": "Eelmine nädalavahetus oli väga lõbus.",
+      "en": "Last weekend was great fun.",
+      "words": [
+        {
+          "text": "Eelmine",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "Eelmine",
+              "meaning": "last, previous"
+            }
+          ]
+        },
+        {
+          "text": "nädalavahetus",
+          "base": "nädalavahetus",
+          "parts": [
+            {
+              "text": "nädalavahetus",
+              "meaning": "weekend"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "lõbus",
+          "base": "lõbus",
+          "parts": [
+            {
+              "text": "lõbus",
+              "meaning": "fun"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "mine-noun", "past"]
+    },
+    {
+      "id": "u04-l09-s02",
+      "et": "Reede õhtul käisin tuttavaga baaris karaoket laulmas.",
+      "en": "On Friday evening I went to a bar with a friend to sing karaoke.",
+      "words": [
+        {
+          "text": "Reede",
+          "base": "reede",
+          "parts": [
+            {
+              "text": "Reede",
+              "meaning": "Friday",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käisin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tuttavaga",
+          "base": "tuttav",
+          "parts": [
+            {
+              "text": "tuttava",
+              "meaning": "acquaintance"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "baaris",
+          "base": "baar",
+          "parts": [
+            {
+              "text": "baari",
+              "meaning": "bar"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "karaoket",
+          "base": "karaoke",
+          "parts": [
+            {
+              "text": "karaoke",
+              "meaning": "karaoke"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "laulmas",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "sing"
+            },
+            {
+              "text": "mas",
+              "meaning": "(out) doing",
+              "label": ["mas"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "time-l", "ga", "mas", "past"]
+    },
+    {
+      "id": "u04-l09-s03",
+      "et": "Me laulsime populaarseid laule ja naersime palju.",
+      "en": "We sang popular songs and laughed a lot.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "laulsime",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "sing"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "populaarseid",
+          "base": "populaarne",
+          "parts": [
+            {
+              "text": "populaarse",
+              "meaning": "popular"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "laule",
+          "base": "laul",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "song"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "naersime",
+          "base": "naerma",
+          "parts": [
+            {
+              "text": "naer",
+              "meaning": "laugh"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past"
+      ]
+    },
+    {
+      "id": "u04-l09-s04",
+      "et": "Laupäeva hommikul käisin joogas, rühm oli väga tore.",
+      "en": "On Saturday morning I went to yoga, the group was very nice.",
+      "words": [
+        {
+          "text": "Laupäeva",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "Laupäeva",
+              "meaning": "Saturday",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käisin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "joogas",
+          "base": "jooga",
+          "parts": [
+            {
+              "text": "jooga",
+              "meaning": "yoga"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "rühm",
+          "base": "rühm",
+          "parts": [
+            {
+              "text": "rühm",
+              "meaning": "group"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "time-l", "past"]
+    },
+    {
+      "id": "u04-l09-s05",
+      "et": "Pärast trenni käisime koos keeglit mängimas.",
+      "en": "After the workout we went bowling together.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "trenni",
+          "base": "trenn",
+          "parts": [
+            {
+              "text": "trenni",
+              "meaning": "to training",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "käisime",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "koos",
+          "base": "koos",
+          "parts": [
+            {
+              "text": "koos",
+              "meaning": "together"
+            }
+          ]
+        },
+        {
+          "text": "keeglit",
+          "base": "keegel",
+          "parts": [
+            {
+              "text": "keegli",
+              "meaning": "bowling"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "mängimas",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "mas",
+              "meaning": "(out) doing",
+              "label": ["mas"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "short-illative", "enne-parast", "mas", "past"]
+    },
+    {
+      "id": "u04-l09-s06",
+      "et": "Siis läksin linna, sest seal toimus muusikafestival.",
+      "en": "Then I went into town, because there was a music festival there.",
+      "words": [
+        {
+          "text": "Siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "Siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "läksin",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läksin",
+              "meaning": "went, I",
+              "label": ["past", "1sg"],
+              "note": "irregular: past of minema"
+            }
+          ]
+        },
+        {
+          "text": "linna",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "toimus",
+          "base": "toimuma",
+          "parts": [
+            {
+              "text": "toimu",
+              "meaning": "take place"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "muusikafestival",
+          "base": "muusikafestival",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            },
+            {
+              "text": "festival",
+              "meaning": "festival"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "place-adverbs", "short-illative", "sest", "past"]
+    },
+    {
+      "id": "u04-l09-s07",
+      "et": "Festivali pilet ei olnud kallis ja kava oli väga hea.",
+      "en": "The festival ticket wasn't expensive and the programme was very good.",
+      "words": [
+        {
+          "text": "Festivali",
+          "base": "festival",
+          "parts": [
+            {
+              "text": "Festivali",
+              "meaning": "festival",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pilet",
+          "base": "pilet",
+          "parts": [
+            {
+              "text": "pilet",
+              "meaning": "ticket"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "kallis",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "kallis",
+              "meaning": "expensive"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kava",
+          "base": "kava",
+          "parts": [
+            {
+              "text": "kava",
+              "meaning": "programme, plan"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l09-s08",
+      "et": "Festivalil esines palju bände, üks oli minu lemmik.",
+      "en": "Many bands performed at the festival, one was my favourite.",
+      "words": [
+        {
+          "text": "Festivalil",
+          "base": "festival",
+          "parts": [
+            {
+              "text": "Festivali",
+              "meaning": "festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "esines",
+          "base": "esinema",
+          "parts": [
+            {
+              "text": "esine",
+              "meaning": "perform"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "bände",
+          "base": "bänd",
+          "parts": [
+            {
+              "text": "bänd",
+              "meaning": "band"
+            },
+            {
+              "text": "e",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lemmik",
+          "base": "lemmik",
+          "parts": [
+            {
+              "text": "lemmik",
+              "meaning": "favourite"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "present",
+        "case-where",
+        "part-object",
+        "numbers",
+        "plural",
+        "part-plural",
+        "past"
+      ]
+    },
+    {
+      "id": "u04-l09-s09",
+      "et": "Kontsert oli õues, publik oli rõõmus ja plaksutas kaua.",
+      "en": "The concert was outdoors, the audience was happy and clapped for a long time.",
+      "words": [
+        {
+          "text": "Kontsert",
+          "base": "kontsert",
+          "parts": [
+            {
+              "text": "Kontsert",
+              "meaning": "concert"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õues",
+          "base": "õues",
+          "parts": [
+            {
+              "text": "õues",
+              "meaning": "outdoors"
+            }
+          ]
+        },
+        {
+          "text": "publik",
+          "base": "publik",
+          "parts": [
+            {
+              "text": "publik",
+              "meaning": "audience"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "rõõmus",
+          "base": "rõõmus",
+          "parts": [
+            {
+              "text": "rõõmus",
+              "meaning": "happy, glad"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "plaksutas",
+          "base": "plaksutama",
+          "parts": [
+            {
+              "text": "plaksuta",
+              "meaning": "clap"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaua",
+          "base": "kaua",
+          "parts": [
+            {
+              "text": "kaua",
+              "meaning": "long, for a long time"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "past"]
+    },
+    {
+      "id": "u04-l09-s10",
+      "et": "Mis juhtus? Ühes bändis mängis isegi minu ülemus trummi!",
+      "en": "And what happened? In one band even my boss played drums!",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "juhtus",
+          "base": "juhtuma",
+          "parts": [
+            {
+              "text": "juhtu",
+              "meaning": "happen"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ühes",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "Ühe",
+              "meaning": "one"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "bändis",
+          "base": "bänd",
+          "parts": [
+            {
+              "text": "bändi",
+              "meaning": "band"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mängis",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "isegi",
+          "base": "isegi",
+          "parts": [
+            {
+              "text": "isegi",
+              "meaning": "even"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ülemus",
+          "base": "ülemus",
+          "parts": [
+            {
+              "text": "ülemus",
+              "meaning": "boss"
+            }
+          ]
+        },
+        {
+          "text": "trummi",
+          "base": "trumm",
+          "parts": [
+            {
+              "text": "trummi",
+              "meaning": "drum",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-where", "part-object", "numbers", "past"]
+    },
+    {
+      "id": "u04-l09-s11",
+      "et": "Ma tegin fotoaparaadiga palju fotosid.",
+      "en": "I took lots of photos with my camera.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tegin",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teg",
+              "meaning": "do, make"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "fotoaparaadiga",
+          "base": "fotoaparaat",
+          "parts": [
+            {
+              "text": "fotoaparaadi",
+              "meaning": "camera"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "fotosid",
+          "base": "foto",
+          "parts": [
+            {
+              "text": "foto",
+              "meaning": "photo"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "plural", "ga", "part-plural", "past"]
+    },
+    {
+      "id": "u04-l09-s12",
+      "et": "Õhtul olin väsinud, aga väga õnnelik.",
+      "en": "In the evening I was tired, but very happy.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "väsinud",
+          "base": "väsinud",
+          "parts": [
+            {
+              "text": "väsinud",
+              "meaning": "tired"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "õnnelik",
+          "base": "õnnelik",
+          "parts": [
+            {
+              "text": "õnnelik",
+              "meaning": "happy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "time-l", "past"]
+    },
+    {
+      "id": "u04-l09-s13",
+      "et": "Pühapäeval jalutasin ja lõõgastusin kodus.",
+      "en": "On Sunday I went for a walk and relaxed at home.",
+      "words": [
+        {
+          "text": "Pühapäeval",
+          "base": "pühapäev",
+          "parts": [
+            {
+              "text": "Pühapäeva",
+              "meaning": "Sunday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "jalutasin",
+          "base": "jalutama",
+          "parts": [
+            {
+              "text": "jaluta",
+              "meaning": "walk (for pleasure)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lõõgastusin",
+          "base": "lõõgastuma",
+          "parts": [
+            {
+              "text": "lõõgastu",
+              "meaning": "relax"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "time-l", "past"]
+    },
+    {
+      "id": "u04-l09-s14",
+      "et": "Pärast lõunat veetsin aega sõbrannaga.",
+      "en": "After lunch I spent time with a friend.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "lõunat",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "lõuna",
+              "meaning": "lunch, lunch break"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "veetsin",
+          "base": "veetma",
+          "parts": [
+            {
+              "text": "veet",
+              "meaning": "spend (time)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sõbrannaga",
+          "base": "sõbranna",
+          "parts": [
+            {
+              "text": "sõbranna",
+              "meaning": "(female) friend"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "ga", "enne-parast", "past"]
+    },
+    {
+      "id": "u04-l09-s15",
+      "et": "Me mängisime sulgpalli ja lauamänge, see oli mõnus.",
+      "en": "We played badminton and board games, it was nice.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "mängisime",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "sulgpalli",
+          "base": "sulgpall",
+          "parts": [
+            {
+              "text": "sulgpalli",
+              "meaning": "badminton",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lauamänge",
+          "base": "lauamäng",
+          "parts": [
+            {
+              "text": "lauamäng",
+              "meaning": "board game"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mõnus",
+          "base": "mõnus",
+          "parts": [
+            {
+              "text": "mõnus",
+              "meaning": "nice, pleasant"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past"
+      ]
+    },
+    {
+      "id": "u04-l09-s16",
+      "et": "Sõbranna rääkis mulle oma huviringist.",
+      "en": "My friend told me about her hobby club.",
+      "words": [
+        {
+          "text": "Sõbranna",
+          "base": "sõbranna",
+          "parts": [
+            {
+              "text": "Sõbranna",
+              "meaning": "(female) friend"
+            }
+          ]
+        },
+        {
+          "text": "rääkis",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "rääki",
+              "meaning": "tell, speak"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "huviringist",
+          "base": "huviring",
+          "parts": [
+            {
+              "text": "huviringi",
+              "meaning": "hobby club"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "oma", "pron-cases", "st-about", "past"]
+    },
+    {
+      "id": "u04-l09-s17",
+      "et": "Ta armastab käsitööd, ta koob ja õmbleb.",
+      "en": "She loves handicrafts, she knits and sews.",
+      "words": [
+        {
+          "text": "Ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "armastab",
+          "base": "armastama",
+          "parts": [
+            {
+              "text": "armasta",
+              "meaning": "love"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "käsitööd",
+          "base": "käsitöö",
+          "parts": [
+            {
+              "text": "käsitöö",
+              "meaning": "handicrafts"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "koob",
+          "base": "kuduma",
+          "parts": [
+            {
+              "text": "koob",
+              "meaning": "knits",
+              "label": ["3sg"],
+              "note": "irregular: kuduma, koob"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "õmbleb",
+          "base": "õmblema",
+          "parts": [
+            {
+              "text": "õmble",
+              "meaning": "sew"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u04-l09-s18",
+      "et": "Mul oli väga hea meel, seltskond oli tore.",
+      "en": "I was very glad, the company was nice.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "meel",
+          "base": "meel",
+          "parts": [
+            {
+              "text": "meel",
+              "meaning": "mind, mood"
+            }
+          ],
+          "note": "hea meel = gladness: Mul on hea meel = I'm glad"
+        },
+        {
+          "text": "seltskond",
+          "base": "seltskond",
+          "parts": [
+            {
+              "text": "seltskond",
+              "meaning": "company (people)"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "past"]
+    }
+  ]
+}

@@ -1,0 +1,2222 @@
+{
+  "id": "u04-l04",
+  "sentences": [
+    {
+      "id": "u04-l04-s01",
+      "et": "Ma lähen laupäeval joogasse lõõgastuma. Kas sa tuled minuga?",
+      "en": "On Saturday I'm going to yoga to relax. Are you coming with me?",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "joogasse",
+          "base": "jooga",
+          "parts": [
+            {
+              "text": "jooga",
+              "meaning": "yoga"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "lõõgastuma",
+          "base": "lõõgastuma",
+          "parts": [
+            {
+              "text": "lõõgastu",
+              "meaning": "relax"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tuled",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "minuga",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "me"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "present",
+        "case-motion",
+        "time-l",
+        "ga",
+        "ma-inf",
+        "pron-cases"
+      ],
+      "notes": [
+        {
+          "pattern": "pron-cases",
+          "text": "minu-ga = with me: pronouns take case endings too: mind = me (object), talle = to him, her; neile = to them."
+        }
+      ]
+    },
+    {
+      "id": "u04-l04-s02",
+      "et": "Ma lähen laupäeval jalutama. Kas sa tuled minuga?",
+      "en": "On Saturday I'm going for a walk. Are you coming with me?",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "jalutama",
+          "base": "jalutama",
+          "parts": [
+            {
+              "text": "jaluta",
+              "meaning": "walk (for pleasure)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tuled",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "minuga",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "me"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "time-l", "ga", "ma-inf", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s03",
+      "et": "Me läheme laupäeval jalutama. Kas sa tuled meiega?",
+      "en": "On Saturday we're going for a walk. Are you coming with us?",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "läheme",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "jalutama",
+          "base": "jalutama",
+          "parts": [
+            {
+              "text": "jaluta",
+              "meaning": "walk (for pleasure)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tuled",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "meiega",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "us"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["pl", "kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "time-l", "ga", "ma-inf", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s04",
+      "et": "Me läheme laupäeval kalastama. Kas sa tuled meiega?",
+      "en": "On Saturday we're going fishing. Are you coming with us?",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "läheme",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kalastama",
+          "base": "kalastama",
+          "parts": [
+            {
+              "text": "kalasta",
+              "meaning": "fish"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tuled",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "meiega",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "us"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["pl", "kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "time-l", "ga", "ma-inf", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s05",
+      "et": "Anna kutsub meid laupäeval kalastama.",
+      "en": "Anna is inviting us to go fishing on Saturday.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "kutsub",
+          "base": "kutsuma",
+          "parts": [
+            {
+              "text": "kutsu",
+              "meaning": "invite"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "meid",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meid",
+              "meaning": "us",
+              "label": ["pl", "part"],
+              "note": "partitive of meie"
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kalastama",
+          "base": "kalastama",
+          "parts": [
+            {
+              "text": "kalasta",
+              "meaning": "fish"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "time-l", "ma-inf", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s06",
+      "et": "Anna kutsub mind laupäeval kalastama.",
+      "en": "Anna is inviting me to go fishing on Saturday.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "kutsub",
+          "base": "kutsuma",
+          "parts": [
+            {
+              "text": "kutsu",
+              "meaning": "invite"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kalastama",
+          "base": "kalastama",
+          "parts": [
+            {
+              "text": "kalasta",
+              "meaning": "fish"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "time-l", "ma-inf", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s07",
+      "et": "Anna kutsub mind laupäeval näitusele.",
+      "en": "Anna is inviting me to an exhibition on Saturday.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "kutsub",
+          "base": "kutsuma",
+          "parts": [
+            {
+              "text": "kutsu",
+              "meaning": "invite"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "näitusele",
+          "base": "näitus",
+          "parts": [
+            {
+              "text": "näituse",
+              "meaning": "exhibition"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "time-l", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s08",
+      "et": "Kas sa tunned seda mängijat? Jah, ma tunnen teda hästi.",
+      "en": "Do you know that player? Yes, I know him well.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tunned",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tunne",
+              "meaning": "know (a person)"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "mängijat",
+          "base": "mängija",
+          "parts": [
+            {
+              "text": "mängija",
+              "meaning": "player"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tunnen",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tunne",
+              "meaning": "know (a person)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "teda",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "teda",
+              "meaning": "him, her",
+              "label": ["part"],
+              "note": "partitive of tema"
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s09",
+      "et": "Kas Anna tunneb sind? Jah, ta tunneb mind ammu.",
+      "en": "Does Anna know you? Yes, she has known me for a long time.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "tunneb",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tunne",
+              "meaning": "know (a person)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "tunneb",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tunne",
+              "meaning": "know (a person)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "ammu",
+          "base": "ammu",
+          "parts": [
+            {
+              "text": "ammu",
+              "meaning": "long ago"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s10",
+      "et": "Kas Anna mäletab sind? Jah, ta mäletab mind.",
+      "en": "Does Anna remember you? Yes, she remembers me.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "mäletab",
+          "base": "mäletama",
+          "parts": [
+            {
+              "text": "mäleta",
+              "meaning": "remember"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "mäletab",
+          "base": "mäletama",
+          "parts": [
+            {
+              "text": "mäleta",
+              "meaning": "remember"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s11",
+      "et": "Mul on hea meel sind näha!",
+      "en": "I'm glad to see you!",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "meel",
+          "base": "meel",
+          "parts": [
+            {
+              "text": "meel",
+              "meaning": "mind, mood"
+            }
+          ],
+          "note": "hea meel = gladness: Mul on hea meel = I'm glad"
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "näha",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näha",
+              "meaning": "see",
+              "label": ["da"],
+              "note": "irregular: the da-form of nägema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "mul-on", "da-inf", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s12",
+      "et": "Mind huvitab teater ja klassikaline muusika.",
+      "en": "I'm interested in theatre and classical music.",
+      "words": [
+        {
+          "text": "Mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "huvitab",
+          "base": "huvitama",
+          "parts": [
+            {
+              "text": "huvita",
+              "meaning": "interest"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "teater",
+          "base": "teater",
+          "parts": [
+            {
+              "text": "teater",
+              "meaning": "theatre"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "klassikaline",
+          "base": "klassikaline",
+          "parts": [
+            {
+              "text": "klassikaline",
+              "meaning": "classical"
+            }
+          ]
+        },
+        {
+          "text": "muusika",
+          "base": "muusika",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s13",
+      "et": "Kas sind huvitab ka klassikaline muusika?",
+      "en": "Are you interested in classical music too?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "huvitab",
+          "base": "huvitama",
+          "parts": [
+            {
+              "text": "huvita",
+              "meaning": "interest"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "klassikaline",
+          "base": "klassikaline",
+          "parts": [
+            {
+              "text": "klassikaline",
+              "meaning": "classical"
+            }
+          ]
+        },
+        {
+          "text": "muusika",
+          "base": "muusika",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "conj-basic", "present", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s14",
+      "et": "Ei, mind huvitab ainult sport.",
+      "en": "No, I'm only interested in sport.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "huvitab",
+          "base": "huvitama",
+          "parts": [
+            {
+              "text": "huvita",
+              "meaning": "interest"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "sport",
+          "base": "sport",
+          "parts": [
+            {
+              "text": "sport",
+              "meaning": "sport"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-neg", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s15",
+      "et": "Mis on Anna huvid? Teda huvitab sport, eriti korvpall.",
+      "en": "What are Anna's interests? She's interested in sport, especially basketball.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "huvid",
+          "base": "huvi",
+          "parts": [
+            {
+              "text": "huvi",
+              "meaning": "interest"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "Teda",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Teda",
+              "meaning": "him, her",
+              "label": ["part"],
+              "note": "partitive of tema"
+            }
+          ]
+        },
+        {
+          "text": "huvitab",
+          "base": "huvitama",
+          "parts": [
+            {
+              "text": "huvita",
+              "meaning": "interest"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sport",
+          "base": "sport",
+          "parts": [
+            {
+              "text": "sport",
+              "meaning": "sport"
+            }
+          ]
+        },
+        {
+          "text": "eriti",
+          "base": "eriti",
+          "parts": [
+            {
+              "text": "eriti",
+              "meaning": "especially"
+            }
+          ]
+        },
+        {
+          "text": "korvpall",
+          "base": "korvpall",
+          "parts": [
+            {
+              "text": "korvpall",
+              "meaning": "basketball"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "part-object", "plural", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s16",
+      "et": "Mis pilli sa mängid? Ma mängin ansamblis trummi.",
+      "en": "What instrument do you play? I play drums in a band.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "pilli",
+          "base": "pill",
+          "parts": [
+            {
+              "text": "pilli",
+              "meaning": "instrument",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "mängid",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mängin",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ansamblis",
+          "base": "ansambel",
+          "parts": [
+            {
+              "text": "ansambli",
+              "meaning": "band, ensemble"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "trummi",
+          "base": "trumm",
+          "parts": [
+            {
+              "text": "trummi",
+              "meaning": "drum",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u04-l04-s17",
+      "et": "Mis pilli Anna ansamblis mängib? Ma küsin temalt.",
+      "en": "What instrument does Anna play in the band? I'll ask her.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "pilli",
+          "base": "pill",
+          "parts": [
+            {
+              "text": "pilli",
+              "meaning": "instrument",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "ansamblis",
+          "base": "ansambel",
+          "parts": [
+            {
+              "text": "ansambli",
+              "meaning": "band, ensemble"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mängib",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "küsin",
+          "base": "küsima",
+          "parts": [
+            {
+              "text": "küsi",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "temalt",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "tema",
+              "meaning": "him, her"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "case-motion", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u04-l04-s18",
+      "et": "Anna mängib ansamblis flööti, see on ilus pill.",
+      "en": "Anna plays the flute in the band, it's a beautiful instrument.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "mängib",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ansamblis",
+          "base": "ansambel",
+          "parts": [
+            {
+              "text": "ansambli",
+              "meaning": "band, ensemble"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "flööti",
+          "base": "flööt",
+          "parts": [
+            {
+              "text": "flööti",
+              "meaning": "flute",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "pill",
+          "base": "pill",
+          "parts": [
+            {
+              "text": "pill",
+              "meaning": "(musical) instrument"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u04-l04-s19",
+      "et": "Mis on sinu huvid? Minu huvid on lugemine ja jooksmine.",
+      "en": "What are your interests? My interests are reading and running.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "huvid",
+          "base": "huvi",
+          "parts": [
+            {
+              "text": "huvi",
+              "meaning": "interest"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "huvid",
+          "base": "huvi",
+          "parts": [
+            {
+              "text": "huvi",
+              "meaning": "interest"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lugemine",
+          "base": "lugemine",
+          "parts": [
+            {
+              "text": "luge",
+              "meaning": "read"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jooksmine",
+          "base": "jooksmine",
+          "parts": [
+            {
+              "text": "jooks",
+              "meaning": "run"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "plural", "mine-noun"]
+    },
+    {
+      "id": "u04-l04-s20",
+      "et": "Ma räägin neile tihti spordist ja muuseumist.",
+      "en": "I often talk to them about sport and the museum.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "räägin",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "neile",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nei",
+              "meaning": "they"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "tihti",
+          "base": "tihti",
+          "parts": [
+            {
+              "text": "tihti",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "spordist",
+          "base": "sport",
+          "parts": [
+            {
+              "text": "spordi",
+              "meaning": "sport"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "muuseumist",
+          "base": "muuseum",
+          "parts": [
+            {
+              "text": "muuseumi",
+              "meaning": "museum"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-motion", "pron-cases", "st-about"],
+      "notes": [
+        {
+          "pattern": "st-about",
+          "text": "spordi-st = about sport: -st (out of) also means about, after rääkima, kirjutama, mõtlema."
+        }
+      ]
+    },
+    {
+      "id": "u04-l04-s21",
+      "et": "Ma mõtlen tihti sellest filmist.",
+      "en": "I often think about that film.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mõtlen",
+          "base": "mõtlema",
+          "parts": [
+            {
+              "text": "mõtle",
+              "meaning": "think"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tihti",
+          "base": "tihti",
+          "parts": [
+            {
+              "text": "tihti",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "sellest",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "filmist",
+          "base": "film",
+          "parts": [
+            {
+              "text": "filmi",
+              "meaning": "film"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "demonstratives", "st-about"]
+    },
+    {
+      "id": "u04-l04-s22",
+      "et": "Ma mõtlen tihti sellest filmist, see on minu lemmik.",
+      "en": "I often think about that film, it's my favourite.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mõtlen",
+          "base": "mõtlema",
+          "parts": [
+            {
+              "text": "mõtle",
+              "meaning": "think"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tihti",
+          "base": "tihti",
+          "parts": [
+            {
+              "text": "tihti",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "sellest",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "filmist",
+          "base": "film",
+          "parts": [
+            {
+              "text": "filmi",
+              "meaning": "film"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lemmik",
+          "base": "lemmik",
+          "parts": [
+            {
+              "text": "lemmik",
+              "meaning": "favourite"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "genitive-pron",
+        "present",
+        "case-motion",
+        "demonstratives",
+        "st-about"
+      ]
+    }
+  ]
+}

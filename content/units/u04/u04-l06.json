@@ -1,0 +1,2164 @@
+{
+  "id": "u04-l06",
+  "sentences": [
+    {
+      "id": "u04-l06-s01",
+      "et": "Ma käisin üleeile ujulas.",
+      "en": "I went to the swimming pool the day before yesterday.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "käisin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "üleeile",
+          "base": "üleeile",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over"
+            },
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ],
+          "note": "the day before yesterday"
+        },
+        {
+          "text": "ujulas",
+          "base": "ujula",
+          "parts": [
+            {
+              "text": "ujula",
+              "meaning": "swimming pool"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "past"]
+    },
+    {
+      "id": "u04-l06-s02",
+      "et": "Ma ei käinud üleeile ujulas.",
+      "en": "I didn't go to the swimming pool the day before yesterday.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "üleeile",
+          "base": "üleeile",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over"
+            },
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ],
+          "note": "the day before yesterday"
+        },
+        {
+          "text": "ujulas",
+          "base": "ujula",
+          "parts": [
+            {
+              "text": "ujula",
+              "meaning": "swimming pool"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "neg-past"],
+      "notes": [
+        {
+          "pattern": "neg-past",
+          "text": "ma ei käi-nud = I didn't go: ei + the -nud form, the same for every person."
+        }
+      ]
+    },
+    {
+      "id": "u04-l06-s03",
+      "et": "Kas sa käisid eile ujulas? Ei, ma ei käinud.",
+      "en": "Did you go to the swimming pool yesterday? No, I didn't.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "käisid",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sid",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "ujulas",
+          "base": "ujula",
+          "parts": [
+            {
+              "text": "ujula",
+              "meaning": "swimming pool"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s04",
+      "et": "Kas sa käisid eile suusatamas? Ei, ma ei käinud.",
+      "en": "Did you go skiing yesterday? No, I didn't.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "käisid",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sid",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "suusatamas",
+          "base": "suusatama",
+          "parts": [
+            {
+              "text": "suusata",
+              "meaning": "ski"
+            },
+            {
+              "text": "mas",
+              "meaning": "(out) doing",
+              "label": ["mas"]
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "mas", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s05",
+      "et": "Millal sa viimati jõusaalis käisid? Ammu.",
+      "en": "When did you last go to the gym? Long ago.",
+      "words": [
+        {
+          "text": "Millal",
+          "base": "millal",
+          "parts": [
+            {
+              "text": "Millal",
+              "meaning": "when"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "viimati",
+          "base": "viimati",
+          "parts": [
+            {
+              "text": "viimati",
+              "meaning": "last (time)"
+            }
+          ]
+        },
+        {
+          "text": "jõusaalis",
+          "base": "jõusaal",
+          "parts": [
+            {
+              "text": "jõusaali",
+              "meaning": "gym"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "käisid",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sid",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ammu",
+          "base": "ammu",
+          "parts": [
+            {
+              "text": "Ammu",
+              "meaning": "long ago"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "past"]
+    },
+    {
+      "id": "u04-l06-s06",
+      "et": "Millal sa viimati tantsutrennis käisid? Ammu.",
+      "en": "When did you last go to dance practice? Long ago.",
+      "words": [
+        {
+          "text": "Millal",
+          "base": "millal",
+          "parts": [
+            {
+              "text": "Millal",
+              "meaning": "when"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "viimati",
+          "base": "viimati",
+          "parts": [
+            {
+              "text": "viimati",
+              "meaning": "last (time)"
+            }
+          ]
+        },
+        {
+          "text": "tantsutrennis",
+          "base": "tantsutrenn",
+          "parts": [
+            {
+              "text": "tantsu",
+              "meaning": "dance"
+            },
+            {
+              "text": "trenni",
+              "meaning": "training"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "käisid",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sid",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ammu",
+          "base": "ammu",
+          "parts": [
+            {
+              "text": "Ammu",
+              "meaning": "long ago"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "past"]
+    },
+    {
+      "id": "u04-l06-s07",
+      "et": "Millal Liisa viimati tantsutrennis käis? Ta ei mäleta.",
+      "en": "When did Liisa last go to dance practice? She doesn't remember.",
+      "words": [
+        {
+          "text": "Millal",
+          "base": "millal",
+          "parts": [
+            {
+              "text": "Millal",
+              "meaning": "when"
+            }
+          ]
+        },
+        {
+          "text": "Liisa",
+          "base": "Liisa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisa",
+              "meaning": "Liisa"
+            }
+          ]
+        },
+        {
+          "text": "viimati",
+          "base": "viimati",
+          "parts": [
+            {
+              "text": "viimati",
+              "meaning": "last (time)"
+            }
+          ]
+        },
+        {
+          "text": "tantsutrennis",
+          "base": "tantsutrenn",
+          "parts": [
+            {
+              "text": "tantsu",
+              "meaning": "dance"
+            },
+            {
+              "text": "trenni",
+              "meaning": "training"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "käis",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "mäleta",
+          "base": "mäletama",
+          "parts": [
+            {
+              "text": "mäleta",
+              "meaning": "remember",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "neg-verb", "past"]
+    },
+    {
+      "id": "u04-l06-s08",
+      "et": "Liisa ei olnud eile trennis, ta oli väsinud.",
+      "en": "Liisa wasn't at practice yesterday, she was tired.",
+      "words": [
+        {
+          "text": "Liisa",
+          "base": "Liisa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisa",
+              "meaning": "Liisa"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "trennis",
+          "base": "trenn",
+          "parts": [
+            {
+              "text": "trenni",
+              "meaning": "training, workout"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väsinud",
+          "base": "väsinud",
+          "parts": [
+            {
+              "text": "väsinud",
+              "meaning": "tired"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s09",
+      "et": "Liisa ei läinud kahjuks baari karaoket laulma, ta oli väsinud.",
+      "en": "Unfortunately Liisa didn't go to the bar to sing karaoke, she was tired.",
+      "words": [
+        {
+          "text": "Liisa",
+          "base": "Liisa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisa",
+              "meaning": "Liisa"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "läinud",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läinud",
+              "meaning": "gone (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of minema"
+            }
+          ]
+        },
+        {
+          "text": "kahjuks",
+          "base": "kahjuks",
+          "parts": [
+            {
+              "text": "kahjuks",
+              "meaning": "unfortunately"
+            }
+          ]
+        },
+        {
+          "text": "baari",
+          "base": "baar",
+          "parts": [
+            {
+              "text": "baari",
+              "meaning": "to a bar",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "karaoket",
+          "base": "karaoke",
+          "parts": [
+            {
+              "text": "karaoke",
+              "meaning": "karaoke"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "laulma",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "sing"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väsinud",
+          "base": "väsinud",
+          "parts": [
+            {
+              "text": "väsinud",
+              "meaning": "tired"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "part-neg", "short-illative", "ma-inf", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s10",
+      "et": "Mis juhtus? Miks sa eile peole ei tulnud?",
+      "en": "What happened? Why didn't you come to the party yesterday?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "juhtus",
+          "base": "juhtuma",
+          "parts": [
+            {
+              "text": "juhtu",
+              "meaning": "happen"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Miks",
+          "base": "miks",
+          "parts": [
+            {
+              "text": "Miks",
+              "meaning": "why"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "peole",
+          "base": "pidu",
+          "parts": [
+            {
+              "text": "peo",
+              "meaning": "party"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tulnud",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "case-motion", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s11",
+      "et": "Vabandust, ma unustasin. Kas peol oli palju külalisi?",
+      "en": "Sorry, I forgot. Were there many guests at the party?",
+      "words": [
+        {
+          "text": "Vabandust",
+          "base": "vabandust",
+          "parts": [
+            {
+              "text": "Vabandust",
+              "meaning": "sorry, excuse me"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "unustasin",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "peol",
+          "base": "pidu",
+          "parts": [
+            {
+              "text": "peo",
+              "meaning": "party"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "külalisi",
+          "base": "külaline",
+          "parts": [
+            {
+              "text": "külalis",
+              "meaning": "guest"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "questions",
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past"
+      ]
+    },
+    {
+      "id": "u04-l06-s12",
+      "et": "Jah, pidu oli lõbus, seltskond oli tore. Kahju!",
+      "en": "Yes, the party was fun, the company was nice. What a pity!",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "pidu",
+          "base": "pidu",
+          "parts": [
+            {
+              "text": "pidu",
+              "meaning": "party"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõbus",
+          "base": "lõbus",
+          "parts": [
+            {
+              "text": "lõbus",
+              "meaning": "fun"
+            }
+          ]
+        },
+        {
+          "text": "seltskond",
+          "base": "seltskond",
+          "parts": [
+            {
+              "text": "seltskond",
+              "meaning": "company (people)"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        },
+        {
+          "text": "Kahju",
+          "base": "kahju",
+          "parts": [
+            {
+              "text": "Kahju",
+              "meaning": "pity"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "past"]
+    },
+    {
+      "id": "u04-l06-s13",
+      "et": "Peeter ei teinud Annale kingitust, ta unustas.",
+      "en": "Peeter didn't give Anna a present, he forgot.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "teinud",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teinud",
+              "meaning": "done (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of tegema"
+            }
+          ]
+        },
+        {
+          "text": "Annale",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kingitust",
+          "base": "kingitus",
+          "parts": [
+            {
+              "text": "kingitus",
+              "meaning": "present"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "unustas",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "part-neg", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s14",
+      "et": "Peeter ei mänginud möödunud nädalal võrkpalli, sest ta oli tööl.",
+      "en": "Peeter didn't play volleyball last week because he was at work.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "mänginud",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "möödunud",
+          "base": "möödunud",
+          "parts": [
+            {
+              "text": "möödunud",
+              "meaning": "last, past"
+            }
+          ]
+        },
+        {
+          "text": "nädalal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "võrkpalli",
+          "base": "võrkpall",
+          "parts": [
+            {
+              "text": "võrkpalli",
+              "meaning": "volleyball",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööl",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "case-where",
+        "part-neg",
+        "time-l",
+        "sest",
+        "past",
+        "neg-past"
+      ]
+    },
+    {
+      "id": "u04-l06-s15",
+      "et": "Meie meeskond ei mänginud eile hästi, fännid olid kurvad.",
+      "en": "Our team didn't play well yesterday, the fans were sad.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeskond",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskond",
+              "meaning": "team"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "mänginud",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        },
+        {
+          "text": "fännid",
+          "base": "fänn",
+          "parts": [
+            {
+              "text": "fänni",
+              "meaning": "fan"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kurvad",
+          "base": "kurb",
+          "parts": [
+            {
+              "text": "kurva",
+              "meaning": "sad"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "plural", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s16",
+      "et": "Meie meeskond ei võitnud? Kahju! Ma ei usu!",
+      "en": "Our team didn't win? What a pity! I can't believe it!",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeskond",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskond",
+              "meaning": "team"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "võitnud",
+          "base": "võitma",
+          "parts": [
+            {
+              "text": "võit",
+              "meaning": "win"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "Kahju",
+          "base": "kahju",
+          "parts": [
+            {
+              "text": "Kahju",
+              "meaning": "pity"
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "usu",
+          "base": "uskuma",
+          "parts": [
+            {
+              "text": "usu",
+              "meaning": "believe",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "neg-verb", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s17",
+      "et": "Peeter on meie meeskonnas hea mängija.",
+      "en": "Peeter is a good player in our team.",
+      "words": [
+        {
+          "text": "Peeter",
+          "base": "Peeter",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peeter",
+              "meaning": "Peeter"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeskonnas",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskonna",
+              "meaning": "team"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "mängija",
+          "base": "mängija",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "ja",
+              "meaning": "one who"
+            }
+          ],
+          "note": "mängi-ja = player"
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where"]
+    },
+    {
+      "id": "u04-l06-s18",
+      "et": "Kas teie meeskond võitis möödunud nädalal? Ei, me ei võitnud.",
+      "en": "Did your team win last week? No, we didn't.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teie",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "teie",
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeskond",
+          "base": "meeskond",
+          "parts": [
+            {
+              "text": "meeskond",
+              "meaning": "team"
+            }
+          ]
+        },
+        {
+          "text": "võitis",
+          "base": "võitma",
+          "parts": [
+            {
+              "text": "võit",
+              "meaning": "win"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "möödunud",
+          "base": "möödunud",
+          "parts": [
+            {
+              "text": "möödunud",
+              "meaning": "last, past"
+            }
+          ]
+        },
+        {
+          "text": "nädalal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "võitnud",
+          "base": "võitma",
+          "parts": [
+            {
+              "text": "võit",
+              "meaning": "win"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "present", "time-l", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s19",
+      "et": "Kas sa nägid eile mängu? Ei, ma ei näinud.",
+      "en": "Did you see the game yesterday? No, I didn't.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "nägid",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näg",
+              "meaning": "see"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "mängu",
+          "base": "mäng",
+          "parts": [
+            {
+              "text": "mängu",
+              "meaning": "game",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "näinud",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näinud",
+              "meaning": "seen (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of nägema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-neg", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s20",
+      "et": "Kas võistlus oli põnev? Ei, see ei olnud.",
+      "en": "Was the competition exciting? No, it wasn't.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "võistlus",
+          "base": "võistlus",
+          "parts": [
+            {
+              "text": "võistlus",
+              "meaning": "competition"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "põnev",
+          "base": "põnev",
+          "parts": [
+            {
+              "text": "põnev",
+              "meaning": "exciting"
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "past", "neg-past"]
+    },
+    {
+      "id": "u04-l06-s21",
+      "et": "Kas fännid olid rõõmsad? Ei, nad olid kurvad.",
+      "en": "Were the fans happy? No, they were sad.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "fännid",
+          "base": "fänn",
+          "parts": [
+            {
+              "text": "fänni",
+              "meaning": "fan"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "rõõmsad",
+          "base": "rõõmus",
+          "parts": [
+            {
+              "text": "rõõmsa",
+              "meaning": "happy, glad"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "nad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of ta"
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kurvad",
+          "base": "kurb",
+          "parts": [
+            {
+              "text": "kurva",
+              "meaning": "sad"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "plural", "past"]
+    }
+  ]
+}
