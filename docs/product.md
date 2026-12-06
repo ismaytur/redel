@@ -8,14 +8,16 @@ content to B1 ships inside it.
 
 - **Sentence ladders.** Learning happens through sentences, never word lists. Each ladder is a run
   of 15-25 sentences where every sentence changes one thing from the one before (i+1): a new word,
-  ending, person or tense.
+  ending, person or tense. The last ladder of each unit is a story ladder: its sentences make one
+  connected text, each still bringing at most one new word or form.
 - **Every word shown in its parts.** Tapping a word shows its base and parts with their meanings:
   `kooli-s` = school + **in**, `lähe-n` = go + **I**. The first sentence where a pattern appears
   carries a short note saying the rule.
 - **Patterns, grouped.** Every grammar pattern (the -s ending, the partitive after numbers, the
   past tense) has one explanation and the list of every sentence that uses it.
 - **Spaced repetition on sentences.** One schedule per sentence. As a sentence gets stronger, its
-  review moves from reading it, to hearing it before seeing it, to producing it from the English.
+  review moves from reading it, to hearing it before seeing it, to producing it from the English;
+  a sentence with a recognise-only pattern stops at hearing.
 - **Audio for every sentence.** Generated once with the University of Tartu's Estonian speech
   synthesis (TartuNLP), several voices, playable at normal or 0.75x speed.
 
