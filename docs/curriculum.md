@@ -666,7 +666,10 @@ earlier units: their other words are unknown to it.
 
 **A batch must:**
 - write exactly the ladders of its units, with the ids and titles here, each within ±2 sentences of
-  its count and each unit within ±5% of its total (unit 1 has 209 of 192, accepted);
+  its count and each unit within ±5% of its total (unit 1 has 209 of 192, accepted). Units 4-12:
+  the new-word target wins over the sentence total. To reach it, a unit may lengthen ladders (up
+  to 25 sentences) and add step ladders, entered in its table here and its `unit.json`; its
+  sentence total then grows with them;
 - introduce every pattern in its listed ladder, with the note on the first sentence that uses it,
   and use no pattern before that ladder;
 - introduce every anchor word of its units, each in at least three sentences of that unit;
