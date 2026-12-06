@@ -1,0 +1,182 @@
+{
+  "id": "u04",
+  "title": "Vaba aeg",
+  "english": "free time",
+  "wordTarget": 220,
+  "length": {
+    "min": 4,
+    "max": 10
+  },
+  "phrases": ["palju õnne", "olgu", "pole hullu", "kõike head", "minu arvates"],
+  "anchors": [
+    {
+      "field": "Free time",
+      "words": [
+        "vaba",
+        "hobi",
+        "huvi",
+        "sport",
+        "jalgpall",
+        "korvpall",
+        "võrkpall",
+        "trenn",
+        "jõusaal",
+        "ujula",
+        "veekeskus",
+        "kino",
+        "film",
+        "teater",
+        "kontsert",
+        "muuseum",
+        "näitus",
+        "muusika",
+        "laul",
+        "pill",
+        "kitarr",
+        "klaver",
+        "mäng",
+        "pidu",
+        "sünnipäev",
+        "külaline",
+        "pilet"
+      ]
+    },
+    {
+      "field": "Verbs",
+      "words": [
+        "ujuma",
+        "jooksma",
+        "suusatama",
+        "uisutama",
+        "tantsima",
+        "laulma",
+        "mängima",
+        "pildistama",
+        "joonistama",
+        "jalutama",
+        "kutsuma",
+        "kohtuma",
+        "veetma",
+        "huvitama",
+        "armastama",
+        "mõtlema",
+        "arvama",
+        "sobima",
+        "uskuma",
+        "tundma",
+        "juhtuma",
+        "toimuma",
+        "tunduma",
+        "mäletama",
+        "unustama",
+        "sündima"
+      ]
+    },
+    {
+      "field": "People",
+      "words": ["sõbranna", "tuttav", "koos", "üksi", "kaasa"]
+    },
+    {
+      "field": "Describing",
+      "words": ["lõbus", "tore", "naljakas", "põnev", "tasuta", "õnnelik", "kurb", "rõõmus"]
+    },
+    {
+      "field": "Time",
+      "words": ["eile", "eelmine", "möödunud", "järgmine", "viimati"]
+    },
+    {
+      "field": "Plans",
+      "words": ["mõte", "nõus", "kahjuks", "õnneks", "võib-olla", "kindlasti", "kahju", "meel"]
+    },
+    {
+      "field": "Little words",
+      "words": ["kokku", "isegi", "tõesti", "eriti"]
+    },
+    {
+      "field": "More",
+      "words": [
+        "kalastama",
+        "käsitöö",
+        "koor",
+        "orkester",
+        "rühm",
+        "võistlus",
+        "võitma",
+        "mängija",
+        "meeskond",
+        "staadion",
+        "esinema",
+        "festival",
+        "seriaal",
+        "male",
+        "lauamäng",
+        "lõõgastuma",
+        "nautima",
+        "leppima",
+        "huviring",
+        "lemmik",
+        "populaarne",
+        "õues",
+        "seltskond",
+        "üritus",
+        "kava"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u04-l01",
+      "title": "Mulle meeldib lugeda",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u04-l02",
+      "title": "Ma käin ujumas",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u04-l03",
+      "title": "Ma vaatan filme",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u04-l04",
+      "title": "Kas sa tuled minuga?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u04-l05",
+      "title": "Eile käisin kinos",
+      "kind": "step",
+      "sentences": 22
+    },
+    {
+      "id": "u04-l06",
+      "title": "Ma ei käinud",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u04-l07",
+      "title": "Ma arvan, et see on tore",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u04-l08",
+      "title": "Lähme kinno!",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u04-l09",
+      "title": "Minu nädalavahetus",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

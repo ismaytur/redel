@@ -1,0 +1,177 @@
+{
+  "id": "u07",
+  "title": "Tervis",
+  "english": "health",
+  "wordTarget": 210,
+  "length": {
+    "min": 5,
+    "max": 12
+  },
+  "phrases": ["saa terveks"],
+  "anchors": [
+    {
+      "field": "Body",
+      "words": [
+        "pea",
+        "hammas",
+        "selg",
+        "jalg",
+        "käsi",
+        "silm",
+        "kõrv",
+        "nina",
+        "suu",
+        "süda",
+        "keha"
+      ]
+    },
+    {
+      "field": "Illness",
+      "words": [
+        "tervis",
+        "terve",
+        "haige",
+        "haigus",
+        "valu",
+        "valutama",
+        "nohu",
+        "köha",
+        "palavik",
+        "gripp",
+        "külmetus",
+        "enesetunne",
+        "paha",
+        "palav",
+        "õnnetus",
+        "kiirabi",
+        "ohtlik"
+      ]
+    },
+    {
+      "field": "Care",
+      "words": [
+        "perearst",
+        "hambaarst",
+        "haigla",
+        "apteek",
+        "ravim",
+        "rohi",
+        "tablett",
+        "vastuvõtt",
+        "registreerima",
+        "kindlustus",
+        "ravima",
+        "massaaž",
+        "saun",
+        "bassein",
+        "sanatoorium"
+      ]
+    },
+    {
+      "field": "Verbs",
+      "words": ["kaitsma", "hoidma", "liikuma", "suitsetama", "tohtima", "asendama"]
+    },
+    {
+      "field": "Healthy living",
+      "words": [
+        "tervislik",
+        "elu",
+        "kasulik",
+        "kahjulik",
+        "vitamiin",
+        "alkohol",
+        "stress",
+        "mure",
+        "ettevaatlik"
+      ]
+    },
+    {
+      "field": "Self",
+      "words": ["ise"]
+    },
+    {
+      "field": "More",
+      "words": [
+        "veri",
+        "luu",
+        "nahk",
+        "õlg",
+        "põlv",
+        "sõrm",
+        "kael",
+        "allergia",
+        "haav",
+        "plaaster",
+        "kreem",
+        "uni",
+        "treener",
+        "kaal",
+        "dieet",
+        "toitumine",
+        "köhima",
+        "süst",
+        "analüüs",
+        "haigusleht",
+        "lamama",
+        "hingama",
+        "valus",
+        "nõrk",
+        "tugev",
+        "paranema",
+        "kukkuma",
+        "murdma",
+        "abi"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u07-l01",
+      "title": "Mul on halb",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u07-l02",
+      "title": "Mul valutab pea",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u07-l03",
+      "title": "Ma ei tohi suitsetada",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u07-l04",
+      "title": "Tuleb juua palju vett",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u07-l05",
+      "title": "Kuidas sa end tunned?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u07-l06",
+      "title": "Arsti juures ja sanatooriumis",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u07-l07",
+      "title": "Ma jään täna koju",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u07-l08",
+      "title": "Tervislik elu",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

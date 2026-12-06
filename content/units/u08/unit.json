@@ -1,0 +1,172 @@
+{
+  "id": "u08",
+  "title": "Reisimine",
+  "english": "travel and transport",
+  "wordTarget": 220,
+  "length": {
+    "min": 5,
+    "max": 12
+  },
+  "phrases": ["head reisi"],
+  "anchors": [
+    {
+      "field": "Transport",
+      "words": [
+        "reis",
+        "reisima",
+        "sõit",
+        "lend",
+        "lendama",
+        "lennuk",
+        "lennujaam",
+        "laev",
+        "sadam",
+        "praam",
+        "bussijaam",
+        "raudteejaam",
+        "jaam",
+        "peatus",
+        "sõiduplaan",
+        "istekoht",
+        "pagas",
+        "kohver"
+      ]
+    },
+    {
+      "field": "Verbs",
+      "words": [
+        "väljuma",
+        "saabuma",
+        "hilinema",
+        "ööbima",
+        "keerama",
+        "pöörama",
+        "kaotama",
+        "eelistama",
+        "matkama"
+      ]
+    },
+    {
+      "field": "Abroad",
+      "words": [
+        "pass",
+        "piir",
+        "välismaa",
+        "kodumaa",
+        "hotell",
+        "broneering",
+        "turist",
+        "giid",
+        "ekskursioon",
+        "vaatamisväärsus"
+      ]
+    },
+    {
+      "field": "Directions",
+      "words": [
+        "otse",
+        "vasakule",
+        "paremale",
+        "nurk",
+        "ristmik",
+        "valgusfoor",
+        "sild",
+        "suund",
+        "põhi",
+        "ida",
+        "lääs",
+        "kilomeeter"
+      ]
+    },
+    {
+      "field": "Holidays",
+      "words": ["puhkus", "meri", "rand", "saar", "suvila", "telk", "matk", "viimane", "jooksul"]
+    },
+    {
+      "field": "Getting around",
+      "words": [
+        "juhiluba",
+        "parkima",
+        "bensiin",
+        "reisija",
+        "kontrollima",
+        "viisa",
+        "valuuta",
+        "edasi",
+        "mööda",
+        "üle",
+        "ümber",
+        "poole",
+        "vastas",
+        "äär",
+        "sihtkoht",
+        "liiklus",
+        "ummik",
+        "jalakäija",
+        "majutus",
+        "toitlustus",
+        "vaade",
+        "pakkima",
+        "prillid",
+        "rätik",
+        "maanduma"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u08-l01",
+      "title": "Kuidas ma saan raudteejaama?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u08-l02",
+      "title": "Buss väljub kümne minuti pärast",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u08-l03",
+      "title": "Millega sa sõidad?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u08-l04",
+      "title": "Kas sa oled Saaremaal käinud?",
+      "kind": "step",
+      "sentences": 22
+    },
+    {
+      "id": "u08-l05",
+      "title": "Neljaks päevaks mere äärde",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u08-l06",
+      "title": "Pileteid saab osta internetist",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u08-l07",
+      "title": "Hotellis",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u08-l08",
+      "title": "Reisibüroos",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u08-l09",
+      "title": "Minu reis",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

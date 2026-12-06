@@ -1,0 +1,285 @@
+{
+  "id": "u01",
+  "title": "Mina ja minu pere",
+  "english": "me and my family",
+  "wordTarget": 200,
+  "length": {
+    "min": 2,
+    "max": 7
+  },
+  "phrases": [
+    "tere hommikust",
+    "tere õhtust",
+    "head aega",
+    "head päeva",
+    "head ööd",
+    "kuidas sul läheb",
+    "väga meeldiv",
+    "ma ei saa aru",
+    "palun korrake",
+    "palun rääkige aeglasemalt",
+    "pole viga"
+  ],
+  "anchors": [
+    {
+      "field": "Little words",
+      "words": [
+        "ma",
+        "sa",
+        "ta",
+        "me",
+        "te",
+        "nad",
+        "mina",
+        "sina",
+        "tema",
+        "meie",
+        "teie",
+        "nemad",
+        "minu",
+        "sinu",
+        "nende",
+        "see",
+        "need",
+        "kes",
+        "mis",
+        "kus",
+        "kust",
+        "kuhu",
+        "millal",
+        "kuidas",
+        "miks",
+        "mitu",
+        "kas",
+        "kui",
+        "jah",
+        "ei",
+        "ja",
+        "aga",
+        "või",
+        "ka",
+        "väga",
+        "natuke",
+        "palju",
+        "praegu",
+        "nüüd",
+        "ainult",
+        "pärit",
+        "hästi",
+        "mitte",
+        "juba",
+        "veel",
+        "muidugi",
+        "umbes"
+      ]
+    },
+    {
+      "field": "Greetings",
+      "words": ["tere", "aitäh", "palun", "vabandust", "nägemist", "aeg"]
+    },
+    {
+      "field": "Describing",
+      "words": ["hea", "halb", "suur", "väike", "vana", "noor", "uus", "ilus", "lahti", "kinni"]
+    },
+    {
+      "field": "People",
+      "words": [
+        "nimi",
+        "eesnimi",
+        "perekonnanimi",
+        "pere",
+        "perekond",
+        "ema",
+        "isa",
+        "vanem",
+        "vend",
+        "õde",
+        "laps",
+        "poeg",
+        "tütar",
+        "mees",
+        "naine",
+        "abikaasa",
+        "vanaema",
+        "vanaisa",
+        "sõber",
+        "inimene",
+        "poiss",
+        "tüdruk",
+        "koer",
+        "kass"
+      ]
+    },
+    {
+      "field": "Details",
+      "words": [
+        "aadress",
+        "telefoninumber",
+        "e-post",
+        "sünniaeg",
+        "elukoht",
+        "emakeel",
+        "rahvus",
+        "number"
+      ]
+    },
+    {
+      "field": "Places and languages",
+      "words": [
+        "linn",
+        "maa",
+        "riik",
+        "kodu",
+        "töö",
+        "kool",
+        "pood",
+        "keel",
+        "eesti",
+        "inglise",
+        "vene",
+        "soome",
+        "saksa"
+      ]
+    },
+    {
+      "field": "Verbs",
+      "words": [
+        "olema",
+        "elama",
+        "töötama",
+        "tulema",
+        "minema",
+        "saama",
+        "tegema",
+        "teadma",
+        "tahtma",
+        "rääkima",
+        "õppima",
+        "maksma",
+        "tõusma",
+        "nägema",
+        "ütlema",
+        "kuulma",
+        "küsima",
+        "kordama",
+        "tähendama"
+      ]
+    },
+    {
+      "field": "Understanding",
+      "words": ["aru", "sõna", "küsimus", "asi", "koht"]
+    },
+    {
+      "field": "Time",
+      "words": [
+        "aasta",
+        "kuu",
+        "nädal",
+        "päev",
+        "tund",
+        "minut",
+        "kell",
+        "hommik",
+        "õhtu",
+        "öö",
+        "täna",
+        "homme",
+        "esmaspäev",
+        "teisipäev",
+        "kolmapäev",
+        "neljapäev",
+        "reede",
+        "laupäev",
+        "pühapäev",
+        "nädalavahetus",
+        "pool",
+        "veerand",
+        "kolmveerand"
+      ]
+    },
+    {
+      "field": "Numbers and money",
+      "words": [
+        "null",
+        "üks",
+        "kaks",
+        "kolm",
+        "neli",
+        "viis",
+        "kuus",
+        "seitse",
+        "kaheksa",
+        "üheksa",
+        "kümme",
+        "sada",
+        "tuhat",
+        "euro",
+        "sent",
+        "raha",
+        "auto"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u01-l01",
+      "title": "Tere! Mis su nimi on?",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u01-l02",
+      "title": "See on minu ema",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u01-l03",
+      "title": "Kus sa elad?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u01-l04",
+      "title": "Kust sa pärit oled?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u01-l05",
+      "title": "Ma räägin natuke eesti keelt",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u01-l06",
+      "title": "Mul on vend",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u01-l07",
+      "title": "Mul on kaks last",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u01-l08",
+      "title": "Mis kell on?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u01-l09",
+      "title": "Esmaspäevast reedeni",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u01-l10",
+      "title": "Minu nimi on…",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

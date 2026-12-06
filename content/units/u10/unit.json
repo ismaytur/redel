@@ -1,0 +1,173 @@
+{
+  "id": "u10",
+  "title": "Kool ja keeled",
+  "english": "education and languages",
+  "wordTarget": 200,
+  "length": {
+    "min": 6,
+    "max": 16
+  },
+  "phrases": [],
+  "anchors": [
+    {
+      "field": "School",
+      "words": [
+        "haridus",
+        "lasteaed",
+        "põhikool",
+        "gümnaasium",
+        "keskkool",
+        "kutsekool",
+        "ülikool",
+        "eriala",
+        "õpilane",
+        "üliõpilane",
+        "tudeng",
+        "õppejõud",
+        "klass",
+        "loeng",
+        "kursus",
+        "eksam",
+        "test",
+        "hinne",
+        "tunnistus",
+        "aine",
+        "matemaatika",
+        "raamatukogu"
+      ]
+    },
+    {
+      "field": "Verbs",
+      "words": [
+        "õpetama",
+        "astuma",
+        "sooritama",
+        "harjutama",
+        "mõistma",
+        "tõlkima",
+        "hääldama",
+        "kirjeldama",
+        "tutvustama",
+        "tutvuma",
+        "vestlema"
+      ]
+    },
+    {
+      "field": "Language",
+      "words": [
+        "lause",
+        "tekst",
+        "grammatika",
+        "sõnaraamat",
+        "vihik",
+        "pliiats",
+        "pastakas",
+        "kodutöö",
+        "ülesanne",
+        "viga",
+        "vale",
+        "võõrkeel",
+        "välismaalane",
+        "oskus",
+        "vestlus"
+      ]
+    },
+    {
+      "field": "Describing",
+      "words": ["tähtis", "ega"]
+    },
+    {
+      "field": "Character",
+      "words": [
+        "iseloom",
+        "abivalmis",
+        "tark",
+        "laisk",
+        "usin",
+        "tubli",
+        "jutukas",
+        "rõõmsameelne",
+        "aus",
+        "viisakas",
+        "kannatlik"
+      ]
+    },
+    {
+      "field": "More",
+      "words": [
+        "õpik",
+        "vaheaeg",
+        "semester",
+        "direktor",
+        "keemia",
+        "füüsika",
+        "bioloogia",
+        "ajalugu",
+        "geograafia",
+        "kunst",
+        "kirjandus",
+        "tase",
+        "algaja",
+        "tasuline",
+        "stipendium",
+        "diplom",
+        "teadus",
+        "uurima",
+        "arendama",
+        "seletama",
+        "jätma",
+        "kaaslane"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u10-l01",
+      "title": "Ma õppisin ülikoolis",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u10-l02",
+      "title": "Eesti keelt on raske õppida",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u10-l03",
+      "title": "Mul on sõber, kes räägib viit keelt",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u10-l04",
+      "title": "Raamat, mida ma loen",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u10-l05",
+      "title": "Ma ei tea, kus kursus toimub",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u10-l06",
+      "title": "Keelekursusel",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u10-l07",
+      "title": "Milline inimene ta on?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u10-l08",
+      "title": "Noormees Austraaliast",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

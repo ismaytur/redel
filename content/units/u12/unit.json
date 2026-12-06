@@ -1,0 +1,157 @@
+{
+  "id": "u12",
+  "title": "Plaanid ja kogemused",
+  "english": "plans and experiences",
+  "wordTarget": 160,
+  "length": {
+    "min": 6,
+    "max": 16
+  },
+  "phrases": ["kõike head soovides", "parimate soovidega"],
+  "anchors": [
+    {
+      "field": "Plans",
+      "words": [
+        "plaan",
+        "plaanima",
+        "kavatsema",
+        "otsustama",
+        "unistus",
+        "unistama",
+        "soov",
+        "eesmärk",
+        "tulevik",
+        "minevik",
+        "võimalus",
+        "valik",
+        "otsus",
+        "karjäär",
+        "pension",
+        "säästma",
+        "maailm"
+      ]
+    },
+    {
+      "field": "Experiences",
+      "words": [
+        "kogemus",
+        "elamus",
+        "mälestus",
+        "sündmus",
+        "õnnestuma",
+        "muutma",
+        "muutus",
+        "edu",
+        "pulm",
+        "abielluma"
+      ]
+    },
+    {
+      "field": "Feelings",
+      "words": [
+        "õnn",
+        "rõõm",
+        "üllatus",
+        "üllatunud",
+        "uhke",
+        "rahul",
+        "pettunud",
+        "hirm",
+        "kartma",
+        "lootma",
+        "igatsema",
+        "kahetsema"
+      ]
+    },
+    {
+      "field": "Opinions",
+      "words": ["arvamus", "soovitama", "ilmselt", "lõpuks"]
+    },
+    {
+      "field": "Letters",
+      "words": ["postkaart", "kutse", "õnnitlema", "tervitama", "tervitus"]
+    },
+    {
+      "field": "Life",
+      "words": [
+        "armastus",
+        "armuma",
+        "vanus",
+        "noorus",
+        "lapsepõlv",
+        "juhus",
+        "risk",
+        "julge",
+        "julgema",
+        "saavutama",
+        "vabandama",
+        "tänama",
+        "kiitma",
+        "vaidlema",
+        "nõustuma",
+        "põhjus",
+        "põhjendama",
+        "loodetavasti",
+        "kindel",
+        "eeskuju",
+        "nõu",
+        "sõprus",
+        "lapselaps",
+        "suurepärane",
+        "imeline",
+        "kohutav",
+        "lubadus"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u12-l01",
+      "title": "Järgmisel aastal kavatsen…",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u12-l02",
+      "title": "Kui mul oleks rohkem aega…",
+      "kind": "step",
+      "sentences": 22
+    },
+    {
+      "id": "u12-l03",
+      "title": "Ma oleksin tahtnud…",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u12-l04",
+      "title": "Ma pole kunagi lund näinud",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u12-l05",
+      "title": "Kodus olles…",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u12-l06",
+      "title": "Mul on hea meel, et…",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u12-l07",
+      "title": "Tere, Jüri!",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u12-l08",
+      "title": "Uus algus",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

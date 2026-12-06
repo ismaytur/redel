@@ -1,0 +1,165 @@
+{
+  "id": "u09",
+  "title": "Ilm ja loodus",
+  "english": "weather and nature",
+  "wordTarget": 210,
+  "length": {
+    "min": 5,
+    "max": 12
+  },
+  "phrases": [],
+  "anchors": [
+    {
+      "field": "Weather",
+      "words": [
+        "ilm",
+        "ilmateade",
+        "päike",
+        "paistma",
+        "vihm",
+        "sadama",
+        "lumi",
+        "tuul",
+        "puhuma",
+        "pilv",
+        "pilvine",
+        "selge",
+        "udu",
+        "äike",
+        "torm",
+        "kraad",
+        "temperatuur",
+        "miinus",
+        "pluss",
+        "jahe",
+        "märg",
+        "kuiv",
+        "libe",
+        "jää",
+        "taevas",
+        "täht"
+      ]
+    },
+    {
+      "field": "Seasons",
+      "words": ["kevad", "suvi", "sügis", "talv", "aastaaeg"]
+    },
+    {
+      "field": "Nature",
+      "words": [
+        "loodus",
+        "mets",
+        "puu",
+        "lill",
+        "muru",
+        "põld",
+        "jõgi",
+        "järv",
+        "soo",
+        "mägi",
+        "seen",
+        "taim",
+        "maastik"
+      ]
+    },
+    {
+      "field": "Animals",
+      "words": ["loom", "lind", "hobune", "lehm", "karu", "hunt", "rebane", "jänes"]
+    },
+    {
+      "field": "Verbs",
+      "words": ["kasvama", "kasvatama", "korjama", "õitsema", "muutuma", "langema", "sorteerima"]
+    },
+    {
+      "field": "Environment",
+      "words": ["keskkond", "prügi", "plastik", "paber", "energia", "elekter"]
+    },
+    {
+      "field": "More nature",
+      "words": [
+        "kivi",
+        "liiv",
+        "mänd",
+        "kuusk",
+        "kask",
+        "tamm",
+        "leht",
+        "oks",
+        "mustikas",
+        "jõhvikas",
+        "putukas",
+        "mesilane",
+        "põder",
+        "orav",
+        "siil"
+      ]
+    },
+    {
+      "field": "More weather",
+      "words": [
+        "sadu",
+        "lörts",
+        "rahe",
+        "niiske",
+        "tuuline",
+        "päikeseline",
+        "vihmane",
+        "lumine",
+        "pakane",
+        "valgus",
+        "vari",
+        "kliima"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u09-l01",
+      "title": "Täna sajab vihma",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u09-l02",
+      "title": "Homme hakkab sadama",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u09-l03",
+      "title": "Läheb külmemaks",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u09-l04",
+      "title": "Kõige soojem kuu",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u09-l05",
+      "title": "Metsas ja soos",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u09-l06",
+      "title": "Ilmateade",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u09-l07",
+      "title": "Loodust tuleb hoida",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u09-l08",
+      "title": "Talvepealinn Otepää",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

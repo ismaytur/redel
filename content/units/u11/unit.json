@@ -1,0 +1,157 @@
+{
+  "id": "u11",
+  "title": "Eesti ja ühiskond",
+  "english": "Estonia and society",
+  "wordTarget": 200,
+  "length": {
+    "min": 6,
+    "max": 16
+  },
+  "phrases": ["häid jõule", "head uut aastat"],
+  "anchors": [
+    {
+      "field": "Society",
+      "words": [
+        "rahvas",
+        "ühiskond",
+        "valitsus",
+        "president",
+        "seadus",
+        "valimised",
+        "kodanik",
+        "kodakondsus",
+        "linnavalitsus",
+        "vald",
+        "maakond",
+        "elanik",
+        "õigus",
+        "kohustus",
+        "lubama",
+        "keelama",
+        "politsei",
+        "vabatahtlik",
+        "ühing",
+        "klubi",
+        "organisatsioon",
+        "liige"
+      ]
+    },
+    {
+      "field": "History",
+      "words": ["sajand", "sõda", "vabadus", "iseseisvus", "miljon", "lipp", "hümn"]
+    },
+    {
+      "field": "Holidays",
+      "words": ["püha", "jõulud", "jaanipäev", "aastapäev", "laulupidu", "traditsioon", "komme"]
+    },
+    {
+      "field": "Culture",
+      "words": [
+        "kultuur",
+        "kunstnik",
+        "kirjanik",
+        "laulja",
+        "näitleja",
+        "ooper",
+        "ballett",
+        "hoone",
+        "arhitekt",
+        "lava",
+        "etendus",
+        "näidend",
+        "pealtvaataja"
+      ]
+    },
+    {
+      "field": "Verbs",
+      "words": ["ehitama", "asutama", "avama", "sulgema", "tähistama", "osalema", "ilmuma"]
+    },
+    {
+      "field": "Media",
+      "words": ["uudis", "ajakiri", "saade", "artikkel", "ajakirjandus"]
+    },
+    {
+      "field": "Describing",
+      "words": ["kuulus", "tuntud", "rahvusvaheline"]
+    },
+    {
+      "field": "Connectors",
+      "words": ["kuigi", "ehkki", "kuna", "seetõttu", "ent", "kuid"]
+    },
+    {
+      "field": "More",
+      "words": [
+        "loss",
+        "mõis",
+        "torn",
+        "monument",
+        "okupatsioon",
+        "lihavõtted",
+        "küünal",
+        "ilutulestik",
+        "rahvariie",
+        "teade",
+        "sõnum",
+        "intervjuu",
+        "toimetaja",
+        "avaldama",
+        "maks",
+        "toetus",
+        "kogukond",
+        "korraldama",
+        "arutama",
+        "hääletama"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u11-l01",
+      "title": "Eestis elab 1,3 miljonit inimest",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u11-l02",
+      "title": "Teater ehitati 1913. aastal",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u11-l03",
+      "title": "Maja on ehitatud…",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u11-l04",
+      "title": "19. sajandil",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u11-l05",
+      "title": "Jaanipäeval ja jõulude ajal",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u11-l06",
+      "title": "Ajalehes kirjutati…",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u11-l07",
+      "title": "Kuigi oli külm, tuli palju inimesi",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u11-l08",
+      "title": "Rahvusooper Estonia",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

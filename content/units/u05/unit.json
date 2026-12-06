@@ -1,0 +1,196 @@
+{
+  "id": "u05",
+  "title": "Ostud ja teenused",
+  "english": "shopping and services",
+  "wordTarget": 230,
+  "length": {
+    "min": 4,
+    "max": 10
+  },
+  "phrases": ["olge lahke", "palun väga"],
+  "anchors": [
+    {
+      "field": "Places and people",
+      "words": [
+        "kauplus",
+        "turg",
+        "kaubanduskeskus",
+        "pank",
+        "postkontor",
+        "juuksur",
+        "töökoda",
+        "teenus",
+        "teenindaja",
+        "klient"
+      ]
+    },
+    {
+      "field": "Verbs",
+      "words": [
+        "ostma",
+        "müüma",
+        "proovima",
+        "valima",
+        "vahetama",
+        "tellima",
+        "broneerima",
+        "andma",
+        "võtma",
+        "tooma",
+        "viima",
+        "saatma",
+        "soovima",
+        "lõikama",
+        "parandama"
+      ]
+    },
+    {
+      "field": "Paying",
+      "words": [
+        "hind",
+        "kaup",
+        "kaart",
+        "sularaha",
+        "kassa",
+        "tšekk",
+        "allahindlus",
+        "soodustus",
+        "soodne",
+        "protsent"
+      ]
+    },
+    {
+      "field": "Clothes",
+      "words": [
+        "suurus",
+        "riie",
+        "kleit",
+        "seelik",
+        "püksid",
+        "särk",
+        "pluus",
+        "kampsun",
+        "jope",
+        "mantel",
+        "müts",
+        "kinnas",
+        "sall",
+        "king",
+        "saabas",
+        "kott",
+        "juus"
+      ]
+    },
+    {
+      "field": "Colours",
+      "words": ["värv", "punane", "sinine", "roheline", "kollane", "hall", "pruun", "roosa"]
+    },
+    {
+      "field": "Amounts",
+      "words": [
+        "kilo",
+        "gramm",
+        "liiter",
+        "pudel",
+        "pakk",
+        "purk",
+        "tükk",
+        "karp",
+        "vähe",
+        "rohkem",
+        "vähem",
+        "kõige",
+        "paar"
+      ]
+    },
+    {
+      "field": "Little words",
+      "words": ["vaja", "kõik", "keegi", "miski", "mõni", "muu", "sama", "nagu"]
+    },
+    {
+      "field": "Groceries",
+      "words": ["leib", "piim", "vesi", "õun"]
+    },
+    {
+      "field": "Ads and time",
+      "words": [
+        "avatud",
+        "suletud",
+        "kuulutus",
+        "reklaam",
+        "koduleht",
+        "internet",
+        "remont",
+        "kuupäev",
+        "jaanuar",
+        "veebruar",
+        "märts",
+        "aprill",
+        "mai",
+        "juuni",
+        "juuli",
+        "august",
+        "september",
+        "oktoober",
+        "november",
+        "detsember"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u05-l01",
+      "title": "Kilo õunu ja pudel piima",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u05-l02",
+      "title": "Ma ostan selle jope",
+      "kind": "step",
+      "sentences": 22
+    },
+    {
+      "id": "u05-l03",
+      "title": "Punane või sinine?",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u05-l04",
+      "title": "See on odavam",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u05-l05",
+      "title": "Ma sooviksin…",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u05-l06",
+      "title": "Vaadake meie kodulehte!",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u05-l07",
+      "title": "Kas veel midagi?",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u05-l08",
+      "title": "Pood on avatud 1. juunist",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u05-l09",
+      "title": "Tere, ma helistan…",
+      "kind": "story",
+      "sentences": 20
+    }
+  ]
+}

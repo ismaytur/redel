@@ -1,0 +1,228 @@
+{
+  "id": "u03",
+  "title": "Päev ja töö",
+  "english": "my day and my work",
+  "wordTarget": 210,
+  "length": {
+    "min": 2,
+    "max": 7
+  },
+  "phrases": ["head nädalavahetust", "jõudu tööle"],
+  "anchors": [
+    {
+      "field": "Routine",
+      "words": [
+        "ärkama",
+        "pesema",
+        "sööma",
+        "jooma",
+        "magama",
+        "puhkama",
+        "koristama",
+        "panema",
+        "jõudma",
+        "lahkuma",
+        "hommikusöök",
+        "lõunasöök",
+        "õhtusöök",
+        "kohv",
+        "tee",
+        "ajaleht",
+        "raamat",
+        "teler",
+        "raadio"
+      ]
+    },
+    {
+      "field": "Verbs",
+      "words": [
+        "algama",
+        "lõppema",
+        "kestma",
+        "hakkama",
+        "pidama",
+        "võima",
+        "oskama",
+        "aitama",
+        "ootama",
+        "helistama",
+        "kirjutama",
+        "lugema",
+        "vaatama",
+        "kuulama",
+        "kasutama",
+        "sõitma",
+        "kõndima",
+        "käima",
+        "jääma",
+        "otsima",
+        "leidma",
+        "alustama",
+        "lõpetama",
+        "vastama"
+      ]
+    },
+    {
+      "field": "Particles",
+      "words": ["üles", "tagasi", "ära", "välja"]
+    },
+    {
+      "field": "Getting there",
+      "words": ["buss", "tramm", "rong", "jalgratas", "takso", "jala"]
+    },
+    {
+      "field": "Work",
+      "words": [
+        "töökoht",
+        "tööpäev",
+        "puhkepäev",
+        "töökaaslane",
+        "kolleeg",
+        "ülemus",
+        "firma",
+        "kontor",
+        "koosolek",
+        "lõuna",
+        "palk",
+        "amet",
+        "vahetus",
+        "arvuti",
+        "telefon",
+        "kiri",
+        "projekt",
+        "probleem",
+        "vastus",
+        "osa",
+        "algus",
+        "lõpp"
+      ]
+    },
+    {
+      "field": "Jobs",
+      "words": [
+        "õpetaja",
+        "arst",
+        "müüja",
+        "juht",
+        "kokk",
+        "autojuht",
+        "insener",
+        "ajakirjanik",
+        "programmeerija",
+        "koristaja",
+        "valvur",
+        "ametnik",
+        "eestlane",
+        "soomlane"
+      ]
+    },
+    {
+      "field": "When and how often",
+      "words": [
+        "tavaliselt",
+        "alati",
+        "sageli",
+        "tihti",
+        "mõnikord",
+        "harva",
+        "kunagi",
+        "iga",
+        "kord",
+        "enne",
+        "pärast",
+        "kõigepealt",
+        "siis",
+        "hiljem",
+        "varsti",
+        "kohe",
+        "vara",
+        "hilja",
+        "kaua",
+        "jälle",
+        "uuesti",
+        "ikka"
+      ]
+    },
+    {
+      "field": "Describing",
+      "words": [
+        "pikk",
+        "lühike",
+        "kiire",
+        "aeglane",
+        "kiiresti",
+        "aeglaselt",
+        "huvitav",
+        "igav",
+        "raske",
+        "lihtne",
+        "lihtsalt",
+        "väsinud",
+        "meeldiv",
+        "sõbralik",
+        "õige",
+        "milline"
+      ]
+    },
+    {
+      "field": "Joining",
+      "words": ["sest", "sellepärast", "et", "ning"]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u03-l01",
+      "title": "Ma ärkan kell seitse",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u03-l02",
+      "title": "Mida sa hommikul teed?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u03-l03",
+      "title": "Ma lähen bussiga tööle",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u03-l04",
+      "title": "Ma tahan koju minna",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u03-l05",
+      "title": "Ma pean tööle minema",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u03-l06",
+      "title": "Ta töötab õpetajana",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u03-l07",
+      "title": "Enne tööd ja pärast tööd",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u03-l08",
+      "title": "Ma olen väsinud, sest…",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u03-l09",
+      "title": "Töö- ja puhkepäevad",
+      "kind": "story",
+      "sentences": 20
+    }
+  ]
+}

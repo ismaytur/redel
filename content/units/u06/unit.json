@@ -1,0 +1,197 @@
+{
+  "id": "u06",
+  "title": "Toit",
+  "english": "food and drink",
+  "wordTarget": 230,
+  "length": {
+    "min": 4,
+    "max": 10
+  },
+  "phrases": ["head isu", "terviseks"],
+  "anchors": [
+    {
+      "field": "Food",
+      "words": [
+        "toit",
+        "söök",
+        "jook",
+        "sai",
+        "juust",
+        "vorst",
+        "liha",
+        "kala",
+        "kana",
+        "muna",
+        "jogurt",
+        "puder",
+        "supp",
+        "salat",
+        "kartul",
+        "riis",
+        "pasta",
+        "sool",
+        "suhkur",
+        "pipar",
+        "mesi",
+        "moos",
+        "kook",
+        "tort",
+        "šokolaad"
+      ]
+    },
+    {
+      "field": "Fruit and vegetables",
+      "words": [
+        "köögivili",
+        "puuvili",
+        "pirn",
+        "banaan",
+        "apelsin",
+        "maasikas",
+        "mari",
+        "tomat",
+        "kurk",
+        "porgand",
+        "kapsas",
+        "sibul"
+      ]
+    },
+    {
+      "field": "Drinks",
+      "words": ["mahl", "õlu", "vein"]
+    },
+    {
+      "field": "Eating out",
+      "words": [
+        "restoran",
+        "kohvik",
+        "söökla",
+        "menüü",
+        "kelner",
+        "arve",
+        "piknik",
+        "grill",
+        "paluma"
+      ]
+    },
+    {
+      "field": "Taste",
+      "words": [
+        "maitsma",
+        "maitsev",
+        "magus",
+        "hapu",
+        "soolane",
+        "värske",
+        "kuum",
+        "näljane",
+        "janu",
+        "kõht",
+        "tühi",
+        "täis",
+        "ilma",
+        "taimetoitlane"
+      ]
+    },
+    {
+      "field": "Cooking",
+      "words": [
+        "keetma",
+        "praadima",
+        "küpsetama",
+        "segama",
+        "lisama",
+        "retsept",
+        "lusikas",
+        "kahvel",
+        "nuga",
+        "taldrik",
+        "tass",
+        "klaas",
+        "kauss",
+        "pott",
+        "pann",
+        "külmkapp",
+        "kink"
+      ]
+    },
+    {
+      "field": "More food",
+      "words": [
+        "jahu",
+        "õli",
+        "kohupiim",
+        "pannkook",
+        "võileib",
+        "pirukas",
+        "kotlet",
+        "praad",
+        "kaste",
+        "magustoit",
+        "jäätis",
+        "komm",
+        "küpsis",
+        "kakao",
+        "pähkel",
+        "viinamari",
+        "sidrun",
+        "paprika",
+        "pakkuma",
+        "valmis",
+        "läbi",
+        "maitse",
+        "portsjon"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u06-l01",
+      "title": "Hommikusöögiks söön putru",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u06-l02",
+      "title": "Kohv piimaga või piimata?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u06-l03",
+      "title": "Söö supp ära!",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u06-l04",
+      "title": "Võta kaks muna",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u06-l05",
+      "title": "Restoranis",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u06-l06",
+      "title": "Salat tomatitest ja kurkidest",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u06-l07",
+      "title": "Mida sa eile sõid?",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u06-l08",
+      "title": "Teeme pikniku!",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

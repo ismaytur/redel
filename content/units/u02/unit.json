@@ -1,0 +1,205 @@
+{
+  "id": "u02",
+  "title": "Kodu ja kodukoht",
+  "english": "home and hometown",
+  "wordTarget": 210,
+  "length": {
+    "min": 2,
+    "max": 7
+  },
+  "phrases": ["tere tulemast", "tule sisse", "võta istet"],
+  "anchors": [
+    {
+      "field": "Housing",
+      "words": [
+        "maja",
+        "korter",
+        "tuba",
+        "köök",
+        "vannituba",
+        "magamistuba",
+        "elutuba",
+        "esik",
+        "aken",
+        "uks",
+        "sein",
+        "põrand",
+        "lagi",
+        "korrus",
+        "trepp",
+        "lift",
+        "rõdu",
+        "aed",
+        "hoov"
+      ]
+    },
+    {
+      "field": "Furniture",
+      "words": [
+        "laud",
+        "tool",
+        "voodi",
+        "kapp",
+        "diivan",
+        "tugitool",
+        "lamp",
+        "riiul",
+        "pilt",
+        "vaip",
+        "kardin"
+      ]
+    },
+    {
+      "field": "Neighbourhood",
+      "words": [
+        "tänav",
+        "kesklinn",
+        "linnaosa",
+        "küla",
+        "kodukoht",
+        "pealinn",
+        "naaber",
+        "park",
+        "bussipeatus",
+        "mänguväljak",
+        "parkla",
+        "kirik"
+      ]
+    },
+    {
+      "field": "Verbs",
+      "words": ["asuma", "kolima", "üürima", "meeldima", "istuma", "seisma"]
+    },
+    {
+      "field": "Describing",
+      "words": [
+        "puhas",
+        "must",
+        "valge",
+        "hele",
+        "pime",
+        "soe",
+        "külm",
+        "mugav",
+        "vaikne",
+        "kallis",
+        "odav",
+        "avar",
+        "kitsas",
+        "lai",
+        "kõrge",
+        "madal",
+        "armas",
+        "rahulik",
+        "moodne"
+      ]
+    },
+    {
+      "field": "Degree and kind",
+      "words": ["liiga", "üsna", "päris", "nii", "selline"]
+    },
+    {
+      "field": "Position",
+      "words": [
+        "lähedal",
+        "kaugel",
+        "kõrval",
+        "ees",
+        "taga",
+        "peal",
+        "all",
+        "juures",
+        "keskel",
+        "sees",
+        "väljas",
+        "siin",
+        "seal",
+        "siia",
+        "sinna",
+        "siit",
+        "sealt",
+        "vasakul",
+        "paremal",
+        "oma",
+        "alla",
+        "alt",
+        "peale",
+        "pealt",
+        "juurde",
+        "juurest"
+      ]
+    },
+    {
+      "field": "Ordinals",
+      "words": [
+        "esimene",
+        "teine",
+        "kolmas",
+        "neljas",
+        "viies",
+        "kuues",
+        "seitsmes",
+        "kaheksas",
+        "üheksas",
+        "kümnes",
+        "mitmes"
+      ]
+    }
+  ],
+  "ladders": [
+    {
+      "id": "u02-l01",
+      "title": "Ma elan korteris",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u02-l02",
+      "title": "Köögis on laud",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u02-l03",
+      "title": "Laua peal, akna all",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u02-l04",
+      "title": "Lähen koju",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u02-l05",
+      "title": "Suures heledas toas",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u02-l06",
+      "title": "Toad on suured",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u02-l07",
+      "title": "Ma elan teisel korrusel",
+      "kind": "step",
+      "sentences": 18
+    },
+    {
+      "id": "u02-l08",
+      "title": "Mulle meeldib minu kodu",
+      "kind": "step",
+      "sentences": 20
+    },
+    {
+      "id": "u02-l09",
+      "title": "Minu kodu ja kodukoht",
+      "kind": "story",
+      "sentences": 18
+    }
+  ]
+}

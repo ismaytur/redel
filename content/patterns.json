@@ -1,0 +1,669 @@
+{
+  "patterns": [
+    {
+      "id": "sounds",
+      "title": "Reading aloud",
+      "explanation": "One letter, one sound; stress on the first syllable; a doubled letter is held longer and changes the word (`sada` 100, `saada` send).",
+      "kind": "P",
+      "ladder": "u01-l01"
+    },
+    {
+      "id": "pronouns",
+      "title": "Personal pronouns",
+      "explanation": "`ma/mina, sa/sina, ta/tema, me/meie, te/teie, nad/nemad`; the short form is everyday; `te` is also polite to one person; `ta` is he and she.",
+      "kind": "P",
+      "ladder": "u01-l01"
+    },
+    {
+      "id": "olema",
+      "title": "To be",
+      "explanation": "`olen, oled, on, oleme, olete, on`.",
+      "kind": "P",
+      "ladder": "u01-l01"
+    },
+    {
+      "id": "ei-ole",
+      "title": "Not to be",
+      "explanation": "One form for every person: `ei ole`, short `pole`.",
+      "kind": "P",
+      "ladder": "u01-l01"
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "explanation": "Yes/no questions start with `kas`; a question word (`kes, mis, kus, kust, kuhu, millal, kuidas, miks, mitu`) needs no `kas`.",
+      "kind": "P",
+      "ladder": "u01-l01"
+    },
+    {
+      "id": "genitive-pron",
+      "title": "My, your",
+      "explanation": "`minu/mu, sinu/su, tema, meie, teie, nende` before the noun: `minu ema`.",
+      "kind": "P",
+      "ladder": "u01-l01"
+    },
+    {
+      "id": "genitive",
+      "title": "The genitive",
+      "explanation": "The second dictionary form: means \"of\" before a noun (`venna nimi` = brother's name) and is the stem the case endings join (`linn → linna-s`).",
+      "kind": "P",
+      "ladder": "u01-l02"
+    },
+    {
+      "id": "compounds",
+      "title": "Compound words",
+      "explanation": "Two words make one; the first gives the kind: `vana-ema` = grandmother, `nädala-vahetus` = weekend.",
+      "kind": "P",
+      "ladder": "u01-l02"
+    },
+    {
+      "id": "conj-basic",
+      "title": "And, but, or, also",
+      "explanation": "`ja` and, `aga` but, `või` or, `ka` also (after the word it adds to).",
+      "kind": "P",
+      "ladder": "u01-l02"
+    },
+    {
+      "id": "present",
+      "title": "Present tense",
+      "explanation": "Stem + `-n, -d, -b, -me, -te, -vad` (`ela-n … ela-vad`); learn each verb by its ma-form (`lähen`, `räägin`).",
+      "kind": "P",
+      "ladder": "u01-l03"
+    },
+    {
+      "id": "case-where",
+      "title": "In, at",
+      "explanation": "Where? On the genitive stem: `-s` in (`linna-s`), `-l` at, on (`töö-l`, `maa-l`).",
+      "kind": "P",
+      "ladder": "u01-l03"
+    },
+    {
+      "id": "case-motion",
+      "title": "From, to",
+      "explanation": "On the genitive stem: `-st` out of and `-sse` into (`linna-st, linna-sse`); `-lt` off, from and `-le` to, onto (`töö-lt, töö-le`); `-le` also to a person (`sulle`).",
+      "kind": "P",
+      "ladder": "u01-l04"
+    },
+    {
+      "id": "neg-verb",
+      "title": "Not",
+      "explanation": "`ei` + the bare stem, the same for every person: `ma ei ela`, `nad ei ela`.",
+      "kind": "P",
+      "ladder": "u01-l05"
+    },
+    {
+      "id": "part-object",
+      "title": "The partitive object",
+      "explanation": "Most verbs take their object in the partitive, the third dictionary form, learned with each noun (`keel, keele, keelt`; `laps, lapse, last`): `Ma õpin eesti keel-t`.",
+      "kind": "P",
+      "ladder": "u01-l05"
+    },
+    {
+      "id": "mul-on",
+      "title": "Having",
+      "explanation": "\"At me is\": `mul, sul, tal, meil, teil, neil on`; not having: `mul ei ole`.",
+      "kind": "P",
+      "ladder": "u01-l06"
+    },
+    {
+      "id": "part-neg",
+      "title": "Partitive after not",
+      "explanation": "What you don't have or don't do goes into the partitive: `Mul ei ole auto-t`.",
+      "kind": "P",
+      "ladder": "u01-l06"
+    },
+    {
+      "id": "numbers",
+      "title": "Numbers",
+      "explanation": "`-teist` -teen, `-kümmend` -ty, `sada` 100, `tuhat` 1000 (`kolmteist` 13, `kolmkümmend` 30); a number takes its noun's case: `kella viie-ni`, `kahe-s linna-s`.",
+      "kind": "P",
+      "ladder": "u01-l07"
+    },
+    {
+      "id": "part-number",
+      "title": "Partitive after numbers",
+      "explanation": "After 2 and up the noun is partitive singular: `kaks euro-t`, `kolm last`; also after `mitu`.",
+      "kind": "P",
+      "ladder": "u01-l07"
+    },
+    {
+      "id": "clock",
+      "title": "Clock time",
+      "explanation": "`Kell on kaks`; `kell kaks` = at two; `pool kolm` = 2:30, `veerand kolm` 2:15, `kolmveerand kolm` 2:45; timetables read digits (14.30).",
+      "kind": "P",
+      "ladder": "u01-l08"
+    },
+    {
+      "id": "time-l",
+      "title": "On Monday, in the morning",
+      "explanation": "`-l` for days, parts of the day and \"which week\": `esmaspäeva-l, hommiku-l, eelmisel nädala-l`.",
+      "kind": "P",
+      "ladder": "u01-l08"
+    },
+    {
+      "id": "ni",
+      "title": "Until, as far as",
+      "explanation": "`-ni`: `kella viie-ni`, `esmaspäevast reede-ni`, later `ristmiku-ni` (to the crossing).",
+      "kind": "P",
+      "ladder": "u01-l08"
+    },
+    {
+      "id": "word-order",
+      "title": "The verb comes second",
+      "explanation": "When a time or place word starts the sentence, the verb stays second and the subject moves after it: `Hommikul lähen ma tööle`.",
+      "kind": "P",
+      "ladder": "u01-l08"
+    },
+    {
+      "id": "existential",
+      "title": "There is",
+      "explanation": "Place first, then `on`, then the thing: `Köögis on laud`; `Kas siin lähedal on pood?`",
+      "kind": "P",
+      "ladder": "u02-l02"
+    },
+    {
+      "id": "postpositions",
+      "title": "On, under, next to",
+      "explanation": "After a genitive: `laua peal/all`, `maja ees/taga`, `akna juures`, `poe kõrval`, `toa keskel`; with \"to\" and \"from\" forms for motion (`laua alla/alt`, `peale/pealt`, `juurde/juurest`).",
+      "kind": "P",
+      "ladder": "u02-l03"
+    },
+    {
+      "id": "place-adverbs",
+      "title": "Here, there",
+      "explanation": "`siin/seal` here/there, `siia/sinna` to here/there, `siit/sealt` from here/there.",
+      "kind": "P",
+      "ladder": "u02-l03"
+    },
+    {
+      "id": "short-illative",
+      "title": "Into, short form",
+      "explanation": "Common words have a short \"into\" instead of `-sse`: `koju, linna, kooli, tuppa, poodi, aeda`.",
+      "kind": "P",
+      "ladder": "u02-l04"
+    },
+    {
+      "id": "adj-agree",
+      "title": "Adjectives agree",
+      "explanation": "An adjective takes its noun's case: `suur maja → suure-s maja-s`; with `-ga, -ta, -ni, -na` only the noun takes the ending (`suure majaga`).",
+      "kind": "P",
+      "ladder": "u02-l05"
+    },
+    {
+      "id": "demonstratives",
+      "title": "This, these",
+      "explanation": "`see/need` decline like nouns: `selle-s majas`, `selle-l tänaval`; `selline` = such.",
+      "kind": "P",
+      "ladder": "u02-l05"
+    },
+    {
+      "id": "adj-suffix",
+      "title": "Adjective endings",
+      "explanation": "`-lik` -ly, -ful (`rahu-lik` calm), `-line` having (`kolmetoa-line` three-room), `-kas` -y (`nalja-kas` funny), `-tu` -less (`rahu-tu` restless).",
+      "kind": "R",
+      "ladder": "u02-l05"
+    },
+    {
+      "id": "plural",
+      "title": "The plural",
+      "explanation": "Nominative plural = genitive stem + `-d`: `tuba → toa → toa-d`; adjectives too: `suure-d toa-d`.",
+      "kind": "P",
+      "ladder": "u02-l06"
+    },
+    {
+      "id": "ordinals",
+      "title": "First, second",
+      "explanation": "`esimene, teine, kolmas, neljas, viies …`; `teise-l korruse-l` = on the second floor; `mitmes?` = which number?",
+      "kind": "P",
+      "ladder": "u02-l07"
+    },
+    {
+      "id": "oma",
+      "title": "One's own",
+      "explanation": "`oma` for any person, never declined: `Mul on oma tuba`, `Ta elab oma majas`.",
+      "kind": "P",
+      "ladder": "u02-l07"
+    },
+    {
+      "id": "meeldima",
+      "title": "Liking",
+      "explanation": "The liker in `-le`, the liked thing is the subject: `Mul-le meeldib see tuba`, `Mulle meeldivad suured aknad`.",
+      "kind": "P",
+      "ladder": "u02-l08"
+    },
+    {
+      "id": "particle-verbs",
+      "title": "Verb + particle",
+      "explanation": "A particle changes the meaning and comes after the verb: `tõusen üles` (get up), `tulen tagasi`, `lähen ära` (leave); with a second verb, particle and infinitive go to the end: `pean vara üles tõusma`.",
+      "kind": "P",
+      "ladder": "u03-l01"
+    },
+    {
+      "id": "q-cases",
+      "title": "Question words in cases",
+      "explanation": "Question words decline like nouns: `mida` (what, object), `keda` (whom), `kellele` (to whom); `milline` (which, what kind) like an adjective.",
+      "kind": "P",
+      "ladder": "u03-l02"
+    },
+    {
+      "id": "ga",
+      "title": "With, by",
+      "explanation": "`-ga`: `bussi-ga` by bus, `sõbra-ga` with a friend; `kelle-ga?`, `mille-ga?`",
+      "kind": "P",
+      "ladder": "u03-l03"
+    },
+    {
+      "id": "da-inf",
+      "title": "The da-infinitive",
+      "explanation": "After want, can, know how, may: `tahan minna`, `oskan lugeda`, `saan aidata`, `võin tulla`; the dictionary gives the form.",
+      "kind": "P",
+      "ladder": "u03-l04"
+    },
+    {
+      "id": "ma-inf",
+      "title": "The ma-infinitive",
+      "explanation": "After go, come, must, start: `lähen sööma`, `pean töötama`, `hakkan tegema`.",
+      "kind": "P",
+      "ladder": "u03-l05"
+    },
+    {
+      "id": "na",
+      "title": "As, in the role of",
+      "explanation": "`-na`: `töötan õpetaja-na`; `Kelle-na te töötate?`",
+      "kind": "P",
+      "ladder": "u03-l06"
+    },
+    {
+      "id": "person-words",
+      "title": "-ja and -lane",
+      "explanation": "`-ja` = one who does (`õpeta-ja`, `müü-ja`); `-lane` = one from (`eest-lane`, `soom-lane`).",
+      "kind": "P",
+      "ladder": "u03-l06"
+    },
+    {
+      "id": "enne-parast",
+      "title": "Before, after",
+      "explanation": "`enne` and `pärast` + partitive: `enne tööd`, `pärast lõunat`.",
+      "kind": "P",
+      "ladder": "u03-l07"
+    },
+    {
+      "id": "times-per",
+      "title": "Times per",
+      "explanation": "Number + `korda` + `-s`: `kaks korda nädala-s` = twice a week.",
+      "kind": "P",
+      "ladder": "u03-l07"
+    },
+    {
+      "id": "adverbs",
+      "title": "-ly",
+      "explanation": "`-lt` or `-sti` on the genitive stem make an adverb: `tavalise-lt` usually, `kiire-sti` quickly, `aeglase-lt` slowly; `hea → hästi`, `halb → halvasti`.",
+      "kind": "P",
+      "ladder": "u03-l07"
+    },
+    {
+      "id": "sest",
+      "title": "Because",
+      "explanation": "`sest` (or `sellepärast et`) + a normal sentence: `Ma lähen koju, sest ma olen väsinud`.",
+      "kind": "P",
+      "ladder": "u03-l08"
+    },
+    {
+      "id": "meeldib-da",
+      "title": "I like doing",
+      "explanation": "`Mulle meeldib` + da-infinitive: `Mulle meeldib lugeda`.",
+      "kind": "P",
+      "ladder": "u04-l01"
+    },
+    {
+      "id": "mine-noun",
+      "title": "-mine nouns",
+      "explanation": "Verb stem + `-mine` = the activity: `uju-mine` swimming, `luge-mine` reading.",
+      "kind": "P",
+      "ladder": "u04-l01"
+    },
+    {
+      "id": "mas",
+      "title": "Away doing",
+      "explanation": "`käima`/`olema` + `-mas` = go to do, be out doing: `Käin uju-mas`; `-mast` = back from it (`tulen ujumast`, R).",
+      "kind": "P",
+      "ladder": "u04-l02"
+    },
+    {
+      "id": "part-plural",
+      "title": "Partitive plural",
+      "explanation": "Plural objects and amounts: `filme`, `raamatuid`, `palju inimesi`.",
+      "kind": "P",
+      "ladder": "u04-l03"
+    },
+    {
+      "id": "pron-cases",
+      "title": "Pronouns in all cases",
+      "explanation": "`mind, sind, teda` (partitive), `mulle` (to me), `minuga` (with me), `minust` (about me), `Mind huvitab…`",
+      "kind": "P",
+      "ladder": "u04-l04"
+    },
+    {
+      "id": "st-about",
+      "title": "About",
+      "explanation": "`-st` also means about: `Räägi oma töö-st`, `Ma kirjutan sellest päevast`.",
+      "kind": "P",
+      "ladder": "u04-l04"
+    },
+    {
+      "id": "past",
+      "title": "Past tense",
+      "explanation": "`-si-` or `-i-` before the endings: `elasin, elasid, elas, elasime, elasite, elasid`; `olin, tegin, käisin, läksin`; `kaks aastat tagasi` = two years ago.",
+      "kind": "P",
+      "ladder": "u04-l05"
+    },
+    {
+      "id": "neg-past",
+      "title": "Did not",
+      "explanation": "`ei` + `-nud`, every person: `ma ei käi-nud`, `nad ei ol-nud`.",
+      "kind": "P",
+      "ladder": "u04-l06"
+    },
+    {
+      "id": "conj-et",
+      "title": "That, in order to",
+      "explanation": "`et` + a normal sentence: `Ma arvan, et see on hea mõte`; `et` + da-inf = in order to: `Helistan, et küsida…`",
+      "kind": "P",
+      "ladder": "u04-l07"
+    },
+    {
+      "id": "conj-kui",
+      "title": "When, if",
+      "explanation": "`kui` … (`siis`) …: `Kui ma olen vaba, (siis) ma loen`.",
+      "kind": "P",
+      "ladder": "u04-l07"
+    },
+    {
+      "id": "suggest",
+      "title": "Making plans",
+      "explanation": "`Lähme kinno!` `Kas sa tuled kaasa?` `Mis sa arvad?` `Hea mõte!` `Olen nõus.` `Kahjuks ma ei saa.`",
+      "kind": "P",
+      "ladder": "u04-l08"
+    },
+    {
+      "id": "part-amount",
+      "title": "Amounts",
+      "explanation": "After an amount the thing is partitive: `kilo õun-u`, `pudel vett`, `natuke aega`, `palju tööd`; `paar` + partitive singular (`paar päeva`); `mõni` + nominative singular (`mõni päev`), `mõned` + nominative plural (`mõned inimesed`).",
+      "kind": "P",
+      "ladder": "u05-l01"
+    },
+    {
+      "id": "vaja",
+      "title": "I need",
+      "explanation": "`Mul on vaja` + a partitive or a da-inf: `Mul on vaja uut jopet`, `Mul on vaja minna`.",
+      "kind": "P",
+      "ladder": "u05-l01"
+    },
+    {
+      "id": "total-object",
+      "title": "The whole object",
+      "explanation": "A whole, finished object is genitive (plural nominative): `Ma ostan selle jope`, compare `Ma vaatan jopesid`; with the imperative it is nominative: `Osta see jope!`",
+      "kind": "P",
+      "ladder": "u05-l02"
+    },
+    {
+      "id": "comparison",
+      "title": "-er, -est",
+      "explanation": "Comparative `-m` + `kui`: `odava-m kui`; superlative `kõige` + comparative: `kõige odavam`; `parem` better.",
+      "kind": "P",
+      "ladder": "u05-l04"
+    },
+    {
+      "id": "comparison-equal",
+      "title": "As … as, like",
+      "explanation": "`sama` … `kui`: `sama hind kui eile`; `nagu` = like: `Ta räägib nagu eestlane`.",
+      "kind": "P",
+      "ladder": "u05-l04"
+    },
+    {
+      "id": "cond-polite",
+      "title": "Would like",
+      "explanation": "Conditional `-ks-` + ending for polite wishes: `sooviksin, tahaksin, saaksite, võiksime, oleks`.",
+      "kind": "P",
+      "ladder": "u05-l05"
+    },
+    {
+      "id": "imperative",
+      "title": "Do it!",
+      "explanation": "`tule!` (you), `tul-ge!` (you all, polite); not: `ära tule!`, `ärge tulge!`; `lähme` = let's go.",
+      "kind": "P",
+      "ladder": "u05-l06"
+    },
+    {
+      "id": "indefinite",
+      "title": "Someone, nothing",
+      "explanation": "`keegi`, `miski` (`midagi`), `mõni`, `kõik`, `muu`; with `ei`: `mitte keegi`, `mitte midagi`, `mitte kunagi`.",
+      "kind": "P",
+      "ladder": "u05-l07"
+    },
+    {
+      "id": "dates",
+      "title": "Dates, months, years",
+      "explanation": "Months take `-s` (`jaanuari-s`); a date is ordinal + `-l`: `viiendal mail`, written `5. mail`; `2027. aasta-l`, `19. sajandi-l`.",
+      "kind": "P",
+      "ladder": "u05-l08"
+    },
+    {
+      "id": "ks-for",
+      "title": "For (a purpose or a time)",
+      "explanation": "`-ks`: `hommikusöögi-ks` for breakfast, `kingi-ks` as a gift, `nelja-ks päeva-ks` for four days.",
+      "kind": "P",
+      "ladder": "u06-l01"
+    },
+    {
+      "id": "ta",
+      "title": "Without",
+      "explanation": "`-ta`, often with `ilma`: `piima-ta` without milk, `ilma suhkru-ta`.",
+      "kind": "P",
+      "ladder": "u06-l02"
+    },
+    {
+      "id": "ara-done",
+      "title": "Finished: ära",
+      "explanation": "`ära` (also `läbi`, `valmis`) marks a finished action with a whole object: `Ma sõin koogi ära`; `Söö supp ära!`",
+      "kind": "P",
+      "ladder": "u06-l03"
+    },
+    {
+      "id": "experiencer",
+      "title": "I'm hungry, I'm cold",
+      "explanation": "The person in `-l`: `Mul on kõht tühi`, `Mul on janu`, `Mul on külm`, `Mul on halb`; unit 7 adds aches in the same frame.",
+      "kind": "P",
+      "ladder": "u06-l05"
+    },
+    {
+      "id": "plural-cases",
+      "title": "Plural cases",
+      "explanation": "Plural stem `-de-/-te-` + case ending: `sõpra-de-ga`, `poodi-de-s`, `laste-le`, `tomati-te-st`.",
+      "kind": "P",
+      "ladder": "u06-l06"
+    },
+    {
+      "id": "modals",
+      "title": "May, must not",
+      "explanation": "`tohin` + da-inf = I'm allowed to; `ei tohi` = must not; `ei pea` + ma-inf = don't have to (`pean` = must, unit 3).",
+      "kind": "P",
+      "ladder": "u07-l03"
+    },
+    {
+      "id": "tuleb",
+      "title": "One has to",
+      "explanation": "`Tuleb` + da-inf, with no person: `Tuleb juua palju vett`.",
+      "kind": "P",
+      "ladder": "u07-l04"
+    },
+    {
+      "id": "reflexive",
+      "title": "Myself",
+      "explanation": "`ise` (self), `ennast/end` (myself as object), `enda`, `endale`: `Ma tunnen end hästi`.",
+      "kind": "P",
+      "ladder": "u07-l05"
+    },
+    {
+      "id": "ks-become",
+      "title": "Become",
+      "explanation": "`-ks` with `jääma`, `saama`, `minema` = become: `Ma jäin haige-ks`, `Ta sai terve-ks`; `-st` with `saama`: `Temast sai arst`.",
+      "kind": "P",
+      "ladder": "u07-l07"
+    },
+    {
+      "id": "time-phrases",
+      "title": "In, during, for",
+      "explanation": "`tunni pärast` in an hour, `kahe päeva jooksul` within two days, `nädal aega` for a week, `20 minuti-ga` in 20 minutes.",
+      "kind": "P",
+      "ladder": "u08-l02"
+    },
+    {
+      "id": "perfect",
+      "title": "Have done",
+      "explanation": "`olema` + `-nud`: `Olen käinud Saaremaal`; not: `Ma ei ole (pole) käinud`.",
+      "kind": "P",
+      "ladder": "u08-l04"
+    },
+    {
+      "id": "place-names",
+      "title": "Saaremaal, Tartus",
+      "explanation": "Islands and some places take the outer cases (`Saaremaa-l, Hiiumaa-l, Otepää-l, maa-l`); most towns and countries take the inner (`Tartu-s, Eesti-s`).",
+      "kind": "P",
+      "ladder": "u08-l04"
+    },
+    {
+      "id": "saab-da",
+      "title": "One can",
+      "explanation": "`saab` + da-inf with no person = it is possible: `Pileteid saab osta internetist`.",
+      "kind": "P",
+      "ladder": "u08-l06"
+    },
+    {
+      "id": "imp-present",
+      "title": "Is done (now)",
+      "explanation": "Impersonal present `-takse/-dakse/-akse`, no doer: `Pileteid müü-akse kassas`, `Siin räägi-takse inglise keelt`.",
+      "kind": "R",
+      "ladder": "u08-l06"
+    },
+    {
+      "id": "future",
+      "title": "Will",
+      "explanation": "No future tense: present + time word (`Homme lähen ma…`), or `hakkama` + ma-inf (`Homme hakkab sadama`).",
+      "kind": "P",
+      "ladder": "u09-l02"
+    },
+    {
+      "id": "superlative-im",
+      "title": "-est, short form",
+      "explanation": "`-im` / `-em` superlative: `parim` best, `suurim`, `soojim` (= `kõige soojem`).",
+      "kind": "R",
+      "ladder": "u09-l04"
+    },
+    {
+      "id": "da-subject",
+      "title": "It is hard to …",
+      "explanation": "`On raske/lihtne/tähtis` + da-inf: `Eesti keelt on raske õppida`.",
+      "kind": "P",
+      "ladder": "u10-l02"
+    },
+    {
+      "id": "relative",
+      "title": "Who, which",
+      "explanation": "`kes`, `mis`, `kus` join a describing clause: `Mul on sõber, kes elab Tartus`; `linn, kus ma elan`.",
+      "kind": "P",
+      "ladder": "u10-l03"
+    },
+    {
+      "id": "relative-cases",
+      "title": "Whom, which (in cases)",
+      "explanation": "`kes`/`mis` decline in the clause; the common forms are `mida`, `mille`, `kellega`: `raamat, mida ma loen`, `inimene, kellega ma räägin`.",
+      "kind": "P",
+      "ladder": "u10-l04"
+    },
+    {
+      "id": "indirect-q",
+      "title": "I don't know where…",
+      "explanation": "A question inside a sentence keeps its word and normal order: `Ma ei tea, kus ta elab`; `Küsi, kas ta tuleb`.",
+      "kind": "P",
+      "ladder": "u10-l05"
+    },
+    {
+      "id": "ega",
+      "title": "Nor",
+      "explanation": "`ei` … `ega` = not … nor: `Ta ei suitseta ega joo`.",
+      "kind": "R",
+      "ladder": "u10-l07"
+    },
+    {
+      "id": "imp-past",
+      "title": "Was done",
+      "explanation": "Impersonal past `-ti/-di`: `Teater ehita-ti 1913. aastal`, `Talve saabumist tähista-ti Otepääl`.",
+      "kind": "R",
+      "ladder": "u11-l02"
+    },
+    {
+      "id": "tud-passive",
+      "title": "Has been done",
+      "explanation": "`on/oli` + `-tud/-dud`: `Maja on ehita-tud`, `kodus tehtud leib`.",
+      "kind": "R",
+      "ladder": "u11-l03"
+    },
+    {
+      "id": "pluperfect",
+      "title": "Had done",
+      "explanation": "`olin` + `-nud`: `Kui me jõudsime, oli kontsert juba alanud`.",
+      "kind": "R",
+      "ladder": "u11-l04"
+    },
+    {
+      "id": "kaudne",
+      "title": "Reportedly",
+      "explanation": "`-vat` = it is said that: `Ta ole-vat haige` (he is said to be ill).",
+      "kind": "R",
+      "ladder": "u11-l06"
+    },
+    {
+      "id": "conj-text",
+      "title": "Text connectors",
+      "explanation": "`kuigi`/`ehkki` although, `kuna` since, `seetõttu` so, `ent`/`kuid` but, `nii … kui ka` both … and.",
+      "kind": "R",
+      "ladder": "u11-l07"
+    },
+    {
+      "id": "cond-if",
+      "title": "If I had …",
+      "explanation": "`kui` + conditional, conditional in the main clause: `Kui mul oleks aega, siis ma reisiksin`.",
+      "kind": "P",
+      "ladder": "u12-l02"
+    },
+    {
+      "id": "cond-past",
+      "title": "Would have",
+      "explanation": "`oleksin` + `-nud`: `Ma oleksin tulnud, aga…`",
+      "kind": "R",
+      "ladder": "u12-l03"
+    },
+    {
+      "id": "des",
+      "title": "While doing",
+      "explanation": "`-des` = while, by doing: `Kodus olles loen palju`; `minu arvates` = in my opinion.",
+      "kind": "R",
+      "ladder": "u12-l05"
+    },
+    {
+      "id": "mata",
+      "title": "Without doing",
+      "explanation": "`-mata` = without doing: `Ta läks küsi-mata ära`.",
+      "kind": "R",
+      "ladder": "u12-l05"
+    },
+    {
+      "id": "letter",
+      "title": "A personal letter",
+      "explanation": "Opening, body, closing: `Tere, Jüri! Kuidas sa elad? … Kõike head soovides, Mari`.",
+      "kind": "P",
+      "ladder": "u12-l07"
+    }
+  ]
+}
