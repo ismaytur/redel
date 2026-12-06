@@ -40,7 +40,7 @@ const BLOCKED = "The browser held the sound back. Tap Replay to hear it.";
 const FAILED = "The sound would not play. Tap Replay to try again.";
 
 let sharedPlayer: AudioPlayer | undefined;
-const defaultPlayer = (): AudioPlayer => (sharedPlayer ??= createHtmlAudioPlayer());
+export const defaultPlayer = (): AudioPlayer => (sharedPlayer ??= createHtmlAudioPlayer());
 
 /** One sentence in one mode. The host gives each card its own `key` (sentence and mode). */
 export function SentenceCard(props: SentenceCardProps) {
@@ -365,7 +365,8 @@ function Card(props: SentenceCardProps) {
   );
 }
 
-function WordParts({ word }: { word: Word }) {
+/** One word's parts under the sentence; also used by the pattern pages. */
+export function WordParts({ word }: { word: Word }) {
   const showBase = word.base.toLowerCase() !== word.text.toLowerCase();
   return (
     <section class="parts" aria-label={`Parts of ${word.text}`}>

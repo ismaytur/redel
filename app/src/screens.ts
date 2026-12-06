@@ -15,3 +15,9 @@ export function screenFromHash(hash: string): ScreenId {
   const id = hash.replace(/^#\/?/, "").split("/")[0];
   return [...SCREENS, SETTINGS_SCREEN].find((s) => s.id === id)?.id ?? "today";
 }
+
+/** The pattern a hash opens (`#/patterns/case-where`), or undefined for the list. */
+export function patternIdFromHash(hash: string): string | undefined {
+  const [screen, id] = hash.replace(/^#\/?/, "").split("/");
+  return screen === "patterns" && id ? decodeURIComponent(id) : undefined;
+}
