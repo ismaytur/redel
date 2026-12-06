@@ -1,0 +1,1703 @@
+{
+  "id": "u06-l01",
+  "sentences": [
+    {
+      "id": "u06-l01-s01",
+      "et": "Ma söön hommikul putru.",
+      "en": "In the morning I eat porridge.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "putru",
+          "base": "puder",
+          "parts": [
+            {
+              "text": "putru",
+              "meaning": "porridge",
+              "label": ["part"],
+              "note": "irregular: the partitive of puder"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "time-l"]
+    },
+    {
+      "id": "u06-l01-s02",
+      "et": "Hommikusöögiks söön ma putru.",
+      "en": "For breakfast I eat porridge.",
+      "words": [
+        {
+          "text": "Hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "Hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "putru",
+          "base": "puder",
+          "parts": [
+            {
+              "text": "putru",
+              "meaning": "porridge",
+              "label": ["part"],
+              "note": "irregular: the partitive of puder"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "compounds", "present", "part-object", "ks-for"],
+      "notes": [
+        {
+          "pattern": "ks-for",
+          "text": "hommikusöögi-ks = for breakfast: -ks says what something is for (a meal, a purpose, a gift, a length of time)."
+        }
+      ]
+    },
+    {
+      "id": "u06-l01-s03",
+      "et": "Hommikusöögiks söön putru ja jogurtit.",
+      "en": "For breakfast I eat porridge and yoghurt.",
+      "words": [
+        {
+          "text": "Hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "Hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "putru",
+          "base": "puder",
+          "parts": [
+            {
+              "text": "putru",
+              "meaning": "porridge",
+              "label": ["part"],
+              "note": "irregular: the partitive of puder"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jogurtit",
+          "base": "jogurt",
+          "parts": [
+            {
+              "text": "jogurti",
+              "meaning": "yoghurt"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s04",
+      "et": "Hommikusöögiks söön saia moosiga ja jogurtit.",
+      "en": "For breakfast I eat white bread with jam and yoghurt.",
+      "words": [
+        {
+          "text": "Hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "Hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "saia",
+          "base": "sai",
+          "parts": [
+            {
+              "text": "saia",
+              "meaning": "white bread",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "moosiga",
+          "base": "moos",
+          "parts": [
+            {
+              "text": "moosi",
+              "meaning": "jam"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jogurtit",
+          "base": "jogurt",
+          "parts": [
+            {
+              "text": "jogurti",
+              "meaning": "yoghurt"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ga", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s05",
+      "et": "Hommikusöögiks söön saia ja kohupiima.",
+      "en": "For breakfast I eat white bread and curd cheese.",
+      "words": [
+        {
+          "text": "Hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "Hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "saia",
+          "base": "sai",
+          "parts": [
+            {
+              "text": "saia",
+              "meaning": "white bread",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kohupiima",
+          "base": "kohupiim",
+          "parts": [
+            {
+              "text": "kohupiima",
+              "meaning": "curd cheese",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s06",
+      "et": "Hommikusöögiks joon kakaod ja söön saia kohupiimaga.",
+      "en": "For breakfast I drink cocoa and eat white bread with curd cheese.",
+      "words": [
+        {
+          "text": "Hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "Hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kakaod",
+          "base": "kakao",
+          "parts": [
+            {
+              "text": "kakao",
+              "meaning": "cocoa"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "saia",
+          "base": "sai",
+          "parts": [
+            {
+              "text": "saia",
+              "meaning": "white bread",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kohupiimaga",
+          "base": "kohupiim",
+          "parts": [
+            {
+              "text": "kohupiima",
+              "meaning": "curd cheese"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ga", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s07",
+      "et": "Hommikusöögiks söön võileiba juustuga ja joon kakaod.",
+      "en": "For breakfast I eat a cheese sandwich and drink cocoa.",
+      "words": [
+        {
+          "text": "Hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "Hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "võileiba",
+          "base": "võileib",
+          "parts": [
+            {
+              "text": "võileiba",
+              "meaning": "sandwich",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juustuga",
+          "base": "juust",
+          "parts": [
+            {
+              "text": "juustu",
+              "meaning": "cheese"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kakaod",
+          "base": "kakao",
+          "parts": [
+            {
+              "text": "kakao",
+              "meaning": "cocoa"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ga", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s08",
+      "et": "Hommikusöögiks söön võileiba juustu ja vorstiga.",
+      "en": "For breakfast I eat a sandwich with cheese and sausage.",
+      "words": [
+        {
+          "text": "Hommikusöögiks",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "Hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "võileiba",
+          "base": "võileib",
+          "parts": [
+            {
+              "text": "võileiba",
+              "meaning": "sandwich",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juustu",
+          "base": "juust",
+          "parts": [
+            {
+              "text": "juustu",
+              "meaning": "cheese",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vorstiga",
+          "base": "vorst",
+          "parts": [
+            {
+              "text": "vorsti",
+              "meaning": "sausage"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ga", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s09",
+      "et": "Lõunaks söön suppi ja võileiba vorstiga.",
+      "en": "For lunch I eat soup and a sausage sandwich.",
+      "words": [
+        {
+          "text": "Lõunaks",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "Lõuna",
+              "meaning": "lunch"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "võileiba",
+          "base": "võileib",
+          "parts": [
+            {
+              "text": "võileiba",
+              "meaning": "sandwich",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vorstiga",
+          "base": "vorst",
+          "parts": [
+            {
+              "text": "vorsti",
+              "meaning": "sausage"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ga", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s10",
+      "et": "Lõunaks söön suppi ja salatit.",
+      "en": "For lunch I eat soup and salad.",
+      "words": [
+        {
+          "text": "Lõunaks",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "Lõuna",
+              "meaning": "lunch"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "salatit",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s11",
+      "et": "Lõunaks söön suppi, kana ja salatit.",
+      "en": "For lunch I eat soup, chicken and salad.",
+      "words": [
+        {
+          "text": "Lõunaks",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "Lõuna",
+              "meaning": "lunch"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kana",
+          "base": "kana",
+          "parts": [
+            {
+              "text": "kana",
+              "meaning": "chicken",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "salatit",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s12",
+      "et": "Õhtusöögiks söön kana ja kartuleid.",
+      "en": "For dinner I eat chicken and potatoes.",
+      "words": [
+        {
+          "text": "Õhtusöögiks",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "Õhtusöögi",
+              "meaning": "dinner"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kana",
+          "base": "kana",
+          "parts": [
+            {
+              "text": "kana",
+              "meaning": "chicken",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kartuleid",
+          "base": "kartul",
+          "parts": [
+            {
+              "text": "kartule",
+              "meaning": "potato"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "compounds",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "ks-for"
+      ]
+    },
+    {
+      "id": "u06-l01-s13",
+      "et": "Õhtusöögiks söön kala ja kartuleid.",
+      "en": "For dinner I eat fish and potatoes.",
+      "words": [
+        {
+          "text": "Õhtusöögiks",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "Õhtusöögi",
+              "meaning": "dinner"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kala",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kartuleid",
+          "base": "kartul",
+          "parts": [
+            {
+              "text": "kartule",
+              "meaning": "potato"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "compounds",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "ks-for"
+      ]
+    },
+    {
+      "id": "u06-l01-s14",
+      "et": "Õhtusöögiks söön kala ja riisi.",
+      "en": "For dinner I eat fish and rice.",
+      "words": [
+        {
+          "text": "Õhtusöögiks",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "Õhtusöögi",
+              "meaning": "dinner"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kala",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "riisi",
+          "base": "riis",
+          "parts": [
+            {
+              "text": "riisi",
+              "meaning": "rice",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s15",
+      "et": "Õhtusöögiks söön liha ja riisi.",
+      "en": "For dinner I eat meat and rice.",
+      "words": [
+        {
+          "text": "Õhtusöögiks",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "Õhtusöögi",
+              "meaning": "dinner"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "liha",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "riisi",
+          "base": "riis",
+          "parts": [
+            {
+              "text": "riisi",
+              "meaning": "rice",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s16",
+      "et": "Õhtusöögiks teen liha ja pastat.",
+      "en": "For dinner I make meat and pasta.",
+      "words": [
+        {
+          "text": "Õhtusöögiks",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "Õhtusöögi",
+              "meaning": "dinner"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "liha",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pastat",
+          "base": "pasta",
+          "parts": [
+            {
+              "text": "pasta",
+              "meaning": "pasta"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s17",
+      "et": "Pärast õhtusööki söön kooki või küpsiseid.",
+      "en": "After dinner I eat cake or biscuits.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "õhtusööki",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "õhtusööki",
+              "meaning": "dinner",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kooki",
+          "base": "kook",
+          "parts": [
+            {
+              "text": "kooki",
+              "meaning": "cake",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "küpsiseid",
+          "base": "küpsis",
+          "parts": [
+            {
+              "text": "küpsise",
+              "meaning": "biscuit"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "compounds",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "enne-parast",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u06-l01-s18",
+      "et": "Magustoiduks söön kooki ja jäätist.",
+      "en": "For dessert I eat cake and ice cream.",
+      "words": [
+        {
+          "text": "Magustoiduks",
+          "base": "magustoit",
+          "parts": [
+            {
+              "text": "Magustoidu",
+              "meaning": "dessert"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kooki",
+          "base": "kook",
+          "parts": [
+            {
+              "text": "kooki",
+              "meaning": "cake",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jäätist",
+          "base": "jäätis",
+          "parts": [
+            {
+              "text": "jäätis",
+              "meaning": "ice cream"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s19",
+      "et": "Sünnipäevaks ostan tordi ja kommi.",
+      "en": "For the birthday I'm buying a cake and sweets.",
+      "words": [
+        {
+          "text": "Sünnipäevaks",
+          "base": "sünnipäev",
+          "parts": [
+            {
+              "text": "Sünnipäeva",
+              "meaning": "birthday"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tordi",
+          "base": "tort",
+          "parts": [
+            {
+              "text": "tordi",
+              "meaning": "cake, gateau (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kommi",
+          "base": "komm",
+          "parts": [
+            {
+              "text": "kommi",
+              "meaning": "sweets",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "total-object", "ks-for"]
+    },
+    {
+      "id": "u06-l01-s20",
+      "et": "Emale ostsin kingiks tordi ja šokolaadi.",
+      "en": "I bought my mother a cake and chocolate as a present.",
+      "words": [
+        {
+          "text": "Emale",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "Ema",
+              "meaning": "mother"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kingiks",
+          "base": "kink",
+          "parts": [
+            {
+              "text": "kingi",
+              "meaning": "present"
+            },
+            {
+              "text": "ks",
+              "meaning": "as",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "tordi",
+          "base": "tort",
+          "parts": [
+            {
+              "text": "tordi",
+              "meaning": "cake, gateau (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "šokolaadi",
+          "base": "šokolaad",
+          "parts": [
+            {
+              "text": "šokolaadi",
+              "meaning": "chocolate",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "past",
+        "total-object",
+        "ks-for"
+      ]
+    },
+    {
+      "id": "u06-l01-s21",
+      "et": "Sõbrale ostsin kingiks pähkleid ja šokolaadi.",
+      "en": "I bought my friend nuts and chocolate as a present.",
+      "words": [
+        {
+          "text": "Sõbrale",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "Sõbra",
+              "meaning": "friend"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kingiks",
+          "base": "kink",
+          "parts": [
+            {
+              "text": "kingi",
+              "meaning": "present"
+            },
+            {
+              "text": "ks",
+              "meaning": "as",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "pähkleid",
+          "base": "pähkel",
+          "parts": [
+            {
+              "text": "pähkle",
+              "meaning": "nut"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "šokolaadi",
+          "base": "šokolaad",
+          "parts": [
+            {
+              "text": "šokolaadi",
+              "meaning": "chocolate",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past",
+        "ks-for"
+      ]
+    }
+  ]
+}

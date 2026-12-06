@@ -1,0 +1,1821 @@
+{
+  "id": "u06-l02",
+  "sentences": [
+    {
+      "id": "u06-l02-s01",
+      "et": "Ma joon kohvi piimaga.",
+      "en": "I drink coffee with milk.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "piimaga",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l02-s02",
+      "et": "Ma joon kohvi piimata.",
+      "en": "I drink coffee without milk.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "piimata",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ta"],
+      "notes": [
+        {
+          "pattern": "ta",
+          "text": "piima-ta = without milk: -ta means without, often with ilma before it."
+        }
+      ]
+    },
+    {
+      "id": "u06-l02-s03",
+      "et": "Kas sa jood kohvi piimaga või piimata?",
+      "en": "Do you drink coffee with or without milk?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "jood",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "piimaga",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "piimata",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "conj-basic", "present", "part-object", "ga", "ta"]
+    },
+    {
+      "id": "u06-l02-s04",
+      "et": "Ma joon teed suhkruga.",
+      "en": "I drink tea with sugar.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "tea"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "suhkruga",
+          "base": "suhkur",
+          "parts": [
+            {
+              "text": "suhkru",
+              "meaning": "sugar"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l02-s05",
+      "et": "Ma joon teed suhkruta.",
+      "en": "I drink tea without sugar.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "tea"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "suhkruta",
+          "base": "suhkur",
+          "parts": [
+            {
+              "text": "suhkru",
+              "meaning": "sugar"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ta"]
+    },
+    {
+      "id": "u06-l02-s06",
+      "et": "Kas sa jood teed suhkruga või suhkruta?",
+      "en": "Do you drink tea with or without sugar?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "jood",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "tea"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "suhkruga",
+          "base": "suhkur",
+          "parts": [
+            {
+              "text": "suhkru",
+              "meaning": "sugar"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "suhkruta",
+          "base": "suhkur",
+          "parts": [
+            {
+              "text": "suhkru",
+              "meaning": "sugar"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "conj-basic", "present", "part-object", "ga", "ta"]
+    },
+    {
+      "id": "u06-l02-s07",
+      "et": "Ma joon teed meega.",
+      "en": "I drink tea with honey.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "tea"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "meega",
+          "base": "mesi",
+          "parts": [
+            {
+              "text": "mee",
+              "meaning": "honey"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l02-s08",
+      "et": "Ma joon teed sidruni ja meega.",
+      "en": "I drink tea with lemon and honey.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "tea"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sidruni",
+          "base": "sidrun",
+          "parts": [
+            {
+              "text": "sidruni",
+              "meaning": "lemon",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "meega",
+          "base": "mesi",
+          "parts": [
+            {
+              "text": "mee",
+              "meaning": "honey"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "ga"]
+    },
+    {
+      "id": "u06-l02-s09",
+      "et": "Ma joon teed sidruniga, aga ilma meeta.",
+      "en": "I drink tea with lemon, but without honey.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "tea"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sidruniga",
+          "base": "sidrun",
+          "parts": [
+            {
+              "text": "sidruni",
+              "meaning": "lemon"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "meeta",
+          "base": "mesi",
+          "parts": [
+            {
+              "text": "mee",
+              "meaning": "honey"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "ga", "ta"]
+    },
+    {
+      "id": "u06-l02-s10",
+      "et": "Ma joon kakaod ilma suhkruta.",
+      "en": "I drink cocoa without sugar.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kakaod",
+          "base": "kakao",
+          "parts": [
+            {
+              "text": "kakao",
+              "meaning": "cocoa"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "suhkruta",
+          "base": "suhkur",
+          "parts": [
+            {
+              "text": "suhkru",
+              "meaning": "sugar"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ta"]
+    },
+    {
+      "id": "u06-l02-s11",
+      "et": "Ma söön võileiba ilma juustuta.",
+      "en": "I eat a sandwich without cheese.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "võileiba",
+          "base": "võileib",
+          "parts": [
+            {
+              "text": "võileiba",
+              "meaning": "sandwich",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "juustuta",
+          "base": "juust",
+          "parts": [
+            {
+              "text": "juustu",
+              "meaning": "cheese"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ta"]
+    },
+    {
+      "id": "u06-l02-s12",
+      "et": "Ma söön salatit ilma lihata.",
+      "en": "I eat salad without meat.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "salatit",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "lihata",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ta"]
+    },
+    {
+      "id": "u06-l02-s13",
+      "et": "Ma olen taimetoitlane, ma söön ilma lihata.",
+      "en": "I'm a vegetarian, I eat without meat.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "taimetoitlane",
+          "base": "taimetoitlane",
+          "parts": [
+            {
+              "text": "taimetoitlane",
+              "meaning": "vegetarian"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "lihata",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "ta"]
+    },
+    {
+      "id": "u06-l02-s14",
+      "et": "Taimetoitlane sööb pastat ilma lihata ja kalata.",
+      "en": "A vegetarian eats pasta without meat and fish.",
+      "words": [
+        {
+          "text": "Taimetoitlane",
+          "base": "taimetoitlane",
+          "parts": [
+            {
+              "text": "Taimetoitlane",
+              "meaning": "vegetarian"
+            }
+          ]
+        },
+        {
+          "text": "sööb",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pastat",
+          "base": "pasta",
+          "parts": [
+            {
+              "text": "pasta",
+              "meaning": "pasta"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "lihata",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kalata",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ta"]
+    },
+    {
+      "id": "u06-l02-s15",
+      "et": "Taimetoitlane sööb palju köögivilju, puuvilju ja pähkleid.",
+      "en": "A vegetarian eats a lot of vegetables, fruit and nuts.",
+      "words": [
+        {
+          "text": "Taimetoitlane",
+          "base": "taimetoitlane",
+          "parts": [
+            {
+              "text": "Taimetoitlane",
+              "meaning": "vegetarian"
+            }
+          ]
+        },
+        {
+          "text": "sööb",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "köögivilju",
+          "base": "köögivili",
+          "parts": [
+            {
+              "text": "köögivilj",
+              "meaning": "vegetable"
+            },
+            {
+              "text": "u",
+              "meaning": "(after palju, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "puuvilju",
+          "base": "puuvili",
+          "parts": [
+            {
+              "text": "puuvilj",
+              "meaning": "fruit"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pähkleid",
+          "base": "pähkel",
+          "parts": [
+            {
+              "text": "pähkle",
+              "meaning": "nut"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l02-s16",
+      "et": "Ma söön apelsini ja joon mahla ilma suhkruta.",
+      "en": "I eat an orange and drink juice without sugar.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "apelsini",
+          "base": "apelsin",
+          "parts": [
+            {
+              "text": "apelsini",
+              "meaning": "orange",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "mahla",
+          "base": "mahl",
+          "parts": [
+            {
+              "text": "mahla",
+              "meaning": "juice",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "suhkruta",
+          "base": "suhkur",
+          "parts": [
+            {
+              "text": "suhkru",
+              "meaning": "sugar"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "ta"]
+    },
+    {
+      "id": "u06-l02-s17",
+      "et": "Selles kohvikus saab vett tasuta.",
+      "en": "In this café you can get water for free.",
+      "words": [
+        {
+          "text": "Selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kohvikus",
+          "base": "kohvik",
+          "parts": [
+            {
+              "text": "kohviku",
+              "meaning": "café"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tasuta",
+          "base": "tasu",
+          "parts": [
+            {
+              "text": "tasu",
+              "meaning": "pay"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "demonstratives", "ta"]
+    },
+    {
+      "id": "u06-l02-s18",
+      "et": "Selles kohvikus on vesi tasuta, aga muud joogid maksavad.",
+      "en": "In this café water is free, but other drinks cost money.",
+      "words": [
+        {
+          "text": "Selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kohvikus",
+          "base": "kohvik",
+          "parts": [
+            {
+              "text": "kohviku",
+              "meaning": "café"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vesi",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "vesi",
+              "meaning": "water"
+            }
+          ]
+        },
+        {
+          "text": "tasuta",
+          "base": "tasu",
+          "parts": [
+            {
+              "text": "tasu",
+              "meaning": "pay"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "muud",
+          "base": "muu",
+          "parts": [
+            {
+              "text": "muu",
+              "meaning": "other, else"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "joogid",
+          "base": "jook",
+          "parts": [
+            {
+              "text": "joogi",
+              "meaning": "drink"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "maksavad",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "demonstratives",
+        "plural",
+        "indefinite",
+        "ta"
+      ]
+    },
+    {
+      "id": "u06-l02-s19",
+      "et": "Kas kohv on ka tasuta? Ei, kõik joogid maksavad.",
+      "en": "Is the coffee free too? No, all drinks cost money.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "kohv",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohv",
+              "meaning": "coffee"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "tasuta",
+          "base": "tasu",
+          "parts": [
+            {
+              "text": "tasu",
+              "meaning": "pay"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "joogid",
+          "base": "jook",
+          "parts": [
+            {
+              "text": "joogi",
+              "meaning": "drink"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "maksavad",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "plural", "indefinite", "ta"]
+    },
+    {
+      "id": "u06-l02-s20",
+      "et": "Ma ei saa elada ilma kohvita!",
+      "en": "I can't live without coffee!",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "elada",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "kohvita",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "da-inf", "ta"]
+    },
+    {
+      "id": "u06-l02-s21",
+      "et": "Kohvikus jõin teed sidruniga ja ilma suhkruta.",
+      "en": "At the café I drank tea with lemon and without sugar.",
+      "words": [
+        {
+          "text": "Kohvikus",
+          "base": "kohvik",
+          "parts": [
+            {
+              "text": "Kohviku",
+              "meaning": "café"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jõin",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "jõ",
+              "meaning": "drink"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "tea"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sidruniga",
+          "base": "sidrun",
+          "parts": [
+            {
+              "text": "sidruni",
+              "meaning": "lemon"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "suhkruta",
+          "base": "suhkur",
+          "parts": [
+            {
+              "text": "suhkru",
+              "meaning": "sugar"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "ga", "past", "ta"]
+    }
+  ]
+}

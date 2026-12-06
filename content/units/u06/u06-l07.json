@@ -1,0 +1,1865 @@
+{
+  "id": "u06-l07",
+  "sentences": [
+    {
+      "id": "u06-l07-s01",
+      "et": "Eile sõin õhtusöögiks kala ja riisi.",
+      "en": "Yesterday I had fish and rice for dinner.",
+      "words": [
+        {
+          "text": "Eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "Eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtusöögiks",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "õhtusöögi",
+              "meaning": "dinner"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "kala",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "riisi",
+          "base": "riis",
+          "parts": [
+            {
+              "text": "riisi",
+              "meaning": "rice",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "part-object", "past", "ks-for"]
+    },
+    {
+      "id": "u06-l07-s02",
+      "et": "Eile keetsin õhtusöögiks riisi.",
+      "en": "Yesterday I cooked rice for dinner.",
+      "words": [
+        {
+          "text": "Eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "Eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "keetsin",
+          "base": "keetma",
+          "parts": [
+            {
+              "text": "keet",
+              "meaning": "boil, cook"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhtusöögiks",
+          "base": "õhtusöök",
+          "parts": [
+            {
+              "text": "õhtusöögi",
+              "meaning": "dinner"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "riisi",
+          "base": "riis",
+          "parts": [
+            {
+              "text": "riisi",
+              "meaning": "rice",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "part-object", "past", "ks-for"]
+    },
+    {
+      "id": "u06-l07-s03",
+      "et": "Eile keetsin supi ja sõin selle ära.",
+      "en": "Yesterday I made soup and ate it up.",
+      "words": [
+        {
+          "text": "Eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "Eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "keetsin",
+          "base": "keetma",
+          "parts": [
+            {
+              "text": "keet",
+              "meaning": "boil, cook"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "supi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supi",
+              "meaning": "soup (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "demonstratives",
+        "particle-verbs",
+        "past",
+        "total-object",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l07-s04",
+      "et": "Eile küpsetasin ma kooki.",
+      "en": "Yesterday I baked a cake.",
+      "words": [
+        {
+          "text": "Eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "Eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "küpsetasin",
+          "base": "küpsetama",
+          "parts": [
+            {
+              "text": "küpseta",
+              "meaning": "bake"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kooki",
+          "base": "kook",
+          "parts": [
+            {
+              "text": "kooki",
+              "meaning": "cake",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "past"]
+    },
+    {
+      "id": "u06-l07-s05",
+      "et": "Eile küpsetasin kooki ja pirukaid.",
+      "en": "Yesterday I baked a cake and pies.",
+      "words": [
+        {
+          "text": "Eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "Eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "küpsetasin",
+          "base": "küpsetama",
+          "parts": [
+            {
+              "text": "küpseta",
+              "meaning": "bake"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kooki",
+          "base": "kook",
+          "parts": [
+            {
+              "text": "kooki",
+              "meaning": "cake",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pirukaid",
+          "base": "pirukas",
+          "parts": [
+            {
+              "text": "piruka",
+              "meaning": "pie"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural", "past"]
+    },
+    {
+      "id": "u06-l07-s06",
+      "et": "Pühapäeval küpsetasin emale kingiks tordi.",
+      "en": "On Sunday I baked my mother a cake as a present.",
+      "words": [
+        {
+          "text": "Pühapäeval",
+          "base": "pühapäev",
+          "parts": [
+            {
+              "text": "Pühapäeva",
+              "meaning": "Sunday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "küpsetasin",
+          "base": "küpsetama",
+          "parts": [
+            {
+              "text": "küpseta",
+              "meaning": "bake"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "emale",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kingiks",
+          "base": "kink",
+          "parts": [
+            {
+              "text": "kingi",
+              "meaning": "present"
+            },
+            {
+              "text": "ks",
+              "meaning": "as",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "tordi",
+          "base": "tort",
+          "parts": [
+            {
+              "text": "tordi",
+              "meaning": "cake, gateau (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "time-l", "past", "total-object", "ks-for"]
+    },
+    {
+      "id": "u06-l07-s07",
+      "et": "Mida sa eile sõid? Magustoiduks sõin torti.",
+      "en": "What did you eat yesterday? For dessert I ate cake.",
+      "words": [
+        {
+          "text": "Mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mi",
+              "meaning": "what"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "sõid",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Magustoiduks",
+          "base": "magustoit",
+          "parts": [
+            {
+              "text": "Magustoidu",
+              "meaning": "dessert"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "torti",
+          "base": "tort",
+          "parts": [
+            {
+              "text": "torti",
+              "meaning": "cake, gateau",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "q-cases", "past", "ks-for"]
+    },
+    {
+      "id": "u06-l07-s08",
+      "et": "Mida sa eile jõid? Ma jõin õlut.",
+      "en": "What did you drink yesterday? I drank beer.",
+      "words": [
+        {
+          "text": "Mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mi",
+              "meaning": "what"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "jõid",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "jõ",
+              "meaning": "drink"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "jõin",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "jõ",
+              "meaning": "drink"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õlut",
+          "base": "õlu",
+          "parts": [
+            {
+              "text": "õlu",
+              "meaning": "beer"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "q-cases", "past"]
+    },
+    {
+      "id": "u06-l07-s09",
+      "et": "Ma ei joonud õlut, ma jõin veini.",
+      "en": "I didn't drink beer, I drank wine.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "joonud",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "õlut",
+          "base": "õlu",
+          "parts": [
+            {
+              "text": "õlu",
+              "meaning": "beer"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "jõin",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "jõ",
+              "meaning": "drink"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "veini",
+          "base": "vein",
+          "parts": [
+            {
+              "text": "veini",
+              "meaning": "wine",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-neg", "past", "neg-past"]
+    },
+    {
+      "id": "u06-l07-s10",
+      "et": "Ma ei söönud liha, ma olen taimetoitlane.",
+      "en": "I didn't eat meat, I'm a vegetarian.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "söönud",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "liha",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "taimetoitlane",
+          "base": "taimetoitlane",
+          "parts": [
+            {
+              "text": "taimetoitlane",
+              "meaning": "vegetarian"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "part-neg", "neg-past"]
+    },
+    {
+      "id": "u06-l07-s11",
+      "et": "Ma ei söönud hommikusööki ja olin väga näljane.",
+      "en": "I didn't eat breakfast and was very hungry.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "söönud",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "hommikusööki",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "hommikusööki",
+              "meaning": "breakfast",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "näljane",
+          "base": "näljane",
+          "parts": [
+            {
+              "text": "näljane",
+              "meaning": "hungry"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "compounds", "conj-basic", "part-neg", "past", "neg-past"]
+    },
+    {
+      "id": "u06-l07-s12",
+      "et": "Ma jõin palju vett, mul oli janu.",
+      "en": "I drank a lot of water, I was thirsty.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "jõin",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "jõ",
+              "meaning": "drink"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "janu",
+          "base": "janu",
+          "parts": [
+            {
+              "text": "janu",
+              "meaning": "thirst"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "mul-on", "past", "part-amount", "experiencer"]
+    },
+    {
+      "id": "u06-l07-s13",
+      "et": "Mida ema palus tuua? Leiba ja piima.",
+      "en": "What did mum ask to bring? Bread and milk.",
+      "words": [
+        {
+          "text": "Mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mi",
+              "meaning": "what"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            }
+          ]
+        },
+        {
+          "text": "palus",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "palu",
+              "meaning": "ask (for)"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tuua",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "tuua",
+              "meaning": "to bring",
+              "label": ["da"],
+              "note": "irregular: the da-form of tooma"
+            }
+          ]
+        },
+        {
+          "text": "Leiba",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "Leiba",
+              "meaning": "bread",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "q-cases", "da-inf", "past"]
+    },
+    {
+      "id": "u06-l07-s14",
+      "et": "Ema palus mul tuua leiba, piima ja mune.",
+      "en": "Mum asked me to bring bread, milk and eggs.",
+      "words": [
+        {
+          "text": "Ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "Ema",
+              "meaning": "mother"
+            }
+          ]
+        },
+        {
+          "text": "palus",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "palu",
+              "meaning": "ask (for)"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuua",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "tuua",
+              "meaning": "to bring",
+              "label": ["da"],
+              "note": "irregular: the da-form of tooma"
+            }
+          ]
+        },
+        {
+          "text": "leiba",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "leiba",
+              "meaning": "bread",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mune",
+          "base": "muna",
+          "parts": [
+            {
+              "text": "mun",
+              "meaning": "egg"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "da-inf",
+        "part-plural",
+        "past"
+      ]
+    },
+    {
+      "id": "u06-l07-s15",
+      "et": "Ma tõin poest leiva, piima ja munad.",
+      "en": "I brought the bread, the milk and the eggs from the shop.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tõin",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "tõ",
+              "meaning": "bring"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "poest",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "leiva",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "leiva",
+              "meaning": "bread (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "munad",
+          "base": "muna",
+          "parts": [
+            {
+              "text": "muna",
+              "meaning": "egg"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u06-l07-s16",
+      "et": "Ma võtsin külmkapist munad ja praadisin need õlis.",
+      "en": "I took the eggs from the fridge and fried them in oil.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "võtsin",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võt",
+              "meaning": "take"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "külmkapist",
+          "base": "külmkapp",
+          "parts": [
+            {
+              "text": "külmkapi",
+              "meaning": "fridge"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "munad",
+          "base": "muna",
+          "parts": [
+            {
+              "text": "muna",
+              "meaning": "eggs (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "praadisin",
+          "base": "praadima",
+          "parts": [
+            {
+              "text": "praadi",
+              "meaning": "fry"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "nee",
+              "meaning": "this"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "õlis",
+          "base": "õli",
+          "parts": [
+            {
+              "text": "õli",
+              "meaning": "oil"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-where",
+        "case-motion",
+        "plural",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u06-l07-s17",
+      "et": "Ma tegin kotlette ja kastet.",
+      "en": "I made meatballs and sauce.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tegin",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teg",
+              "meaning": "do, make"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kotlette",
+          "base": "kotlet",
+          "parts": [
+            {
+              "text": "kotlett",
+              "meaning": "meatball"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kastet",
+          "base": "kaste",
+          "parts": [
+            {
+              "text": "kaste",
+              "meaning": "sauce"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past"
+      ]
+    },
+    {
+      "id": "u06-l07-s18",
+      "et": "Kaste oli natuke soolane, aga kotletid olid maitsvad.",
+      "en": "The sauce was a bit salty, but the meatballs were tasty.",
+      "words": [
+        {
+          "text": "Kaste",
+          "base": "kaste",
+          "parts": [
+            {
+              "text": "Kaste",
+              "meaning": "sauce"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "soolane",
+          "base": "soolane",
+          "parts": [
+            {
+              "text": "soolane",
+              "meaning": "salty"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "kotletid",
+          "base": "kotlet",
+          "parts": [
+            {
+              "text": "kotleti",
+              "meaning": "meatball"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "maitsvad",
+          "base": "maitsev",
+          "parts": [
+            {
+              "text": "maitsva",
+              "meaning": "tasty"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural", "past"]
+    },
+    {
+      "id": "u06-l07-s19",
+      "et": "Kotletid ja kaste olid hea maitsega, toit oli kuum.",
+      "en": "The meatballs and the sauce tasted good, the food was hot.",
+      "words": [
+        {
+          "text": "Kotletid",
+          "base": "kotlet",
+          "parts": [
+            {
+              "text": "Kotleti",
+              "meaning": "meatball"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kaste",
+          "base": "kaste",
+          "parts": [
+            {
+              "text": "kaste",
+              "meaning": "sauce"
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "maitsega",
+          "base": "maitse",
+          "parts": [
+            {
+              "text": "maitse",
+              "meaning": "taste"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "toit",
+          "base": "toit",
+          "parts": [
+            {
+              "text": "toit",
+              "meaning": "food"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kuum",
+          "base": "kuum",
+          "parts": [
+            {
+              "text": "kuum",
+              "meaning": "hot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural", "ga", "past"]
+    },
+    {
+      "id": "u06-l07-s20",
+      "et": "Söök oli väga maitsev, ma sõin kõhu täis.",
+      "en": "The meal was very tasty, I ate my fill.",
+      "words": [
+        {
+          "text": "Söök",
+          "base": "söök",
+          "parts": [
+            {
+              "text": "Söök",
+              "meaning": "meal, food"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "maitsev",
+          "base": "maitsev",
+          "parts": [
+            {
+              "text": "maitsev",
+              "meaning": "tasty"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõhu",
+          "base": "kõht",
+          "parts": [
+            {
+              "text": "kõhu",
+              "meaning": "stomach",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "täis",
+          "base": "täis",
+          "parts": [
+            {
+              "text": "täis",
+              "meaning": "full"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "past"]
+    }
+  ]
+}

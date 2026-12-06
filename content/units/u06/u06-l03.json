@@ -1,0 +1,1557 @@
+{
+  "id": "u06-l03",
+  "sentences": [
+    {
+      "id": "u06-l03-s01",
+      "et": "Ma söön praegu suppi.",
+      "en": "I'm eating soup now.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "praegu",
+          "base": "praegu",
+          "parts": [
+            {
+              "text": "praegu",
+              "meaning": "now, at the moment"
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object"]
+    },
+    {
+      "id": "u06-l03-s02",
+      "et": "Ma söön supi ära.",
+      "en": "I'll eat up the soup.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "supi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supi",
+              "meaning": "soup (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "particle-verbs", "total-object", "ara-done"],
+      "notes": [
+        {
+          "pattern": "ara-done",
+          "text": "sõin koogi ära = I ate the cake up: ära with a whole object says the action is finished."
+        }
+      ]
+    },
+    {
+      "id": "u06-l03-s03",
+      "et": "Ma sõin supi ära.",
+      "en": "I ate up the soup.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "supi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supi",
+              "meaning": "soup (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "particle-verbs", "past", "total-object", "ara-done"]
+    },
+    {
+      "id": "u06-l03-s04",
+      "et": "Ma sõin koogi ära.",
+      "en": "I ate up the cake.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "koogi",
+          "base": "kook",
+          "parts": [
+            {
+              "text": "koogi",
+              "meaning": "cake (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "particle-verbs", "past", "total-object", "ara-done"]
+    },
+    {
+      "id": "u06-l03-s05",
+      "et": "Ma sõin koogi ja jäätise ära.",
+      "en": "I ate up the cake and the ice cream.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "koogi",
+          "base": "kook",
+          "parts": [
+            {
+              "text": "koogi",
+              "meaning": "cake (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jäätise",
+          "base": "jäätis",
+          "parts": [
+            {
+              "text": "jäätise",
+              "meaning": "ice cream",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "particle-verbs",
+        "past",
+        "total-object",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s06",
+      "et": "Laps jõi piima ära.",
+      "en": "The child drank up the milk.",
+      "words": [
+        {
+          "text": "Laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "jõi",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "jõi",
+              "meaning": "drank",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of jooma"
+            }
+          ]
+        },
+        {
+          "text": "piima",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piima",
+              "meaning": "milk (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "particle-verbs", "past", "total-object", "ara-done"]
+    },
+    {
+      "id": "u06-l03-s07",
+      "et": "Söö oma supp ära!",
+      "en": "Eat up your soup!",
+      "words": [
+        {
+          "text": "Söö",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "Söö",
+              "meaning": "eat",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "supp",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supp",
+              "meaning": "soup (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "oma", "particle-verbs", "total-object", "imperative", "ara-done"]
+    },
+    {
+      "id": "u06-l03-s08",
+      "et": "Söö supp ja salat ära!",
+      "en": "Eat up your soup and salad!",
+      "words": [
+        {
+          "text": "Söö",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "Söö",
+              "meaning": "eat",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "supp",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supp",
+              "meaning": "soup (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "salat",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salat",
+              "meaning": "salad"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "particle-verbs",
+        "total-object",
+        "imperative",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s09",
+      "et": "Joo oma piim ära!",
+      "en": "Drink up your milk!",
+      "words": [
+        {
+          "text": "Joo",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "Joo",
+              "meaning": "drink",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "piim",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piim",
+              "meaning": "milk (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "oma", "particle-verbs", "total-object", "imperative", "ara-done"]
+    },
+    {
+      "id": "u06-l03-s10",
+      "et": "Joo mahl ära, see on värske.",
+      "en": "Drink up your juice, it's fresh.",
+      "words": [
+        {
+          "text": "Joo",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "Joo",
+              "meaning": "drink",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "mahl",
+          "base": "mahl",
+          "parts": [
+            {
+              "text": "mahl",
+              "meaning": "juice (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "värske",
+          "base": "värske",
+          "parts": [
+            {
+              "text": "värske",
+              "meaning": "fresh"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "particle-verbs", "total-object", "imperative", "ara-done"]
+    },
+    {
+      "id": "u06-l03-s11",
+      "et": "Söö õun ära, see on värske ja magus.",
+      "en": "Eat up the apple, it's fresh and sweet.",
+      "words": [
+        {
+          "text": "Söö",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "Söö",
+              "meaning": "eat",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "õun",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õun",
+              "meaning": "apple (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "värske",
+          "base": "värske",
+          "parts": [
+            {
+              "text": "värske",
+              "meaning": "fresh"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "magus",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magus",
+              "meaning": "sweet"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "present",
+        "particle-verbs",
+        "total-object",
+        "imperative",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s12",
+      "et": "Söö pirn ära, see on värske ja magus.",
+      "en": "Eat up the pear, it's fresh and sweet.",
+      "words": [
+        {
+          "text": "Söö",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "Söö",
+              "meaning": "eat",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "pirn",
+          "base": "pirn",
+          "parts": [
+            {
+              "text": "pirn",
+              "meaning": "pear (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "värske",
+          "base": "värske",
+          "parts": [
+            {
+              "text": "värske",
+              "meaning": "fresh"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "magus",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magus",
+              "meaning": "sweet"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "present",
+        "particle-verbs",
+        "total-object",
+        "imperative",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s13",
+      "et": "Söö pirn ja banaan ära!",
+      "en": "Eat up the pear and the banana!",
+      "words": [
+        {
+          "text": "Söö",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "Söö",
+              "meaning": "eat",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "pirn",
+          "base": "pirn",
+          "parts": [
+            {
+              "text": "pirn",
+              "meaning": "pear (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "banaan",
+          "base": "banaan",
+          "parts": [
+            {
+              "text": "banaan",
+              "meaning": "banana"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "particle-verbs",
+        "total-object",
+        "imperative",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s14",
+      "et": "Söö viinamarjad ära, need on magusad.",
+      "en": "Eat up the grapes, they're sweet.",
+      "words": [
+        {
+          "text": "Söö",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "Söö",
+              "meaning": "eat",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "viinamarjad",
+          "base": "viinamari",
+          "parts": [
+            {
+              "text": "viinamarja",
+              "meaning": "grapes (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        },
+        {
+          "text": "need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "nee",
+              "meaning": "this"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "magusad",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magusa",
+              "meaning": "sweet"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "present",
+        "plural",
+        "particle-verbs",
+        "total-object",
+        "imperative",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s15",
+      "et": "Laps ei söönud viinamarju ära, need olid hapud.",
+      "en": "The child didn't eat up the grapes, they were sour.",
+      "words": [
+        {
+          "text": "Laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "söönud",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "viinamarju",
+          "base": "viinamari",
+          "parts": [
+            {
+              "text": "viinamarj",
+              "meaning": "grape"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        },
+        {
+          "text": "need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "nee",
+              "meaning": "this"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "hapud",
+          "base": "hapu",
+          "parts": [
+            {
+              "text": "hapu",
+              "meaning": "sour"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "part-neg",
+        "plural",
+        "particle-verbs",
+        "part-plural",
+        "past",
+        "neg-past",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s16",
+      "et": "Jogurt oli hapu, ma ei söönud seda ära.",
+      "en": "The yoghurt was sour, I didn't eat it up.",
+      "words": [
+        {
+          "text": "Jogurt",
+          "base": "jogurt",
+          "parts": [
+            {
+              "text": "Jogurt",
+              "meaning": "yoghurt"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hapu",
+          "base": "hapu",
+          "parts": [
+            {
+              "text": "hapu",
+              "meaning": "sour"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "söönud",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "particle-verbs", "past", "neg-past", "ara-done"]
+    },
+    {
+      "id": "u06-l03-s17",
+      "et": "Kes sõi minu šokolaadi ja kommid ära?",
+      "en": "Who ate up my chocolate and sweets?",
+      "words": [
+        {
+          "text": "Kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "sõi",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõi",
+              "meaning": "ate",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of sööma"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "šokolaadi",
+          "base": "šokolaad",
+          "parts": [
+            {
+              "text": "šokolaadi",
+              "meaning": "chocolate (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kommid",
+          "base": "komm",
+          "parts": [
+            {
+              "text": "kommi",
+              "meaning": "sweet"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "questions",
+        "genitive-pron",
+        "conj-basic",
+        "present",
+        "plural",
+        "particle-verbs",
+        "past",
+        "total-object",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s18",
+      "et": "Kes jõi minu mahla ära?",
+      "en": "Who drank up my juice?",
+      "words": [
+        {
+          "text": "Kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "jõi",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "jõi",
+              "meaning": "drank",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of jooma"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "mahla",
+          "base": "mahl",
+          "parts": [
+            {
+              "text": "mahla",
+              "meaning": "juice (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "questions",
+        "genitive-pron",
+        "present",
+        "particle-verbs",
+        "past",
+        "total-object",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s19",
+      "et": "Ma sõin kõik küpsised ja kommid ära.",
+      "en": "I ate up all the biscuits and sweets.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "küpsised",
+          "base": "küpsis",
+          "parts": [
+            {
+              "text": "küpsise",
+              "meaning": "biscuit (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kommid",
+          "base": "komm",
+          "parts": [
+            {
+              "text": "kommi",
+              "meaning": "sweet"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "plural",
+        "particle-verbs",
+        "past",
+        "total-object",
+        "indefinite",
+        "ara-done"
+      ]
+    },
+    {
+      "id": "u06-l03-s20",
+      "et": "Ma sõin kõik viinamarjad ja pirnid ära.",
+      "en": "I ate up all the grapes and pears.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "viinamarjad",
+          "base": "viinamari",
+          "parts": [
+            {
+              "text": "viinamarja",
+              "meaning": "grapes (whole object)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pirnid",
+          "base": "pirn",
+          "parts": [
+            {
+              "text": "pirni",
+              "meaning": "pear"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "plural",
+        "particle-verbs",
+        "past",
+        "total-object",
+        "indefinite",
+        "ara-done"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1911 @@
+{
+  "id": "u06-l05",
+  "sentences": [
+    {
+      "id": "u06-l05-s01",
+      "et": "Mul on kõht tühi.",
+      "en": "I'm hungry.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõht",
+          "base": "kõht",
+          "parts": [
+            {
+              "text": "kõht",
+              "meaning": "stomach, tummy"
+            }
+          ]
+        },
+        {
+          "text": "tühi",
+          "base": "tühi",
+          "parts": [
+            {
+              "text": "tühi",
+              "meaning": "empty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "experiencer"],
+      "notes": [
+        {
+          "pattern": "experiencer",
+          "text": "Mul on kõht tühi = I'm hungry: the person in -l (mul, sul, tal), then on and the state."
+        }
+      ]
+    },
+    {
+      "id": "u06-l05-s02",
+      "et": "Mul on kõht tühi ja mul on janu.",
+      "en": "I'm hungry and I'm thirsty.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõht",
+          "base": "kõht",
+          "parts": [
+            {
+              "text": "kõht",
+              "meaning": "stomach, tummy"
+            }
+          ]
+        },
+        {
+          "text": "tühi",
+          "base": "tühi",
+          "parts": [
+            {
+              "text": "tühi",
+              "meaning": "empty"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "janu",
+          "base": "janu",
+          "parts": [
+            {
+              "text": "janu",
+              "meaning": "thirst"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on", "experiencer"]
+    },
+    {
+      "id": "u06-l05-s03",
+      "et": "Mul on janu, ma tahaksin vett.",
+      "en": "I'm thirsty, I'd like some water.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "janu",
+          "base": "janu",
+          "parts": [
+            {
+              "text": "janu",
+              "meaning": "thirst"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tahaksin",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "present",
+        "part-object",
+        "mul-on",
+        "cond-polite",
+        "experiencer"
+      ]
+    },
+    {
+      "id": "u06-l05-s04",
+      "et": "Kas sa oled näljane? Jah, mul on kõht tühi.",
+      "en": "Are you hungry? Yes, I'm hungry.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "näljane",
+          "base": "näljane",
+          "parts": [
+            {
+              "text": "näljane",
+              "meaning": "hungry"
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõht",
+          "base": "kõht",
+          "parts": [
+            {
+              "text": "kõht",
+              "meaning": "stomach, tummy"
+            }
+          ]
+        },
+        {
+          "text": "tühi",
+          "base": "tühi",
+          "parts": [
+            {
+              "text": "tühi",
+              "meaning": "empty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "mul-on", "experiencer"]
+    },
+    {
+      "id": "u06-l05-s05",
+      "et": "Lähme restorani, ma olen väga näljane.",
+      "en": "Let's go to a restaurant, I'm very hungry.",
+      "words": [
+        {
+          "text": "Lähme",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "Läh",
+              "meaning": "go"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "restorani",
+          "base": "restoran",
+          "parts": [
+            {
+              "text": "restorani",
+              "meaning": "(to a) restaurant",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "näljane",
+          "base": "näljane",
+          "parts": [
+            {
+              "text": "näljane",
+              "meaning": "hungry"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "short-illative"]
+    },
+    {
+      "id": "u06-l05-s06",
+      "et": "Ma sooviksin broneerida restoranis laua kahele.",
+      "en": "I'd like to book a table for two at the restaurant.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sooviksin",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "broneerida",
+          "base": "broneerima",
+          "parts": [
+            {
+              "text": "broneeri",
+              "meaning": "book"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "restoranis",
+          "base": "restoran",
+          "parts": [
+            {
+              "text": "restorani",
+              "meaning": "restaurant"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "laua",
+          "base": "laud",
+          "parts": [
+            {
+              "text": "laua",
+              "meaning": "table (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kahele",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two"
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-where",
+        "case-motion",
+        "numbers",
+        "da-inf",
+        "total-object",
+        "cond-polite"
+      ]
+    },
+    {
+      "id": "u06-l05-s07",
+      "et": "Kelner, kas ma saaksin menüü?",
+      "en": "Waiter, could I have the menu?",
+      "words": [
+        {
+          "text": "Kelner",
+          "base": "kelner",
+          "parts": [
+            {
+              "text": "Kelner",
+              "meaning": "waiter"
+            }
+          ]
+        },
+        {
+          "text": "kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "saaksin",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can, get"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "menüü",
+          "base": "menüü",
+          "parts": [
+            {
+              "text": "menüü",
+              "meaning": "menu (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "total-object", "cond-polite"]
+    },
+    {
+      "id": "u06-l05-s08",
+      "et": "Kelner tõi menüü ja pakkus meile vett.",
+      "en": "The waiter brought the menu and offered us water.",
+      "words": [
+        {
+          "text": "Kelner",
+          "base": "kelner",
+          "parts": [
+            {
+              "text": "Kelner",
+              "meaning": "waiter"
+            }
+          ]
+        },
+        {
+          "text": "tõi",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "tõi",
+              "meaning": "brought",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of tooma"
+            }
+          ]
+        },
+        {
+          "text": "menüü",
+          "base": "menüü",
+          "parts": [
+            {
+              "text": "menüü",
+              "meaning": "menu (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pakkus",
+          "base": "pakkuma",
+          "parts": [
+            {
+              "text": "pakku",
+              "meaning": "offer"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "meile",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(after an amount)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "pron-cases",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u06-l05-s09",
+      "et": "Mida menüü täna pakub? Kala, kana ja praadi.",
+      "en": "What's on the menu today? Fish, chicken and roast.",
+      "words": [
+        {
+          "text": "Mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mi",
+              "meaning": "what"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "menüü",
+          "base": "menüü",
+          "parts": [
+            {
+              "text": "menüü",
+              "meaning": "menu"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "pakub",
+          "base": "pakkuma",
+          "parts": [
+            {
+              "text": "paku",
+              "meaning": "offer"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Kala",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "Kala",
+              "meaning": "fish",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kana",
+          "base": "kana",
+          "parts": [
+            {
+              "text": "kana",
+              "meaning": "chicken",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "praadi",
+          "base": "praad",
+          "parts": [
+            {
+              "text": "praadi",
+              "meaning": "roast",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "q-cases"]
+    },
+    {
+      "id": "u06-l05-s10",
+      "et": "Mis jooke teil on? Meil on mahla, õlut ja veini.",
+      "en": "What drinks do you have? We have juice, beer and wine.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "jooke",
+          "base": "jook",
+          "parts": [
+            {
+              "text": "jook",
+              "meaning": "drink"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "teil",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you (plural, polite)"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Meil",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mahla",
+          "base": "mahl",
+          "parts": [
+            {
+              "text": "mahla",
+              "meaning": "juice",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "õlut",
+          "base": "õlu",
+          "parts": [
+            {
+              "text": "õlu",
+              "meaning": "beer"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "veini",
+          "base": "vein",
+          "parts": [
+            {
+              "text": "veini",
+              "meaning": "wine",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "part-object", "mul-on", "plural", "part-plural"]
+    },
+    {
+      "id": "u06-l05-s11",
+      "et": "Üks portsjon suppi ja klaas veini, palun!",
+      "en": "One portion of soup and a glass of wine, please!",
+      "words": [
+        {
+          "text": "Üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "Üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "portsjon",
+          "base": "portsjon",
+          "parts": [
+            {
+              "text": "portsjon",
+              "meaning": "portion"
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "klaas",
+          "base": "klaas",
+          "parts": [
+            {
+              "text": "klaas",
+              "meaning": "glass"
+            }
+          ]
+        },
+        {
+          "text": "veini",
+          "base": "vein",
+          "parts": [
+            {
+              "text": "veini",
+              "meaning": "wine",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        }
+      ],
+      "patterns": ["conj-basic", "present", "numbers", "part-amount"]
+    },
+    {
+      "id": "u06-l05-s12",
+      "et": "Kas praad on kuum? Jah, väga kuum.",
+      "en": "Is the roast hot? Yes, very hot.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "praad",
+          "base": "praad",
+          "parts": [
+            {
+              "text": "praad",
+              "meaning": "roast"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kuum",
+          "base": "kuum",
+          "parts": [
+            {
+              "text": "kuum",
+              "meaning": "hot"
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "kuum",
+          "base": "kuum",
+          "parts": [
+            {
+              "text": "kuum",
+              "meaning": "hot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u06-l05-s13",
+      "et": "Kuidas supp maitseb? Väga maitsev!",
+      "en": "How does the soup taste? Very tasty!",
+      "words": [
+        {
+          "text": "Kuidas",
+          "base": "kuidas",
+          "parts": [
+            {
+              "text": "Kuidas",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "supp",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supp",
+              "meaning": "soup"
+            }
+          ]
+        },
+        {
+          "text": "maitseb",
+          "base": "maitsma",
+          "parts": [
+            {
+              "text": "maitse",
+              "meaning": "taste"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "Väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "maitsev",
+          "base": "maitsev",
+          "parts": [
+            {
+              "text": "maitsev",
+              "meaning": "tasty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present"]
+    },
+    {
+      "id": "u06-l05-s14",
+      "et": "Supp maitseb hästi, aga see on natuke soolane.",
+      "en": "The soup tastes good, but it's a bit salty.",
+      "words": [
+        {
+          "text": "Supp",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "Supp",
+              "meaning": "soup"
+            }
+          ]
+        },
+        {
+          "text": "maitseb",
+          "base": "maitsma",
+          "parts": [
+            {
+              "text": "maitse",
+              "meaning": "taste"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "soolane",
+          "base": "soolane",
+          "parts": [
+            {
+              "text": "soolane",
+              "meaning": "salty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present"]
+    },
+    {
+      "id": "u06-l05-s15",
+      "et": "Praadi maitse on hea, aga see on liiga soolane.",
+      "en": "The roast tastes good, but it's too salty.",
+      "words": [
+        {
+          "text": "Praadi",
+          "base": "praad",
+          "parts": [
+            {
+              "text": "Praadi",
+              "meaning": "roast",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "maitse",
+          "base": "maitse",
+          "parts": [
+            {
+              "text": "maitse",
+              "meaning": "taste"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "soolane",
+          "base": "soolane",
+          "parts": [
+            {
+              "text": "soolane",
+              "meaning": "salty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "part-object"]
+    },
+    {
+      "id": "u06-l05-s16",
+      "et": "Toit oli maitsev ja portsjon oli suur.",
+      "en": "The food was tasty and the portion was big.",
+      "words": [
+        {
+          "text": "Toit",
+          "base": "toit",
+          "parts": [
+            {
+              "text": "Toit",
+              "meaning": "food"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "maitsev",
+          "base": "maitsev",
+          "parts": [
+            {
+              "text": "maitsev",
+              "meaning": "tasty"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "portsjon",
+          "base": "portsjon",
+          "parts": [
+            {
+              "text": "portsjon",
+              "meaning": "portion"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "past"]
+    },
+    {
+      "id": "u06-l05-s17",
+      "et": "Aitäh, söök oli väga hea, mul on kõht täis.",
+      "en": "Thank you, the meal was very good, I'm full.",
+      "words": [
+        {
+          "text": "Aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "Aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        },
+        {
+          "text": "söök",
+          "base": "söök",
+          "parts": [
+            {
+              "text": "söök",
+              "meaning": "meal, food"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõht",
+          "base": "kõht",
+          "parts": [
+            {
+              "text": "kõht",
+              "meaning": "stomach, tummy"
+            }
+          ]
+        },
+        {
+          "text": "täis",
+          "base": "täis",
+          "parts": [
+            {
+              "text": "täis",
+              "meaning": "full"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "past", "experiencer"]
+    },
+    {
+      "id": "u06-l05-s18",
+      "et": "Kas te soovite magustoitu? Ei, aitäh, ainult arve.",
+      "en": "Would you like dessert? No, thank you, just the bill.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "soovite",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "te",
+              "meaning": "you (polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "magustoitu",
+          "base": "magustoit",
+          "parts": [
+            {
+              "text": "magustoitu",
+              "meaning": "dessert",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "arve",
+          "base": "arve",
+          "parts": [
+            {
+              "text": "arve",
+              "meaning": "bill (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-neg", "total-object", "experiencer"]
+    },
+    {
+      "id": "u06-l05-s19",
+      "et": "Kas ma saaksin arve? Jah, kohe.",
+      "en": "Could I have the bill? Yes, right away.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "saaksin",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can, get"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "arve",
+          "base": "arve",
+          "parts": [
+            {
+              "text": "arve",
+              "meaning": "bill (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "total-object", "cond-polite"]
+    },
+    {
+      "id": "u06-l05-s20",
+      "et": "Kelner, palun arve! Kõik oli väga maitsev.",
+      "en": "Waiter, the bill please! Everything was very tasty.",
+      "words": [
+        {
+          "text": "Kelner",
+          "base": "kelner",
+          "parts": [
+            {
+              "text": "Kelner",
+              "meaning": "waiter"
+            }
+          ]
+        },
+        {
+          "text": "palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        },
+        {
+          "text": "arve",
+          "base": "arve",
+          "parts": [
+            {
+              "text": "arve",
+              "meaning": "bill"
+            }
+          ]
+        },
+        {
+          "text": "Kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "Kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "maitsev",
+          "base": "maitsev",
+          "parts": [
+            {
+              "text": "maitsev",
+              "meaning": "tasty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "past", "indefinite"]
+    },
+    {
+      "id": "u06-l05-s21",
+      "et": "Head isu ja terviseks, sõbrad!",
+      "en": "Enjoy your meal and cheers, friends!",
+      "words": [
+        {
+          "text": "Head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "Hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head isu"
+        },
+        {
+          "text": "isu",
+          "base": "isu",
+          "parts": [
+            {
+              "text": "isu",
+              "meaning": "appetite"
+            }
+          ],
+          "phrase": "head isu"
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "terviseks",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervise",
+              "meaning": "health"
+            },
+            {
+              "text": "ks",
+              "meaning": "to",
+              "label": ["tr"]
+            }
+          ],
+          "phrase": "terviseks"
+        },
+        {
+          "text": "sõbrad",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõbra",
+              "meaning": "friend"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "plural"]
+    }
+  ]
+}

@@ -1,0 +1,1869 @@
+{
+  "id": "u06-l06",
+  "sentences": [
+    {
+      "id": "u06-l06-s01",
+      "et": "Ma teen salatit tomatist ja kurgist.",
+      "en": "I'm making a salad from a tomato and a cucumber.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "salatit",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tomatist",
+          "base": "tomat",
+          "parts": [
+            {
+              "text": "tomati",
+              "meaning": "tomato"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kurgist",
+          "base": "kurk",
+          "parts": [
+            {
+              "text": "kurgi",
+              "meaning": "cucumber"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-motion", "part-object"]
+    },
+    {
+      "id": "u06-l06-s02",
+      "et": "Ma teen salatit tomatitest ja kurkidest.",
+      "en": "I'm making a salad from tomatoes and cucumbers.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "salatit",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tomatitest",
+          "base": "tomat",
+          "parts": [
+            {
+              "text": "tomati",
+              "meaning": "tomato"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kurkidest",
+          "base": "kurk",
+          "parts": [
+            {
+              "text": "kurki",
+              "meaning": "cucumber"
+            },
+            {
+              "text": "dest",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural-cases"
+      ],
+      "notes": [
+        {
+          "pattern": "plural-cases",
+          "text": "tomati-te-st = (made) of tomatoes: the plural genitive (tomatite) + the case ending."
+        }
+      ]
+    },
+    {
+      "id": "u06-l06-s03",
+      "et": "Ma teen salatit tomatitest, kurkidest ja paprikatest.",
+      "en": "I'm making a salad from tomatoes, cucumbers and peppers.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "salatit",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tomatitest",
+          "base": "tomat",
+          "parts": [
+            {
+              "text": "tomati",
+              "meaning": "tomato"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "kurkidest",
+          "base": "kurk",
+          "parts": [
+            {
+              "text": "kurki",
+              "meaning": "cucumber"
+            },
+            {
+              "text": "dest",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "paprikatest",
+          "base": "paprika",
+          "parts": [
+            {
+              "text": "paprika",
+              "meaning": "pepper"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u06-l06-s04",
+      "et": "Ma teen suppi kapsast ja köögiviljadest.",
+      "en": "I'm making soup from cabbage and vegetables.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kapsast",
+          "base": "kapsas",
+          "parts": [
+            {
+              "text": "kapsa",
+              "meaning": "cabbage"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "köögiviljadest",
+          "base": "köögivili",
+          "parts": [
+            {
+              "text": "köögivilja",
+              "meaning": "vegetable"
+            },
+            {
+              "text": "dest",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u06-l06-s05",
+      "et": "Ma söön pastat köögiviljadega.",
+      "en": "I eat pasta with vegetables.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pastat",
+          "base": "pasta",
+          "parts": [
+            {
+              "text": "pasta",
+              "meaning": "pasta"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "köögiviljadega",
+          "base": "köögivili",
+          "parts": [
+            {
+              "text": "köögivilja",
+              "meaning": "vegetable"
+            },
+            {
+              "text": "dega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "ga", "plural-cases"]
+    },
+    {
+      "id": "u06-l06-s06",
+      "et": "Ma söön liha kartulite ja köögiviljadega.",
+      "en": "I eat meat with potatoes and vegetables.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "liha",
+          "base": "liha",
+          "parts": [
+            {
+              "text": "liha",
+              "meaning": "meat",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kartulite",
+          "base": "kartul",
+          "parts": [
+            {
+              "text": "kartuli",
+              "meaning": "potato"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "köögiviljadega",
+          "base": "köögivili",
+          "parts": [
+            {
+              "text": "köögivilja",
+              "meaning": "vegetable"
+            },
+            {
+              "text": "dega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "ga", "plural-cases"]
+    },
+    {
+      "id": "u06-l06-s07",
+      "et": "Lapsed söövad pannkooke marjadega.",
+      "en": "The children eat pancakes with berries.",
+      "words": [
+        {
+          "text": "Lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "söövad",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "pannkooke",
+          "base": "pannkook",
+          "parts": [
+            {
+              "text": "pannkook",
+              "meaning": "pancake"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "marjadega",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "marja",
+              "meaning": "berry"
+            },
+            {
+              "text": "dega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "plural", "ga", "part-plural", "plural-cases"]
+    },
+    {
+      "id": "u06-l06-s08",
+      "et": "Ma ostan lastele banaane, apelsine ja marju.",
+      "en": "I buy bananas, oranges and berries for the children.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostan",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "lastele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "tele",
+              "meaning": "for (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "banaane",
+          "base": "banaan",
+          "parts": [
+            {
+              "text": "banaan",
+              "meaning": "banana"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "apelsine",
+          "base": "apelsin",
+          "parts": [
+            {
+              "text": "apelsin",
+              "meaning": "orange"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "marju",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "marj",
+              "meaning": "berry"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u06-l06-s09",
+      "et": "Turul on maasikad odavamad kui poodides.",
+      "en": "At the market strawberries are cheaper than in the shops.",
+      "words": [
+        {
+          "text": "Turul",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "Turu",
+              "meaning": "market"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "maasikad",
+          "base": "maasikas",
+          "parts": [
+            {
+              "text": "maasika",
+              "meaning": "strawberry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "odavamad",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavama",
+              "meaning": "cheaper"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "poodides",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poodi",
+              "meaning": "shop"
+            },
+            {
+              "text": "des",
+              "meaning": "in (plural)",
+              "label": ["pl", "in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "comparison", "plural-cases"]
+    },
+    {
+      "id": "u06-l06-s10",
+      "et": "Eesti maasikad on magusad ja hea maitsega.",
+      "en": "Estonian strawberries are sweet and taste good.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            }
+          ]
+        },
+        {
+          "text": "maasikad",
+          "base": "maasikas",
+          "parts": [
+            {
+              "text": "maasika",
+              "meaning": "strawberry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "magusad",
+          "base": "magus",
+          "parts": [
+            {
+              "text": "magusa",
+              "meaning": "sweet"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "maitsega",
+          "base": "maitse",
+          "parts": [
+            {
+              "text": "maitse",
+              "meaning": "taste"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural", "ga"]
+    },
+    {
+      "id": "u06-l06-s11",
+      "et": "Juulis on maasikad turgudel odavamad.",
+      "en": "In July strawberries are cheaper at the markets.",
+      "words": [
+        {
+          "text": "Juulis",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "Juuli",
+              "meaning": "July"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "maasikad",
+          "base": "maasikas",
+          "parts": [
+            {
+              "text": "maasika",
+              "meaning": "strawberry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "turgudel",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "turgu",
+              "meaning": "market"
+            },
+            {
+              "text": "del",
+              "meaning": "at (plural)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "odavamad",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavama",
+              "meaning": "cheaper"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "comparison", "dates", "plural-cases"]
+    },
+    {
+      "id": "u06-l06-s12",
+      "et": "Tööpäevadel söön lõunat sööklas.",
+      "en": "On workdays I have lunch in the canteen.",
+      "words": [
+        {
+          "text": "Tööpäevadel",
+          "base": "tööpäev",
+          "parts": [
+            {
+              "text": "Tööpäeva",
+              "meaning": "working day"
+            },
+            {
+              "text": "del",
+              "meaning": "on (plural)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõunat",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "lõuna",
+              "meaning": "lunch, lunch break"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sööklas",
+          "base": "söökla",
+          "parts": [
+            {
+              "text": "söökla",
+              "meaning": "canteen"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where", "part-object", "time-l", "plural-cases"]
+    },
+    {
+      "id": "u06-l06-s13",
+      "et": "Tööpäevadel söön sööklas suppi ja salatit.",
+      "en": "On workdays I eat soup and salad in the canteen.",
+      "words": [
+        {
+          "text": "Tööpäevadel",
+          "base": "tööpäev",
+          "parts": [
+            {
+              "text": "Tööpäeva",
+              "meaning": "working day"
+            },
+            {
+              "text": "del",
+              "meaning": "on (plural)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sööklas",
+          "base": "söökla",
+          "parts": [
+            {
+              "text": "söökla",
+              "meaning": "canteen"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "suppi",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "suppi",
+              "meaning": "soup",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "salatit",
+          "base": "salat",
+          "parts": [
+            {
+              "text": "salati",
+              "meaning": "salad"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "compounds",
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "time-l",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u06-l06-s14",
+      "et": "Sööklas on toit odavam kui restoranides.",
+      "en": "In the canteen the food is cheaper than in restaurants.",
+      "words": [
+        {
+          "text": "Sööklas",
+          "base": "söökla",
+          "parts": [
+            {
+              "text": "Söökla",
+              "meaning": "canteen"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "toit",
+          "base": "toit",
+          "parts": [
+            {
+              "text": "toit",
+              "meaning": "food"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "restoranides",
+          "base": "restoran",
+          "parts": [
+            {
+              "text": "restorani",
+              "meaning": "restaurant"
+            },
+            {
+              "text": "des",
+              "meaning": "in (plural)",
+              "label": ["pl", "in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "comparison", "plural-cases"]
+    },
+    {
+      "id": "u06-l06-s15",
+      "et": "Puhkepäevadel söön lõunat kodus.",
+      "en": "On days off I have lunch at home.",
+      "words": [
+        {
+          "text": "Puhkepäevadel",
+          "base": "puhkepäev",
+          "parts": [
+            {
+              "text": "Puhkepäeva",
+              "meaning": "day off"
+            },
+            {
+              "text": "del",
+              "meaning": "on (plural)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõunat",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "lõuna",
+              "meaning": "lunch, lunch break"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where", "part-object", "time-l", "plural-cases"]
+    },
+    {
+      "id": "u06-l06-s16",
+      "et": "Tööleminekuks teen kaks võileiba.",
+      "en": "For going to work I make two sandwiches.",
+      "words": [
+        {
+          "text": "Tööleminekuks",
+          "base": "tööleminek",
+          "parts": [
+            {
+              "text": "Töölemineku",
+              "meaning": "going to work"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "võileiba",
+          "base": "võileib",
+          "parts": [
+            {
+              "text": "võileiba",
+              "meaning": "sandwich",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number", "ks-for"]
+    },
+    {
+      "id": "u06-l06-s17",
+      "et": "Tööleminekuks joon kohvi ja söön kohupiima.",
+      "en": "Before going to work I drink coffee and eat curd cheese.",
+      "words": [
+        {
+          "text": "Tööleminekuks",
+          "base": "tööleminek",
+          "parts": [
+            {
+              "text": "Töölemineku",
+              "meaning": "going to work"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohupiima",
+          "base": "kohupiim",
+          "parts": [
+            {
+              "text": "kohupiima",
+              "meaning": "curd cheese",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "ks-for"]
+    },
+    {
+      "id": "u06-l06-s18",
+      "et": "Mida sa tööleminekuks kaasa võtad? Võileibu ja puuvilju.",
+      "en": "What do you take along for work? Sandwiches and fruit.",
+      "words": [
+        {
+          "text": "Mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mi",
+              "meaning": "what"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tööleminekuks",
+          "base": "tööleminek",
+          "parts": [
+            {
+              "text": "töölemineku",
+              "meaning": "going to work"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "kaasa",
+          "base": "kaasa",
+          "parts": [
+            {
+              "text": "kaasa",
+              "meaning": "along (with someone)"
+            }
+          ]
+        },
+        {
+          "text": "võtad",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võta",
+              "meaning": "take"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Võileibu",
+          "base": "võileib",
+          "parts": [
+            {
+              "text": "Võileib",
+              "meaning": "sandwich"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "puuvilju",
+          "base": "puuvili",
+          "parts": [
+            {
+              "text": "puuvilj",
+              "meaning": "fruit"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "q-cases",
+        "part-plural",
+        "ks-for"
+      ]
+    },
+    {
+      "id": "u06-l06-s19",
+      "et": "Puhkepäevadel pakun sõpradele pirukaid ja kohvi.",
+      "en": "On days off I offer my friends pies and coffee.",
+      "words": [
+        {
+          "text": "Puhkepäevadel",
+          "base": "puhkepäev",
+          "parts": [
+            {
+              "text": "Puhkepäeva",
+              "meaning": "day off"
+            },
+            {
+              "text": "del",
+              "meaning": "on (plural)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "pakun",
+          "base": "pakkuma",
+          "parts": [
+            {
+              "text": "paku",
+              "meaning": "offer"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sõpradele",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõpra",
+              "meaning": "friend"
+            },
+            {
+              "text": "dele",
+              "meaning": "for (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "pirukaid",
+          "base": "pirukas",
+          "parts": [
+            {
+              "text": "piruka",
+              "meaning": "pie"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "compounds",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "time-l",
+        "plural",
+        "part-plural",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u06-l06-s20",
+      "et": "Ma teen pirukaid õuntest, marjadest ja pähklitest.",
+      "en": "I make pies from apples, berries and nuts.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pirukaid",
+          "base": "pirukas",
+          "parts": [
+            {
+              "text": "piruka",
+              "meaning": "pie"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "õuntest",
+          "base": "õun",
+          "parts": [
+            {
+              "text": "õun",
+              "meaning": "apple"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "marjadest",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "marja",
+              "meaning": "berry"
+            },
+            {
+              "text": "dest",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pähklitest",
+          "base": "pähkel",
+          "parts": [
+            {
+              "text": "pähkli",
+              "meaning": "nut"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u06-l06-s21",
+      "et": "Hapusid marju on hea segada meega.",
+      "en": "Sour berries are good mixed with honey.",
+      "words": [
+        {
+          "text": "Hapusid",
+          "base": "hapu",
+          "parts": [
+            {
+              "text": "Hapu",
+              "meaning": "sour"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "marju",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "marj",
+              "meaning": "berry"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "segada",
+          "base": "segama",
+          "parts": [
+            {
+              "text": "sega",
+              "meaning": "mix"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "meega",
+          "base": "mesi",
+          "parts": [
+            {
+              "text": "mee",
+              "meaning": "honey"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "plural", "ga", "da-inf", "part-plural"]
+    }
+  ]
+}
