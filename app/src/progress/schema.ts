@@ -7,7 +7,8 @@ export const PROGRESS_VERSION = 1;
 export const PROGRESS_FORMAT = "redel-progress";
 
 const localDate = z.iso.date();
-const instant = z.iso.datetime();
+// Exactly toISOString()'s form (milliseconds, Z), so comparing as strings is comparing in time.
+const instant = z.iso.datetime({ precision: 3 });
 const count = z.int().min(0);
 
 export const scheduleSchema = z.object({

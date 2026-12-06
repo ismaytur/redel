@@ -44,6 +44,13 @@ export function parseProgress(raw: unknown): Progress {
   return result.data;
 }
 
+/** Current progress about to be saved or pushed, checked so that it will load back. */
+export function checkProgress(progress: unknown): Progress {
+  const result = progressSchema.safeParse(progress);
+  if (!result.success) throw new ProgressError(`progress is invalid: ${result.error.message}`);
+  return result.data;
+}
+
 /** Like parseProgress, from JSON text. */
 export function parseProgressText(text: string): Progress {
   let raw: unknown;

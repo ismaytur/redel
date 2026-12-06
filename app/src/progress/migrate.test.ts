@@ -30,6 +30,24 @@ describe("stored progress format", () => {
     expect(() => parseProgress({ ...p, log: { "1 March": {} } })).toThrow(/damaged/);
   });
 
+  it("an instant must have milliseconds and Z, so string order is time order", () => {
+    const p = withSchedule();
+    const s = p.schedules["u01-l01-s01"];
+    for (const lastReviewed of [
+      "2027-03-01T08:00:00Z",
+      "2027-03-01T08:00:00.5Z",
+      "2027-03-01T08:00:00.000+02:00",
+    ]) {
+      expect(() => parseProgress({ ...p, schedules: { x: { ...s, lastReviewed } } })).toThrow(
+        /damaged/,
+      );
+    }
+    expect(
+      parseProgress({ ...p, schedules: { x: { ...s, lastReviewed: "2027-03-01T08:00:00.500Z" } } })
+        .schedules.x?.lastReviewed,
+    ).toBe("2027-03-01T08:00:00.500Z");
+  });
+
   it("progress from a newer version is refused, not silently dropped", () => {
     expect(() => parseProgress({ ...emptyProgress(), version: PROGRESS_VERSION + 1 })).toThrow(
       /newer version/,

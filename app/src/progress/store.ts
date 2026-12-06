@@ -1,4 +1,5 @@
-import { ProgressError, parseProgressText } from "./migrate";
+import { mergeProgress } from "./merge";
+import { ProgressError, checkProgress, parseProgressText } from "./migrate";
 import { emptyProgress, type Progress } from "./schema";
 
 /** The part of localStorage the store uses; tests pass a map. */
@@ -26,14 +27,24 @@ export function loadProgress(storage: KeyValueStorage, now: Date): LoadResult {
     return { progress: parseProgressText(text) };
   } catch (error) {
     if (!(error instanceof ProgressError)) throw error;
-    // Never lose a copy we cannot read: set it aside before anything overwrites it.
+    // Never lose a copy we cannot read: set it aside, then store empty progress in its place so
+    // the next load does not set it aside again.
     storage.setItem(UNREADABLE_PREFIX + now.toISOString(), text);
-    return { progress: emptyProgress(), problem: error.message };
+    const empty = emptyProgress();
+    storage.setItem(PROGRESS_KEY, JSON.stringify(empty));
+    return { progress: empty, problem: error.message };
   }
 }
 
-export function saveProgress(storage: KeyValueStorage, progress: Progress): void {
-  storage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+/**
+ * Saves progress merged with the stored copy (another tab may have saved since), and returns what
+ * was saved. Progress that would not load back throws a ProgressError and nothing is written.
+ */
+export function saveProgress(storage: KeyValueStorage, progress: Progress, now: Date): Progress {
+  const valid = checkProgress(progress);
+  const merged = mergeProgress(loadProgress(storage, now).progress, valid);
+  storage.setItem(PROGRESS_KEY, JSON.stringify(merged));
+  return merged;
 }
 
 /** This browser's device id, made once and kept; it names the device's counters in the log. */

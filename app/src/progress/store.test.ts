@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { recordAnswer } from "./record";
+import { ProgressError } from "./migrate";
+import { changeSetting, recordAnswer, recordMock } from "./record";
 import { emptyProgress, type Progress } from "./schema";
 import {
   DEVICE_KEY,
@@ -46,8 +47,39 @@ describe("the browser store", () => {
   it("saved progress loads back the same", () => {
     const storage = memoryStorage();
     const p = answered("s1", "phone");
-    saveProgress(storage, p);
+    expect(saveProgress(storage, p, nine)).toEqual(p);
     expect(loadProgress(storage, nine)).toEqual({ progress: p });
+  });
+
+  it("a document that would not load back is never saved; the last good copy stays", () => {
+    const storage = memoryStorage();
+    const good = answered("s1", "phone");
+    saveProgress(storage, good, nine);
+    const stored = storage.items.get(PROGRESS_KEY);
+    const bad = [
+      changeSetting(good, "newPerDay", 60, nine),
+      changeSetting(good, "newPerDay", 7.5, nine),
+      recordMock(good, { id: "", at: nine.toISOString(), paper: "mock-1", scores: {} }),
+      recordMock(good, {
+        id: "m1",
+        at: nine.toISOString(),
+        paper: "mock-1",
+        scores: { reading: 30 },
+      }),
+      recordAnswer(good, "", "good", nine, "phone"),
+    ];
+    for (const p of bad) expect(() => saveProgress(storage, p, nine)).toThrow(ProgressError);
+    expect(storage.items.get(PROGRESS_KEY)).toBe(stored);
+    expect(loadProgress(storage, nine)).toEqual({ progress: good });
+  });
+
+  it("saving keeps what another tab saved in the meantime", () => {
+    const storage = memoryStorage();
+    saveProgress(storage, answered("s1", "phone"), nine);
+    const thisTab = answered("s2", "phone", new Date(2027, 2, 1, 9, 5));
+    const saved = saveProgress(storage, thisTab, nine);
+    expect(Object.keys(saved.schedules)).toEqual(["s1", "s2"]);
+    expect(loadProgress(storage, nine).progress).toEqual(saved);
   });
 
   it("a stored copy that cannot be read is set aside, never lost", () => {
@@ -58,6 +90,16 @@ describe("the browser store", () => {
     expect(result.progress).toEqual(emptyProgress());
     expect(result.problem).toMatch(/newer version/);
     expect(storage.items.get(UNREADABLE_PREFIX + nine.toISOString())).toBe(newer);
+  });
+
+  it("an unreadable copy is set aside once, not again on every load", () => {
+    const storage = memoryStorage();
+    storage.setItem(PROGRESS_KEY, "{ damaged");
+    loadProgress(storage, nine);
+    const second = loadProgress(storage, new Date(2027, 2, 1, 9, 1));
+    expect(second.problem).toBeUndefined();
+    const aside = [...storage.items.keys()].filter((k) => k.startsWith(UNREADABLE_PREFIX));
+    expect(aside).toEqual([UNREADABLE_PREFIX + nine.toISOString()]);
   });
 
   it("the device id is made once and then kept", () => {
@@ -90,6 +132,14 @@ describe("sync", () => {
     const remote = memoryRemote(newer);
     await expect(syncWith(remote, answered("s1", "phone"))).rejects.toThrow(/newer version/);
     expect(remote.stored).toBe(newer);
+  });
+
+  it("a merge that would not load back is never pushed", async () => {
+    const remote = memoryRemote(answered("s2", "desk"));
+    const before = remote.stored;
+    const bad = changeSetting(answered("s1", "phone"), "newPerDay", 60, nine);
+    await expect(syncWith(remote, bad)).rejects.toThrow(ProgressError);
+    expect(remote.stored).toBe(before);
   });
 });
 

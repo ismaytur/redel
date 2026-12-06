@@ -1,5 +1,5 @@
 import { mergeProgress } from "./merge";
-import { parseProgress, parseProgressText } from "./migrate";
+import { checkProgress, parseProgress, parseProgressText } from "./migrate";
 import type { Progress } from "./schema";
 
 /**
@@ -13,12 +13,13 @@ export interface SyncRemote {
 
 /**
  * Merges the remote copy into `local` and pushes the result back. A remote copy that cannot be
- * read (damaged, or from a newer build) throws a ProgressError and nothing is pushed over it.
+ * read (damaged, or from a newer build), or a merge that would not load back, throws a
+ * ProgressError and nothing is pushed.
  * The caller merges the result into whatever it holds by then and saves that.
  */
 export async function syncWith(remote: SyncRemote, local: Progress): Promise<Progress> {
   const raw = await remote.pull();
-  const merged = raw === null ? local : mergeProgress(local, parseProgress(raw));
+  const merged = checkProgress(raw === null ? local : mergeProgress(local, parseProgress(raw)));
   await remote.push(merged);
   return merged;
 }
