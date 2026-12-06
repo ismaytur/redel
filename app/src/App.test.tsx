@@ -1,0 +1,31 @@
+import { cleanup, render, screen } from "@testing-library/preact";
+import { afterEach, describe, expect, it } from "vitest";
+import { App } from "./App";
+import { SCREENS, screenFromHash } from "./screens";
+
+afterEach(() => {
+  cleanup();
+  location.hash = "";
+});
+
+describe("app shell", () => {
+  it("bottom navigation offers Today, Patterns, Exam and Progress, in that order", () => {
+    render(<App />);
+    const links = screen.getAllByRole("link").map((a) => a.textContent);
+    expect(links).toEqual(["Today", "Patterns", "Exam", "Progress"]);
+  });
+
+  it("opens on Today and marks it as the current tab", () => {
+    render(<App />);
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Today");
+    expect(screen.getByRole("link", { name: "Today" }).getAttribute("aria-current")).toBe("page");
+  });
+
+  it("every navigation tab names a screen the hash can open", () => {
+    for (const s of SCREENS) expect(screenFromHash(`#/${s.id}`)).toBe(s.id);
+  });
+
+  it("an unknown hash opens Today", () => {
+    expect(screenFromHash("#/nowhere")).toBe("today");
+  });
+});

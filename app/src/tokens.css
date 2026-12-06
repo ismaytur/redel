@@ -1,0 +1,31 @@
+/* Design tokens: every colour, size and radius the app uses. Light by default, dark by the OS. */
+:root {
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --text: #1c1b19;
+  --muted: #6a675f;
+  --line: #e4e1d8;
+  --accent: #1f5fbf;
+  --on-accent: #ffffff;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --radius: 12px;
+  --touch: 44px;
+  --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-base: 1rem;
+  --text-title: 1.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141412;
+    --surface: #1e1e1b;
+    --text: #f1efe8;
+    --muted: #a09d93;
+    --line: #34332e;
+    --accent: #7fb0ff;
+    --on-accent: #0c1a33;
+  }
+}

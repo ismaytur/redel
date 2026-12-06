@@ -1,0 +1,71 @@
+# Redel's tasks, run as `./redel <task> [arguments]`: the script sets where the tools and caches
+# go (the clone's .git/redel/) and runs the task with mise; `./redel` alone lists them. Arguments
+# after the task go to its last command.
+min_version = "2026.11.9"
+
+[tools]
+node = "24.15.0"
+pnpm = "12.9.1" # also package.json's packageManager
+uv = "0.13.4" # installs the Python that .python-version pins (for tools/)
+"aqua:gitleaks/gitleaks" = "8.30.1"
+
+[tasks.setup]
+description = "Set up this checkout: the tools and the locked installs"
+run = [{ task = "install" }]
+
+[tasks.install]
+description = "The locked install of the workspace's packages (pnpm install --frozen-lockfile)"
+run = "pnpm install --frozen-lockfile"
+
+[tasks.exec]
+description = "Runs a command with the pinned tools on PATH: ./redel exec pnpm why preact"
+quiet = true
+run = "exec"
+
+[tasks.dev]
+description = "The app's dev server, with reload (http://localhost:5173)"
+run = "pnpm --filter @redel/app dev"
+
+[tasks.build]
+description = "Builds the app into app/dist"
+run = "pnpm --filter @redel/app build"
+
+[tasks.preview]
+description = "Serves the built app (run build first)"
+run = "pnpm --filter @redel/app preview"
+
+[tasks.lint]
+description = "ESLint (strict, type-aware, no warnings) and Prettier's check"
+run = ["pnpm exec eslint . --max-warnings 0", "pnpm exec prettier --check ."]
+
+[tasks.format]
+description = "Rewrites files in Prettier's format"
+run = "pnpm exec prettier --write ."
+
+[tasks.types]
+description = "TypeScript over the app and the tooling files"
+run = ["pnpm --filter @redel/app typecheck", "pnpm exec tsc -p tsconfig.json"]
+
+[tasks.test]
+description = "Vitest over the app, and the wrapper's test"
+run = ["pnpm --filter @redel/app test", { task = "test:wrapper" }]
+
+[tasks."test:wrapper"]
+description = "./redel's choice of tool and cache folders, in scratch repositories"
+run = "sh tools/test-wrapper.sh"
+
+[tasks."check:secrets"]
+description = "gitleaks over the history HEAD holds: a secret in any commit fails"
+# --log-opts limits it to HEAD's history, so other branches in the clone don't decide this one.
+run = "gitleaks git --redact --verbose --no-banner --log-opts='--full-history HEAD' ."
+
+[tasks.check]
+description = "Every check, in order, stopping at the first failure (content:check joins later)"
+run = [
+  { task = "install" },
+  { task = "lint" },
+  { task = "types" },
+  { task = "test" },
+  { task = "build" },
+  { task = "check:secrets" },
+]
