@@ -1,0 +1,57 @@
+#!/bin/sh
+# ./redel <task> [arguments]: the one entry point. Sets where mise, uv and pnpm keep their files,
+# then runs the task from mise.toml. `./redel` alone lists the tasks. A fresh Mac needs Homebrew
+# and `brew install mise`, then `./redel setup`.
+#
+# mise picks its folders before it reads mise.toml, so they are set here. They are the clone's, in
+# its git folder (`<git common dir>/redel`, REDEL_DEV), which every worktree of the clone shares:
+#   tools/ (REDEL_TOOLS): what is installed (Node, pnpm, uv, gitleaks, Python);
+#   cache/ (REDEL_CACHE): what is downloaded (mise's, uv's and pnpm's caches, pnpm's store);
+#   state/: mise's state.
+# Deleting the folder costs only a new download. CI points REDEL_TOOLS and REDEL_CACHE elsewhere.
+set -eu
+
+root="$(cd "$(dirname "$0")" && pwd -P)"
+if [ -n "${REDEL_DEV:-}" ]; then
+  dev="$REDEL_DEV"
+elif [ -n "${REDEL_TOOLS:-}" ] && [ -n "${REDEL_CACHE:-}" ]; then
+  dev="" # both set (CI): no git folder needed
+elif common="$(git -C "$root" rev-parse --path-format=absolute --git-common-dir 2>/dev/null)"; then
+  dev="$common/redel"
+else
+  echo "redel: $root is not a git checkout, and the tools live in its git folder:" \
+    "set REDEL_DEV to a folder for them" >&2
+  exit 1
+fi
+tools="${REDEL_TOOLS:-$dev/tools}"
+cache="${REDEL_CACHE:-$dev/cache}"
+state="${REDEL_STATE:-${dev:-$tools}/state}"
+export REDEL_TOOLS="$tools" REDEL_CACHE="$cache"
+
+export MISE_DATA_DIR="$tools/mise"
+export MISE_STATE_DIR="$state"
+# An empty global config of its own: a contributor's own mise tools and settings stay out.
+export MISE_CONFIG_DIR="$tools/mise-config"
+export MISE_CACHE_DIR="$cache/mise"
+# This checkout's mise.toml is trusted without a `mise trust` step; a checkout inside another
+# (a worktree under .claude/worktrees/) reads only its own, not the outer one's.
+export MISE_TRUSTED_CONFIG_PATHS="$root"
+export MISE_CEILING_PATHS="$(dirname "$root")"
+
+export UV_CACHE_DIR="$cache/uv"
+export UV_PYTHON_INSTALL_DIR="$tools/python"
+export UV_MANAGED_PYTHON=1 # Python from uv only, the version .python-version pins
+export PNPM_CONFIG_STORE_DIR="$cache/pnpm-store" # on the checkout's disk, so pnpm hard-links
+export PNPM_CONFIG_CACHE_DIR="$cache/pnpm"
+
+if ! command -v mise >/dev/null 2>&1; then
+  echo "redel: mise isn't installed: brew install mise (README, Setup)" >&2
+  exit 1
+fi
+if [ "$#" -eq 0 ]; then
+  exec mise -C "$root" tasks ls
+fi
+# Everything after the task is the task's (mise would take a `--help` for itself).
+task="$1"
+shift
+exec mise -C "$root" run "$task" -- "$@"

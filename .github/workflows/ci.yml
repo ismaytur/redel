@@ -1,0 +1,49 @@
+name: CI
+
+# Only what lands on main (a merge), and on demand (Actions → CI → Run workflow) for a branch.
+# Every push is checked on the machine first: `./redel check`.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+# `./redel` puts the tools and caches here; mise-action installs mise and the pinned tools into
+# the same folder. Each action is pinned by its commit (a tag can be moved), its version beside it.
+env:
+  REDEL_TOOLS: ${{ github.workspace }}/../redel-tools
+  REDEL_CACHE: ${{ github.workspace }}/../redel-cache
+  MISE_TRUSTED_CONFIG_PATHS: ${{ github.workspace }}
+
+jobs:
+  check:
+    name: Install and check
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: jdx/mise-action@08ae2a091c038e1e05ec6f5115dc5c69d5a2a6b8 # v5.1.2
+        with:
+          mise_dir: ${{ env.REDEL_TOOLS }}/mise
+      - run: ./redel install
+      - run: ./redel lint
+      - run: ./redel types
+      - run: ./redel test
+      - run: ./redel build
+
+  secrets:
+    name: Secret scan
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the whole history: gitleaks scans every commit
+      - uses: jdx/mise-action@08ae2a091c038e1e05ec6f5115dc5c69d5a2a6b8 # v5.1.2
+        with:
+          mise_dir: ${{ env.REDEL_TOOLS }}/mise
+      - run: ./redel check:secrets
