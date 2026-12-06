@@ -3,7 +3,15 @@ import { curriculum } from "./content/bundled";
 import type { Curriculum } from "./content/load";
 import type { KeyValueStorage } from "./progress/store";
 import { deviceId } from "./progress/store";
-import { SETTINGS_SCREEN, SCREENS, screenFromHash, type ScreenId } from "./screens";
+import { PatternsScreen } from "./patterns/PatternsScreen";
+import { ProgressScreen } from "./progress-view/ProgressScreen";
+import {
+  SETTINGS_SCREEN,
+  SCREENS,
+  patternIdFromHash,
+  screenFromHash,
+  type ScreenId,
+} from "./screens";
 import { SettingsScreen } from "./settings/SettingsScreen";
 import { TodayScreen } from "./today/TodayScreen";
 import { useProgress, type Clock } from "./useProgress";
@@ -22,10 +30,12 @@ export function App({
   clock = systemClock,
   content = curriculum,
 }: AppProps) {
-  const [screen, setScreen] = useState<ScreenId>(() => screenFromHash(location.hash));
+  const [hash, setHash] = useState(location.hash);
+  const screen: ScreenId = screenFromHash(hash);
   useEffect(() => {
     const onHash = () => {
-      setScreen(screenFromHash(location.hash));
+      setHash(location.hash);
+      scrollTo(0, 0);
     };
     addEventListener("hashchange", onHash);
     return () => {
@@ -61,12 +71,25 @@ export function App({
             reset={handle.reset}
           />
         )}
-        {screen !== "today" && screen !== "settings" && (
-          <>
-            <h1>{current.label}</h1>
-            <p class="empty">Nothing here yet.</p>
-          </>
+        {screen === "progress" && (
+          <ProgressScreen progress={handle.progress} curriculum={content} clock={clock} />
         )}
+        {screen === "patterns" && (
+          <PatternsScreen
+            progress={handle.progress}
+            curriculum={content}
+            patternId={patternIdFromHash(hash)}
+          />
+        )}
+        {screen !== "today" &&
+          screen !== "settings" &&
+          screen !== "patterns" &&
+          screen !== "progress" && (
+            <>
+              <h1>{current.label}</h1>
+              <p class="empty">Nothing here yet.</p>
+            </>
+          )}
       </main>
       <nav class="tabs" aria-label="Main">
         {SCREENS.map((s) => (

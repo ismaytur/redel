@@ -1,0 +1,210 @@
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import type { AudioPlayer } from "../card/audio";
+import type { Curriculum } from "../content/load";
+import type { Progress } from "../progress/schema";
+import { summarisePatterns } from "./learned";
+import { buildIndex, search } from "./search";
+import { SentenceRow } from "./SentenceRow";
+import "./patterns.css";
+
+export interface PatternsScreenProps {
+  progress: Progress;
+  curriculum: Curriculum;
+  /** The pattern whose page is open, from the hash; undefined for the list. */
+  patternId?: string | undefined;
+  player?: AudioPlayer | undefined;
+}
+
+export function PatternsScreen(props: PatternsScreenProps) {
+  return props.patternId === undefined ? <PatternList {...props} /> : <PatternPage {...props} />;
+}
+
+const plural = (n: number, one: string, many: string) => `${String(n)} ${n === 1 ? one : many}`;
+
+function PatternList({ progress, curriculum, player }: PatternsScreenProps) {
+  const [query, setQuery] = useState("");
+  const input = useRef<HTMLInputElement>(null);
+  const summaries = useMemo(() => summarisePatterns(curriculum, progress), [curriculum, progress]);
+  const index = useMemo(() => buildIndex(curriculum), [curriculum]);
+  const result = useMemo(() => search(index, query), [index, query]);
+  const searching = query.trim() !== "";
+
+  // "/" jumps to the search box on a desktop keyboard, unless typing somewhere already.
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      const t = event.target;
+      const typing =
+        t instanceof HTMLInputElement ||
+        t instanceof HTMLTextAreaElement ||
+        t instanceof HTMLSelectElement;
+      if (event.key === "/" && !typing && !event.ctrlKey && !event.metaKey && !event.altKey) {
+        event.preventDefault();
+        input.current?.focus();
+      }
+    };
+    addEventListener("keydown", onKey);
+    return () => {
+      removeEventListener("keydown", onKey);
+    };
+  }, []);
+
+  return (
+    <>
+      <h1>Patterns</h1>
+      <form
+        class="search"
+        role="search"
+        onSubmit={(event) => {
+          event.preventDefault();
+        }}
+      >
+        <label for="pattern-search">Search sentences and patterns</label>
+        <input
+          id="pattern-search"
+          ref={input}
+          type="search"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck={false}
+          placeholder="kool, käin, school, in…"
+          value={query}
+          onInput={(event) => {
+            setQuery(event.currentTarget.value);
+          }}
+          onKeyDown={(event) => {
+            if (event.key === "Escape") setQuery("");
+          }}
+        />
+        <p class="search-hint">Estonian with or without ä, õ, ö, ü, or English.</p>
+      </form>
+
+      {searching ? (
+        <section aria-label="Search results" aria-live="polite">
+          {result.patterns.length === 0 && result.sentenceTotal === 0 && (
+            <p class="empty">Nothing found for “{query.trim()}”.</p>
+          )}
+          {result.patterns.length > 0 && (
+            <>
+              <h2>{plural(result.patterns.length, "pattern", "patterns")}</h2>
+              <ul class="plist">
+                {result.patterns.map((p) => (
+                  <li key={p.id}>
+                    <a class="plink" href={`#/patterns/${p.id}`}>
+                      <span class="plink-title">{p.title}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          {result.sentenceTotal > 0 && (
+            <>
+              <h2>{plural(result.sentenceTotal, "sentence", "sentences")}</h2>
+              <ul class="slist">
+                {result.sentences.map((s) => (
+                  <SentenceRow
+                    key={s.id}
+                    sentence={s}
+                    patterns={curriculum.patterns}
+                    player={player}
+                  />
+                ))}
+              </ul>
+              {result.sentenceTotal > result.sentences.length && (
+                <p class="empty">
+                  Showing the first {result.sentences.length}. Add a word to narrow it down.
+                </p>
+              )}
+            </>
+          )}
+        </section>
+      ) : summaries.length === 0 ? (
+        <p class="empty">No patterns yet.</p>
+      ) : (
+        <ol class="plist">
+          {summaries.map(({ pattern, sentenceIds, learned }) => (
+            <li key={pattern.id}>
+              <a class="plink" href={`#/patterns/${pattern.id}`}>
+                <span class="plink-title">{pattern.title}</span>
+                <span class="plink-count">
+                  {learned} of {plural(sentenceIds.length, "sentence", "sentences")} learned
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      )}
+    </>
+  );
+}
+
+function PatternPage({ progress, curriculum, patternId, player }: PatternsScreenProps) {
+  const summary = useMemo(
+    () => summarisePatterns(curriculum, progress).find((s) => s.pattern.id === patternId),
+    [curriculum, progress, patternId],
+  );
+  if (!summary) {
+    return (
+      <>
+        <a class="back" href="#/patterns">
+          ← All patterns
+        </a>
+        <h1>Patterns</h1>
+        <p class="empty">There is no such pattern.</p>
+      </>
+    );
+  }
+  const { pattern, sentenceIds, learned } = summary;
+  return (
+    <>
+      <a class="back" href="#/patterns">
+        ← All patterns
+      </a>
+      <h1>{pattern.title}</h1>
+      <p class="pattern-kind">
+        {pattern.kind === "P"
+          ? "You will be asked to produce this."
+          : "Recognised only: you read and hear it, you are not asked to write it."}
+      </p>
+      <Explanation text={pattern.explanation} />
+      <h2>
+        {plural(sentenceIds.length, "sentence", "sentences")}
+        <span class="plink-count"> · {learned} learned</span>
+      </h2>
+      {sentenceIds.length === 0 ? (
+        <p class="empty">No sentence uses it yet.</p>
+      ) : (
+        <ul class="slist">
+          {sentenceIds.map((id) => {
+            const sentence = curriculum.sentences.get(id);
+            return sentence ? (
+              <SentenceRow
+                key={id}
+                sentence={sentence}
+                patterns={curriculum.patterns}
+                player={player}
+              />
+            ) : null;
+          })}
+        </ul>
+      )}
+    </>
+  );
+}
+
+/** The explanation, with `backticks` shown as code. */
+function Explanation({ text }: { text: string }) {
+  return (
+    <p class="explanation">
+      {text.split("`").map((piece, i) =>
+        i % 2 === 1 ? (
+          <code key={i} lang="et">
+            {piece}
+          </code>
+        ) : (
+          piece
+        ),
+      )}
+    </p>
+  );
+}
