@@ -21,8 +21,8 @@ def test_the_document_gives_the_curriculums_totals() -> None:
     ladders = [lad for unit in units.values() for lad in unit["ladders"]]
     assert (len(kinds), kinds.count("P"), kinds.count("R")) == (95, 83, 12)
     assert len(units) == 12
-    assert len(ladders) == 103
-    assert sum(lad["sentences"] for lad in ladders) == 2026
+    assert len(ladders) == 123
+    assert sum(lad["sentences"] for lad in ladders) == 2550
     assert [lad["kind"] for lad in ladders].count("story") == 12
     assert sum(len(f["words"]) for u in units.values() for f in u["anchors"]) == 1239
     assert units["u01"]["length"] == {"min": 2, "max": 7}
