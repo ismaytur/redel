@@ -988,15 +988,30 @@
     },
     {
       "id": "u09-l14-s10",
-      "et": "Kevadel on ojas palju vett, mõnikord on isegi üleujutus.",
-      "en": "In spring there's a lot of water in the stream, sometimes there's even a flood.",
+      "et": "Vihmasel kevadel on ojas palju vett, mõnikord on isegi üleujutus.",
+      "en": "In a rainy spring there's a lot of water in the stream, sometimes there's even a flood.",
       "words": [
         {
-          "text": "Kevadel",
+          "text": "Vihmasel",
+          "base": "vihmane",
+          "parts": [
+            {
+              "text": "Vihmase",
+              "meaning": "rainy"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kevadel",
           "base": "kevad",
           "parts": [
             {
-              "text": "Kevade",
+              "text": "kevade",
               "meaning": "spring"
             },
             {
@@ -1223,8 +1238,8 @@
     },
     {
       "id": "u09-l14-s12",
-      "et": "Põdrad ja hirved tulevad allika juurde vett jooma.",
-      "en": "Elks and deer come to the spring to drink water.",
+      "et": "Põdrad, hirved ja metssead tulevad allika juurde vett jooma.",
+      "en": "Elks, deer and wild boars come to the spring to drink water.",
       "words": [
         {
           "text": "Põdrad",
@@ -1233,6 +1248,21 @@
             {
               "text": "Põdra",
               "meaning": "elk"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "hirved",
+          "base": "hirv",
+          "parts": [
+            {
+              "text": "hirve",
+              "meaning": "deer"
             },
             {
               "text": "d",
@@ -1252,19 +1282,24 @@
           ]
         },
         {
-          "text": "hirved",
-          "base": "hirv",
+          "text": "metssead",
+          "base": "metssiga",
           "parts": [
             {
-              "text": "hirve",
-              "meaning": "deer"
+              "text": "mets",
+              "meaning": "forest"
+            },
+            {
+              "text": "sea",
+              "meaning": "pig"
             },
             {
               "text": "d",
               "meaning": "(plural)",
               "label": ["pl"]
             }
-          ]
+          ],
+          "note": "wild boars"
         },
         {
           "text": "tulevad",
@@ -1579,8 +1614,8 @@
     },
     {
       "id": "u09-l14-s15",
-      "et": "Suvel õitsevad tiigi ääres lilled ja lendavad putukad.",
-      "en": "In summer flowers bloom and insects fly by the pond.",
+      "et": "Suvel õitsevad tiigi ääres lilled, seal lendavad putukad ja pääsukesed.",
+      "en": "In summer flowers bloom by the pond, and insects and swallows fly there.",
       "words": [
         {
           "text": "Suvel",
@@ -1654,12 +1689,12 @@
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
+          "text": "seal",
+          "base": "seal",
           "parts": [
             {
-              "text": "ja",
-              "meaning": "and"
+              "text": "seal",
+              "meaning": "there"
             }
           ]
         },
@@ -1692,9 +1727,42 @@
               "label": ["pl"]
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pääsukesed",
+          "base": "pääsuke",
+          "parts": [
+            {
+              "text": "pääsukese",
+              "meaning": "swallow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "time-l", "postpositions", "plural"]
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-where",
+        "time-l",
+        "postpositions",
+        "place-adverbs",
+        "plural"
+      ]
     },
     {
       "id": "u09-l14-s16",

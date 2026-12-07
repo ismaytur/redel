@@ -3,21 +3,49 @@
   "sentences": [
     {
       "id": "u09-l09-s01",
-      "et": "Talvel teevad lapsed õues lumememme.",
-      "en": "In winter the children make a snowman outside.",
+      "et": "Ükskõik kui külm on, teevad lapsed õues lumememme.",
+      "en": "However cold it is, the children make a snowman outside.",
       "words": [
         {
-          "text": "Talvel",
-          "base": "talv",
+          "text": "Ükskõik",
+          "base": "ükskõik",
           "parts": [
             {
-              "text": "Talve",
-              "meaning": "winter"
-            },
+              "text": "Ükskõik",
+              "meaning": "no matter",
+              "note": "ükskõik milline = whatever, no matter which"
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
             {
-              "text": "l",
-              "meaning": "in",
-              "label": ["ad"]
+              "text": "kui",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
@@ -73,7 +101,7 @@
           ]
         }
       ],
-      "patterns": ["present", "part-object", "time-l", "plural"]
+      "patterns": ["olema", "present", "part-object", "plural"]
     },
     {
       "id": "u09-l09-s02",
@@ -1291,21 +1319,61 @@
     },
     {
       "id": "u09-l09-s16",
-      "et": "Suvel on soos ja metsas palju sääski.",
-      "en": "In summer there are lots of mosquitoes in the bog and the forest.",
+      "et": "Soos kasvavad jõhvikad, seal on suvel palju sääski.",
+      "en": "Cranberries grow in the bog, and in summer there are lots of mosquitoes there.",
       "words": [
         {
-          "text": "Suvel",
-          "base": "suvi",
+          "text": "Soos",
+          "base": "soo",
           "parts": [
             {
-              "text": "Suve",
-              "meaning": "summer"
+              "text": "Soo",
+              "meaning": "bog, marsh"
             },
             {
-              "text": "l",
+              "text": "s",
               "meaning": "in",
-              "label": ["ad"]
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kasvavad",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "jõhvikad",
+          "base": "jõhvikas",
+          "parts": [
+            {
+              "text": "jõhvika",
+              "meaning": "cranberry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
             }
           ]
         },
@@ -1322,42 +1390,17 @@
           ]
         },
         {
-          "text": "soos",
-          "base": "soo",
+          "text": "suvel",
+          "base": "suvi",
           "parts": [
             {
-              "text": "soo",
-              "meaning": "bog, marsh"
+              "text": "suve",
+              "meaning": "summer"
             },
             {
-              "text": "s",
+              "text": "l",
               "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "metsas",
-          "base": "mets",
-          "parts": [
-            {
-              "text": "metsa",
-              "meaning": "forest"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
+              "label": ["ad"]
             }
           ]
         },
@@ -1389,10 +1432,10 @@
       ],
       "patterns": [
         "olema",
-        "conj-basic",
+        "present",
         "case-where",
-        "part-object",
         "time-l",
+        "place-adverbs",
         "plural",
         "part-plural"
       ]
@@ -1666,27 +1709,56 @@
     },
     {
       "id": "u09-l09-s20",
-      "et": "Pärast metsa leidsin oma jalalt puugi.",
-      "en": "After the forest I found a tick on my leg.",
+      "et": "Kui ma metsast tulin, leidsin oma jalalt puugi.",
+      "en": "When I came back from the forest, I found a tick on my leg.",
       "words": [
         {
-          "text": "Pärast",
-          "base": "pärast",
+          "text": "Kui",
+          "base": "kui",
           "parts": [
             {
-              "text": "Pärast",
-              "meaning": "after"
+              "text": "Kui",
+              "meaning": "when, if"
             }
           ]
         },
         {
-          "text": "metsa",
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "metsast",
           "base": "mets",
           "parts": [
             {
               "text": "metsa",
-              "meaning": "forest",
-              "label": ["part"]
+              "meaning": "forest"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "tulin",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
             }
           ]
         },
@@ -1742,7 +1814,7 @@
           ]
         }
       ],
-      "patterns": ["case-motion", "oma", "enne-parast", "past", "total-object"]
+      "patterns": ["pronouns", "case-motion", "oma", "past", "conj-kui", "total-object"]
     },
     {
       "id": "u09-l09-s21",

@@ -3,8 +3,8 @@
   "sentences": [
     {
       "id": "u09-l10-s01",
-      "et": "Talus on lehmad, lambad ja sead.",
-      "en": "On the farm there are cows, sheep and pigs.",
+      "et": "Talus on hobused, lehmad, lambad ja sead.",
+      "en": "On the farm there are horses, cows, sheep and pigs.",
       "words": [
         {
           "text": "Talus",
@@ -31,6 +31,21 @@
               "meaning": "is",
               "label": ["3sg"],
               "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hobused",
+          "base": "hobune",
+          "parts": [
+            {
+              "text": "hobuse",
+              "meaning": "horse"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         },
@@ -661,16 +676,41 @@
     },
     {
       "id": "u09-l10-s08",
-      "et": "Vanaema lüpsab igal hommikul lehma.",
-      "en": "Grandmother milks the cow every morning.",
+      "et": "Kui kukk laulab, lüpsab vanaema juba lehma.",
+      "en": "When the rooster crows, grandmother is already milking the cow.",
       "words": [
         {
-          "text": "Vanaema",
-          "base": "vanaema",
+          "text": "Kui",
+          "base": "kui",
           "parts": [
             {
-              "text": "Vanaema",
-              "meaning": "grandmother"
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "kukk",
+          "base": "kukk",
+          "parts": [
+            {
+              "text": "kukk",
+              "meaning": "rooster"
+            }
+          ]
+        },
+        {
+          "text": "laulab",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laula",
+              "meaning": "sing, crow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
             }
           ]
         },
@@ -690,32 +730,22 @@
           ]
         },
         {
-          "text": "igal",
-          "base": "iga",
+          "text": "vanaema",
+          "base": "vanaema",
           "parts": [
             {
-              "text": "iga",
-              "meaning": "every"
-            },
-            {
-              "text": "l",
-              "meaning": "on, at",
-              "label": ["ad"]
+              "text": "vanaema",
+              "meaning": "grandmother"
             }
           ]
         },
         {
-          "text": "hommikul",
-          "base": "hommik",
+          "text": "juba",
+          "base": "juba",
           "parts": [
             {
-              "text": "hommiku",
-              "meaning": "morning"
-            },
-            {
-              "text": "l",
-              "meaning": "in",
-              "label": ["ad"]
+              "text": "juba",
+              "meaning": "already"
             }
           ]
         },
@@ -731,7 +761,7 @@
           ]
         }
       ],
-      "patterns": ["compounds", "present", "case-where", "part-object", "time-l"]
+      "patterns": ["compounds", "present", "part-object", "conj-kui"]
     },
     {
       "id": "u09-l10-s09",
@@ -804,8 +834,8 @@
     },
     {
       "id": "u09-l10-s10",
-      "et": "Juulis teeme me talus heina.",
-      "en": "In July we make hay on the farm.",
+      "et": "Juulis niidame me talus heina.",
+      "en": "In July we mow hay on the farm.",
       "words": [
         {
           "text": "Juulis",
@@ -823,16 +853,16 @@
           ]
         },
         {
-          "text": "teeme",
-          "base": "tegema",
+          "text": "niidame",
+          "base": "niitma",
           "parts": [
             {
-              "text": "tee",
-              "meaning": "do, make"
+              "text": "niida",
+              "meaning": "mow"
             },
             {
               "text": "me",
-              "meaning": "we, let's",
+              "meaning": "we",
               "label": ["1pl"]
             }
           ]

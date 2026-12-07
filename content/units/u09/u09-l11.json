@@ -1865,8 +1865,8 @@
     },
     {
       "id": "u09-l11-s21",
-      "et": "Konn sööb kärbseid, sääski ja sipelgaid.",
-      "en": "The frog eats flies, mosquitoes and ants.",
+      "et": "Konn sööb putukaid, näiteks kärbseid, sääski ja sipelgaid.",
+      "en": "The frog eats insects, for example flies, mosquitoes and ants.",
       "words": [
         {
           "text": "Konn",
@@ -1890,6 +1890,31 @@
               "text": "b",
               "meaning": "he, she, it",
               "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "putukaid",
+          "base": "putukas",
+          "parts": [
+            {
+              "text": "putuka",
+              "meaning": "insect"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "näiteks",
+          "base": "näiteks",
+          "parts": [
+            {
+              "text": "näiteks",
+              "meaning": "for example"
             }
           ]
         },

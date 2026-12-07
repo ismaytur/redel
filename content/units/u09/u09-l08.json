@@ -148,8 +148,8 @@
     },
     {
       "id": "u09-l08-s03",
-      "et": "Kui paistab päike ja sajab vihma, tuleb vikerkaar.",
-      "en": "When the sun shines and it rains, a rainbow appears.",
+      "et": "Kui pärast hoovihma paistab päike, tuleb vikerkaar.",
+      "en": "When the sun shines after a downpour, a rainbow appears.",
       "words": [
         {
           "text": "Kui",
@@ -158,6 +158,27 @@
             {
               "text": "Kui",
               "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "hoovihma",
+          "base": "hoovihm",
+          "parts": [
+            {
+              "text": "hoovihma",
+              "meaning": "downpour",
+              "label": ["gen"]
             }
           ]
         },
@@ -187,42 +208,6 @@
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "sajab",
-          "base": "sadama",
-          "parts": [
-            {
-              "text": "saja",
-              "meaning": "fall (rain, snow)"
-            },
-            {
-              "text": "b",
-              "meaning": "it",
-              "label": ["3sg"]
-            }
-          ]
-        },
-        {
-          "text": "vihma",
-          "base": "vihm",
-          "parts": [
-            {
-              "text": "vihma",
-              "meaning": "rain",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
           "text": "tuleb",
           "base": "tulema",
           "parts": [
@@ -248,7 +233,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "conj-kui"]
+      "patterns": ["present", "enne-parast", "conj-kui"]
     },
     {
       "id": "u09-l08-s04",
@@ -1216,8 +1201,8 @@
     },
     {
       "id": "u09-l08-s16",
-      "et": "Öösel oli suur lumesadu ja tuisk.",
-      "en": "At night there was heavy snowfall and a blizzard.",
+      "et": "Öösel oli suur lumesadu ja tuisk, hommikul tuul nõrgenes.",
+      "en": "At night there was heavy snowfall and a blizzard; in the morning the wind died down.",
       "words": [
         {
           "text": "Öösel",
@@ -1287,9 +1272,49 @@
               "meaning": "blizzard"
             }
           ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "nõrgenes",
+          "base": "nõrgenema",
+          "parts": [
+            {
+              "text": "nõrgene",
+              "meaning": "weaken, die down"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "past"]
+      "patterns": ["olema", "conj-basic", "time-l", "past"]
     },
     {
       "id": "u09-l08-s17",
@@ -1472,8 +1497,8 @@
     },
     {
       "id": "u09-l08-s19",
-      "et": "Kui lumi sulab, on jõgedes palju vett.",
-      "en": "When the snow melts, there is a lot of water in the rivers.",
+      "et": "Kui lumi sulab, voolab jõgedes palju vett.",
+      "en": "When the snow melts, a lot of water flows in the rivers.",
       "words": [
         {
           "text": "Kui",
@@ -1511,14 +1536,17 @@
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "voolab",
+          "base": "voolama",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "voola",
+              "meaning": "flow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
             }
           ]
         },
@@ -1568,7 +1596,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "case-where", "conj-kui", "part-amount", "plural-cases"]
+      "patterns": ["present", "case-where", "conj-kui", "part-amount", "plural-cases"]
     },
     {
       "id": "u09-l08-s20",

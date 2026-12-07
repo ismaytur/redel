@@ -89,8 +89,8 @@
     },
     {
       "id": "u09-l05-s02",
-      "et": "Metsas on palju vanu puid.",
-      "en": "There are many old trees in the forest.",
+      "et": "Metsas on vanad puud ja pehme sammal.",
+      "en": "In the forest there are old trees and soft moss.",
       "words": [
         {
           "text": "Metsas",
@@ -120,47 +120,67 @@
           ]
         },
         {
-          "text": "palju",
-          "base": "palju",
-          "parts": [
-            {
-              "text": "palju",
-              "meaning": "much, a lot"
-            }
-          ]
-        },
-        {
-          "text": "vanu",
+          "text": "vanad",
           "base": "vana",
           "parts": [
             {
-              "text": "van",
+              "text": "vana",
               "meaning": "old"
             },
             {
-              "text": "u",
+              "text": "d",
               "meaning": "(plural)",
-              "label": ["pl", "part"]
+              "label": ["pl"]
             }
           ]
         },
         {
-          "text": "puid",
+          "text": "puud",
           "base": "puu",
           "parts": [
             {
-              "text": "pu",
+              "text": "puu",
               "meaning": "tree"
             },
             {
-              "text": "id",
-              "meaning": "(plural, object)",
-              "label": ["pl", "part"]
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pehme",
+          "base": "pehme",
+          "parts": [
+            {
+              "text": "pehme",
+              "meaning": "soft"
+            }
+          ]
+        },
+        {
+          "text": "sammal",
+          "base": "sammal",
+          "parts": [
+            {
+              "text": "sammal",
+              "meaning": "moss"
             }
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural"]
+      "patterns": ["olema", "conj-basic", "case-where", "existential", "plural"]
     },
     {
       "id": "u09-l05-s03",

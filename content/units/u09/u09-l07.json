@@ -392,8 +392,8 @@
     },
     {
       "id": "u09-l07-s06",
-      "et": "Vana paberit saab uuesti kasutada.",
-      "en": "Old paper can be used again.",
+      "et": "Vana paberit ja pudeleid saab taaskasutada.",
+      "en": "Old paper and bottles can be recycled.",
       "words": [
         {
           "text": "Vana",
@@ -421,6 +421,31 @@
           ]
         },
         {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pudeleid",
+          "base": "pudel",
+          "parts": [
+            {
+              "text": "pudele",
+              "meaning": "bottle"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
           "text": "saab",
           "base": "saama",
           "parts": [
@@ -436,22 +461,12 @@
           ]
         },
         {
-          "text": "uuesti",
-          "base": "uuesti",
+          "text": "taaskasutada",
+          "base": "taaskasutama",
           "parts": [
             {
-              "text": "uuesti",
-              "meaning": "again, anew"
-            }
-          ]
-        },
-        {
-          "text": "kasutada",
-          "base": "kasutama",
-          "parts": [
-            {
-              "text": "kasuta",
-              "meaning": "use"
+              "text": "taaskasuta",
+              "meaning": "reuse"
             },
             {
               "text": "da",
@@ -461,12 +476,12 @@
           ]
         }
       ],
-      "patterns": ["present", "part-object", "saab-da"]
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural", "saab-da"]
     },
     {
       "id": "u09-l07-s07",
-      "et": "Plastik on loodusele väga kahjulik.",
-      "en": "Plastic is very harmful to nature.",
+      "et": "Plastik saastab loodust ja merd.",
+      "en": "Plastic pollutes nature and the sea.",
       "words": [
         {
           "text": "Plastik",
@@ -479,59 +494,59 @@
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "saastab",
+          "base": "saastama",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "saasta",
+              "meaning": "pollute"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
             }
           ]
         },
         {
-          "text": "loodusele",
+          "text": "loodust",
           "base": "loodus",
           "parts": [
             {
-              "text": "looduse",
+              "text": "loodus",
               "meaning": "nature"
             },
             {
-              "text": "le",
-              "meaning": "to, for",
-              "label": ["all"]
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
             }
           ]
         },
         {
-          "text": "väga",
-          "base": "väga",
+          "text": "ja",
+          "base": "ja",
           "parts": [
             {
-              "text": "väga",
-              "meaning": "very"
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
         {
-          "text": "kahjulik",
-          "base": "kahjulik",
+          "text": "merd",
+          "base": "meri",
           "parts": [
             {
-              "text": "kahju",
-              "meaning": "harm"
-            },
-            {
-              "text": "lik",
-              "meaning": "-ful"
+              "text": "merd",
+              "meaning": "sea (object)",
+              "label": ["part"],
+              "note": "irregular: meri, merd"
             }
-          ],
-          "note": "kahjulik = harmful"
+          ]
         }
       ],
-      "patterns": ["olema", "case-motion"]
+      "patterns": ["conj-basic", "present", "part-object"]
     },
     {
       "id": "u09-l07-s08",
@@ -689,8 +704,8 @@
     },
     {
       "id": "u09-l07-s10",
-      "et": "Elekter on praegu väga kallis.",
-      "en": "Electricity is very expensive at the moment.",
+      "et": "Elekter ja kütus on praegu väga kallid.",
+      "en": "Electricity and fuel are very expensive at the moment.",
       "words": [
         {
           "text": "Elekter",
@@ -699,6 +714,26 @@
             {
               "text": "Elekter",
               "meaning": "electricity"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kütus",
+          "base": "kütus",
+          "parts": [
+            {
+              "text": "kütus",
+              "meaning": "fuel"
             }
           ]
         },
@@ -735,22 +770,27 @@
           ]
         },
         {
-          "text": "kallis",
+          "text": "kallid",
           "base": "kallis",
           "parts": [
             {
-              "text": "kallis",
+              "text": "kalli",
               "meaning": "expensive"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         }
       ],
-      "patterns": ["olema"]
+      "patterns": ["olema", "conj-basic", "plural"]
     },
     {
       "id": "u09-l07-s11",
-      "et": "Talvel on vaja palju elektrit ja energiat.",
-      "en": "In winter a lot of electricity and energy is needed.",
+      "et": "Talvel vajame palju elektrit ja energiat.",
+      "en": "In winter we need a lot of electricity and energy.",
       "words": [
         {
           "text": "Talvel",
@@ -768,24 +808,17 @@
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "vaja",
-          "base": "vaja",
+          "text": "vajame",
+          "base": "vajama",
           "parts": [
             {
               "text": "vaja",
-              "meaning": "needed"
+              "meaning": "need"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
             }
           ]
         },
@@ -840,7 +873,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "time-l", "part-amount", "vaja"]
+      "patterns": ["conj-basic", "present", "time-l", "part-amount"]
     },
     {
       "id": "u09-l07-s12",
@@ -1099,8 +1132,8 @@
     },
     {
       "id": "u09-l07-s15",
-      "et": "Puhas keskkond on meie tervisele kasulik.",
-      "en": "A clean environment is good for our health.",
+      "et": "Puhas keskkond on tervisele kasulik, reostus on kahjulik.",
+      "en": "A clean environment is good for your health, pollution is harmful.",
       "words": [
         {
           "text": "Puhas",
@@ -1135,17 +1168,6 @@
           ]
         },
         {
-          "text": "meie",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "meie",
-              "meaning": "our",
-              "label": ["pl", "gen"]
-            }
-          ]
-        },
-        {
           "text": "tervisele",
           "base": "tervis",
           "parts": [
@@ -1169,9 +1191,46 @@
               "meaning": "useful, good for you"
             }
           ]
+        },
+        {
+          "text": "reostus",
+          "base": "reostus",
+          "parts": [
+            {
+              "text": "reostus",
+              "meaning": "pollution"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kahjulik",
+          "base": "kahjulik",
+          "parts": [
+            {
+              "text": "kahju",
+              "meaning": "harm"
+            },
+            {
+              "text": "lik",
+              "meaning": "-ful"
+            }
+          ],
+          "note": "kahjulik = harmful"
         }
       ],
-      "patterns": ["olema", "genitive-pron", "case-motion"]
+      "patterns": ["olema", "case-motion"]
     },
     {
       "id": "u09-l07-s16",
