@@ -1,0 +1,2626 @@
+{
+  "id": "u08-l15",
+  "sentences": [
+    {
+      "id": "u08-l15-s01",
+      "et": "Lennujaamas rentisime auto ja sõitsime mööda kiirteed Pärnu poole.",
+      "en": "At the airport we rented a car and drove along the motorway towards Pärnu.",
+      "words": [
+        {
+          "text": "Lennujaamas",
+          "base": "lennujaam",
+          "parts": [
+            {
+              "text": "Lennujaama",
+              "meaning": "airport"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "rentisime",
+          "base": "rentima",
+          "parts": [
+            {
+              "text": "renti",
+              "meaning": "hire, rent"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "auto",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sõitsime",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "drive, travel"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "mööda",
+          "base": "mööda",
+          "parts": [
+            {
+              "text": "mööda",
+              "meaning": "along"
+            }
+          ]
+        },
+        {
+          "text": "kiirteed",
+          "base": "kiirtee",
+          "parts": [
+            {
+              "text": "kiir",
+              "meaning": "fast"
+            },
+            {
+              "text": "tee",
+              "meaning": "road"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ],
+          "note": "mööda kiirteed = along the motorway"
+        },
+        {
+          "text": "Pärnu",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "poole",
+          "base": "poole",
+          "parts": [
+            {
+              "text": "poole",
+              "meaning": "towards"
+            }
+          ],
+          "note": "põhja poole = towards the north"
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "postpositions",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u08-l15-s02",
+      "et": "Kiirteel oli pikk ummik, sest seal oli teetöö.",
+      "en": "There was a long traffic jam on the motorway, because there were roadworks there.",
+      "words": [
+        {
+          "text": "Kiirteel",
+          "base": "kiirtee",
+          "parts": [
+            {
+              "text": "Kiir",
+              "meaning": "fast"
+            },
+            {
+              "text": "tee",
+              "meaning": "road"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "ummik",
+          "base": "ummik",
+          "parts": [
+            {
+              "text": "ummik",
+              "meaning": "traffic jam"
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "teetöö",
+          "base": "teetöö",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "road"
+            },
+            {
+              "text": "töö",
+              "meaning": "work"
+            }
+          ],
+          "note": "teetöö = roadworks"
+        }
+      ],
+      "patterns": ["olema", "case-where", "place-adverbs", "sest", "past"]
+    },
+    {
+      "id": "u08-l15-s03",
+      "et": "Liiklus oli väga aeglane ja me tegime ümbersõidu.",
+      "en": "The traffic was very slow and we took a detour.",
+      "words": [
+        {
+          "text": "Liiklus",
+          "base": "liiklus",
+          "parts": [
+            {
+              "text": "Liiklus",
+              "meaning": "traffic"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "aeglane",
+          "base": "aeglane",
+          "parts": [
+            {
+              "text": "aeglane",
+              "meaning": "slow"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tegime",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teg",
+              "meaning": "do, make"
+            },
+            {
+              "text": "ime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "ümbersõidu",
+          "base": "ümbersõit",
+          "parts": [
+            {
+              "text": "ümbersõidu",
+              "meaning": "detour (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "past", "total-object"]
+    },
+    {
+      "id": "u08-l15-s04",
+      "et": "Ümbersõidul läks rendiauto rehv katki.",
+      "en": "On the detour a tyre of the hire car broke.",
+      "words": [
+        {
+          "text": "Ümbersõidul",
+          "base": "ümbersõit",
+          "parts": [
+            {
+              "text": "Ümber",
+              "meaning": "around"
+            },
+            {
+              "text": "sõidu",
+              "meaning": "drive"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "läks",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läks",
+              "meaning": "went",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of minema"
+            }
+          ]
+        },
+        {
+          "text": "rendiauto",
+          "base": "rendiauto",
+          "parts": [
+            {
+              "text": "rendi",
+              "meaning": "hire"
+            },
+            {
+              "text": "auto",
+              "meaning": "car"
+            }
+          ]
+        },
+        {
+          "text": "rehv",
+          "base": "rehv",
+          "parts": [
+            {
+              "text": "rehv",
+              "meaning": "tyre"
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "past"]
+    },
+    {
+      "id": "u08-l15-s05",
+      "et": "Tanklas töötas mehaanik, rehvi vahetamine võttis pool tundi.",
+      "en": "A mechanic worked at the petrol station; changing the tyre took half an hour.",
+      "words": [
+        {
+          "text": "Tanklas",
+          "base": "tankla",
+          "parts": [
+            {
+              "text": "Tankla",
+              "meaning": "petrol station"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "töötas",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mehaanik",
+          "base": "mehaanik",
+          "parts": [
+            {
+              "text": "mehaanik",
+              "meaning": "mechanic"
+            }
+          ]
+        },
+        {
+          "text": "rehvi",
+          "base": "rehv",
+          "parts": [
+            {
+              "text": "rehvi",
+              "meaning": "tyre",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vahetamine",
+          "base": "vahetamine",
+          "parts": [
+            {
+              "text": "vaheta",
+              "meaning": "change"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "võttis",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võtt",
+              "meaning": "take"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pool",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "pool",
+              "meaning": "half"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "part-object", "mine-noun", "past"]
+    },
+    {
+      "id": "u08-l15-s06",
+      "et": "Järgmisel hommikul oli rendiauto aku tühi.",
+      "en": "The next morning the hire car's battery was flat.",
+      "words": [
+        {
+          "text": "Järgmisel",
+          "base": "järgmine",
+          "parts": [
+            {
+              "text": "Järgmise",
+              "meaning": "next"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "rendiauto",
+          "base": "rendiauto",
+          "parts": [
+            {
+              "text": "rendi",
+              "meaning": "hire"
+            },
+            {
+              "text": "auto",
+              "meaning": "car"
+            }
+          ]
+        },
+        {
+          "text": "aku",
+          "base": "aku",
+          "parts": [
+            {
+              "text": "aku",
+              "meaning": "battery (of a car)"
+            }
+          ]
+        },
+        {
+          "text": "tühi",
+          "base": "tühi",
+          "parts": [
+            {
+              "text": "tühi",
+              "meaning": "empty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "time-l", "past"]
+    },
+    {
+      "id": "u08-l15-s07",
+      "et": "Mehaanik ütles, et aku on vana ja tuleb vahetada.",
+      "en": "The mechanic said that the battery is old and has to be changed.",
+      "words": [
+        {
+          "text": "Mehaanik",
+          "base": "mehaanik",
+          "parts": [
+            {
+              "text": "Mehaanik",
+              "meaning": "mechanic"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "aku",
+          "base": "aku",
+          "parts": [
+            {
+              "text": "aku",
+              "meaning": "battery (of a car)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "vahetada",
+          "base": "vahetama",
+          "parts": [
+            {
+              "text": "vaheta",
+              "meaning": "change"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "past", "conj-et", "tuleb"]
+    },
+    {
+      "id": "u08-l15-s08",
+      "et": "Mehaanik vahetas aku, uus aku maksis sada eurot.",
+      "en": "The mechanic changed the battery; the new battery cost a hundred euros.",
+      "words": [
+        {
+          "text": "Mehaanik",
+          "base": "mehaanik",
+          "parts": [
+            {
+              "text": "Mehaanik",
+              "meaning": "mechanic"
+            }
+          ]
+        },
+        {
+          "text": "vahetas",
+          "base": "vahetama",
+          "parts": [
+            {
+              "text": "vaheta",
+              "meaning": "change"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "aku",
+          "base": "aku",
+          "parts": [
+            {
+              "text": "aku",
+              "meaning": "battery (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "aku",
+          "base": "aku",
+          "parts": [
+            {
+              "text": "aku",
+              "meaning": "battery (of a car)"
+            }
+          ]
+        },
+        {
+          "text": "maksis",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "cost"
+            },
+            {
+              "text": "is",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sada",
+          "base": "sada",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "hundred"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["numbers", "part-number", "past", "total-object"]
+    },
+    {
+      "id": "u08-l15-s09",
+      "et": "Kiiruspiirang oli viiskümmend, me sõitsime liiga kiiresti ja saime trahvi.",
+      "en": "The speed limit was fifty, we drove too fast and got a fine.",
+      "words": [
+        {
+          "text": "Kiiruspiirang",
+          "base": "kiiruspiirang",
+          "parts": [
+            {
+              "text": "Kiirus",
+              "meaning": "speed"
+            },
+            {
+              "text": "piirang",
+              "meaning": "limit"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "viiskümmend",
+          "base": "viiskümmend",
+          "parts": [
+            {
+              "text": "viiskümmend",
+              "meaning": "fifty"
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "sõitsime",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "drive, travel"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "saime",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get"
+            },
+            {
+              "text": "ime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "trahvi",
+          "base": "trahv",
+          "parts": [
+            {
+              "text": "trahvi",
+              "meaning": "fine (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-basic",
+        "part-object",
+        "numbers",
+        "adverbs",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u08-l15-s10",
+      "et": "Rooli taga istus minu sõber, ta ei osanud parkida.",
+      "en": "My friend sat at the wheel; he couldn't park.",
+      "words": [
+        {
+          "text": "Rooli",
+          "base": "rool",
+          "parts": [
+            {
+              "text": "Rooli",
+              "meaning": "steering wheel",
+              "label": ["gen"]
+            }
+          ],
+          "note": "rooli taga = at the wheel"
+        },
+        {
+          "text": "taga",
+          "base": "taga",
+          "parts": [
+            {
+              "text": "taga",
+              "meaning": "behind"
+            }
+          ]
+        },
+        {
+          "text": "istus",
+          "base": "istuma",
+          "parts": [
+            {
+              "text": "istu",
+              "meaning": "sit"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "osanud",
+          "base": "oskama",
+          "parts": [
+            {
+              "text": "osanud",
+              "meaning": "could, knew how (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of oskama"
+            }
+          ]
+        },
+        {
+          "text": "parkida",
+          "base": "parkima",
+          "parts": [
+            {
+              "text": "parki",
+              "meaning": "park"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "postpositions", "da-inf", "past", "neg-past"]
+    },
+    {
+      "id": "u08-l15-s11",
+      "et": "Rong hilines, ümberistumiseks oli ainult viis minutit.",
+      "en": "The train was late; there were only five minutes for the change.",
+      "words": [
+        {
+          "text": "Rong",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "Rong",
+              "meaning": "train"
+            }
+          ]
+        },
+        {
+          "text": "hilines",
+          "base": "hilinema",
+          "parts": [
+            {
+              "text": "hiline",
+              "meaning": "be late"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ümberistumiseks",
+          "base": "ümberistumine",
+          "parts": [
+            {
+              "text": "ümber",
+              "meaning": "over, across"
+            },
+            {
+              "text": "istumise",
+              "meaning": "sitting, changing"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ],
+          "note": "ümberistumine = change (of trains)"
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "minutit",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "part-number", "mine-noun", "past", "ks-for"]
+    },
+    {
+      "id": "u08-l15-s12",
+      "et": "Tapal on ümberistumine, sealt läheb rong ida poole, Narvasse.",
+      "en": "At Tapa you change trains; from there a train goes east, to Narva.",
+      "words": [
+        {
+          "text": "Tapal",
+          "base": "Tapa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tapa",
+              "meaning": "Tapa"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ümberistumine",
+          "base": "ümberistumine",
+          "parts": [
+            {
+              "text": "ümber",
+              "meaning": "over, across"
+            },
+            {
+              "text": "istumine",
+              "meaning": "sitting"
+            }
+          ],
+          "note": "ümberistumine = change (of trains, planes)"
+        },
+        {
+          "text": "sealt",
+          "base": "sealt",
+          "parts": [
+            {
+              "text": "sealt",
+              "meaning": "from there"
+            }
+          ]
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "rong",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rong",
+              "meaning": "train"
+            }
+          ]
+        },
+        {
+          "text": "ida",
+          "base": "ida",
+          "parts": [
+            {
+              "text": "ida",
+              "meaning": "east",
+              "label": ["gen"]
+            }
+          ],
+          "note": "ida poole = towards the east"
+        },
+        {
+          "text": "poole",
+          "base": "poole",
+          "parts": [
+            {
+              "text": "poole",
+              "meaning": "towards"
+            }
+          ],
+          "note": "põhja poole = towards the north"
+        },
+        {
+          "text": "Narvasse",
+          "base": "Narva",
+          "name": true,
+          "parts": [
+            {
+              "text": "Narva",
+              "meaning": "Narva"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "present",
+        "case-where",
+        "case-motion",
+        "postpositions",
+        "place-adverbs",
+        "mine-noun",
+        "place-names"
+      ]
+    },
+    {
+      "id": "u08-l15-s13",
+      "et": "Konduktor ütles, et meie vagun on rongi lõpus.",
+      "en": "The conductor said that our carriage is at the end of the train.",
+      "words": [
+        {
+          "text": "Konduktor",
+          "base": "konduktor",
+          "parts": [
+            {
+              "text": "Konduktor",
+              "meaning": "conductor"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "vagun",
+          "base": "vagun",
+          "parts": [
+            {
+              "text": "vagun",
+              "meaning": "carriage"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "rongi",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lõpus",
+          "base": "lõpp",
+          "parts": [
+            {
+              "text": "lõpu",
+              "meaning": "end"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "past", "conj-et"]
+    },
+    {
+      "id": "u08-l15-s14",
+      "et": "Magamisvagunis ei olnud enam vabu kohti.",
+      "en": "There were no free places left in the sleeping car.",
+      "words": [
+        {
+          "text": "Magamisvagunis",
+          "base": "magamisvagun",
+          "parts": [
+            {
+              "text": "Magamis",
+              "meaning": "sleeping"
+            },
+            {
+              "text": "vaguni",
+              "meaning": "carriage"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "enam",
+          "base": "enam",
+          "parts": [
+            {
+              "text": "enam",
+              "meaning": "any more, left"
+            }
+          ]
+        },
+        {
+          "text": "vabu",
+          "base": "vaba",
+          "parts": [
+            {
+              "text": "vab",
+              "meaning": "free"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "kohti",
+          "base": "koht",
+          "parts": [
+            {
+              "text": "koht",
+              "meaning": "place"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-neg", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l15-s15",
+      "et": "Otselendu ei olnud, ümberistumine oli Riias.",
+      "en": "There was no direct flight, the change was in Riga.",
+      "words": [
+        {
+          "text": "Otselendu",
+          "base": "otselend",
+          "parts": [
+            {
+              "text": "Otselendu",
+              "meaning": "direct flight (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "ümberistumine",
+          "base": "ümberistumine",
+          "parts": [
+            {
+              "text": "ümber",
+              "meaning": "over, across"
+            },
+            {
+              "text": "istumine",
+              "meaning": "sitting"
+            }
+          ],
+          "note": "ümberistumine = change (of trains, planes)"
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Riias",
+          "base": "Riia",
+          "name": true,
+          "parts": [
+            {
+              "text": "Riia",
+              "meaning": "Riga"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-neg", "mine-noun", "past"]
+    },
+    {
+      "id": "u08-l15-s16",
+      "et": "Lennufirma kaotas Riias minu kohvri.",
+      "en": "The airline lost my suitcase in Riga.",
+      "words": [
+        {
+          "text": "Lennufirma",
+          "base": "lennufirma",
+          "parts": [
+            {
+              "text": "Lennu",
+              "meaning": "flight"
+            },
+            {
+              "text": "firma",
+              "meaning": "company"
+            }
+          ]
+        },
+        {
+          "text": "kaotas",
+          "base": "kaotama",
+          "parts": [
+            {
+              "text": "kaota",
+              "meaning": "lose"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Riias",
+          "base": "Riia",
+          "name": true,
+          "parts": [
+            {
+              "text": "Riia",
+              "meaning": "Riga"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kohvri",
+          "base": "kohver",
+          "parts": [
+            {
+              "text": "kohvri",
+              "meaning": "suitcase (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "case-where", "past", "total-object"]
+    },
+    {
+      "id": "u08-l15-s17",
+      "et": "Kohver kadus, aga see tuli kaks päeva hiljem hotelli.",
+      "en": "The suitcase disappeared, but it came to the hotel two days later.",
+      "words": [
+        {
+          "text": "Kohver",
+          "base": "kohver",
+          "parts": [
+            {
+              "text": "Kohver",
+              "meaning": "suitcase"
+            }
+          ]
+        },
+        {
+          "text": "kadus",
+          "base": "kaduma",
+          "parts": [
+            {
+              "text": "kadu",
+              "meaning": "disappear"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "tuli",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "päeva",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "hiljem",
+          "base": "hiljem",
+          "parts": [
+            {
+              "text": "hiljem",
+              "meaning": "later"
+            }
+          ]
+        },
+        {
+          "text": "hotelli",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "hotelli",
+              "meaning": "to the hotel",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "numbers", "part-number", "short-illative", "past"]
+    },
+    {
+      "id": "u08-l15-s18",
+      "et": "Ma ei leidnud pardakaarti, see kadus lennujaamas.",
+      "en": "I couldn't find my boarding pass, it disappeared at the airport.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "leidnud",
+          "base": "leidma",
+          "parts": [
+            {
+              "text": "leid",
+              "meaning": "find"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "pardakaarti",
+          "base": "pardakaart",
+          "parts": [
+            {
+              "text": "pardakaarti",
+              "meaning": "boarding pass (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "kadus",
+          "base": "kaduma",
+          "parts": [
+            {
+              "text": "kadu",
+              "meaning": "disappear"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lennujaamas",
+          "base": "lennujaam",
+          "parts": [
+            {
+              "text": "lennujaama",
+              "meaning": "airport"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "part-neg", "past", "neg-past"]
+    },
+    {
+      "id": "u08-l15-s19",
+      "et": "Turul varastas varas minu rahakoti ja passi.",
+      "en": "At the market a thief stole my wallet and passport.",
+      "words": [
+        {
+          "text": "Turul",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "Turu",
+              "meaning": "market"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "varastas",
+          "base": "varastama",
+          "parts": [
+            {
+              "text": "varasta",
+              "meaning": "steal"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "varas",
+          "base": "varas",
+          "parts": [
+            {
+              "text": "varas",
+              "meaning": "thief"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "rahakoti",
+          "base": "rahakott",
+          "parts": [
+            {
+              "text": "rahakoti",
+              "meaning": "wallet, purse (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "passi",
+          "base": "pass",
+          "parts": [
+            {
+              "text": "passi",
+              "meaning": "passport (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "conj-basic", "case-where", "past", "total-object"]
+    },
+    {
+      "id": "u08-l15-s20",
+      "et": "Varas jooksis kiiresti ära, ma ei näinud teda.",
+      "en": "The thief ran away fast, I didn't see him.",
+      "words": [
+        {
+          "text": "Varas",
+          "base": "varas",
+          "parts": [
+            {
+              "text": "Varas",
+              "meaning": "thief"
+            }
+          ]
+        },
+        {
+          "text": "jooksis",
+          "base": "jooksma",
+          "parts": [
+            {
+              "text": "jooks",
+              "meaning": "run"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "away"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "näinud",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näinud",
+              "meaning": "seen (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of nägema"
+            }
+          ]
+        },
+        {
+          "text": "teda",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "teda",
+              "meaning": "him, her",
+              "label": ["part"],
+              "note": "partitive of tema"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "part-neg",
+        "particle-verbs",
+        "adverbs",
+        "pron-cases",
+        "past",
+        "neg-past"
+      ]
+    },
+    {
+      "id": "u08-l15-s21",
+      "et": "Varas ei varastanud telefoni, see oli minu taskus.",
+      "en": "The thief didn't steal my phone, it was in my pocket.",
+      "words": [
+        {
+          "text": "Varas",
+          "base": "varas",
+          "parts": [
+            {
+              "text": "Varas",
+              "meaning": "thief"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "varastanud",
+          "base": "varastama",
+          "parts": [
+            {
+              "text": "varasta",
+              "meaning": "steal"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "telefoni",
+          "base": "telefon",
+          "parts": [
+            {
+              "text": "telefoni",
+              "meaning": "phone",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "taskus",
+          "base": "tasku",
+          "parts": [
+            {
+              "text": "tasku",
+              "meaning": "pocket"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "part-neg", "past", "neg-past"]
+    },
+    {
+      "id": "u08-l15-s22",
+      "et": "Pass kadus koos rahakotiga, mida ma nüüd teen?",
+      "en": "My passport disappeared together with my wallet; what do I do now?",
+      "words": [
+        {
+          "text": "Pass",
+          "base": "pass",
+          "parts": [
+            {
+              "text": "Pass",
+              "meaning": "passport"
+            }
+          ]
+        },
+        {
+          "text": "kadus",
+          "base": "kaduma",
+          "parts": [
+            {
+              "text": "kadu",
+              "meaning": "disappear"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "koos",
+          "base": "koos",
+          "parts": [
+            {
+              "text": "koos",
+              "meaning": "together"
+            }
+          ]
+        },
+        {
+          "text": "rahakotiga",
+          "base": "rahakott",
+          "parts": [
+            {
+              "text": "rahakoti",
+              "meaning": "wallet"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mi",
+              "meaning": "what"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "nüüd",
+          "base": "nüüd",
+          "parts": [
+            {
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "teen",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "q-cases", "ga", "past"]
+    },
+    {
+      "id": "u08-l15-s23",
+      "et": "Järgmisel päeval läksime kohe Eesti saatkonda.",
+      "en": "The next day we went straight to the Estonian embassy.",
+      "words": [
+        {
+          "text": "Järgmisel",
+          "base": "järgmine",
+          "parts": [
+            {
+              "text": "Järgmise",
+              "meaning": "next"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "päeval",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "läksime",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läksime",
+              "meaning": "went, we",
+              "label": ["past", "1pl"],
+              "note": "irregular: past of minema"
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonian",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "saatkonda",
+          "base": "saatkond",
+          "parts": [
+            {
+              "text": "saatkonda",
+              "meaning": "to the embassy",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "time-l", "short-illative", "past"]
+    },
+    {
+      "id": "u08-l15-s24",
+      "et": "Saatkonnas sain uue dokumendi, et kodumaale tagasi sõita.",
+      "en": "At the embassy I got a new document to travel back to my home country.",
+      "words": [
+        {
+          "text": "Saatkonnas",
+          "base": "saatkond",
+          "parts": [
+            {
+              "text": "Saatkonna",
+              "meaning": "embassy"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "sain",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "dokumendi",
+          "base": "dokument",
+          "parts": [
+            {
+              "text": "dokumendi",
+              "meaning": "document (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "(in order) to"
+            }
+          ]
+        },
+        {
+          "text": "kodumaale",
+          "base": "kodumaa",
+          "parts": [
+            {
+              "text": "kodumaa",
+              "meaning": "home country"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        },
+        {
+          "text": "sõita",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "travel, go"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "case-where",
+        "case-motion",
+        "particle-verbs",
+        "da-inf",
+        "past",
+        "conj-et",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u08-l15-s25",
+      "et": "Saatkonnas ütles üks naine, et turul varastavad vargad tihti.",
+      "en": "At the embassy a woman said that thieves often steal at the market.",
+      "words": [
+        {
+          "text": "Saatkonnas",
+          "base": "saatkond",
+          "parts": [
+            {
+              "text": "Saatkonna",
+              "meaning": "embassy"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "naine",
+          "base": "naine",
+          "parts": [
+            {
+              "text": "naine",
+              "meaning": "woman, wife"
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "turul",
+          "base": "turg",
+          "parts": [
+            {
+              "text": "turu",
+              "meaning": "market"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "varastavad",
+          "base": "varastama",
+          "parts": [
+            {
+              "text": "varasta",
+              "meaning": "steal"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "vargad",
+          "base": "varas",
+          "parts": [
+            {
+              "text": "varga",
+              "meaning": "thief"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tihti",
+          "base": "tihti",
+          "parts": [
+            {
+              "text": "tihti",
+              "meaning": "often"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "plural", "past", "conj-et"]
+    }
+  ]
+}
