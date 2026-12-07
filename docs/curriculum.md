@@ -19,7 +19,8 @@ lessons 1-3 in `docs/reference/early-lessons/`, which become the start of unit 1
 - **P and R.** Every pattern is marked **P** (produce: the learner says and writes it; its
   sentences can be asked in Recall, from the English) or **R** (recognise only: met in reading and
   listening). A sentence that uses any R pattern is never asked in Recall; it stays in Read and
-  Listen. So does a sentence of more than 7 words: production is a core of short sentences. For P patterns the learner produces the common forms; rarer forms of the same pattern
+  Listen. So does a sentence of more than 7 words: production is a core of short
+  sentences. For P patterns the learner produces the common forms; rarer forms of the same pattern
   are met, not drilled.
 - **One topic, one grammar step per unit.** Each unit follows one exam topic and adds the grammar
   that topic needs most. Grammar runs from the present tense and place cases (units 1-2) through

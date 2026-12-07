@@ -74,6 +74,6 @@ progress back; reset on every device, or this one then the other.
 `content/bundled.ts` reads every ladder file (`content/units/*/u??-l??.json`) and
 `content/patterns.json` at build time; `content/load.ts` validates them with the content format
 and gives the curriculum: sentences by id, the scheduler's view of them in curriculum order (a
-sentence's place comes from its id; one using a recognise-only pattern is marked), and the
-patterns. `/audio/` serves `content/audio/` in the dev server and is copied into the build
-(`vite.config.ts`).
+sentence's place comes from its id; one that stops at Listen, over 7 words or with a
+recognise-only pattern, is marked), and the patterns. `/audio/` serves `content/audio/` in the dev
+server and is copied into the build (`vite.config.ts`).

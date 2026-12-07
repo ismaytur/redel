@@ -33,9 +33,9 @@ Listen, not to the start: a mis-said word does not undo the climb.
 **Mode follows strength.** Boxes 0-1 are shown in **Read** (text, audio, parts), boxes 2-3 in
 **Listen** (audio first), box 4 and up in **Recall** (English shown, produce the Estonian). Recall is
 only for sentences of up to 7 words (as split into `words`) with no recognise-only (R) pattern
-(`docs/curriculum.md`, section 4). The others stop at Listen: from box 2 up they climb boxes there,
-and a stored schedule in a Recall box keeps its box and due date. Answering Good every time, a sentence is first shown in Listen
-on day 4 and in Recall on day 27.
+(`docs/curriculum.md`, section 4). The others stop at Listen: from box 2 up they climb boxes
+there, and a stored schedule in a Recall box keeps its box and due date. Answering Good every
+time, a sentence is first shown in Listen on day 4 and in Recall on day 27.
 
 **Days are local dates.** A day ends at the learner's midnight. Due dates are calendar dates
 (`YYYY-MM-DD`), counted from the local day of the review, so daylight-saving changes and late
@@ -49,8 +49,8 @@ evenings never shift them.
    against it.
 
 **In a session**, Again puts the sentence back three cards later (or last, if fewer remain),
-shown in Read, or in Listen after a missed Recall; Good and Easy take it out of the session. The exam task that joins Today near the
-exam date belongs to the exam lab.
+shown in Read, or in Listen after a missed Recall; Good and Easy take it out of the session. The
+exam task that joins Today near the exam date belongs to the exam lab.
 
 ## Stored progress
 

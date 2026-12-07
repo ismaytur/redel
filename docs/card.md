@@ -20,7 +20,8 @@ is given a sentence and a mode, and reports an answer.
 - Give each card a `key` of its own (sentence and mode); the card also keys itself, so a new
   sentence or mode always starts fresh (nothing open, nothing typed).
 - **The card never changes the mode.** The scheduler holds which sentences stop at Listen
-  (over 7 words, or with a recognise-only pattern) (`docs/progress.md`); the card shows what it is given.
+  (over 7 words, or with a recognise-only pattern; `docs/progress.md`); the card shows what it is
+  given.
 - `recorder` (default: the browser's microphone) is the same kind of interface for Speak.
 - `onGrade` and `onFlag` are the only outputs. Saving progress (`recordAnswer`, `flagSentence`)
   and moving to the next card are the host's.
