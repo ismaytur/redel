@@ -10,9 +10,10 @@ everything ships finished: content, tests, docs.
 - `content/`: the curriculum, units, ladders and patterns, as data. `content/audio/`:
   the generated audio.
 - `tools/`: the content check (Python, EstNLTK) and the audio generator.
-- `exam-materials/harno/`: the official sample tasks and recordings.
+- `exam-materials/harno/`: the official sample tasks and recordings. Local only, never
+  committed (gitignored).
 - `docs/`: how things are now. `docs/reference/`: the learner's early lessons and study plan, read
-  only.
+  only. Local only, never committed (gitignored).
 - `mise.toml` and `./redel`: every command.
 
 ## Hard rules
@@ -21,8 +22,9 @@ everything ships finished: content, tests, docs.
   reading files) stay outside. A script worth running twice becomes a task.
 - No personal data in the repository or in logs: no learner progress, no recordings of the
   learner, no `.env`. Progress lives in the learner's browser only.
-- The repository is private and the Harno materials stay in it; they are never deployed. The app
-  is a public static site with nothing personal in it.
+- The repository is public. The Harno materials and `docs/reference/` stay on the organiser's
+  machine only: never committed, never deployed. The app is a public static site with nothing
+  personal in it.
 - Content is data validated by `./redel content:check`. Nothing ships that fails it.
 
 ## Content rules

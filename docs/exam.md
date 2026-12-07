@@ -1,8 +1,8 @@
 # The B1 exam (eesti keele B1-taseme tasemeeksam)
 
 Run by Haridus- ja Noorteamet (Harno). Free, retakes allowed. Facts checked against Harno's B1
-exam specification, its examinee information sheet and its 2025 statistics; the PDFs are in
-`exam-materials/harno/`.
+exam specification, its examinee information sheet and its 2025 statistics; the PDFs are kept
+locally in `exam-materials/harno/`, outside the repository (Harno's own site has them).
 
 ## Pass rule
 - 100 points: four parts of 25 each. **Pass: at least 60 in total, and no part at 0.**

@@ -87,5 +87,5 @@ content to B1 ships inside it.
   sentence can still slip through, which is why sentences can be flagged.
 - **Synthetic audio.** TartuNLP voices are clear but not human. The real Harno recordings in
   `exam-materials/harno/` keep the ear tuned to real speech.
-- **Harno materials** are official sample tasks, kept in this private repository and never served
-  publicly.
+- **Harno materials** are official sample tasks, kept only on the organiser's machine (gitignored),
+  never committed or served publicly.
