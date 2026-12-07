@@ -1,0 +1,2184 @@
+{
+  "id": "u08-l09",
+  "sentences": [
+    {
+      "id": "u08-l09-s01",
+      "et": "Rong Tartusse väljub kolmandalt perroonilt.",
+      "en": "The train to Tartu leaves from platform three.",
+      "words": [
+        {
+          "text": "Rong",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "Rong",
+              "meaning": "train"
+            }
+          ]
+        },
+        {
+          "text": "Tartusse",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "väljub",
+          "base": "väljuma",
+          "parts": [
+            {
+              "text": "välju",
+              "meaning": "leave, depart"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kolmandalt",
+          "base": "kolmas",
+          "parts": [
+            {
+              "text": "kolmanda",
+              "meaning": "third"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "perroonilt",
+          "base": "perroon",
+          "parts": [
+            {
+              "text": "perrooni",
+              "meaning": "platform"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "ordinals"]
+    },
+    {
+      "id": "u08-l09-s02",
+      "et": "Kiirrong Tartusse väljub teiselt perroonilt.",
+      "en": "The express train to Tartu leaves from platform two.",
+      "words": [
+        {
+          "text": "Kiirrong",
+          "base": "kiirrong",
+          "parts": [
+            {
+              "text": "Kiir",
+              "meaning": "fast"
+            },
+            {
+              "text": "rong",
+              "meaning": "train"
+            }
+          ]
+        },
+        {
+          "text": "Tartusse",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "väljub",
+          "base": "väljuma",
+          "parts": [
+            {
+              "text": "välju",
+              "meaning": "leave, depart"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "teiselt",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teise",
+              "meaning": "second"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "perroonilt",
+          "base": "perroon",
+          "parts": [
+            {
+              "text": "perrooni",
+              "meaning": "platform"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "ordinals"]
+    },
+    {
+      "id": "u08-l09-s03",
+      "et": "Kiirrongiga saab Tartusse kahe tunniga.",
+      "en": "By express train you can get to Tartu in two hours.",
+      "words": [
+        {
+          "text": "Kiirrongiga",
+          "base": "kiirrong",
+          "parts": [
+            {
+              "text": "Kiir",
+              "meaning": "fast"
+            },
+            {
+              "text": "rongi",
+              "meaning": "train"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tartusse",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "kahe",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tunniga",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tunni",
+              "meaning": "hour"
+            },
+            {
+              "text": "ga",
+              "meaning": "in (it takes)",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "numbers", "ga", "time-phrases", "saab-da"]
+    },
+    {
+      "id": "u08-l09-s04",
+      "et": "Sellel rongil on kuus vagunit.",
+      "en": "This train has six carriages.",
+      "words": [
+        {
+          "text": "Sellel",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "rongil",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kuus",
+          "base": "kuus",
+          "parts": [
+            {
+              "text": "kuus",
+              "meaning": "six"
+            }
+          ]
+        },
+        {
+          "text": "vagunit",
+          "base": "vagun",
+          "parts": [
+            {
+              "text": "vaguni",
+              "meaning": "carriage"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "numbers", "part-number", "demonstratives"]
+    },
+    {
+      "id": "u08-l09-s05",
+      "et": "Minu istekoht on neljandas vagunis akna juures.",
+      "en": "My seat is in the fourth carriage, by the window.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "istekoht",
+          "base": "istekoht",
+          "parts": [
+            {
+              "text": "iste",
+              "meaning": "seat"
+            },
+            {
+              "text": "koht",
+              "meaning": "place"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "neljandas",
+          "base": "neljas",
+          "parts": [
+            {
+              "text": "neljanda",
+              "meaning": "fourth"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vagunis",
+          "base": "vagun",
+          "parts": [
+            {
+              "text": "vaguni",
+              "meaning": "carriage"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "akna",
+          "base": "aken",
+          "parts": [
+            {
+              "text": "akna",
+              "meaning": "window",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "postpositions", "ordinals"]
+    },
+    {
+      "id": "u08-l09-s06",
+      "et": "Pikal sõidul magan ma magamisvagunis.",
+      "en": "On a long journey I sleep in the sleeping car.",
+      "words": [
+        {
+          "text": "Pikal",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "Pika",
+              "meaning": "long"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "sõidul",
+          "base": "sõit",
+          "parts": [
+            {
+              "text": "sõidu",
+              "meaning": "journey"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "magan",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "magamisvagunis",
+          "base": "magamisvagun",
+          "parts": [
+            {
+              "text": "magamis",
+              "meaning": "sleeping"
+            },
+            {
+              "text": "vaguni",
+              "meaning": "carriage"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where"]
+    },
+    {
+      "id": "u08-l09-s07",
+      "et": "Magamisvagunis on voodid, mitte istekohad.",
+      "en": "In the sleeping car there are beds, not seats.",
+      "words": [
+        {
+          "text": "Magamisvagunis",
+          "base": "magamisvagun",
+          "parts": [
+            {
+              "text": "Magamis",
+              "meaning": "sleeping"
+            },
+            {
+              "text": "vaguni",
+              "meaning": "carriage"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "voodid",
+          "base": "voodi",
+          "parts": [
+            {
+              "text": "voodi",
+              "meaning": "bed"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "istekohad",
+          "base": "istekoht",
+          "parts": [
+            {
+              "text": "iste",
+              "meaning": "seat"
+            },
+            {
+              "text": "koha",
+              "meaning": "place"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural"]
+    },
+    {
+      "id": "u08-l09-s08",
+      "et": "Pileteid saab osta ka piletiautomaadist.",
+      "en": "You can also buy tickets from the ticket machine.",
+      "words": [
+        {
+          "text": "Pileteid",
+          "base": "pilet",
+          "parts": [
+            {
+              "text": "Pilete",
+              "meaning": "ticket"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "osta",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "piletiautomaadist",
+          "base": "piletiautomaat",
+          "parts": [
+            {
+              "text": "pileti",
+              "meaning": "ticket"
+            },
+            {
+              "text": "automaadi",
+              "meaning": "machine"
+            },
+            {
+              "text": "st",
+              "meaning": "out of, from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "saab-da"
+      ]
+    },
+    {
+      "id": "u08-l09-s09",
+      "et": "Piletiautomaat on ootesaalis, ukse kõrval.",
+      "en": "The ticket machine is in the waiting room, next to the door.",
+      "words": [
+        {
+          "text": "Piletiautomaat",
+          "base": "piletiautomaat",
+          "parts": [
+            {
+              "text": "Pileti",
+              "meaning": "ticket"
+            },
+            {
+              "text": "automaat",
+              "meaning": "machine"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ootesaalis",
+          "base": "ootesaal",
+          "parts": [
+            {
+              "text": "oote",
+              "meaning": "waiting"
+            },
+            {
+              "text": "saali",
+              "meaning": "hall, room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ukse",
+          "base": "uks",
+          "parts": [
+            {
+              "text": "ukse",
+              "meaning": "door",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõrval",
+          "base": "kõrval",
+          "parts": [
+            {
+              "text": "kõrval",
+              "meaning": "next to"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "postpositions"]
+    },
+    {
+      "id": "u08-l09-s10",
+      "et": "Ootesaalis on soe, seal saab rongi oodata.",
+      "en": "It's warm in the waiting room, you can wait for the train there.",
+      "words": [
+        {
+          "text": "Ootesaalis",
+          "base": "ootesaal",
+          "parts": [
+            {
+              "text": "Oote",
+              "meaning": "waiting"
+            },
+            {
+              "text": "saali",
+              "meaning": "hall, room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "rongi",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "oodata",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "ooda",
+              "meaning": "wait"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "part-object", "place-adverbs", "saab-da"]
+    },
+    {
+      "id": "u08-l09-s11",
+      "et": "Vaadake infotahvlit, kiirrong hilineb kümme minutit.",
+      "en": "Look at the information board, the express train is ten minutes late.",
+      "words": [
+        {
+          "text": "Vaadake",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "Vaada",
+              "meaning": "look"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "infotahvlit",
+          "base": "infotahvel",
+          "parts": [
+            {
+              "text": "info",
+              "meaning": "information"
+            },
+            {
+              "text": "tahvli",
+              "meaning": "board"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kiirrong",
+          "base": "kiirrong",
+          "parts": [
+            {
+              "text": "kiir",
+              "meaning": "fast"
+            },
+            {
+              "text": "rong",
+              "meaning": "train"
+            }
+          ]
+        },
+        {
+          "text": "hilineb",
+          "base": "hilinema",
+          "parts": [
+            {
+              "text": "hiline",
+              "meaning": "be late"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "minutit",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "numbers", "part-number", "imperative"]
+    },
+    {
+      "id": "u08-l09-s12",
+      "et": "Infotahvlil on rongide väljumine ja saabumine.",
+      "en": "The trains' departures and arrivals are on the information board.",
+      "words": [
+        {
+          "text": "Infotahvlil",
+          "base": "infotahvel",
+          "parts": [
+            {
+              "text": "Info",
+              "meaning": "information"
+            },
+            {
+              "text": "tahvli",
+              "meaning": "board"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "rongide",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train"
+            },
+            {
+              "text": "de",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "väljumine",
+          "base": "väljumine",
+          "parts": [
+            {
+              "text": "välju",
+              "meaning": "depart"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the act)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "saabumine",
+          "base": "saabumine",
+          "parts": [
+            {
+              "text": "saabu",
+              "meaning": "arrive"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the act)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "mine-noun", "plural-cases"]
+    },
+    {
+      "id": "u08-l09-s13",
+      "et": "Rongi väljumine on kell kolm, saabumine kell viis.",
+      "en": "The train departs at three and arrives at five.",
+      "words": [
+        {
+          "text": "Rongi",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "Rongi",
+              "meaning": "train",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "väljumine",
+          "base": "väljumine",
+          "parts": [
+            {
+              "text": "välju",
+              "meaning": "depart"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the act)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "saabumine",
+          "base": "saabumine",
+          "parts": [
+            {
+              "text": "saabu",
+              "meaning": "arrive"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the act)"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "clock", "mine-noun"]
+    },
+    {
+      "id": "u08-l09-s14",
+      "et": "Väljapääs on vaguni lõpus, vasakul.",
+      "en": "The exit is at the end of the carriage, on the left.",
+      "words": [
+        {
+          "text": "Väljapääs",
+          "base": "väljapääs",
+          "parts": [
+            {
+              "text": "Välja",
+              "meaning": "out"
+            },
+            {
+              "text": "pääs",
+              "meaning": "way, passage"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaguni",
+          "base": "vagun",
+          "parts": [
+            {
+              "text": "vaguni",
+              "meaning": "carriage",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lõpus",
+          "base": "lõpp",
+          "parts": [
+            {
+              "text": "lõpu",
+              "meaning": "end"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vasakul",
+          "base": "vasakul",
+          "parts": [
+            {
+              "text": "vasakul",
+              "meaning": "on the left"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u08-l09-s15",
+      "et": "Jaama sissepääs on panga vastas.",
+      "en": "The station entrance is opposite the bank.",
+      "words": [
+        {
+          "text": "Jaama",
+          "base": "jaam",
+          "parts": [
+            {
+              "text": "Jaama",
+              "meaning": "station",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sissepääs",
+          "base": "sissepääs",
+          "parts": [
+            {
+              "text": "sisse",
+              "meaning": "in"
+            },
+            {
+              "text": "pääs",
+              "meaning": "way, passage"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "panga",
+          "base": "pank",
+          "parts": [
+            {
+              "text": "panga",
+              "meaning": "bank",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vastas",
+          "base": "vastas",
+          "parts": [
+            {
+              "text": "vastas",
+              "meaning": "opposite"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u08-l09-s16",
+      "et": "Ootesaalist on väljapääs otse perroonile.",
+      "en": "From the waiting room there is an exit straight onto the platform.",
+      "words": [
+        {
+          "text": "Ootesaalist",
+          "base": "ootesaal",
+          "parts": [
+            {
+              "text": "Oote",
+              "meaning": "waiting"
+            },
+            {
+              "text": "saali",
+              "meaning": "hall, room"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väljapääs",
+          "base": "väljapääs",
+          "parts": [
+            {
+              "text": "välja",
+              "meaning": "out"
+            },
+            {
+              "text": "pääs",
+              "meaning": "way, passage"
+            }
+          ]
+        },
+        {
+          "text": "otse",
+          "base": "otse",
+          "parts": [
+            {
+              "text": "otse",
+              "meaning": "straight"
+            }
+          ]
+        },
+        {
+          "text": "perroonile",
+          "base": "perroon",
+          "parts": [
+            {
+              "text": "perrooni",
+              "meaning": "platform"
+            },
+            {
+              "text": "le",
+              "meaning": "onto",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion"]
+    },
+    {
+      "id": "u08-l09-s17",
+      "et": "Rongis kontrollib konduktor reisijate pileteid.",
+      "en": "On the train the conductor checks the passengers' tickets.",
+      "words": [
+        {
+          "text": "Rongis",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "Rongi",
+              "meaning": "train"
+            },
+            {
+              "text": "s",
+              "meaning": "on, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kontrollib",
+          "base": "kontrollima",
+          "parts": [
+            {
+              "text": "kontrolli",
+              "meaning": "check"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "konduktor",
+          "base": "konduktor",
+          "parts": [
+            {
+              "text": "konduktor",
+              "meaning": "conductor"
+            }
+          ]
+        },
+        {
+          "text": "reisijate",
+          "base": "reisija",
+          "parts": [
+            {
+              "text": "reisija",
+              "meaning": "passenger"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "pileteid",
+          "base": "pilet",
+          "parts": [
+            {
+              "text": "pilete",
+              "meaning": "ticket"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "plural", "part-plural", "plural-cases"]
+    },
+    {
+      "id": "u08-l09-s18",
+      "et": "Konduktor küsis minult piletit ja dokumenti.",
+      "en": "The conductor asked me for my ticket and an ID.",
+      "words": [
+        {
+          "text": "Konduktor",
+          "base": "konduktor",
+          "parts": [
+            {
+              "text": "Konduktor",
+              "meaning": "conductor"
+            }
+          ]
+        },
+        {
+          "text": "küsis",
+          "base": "küsima",
+          "parts": [
+            {
+              "text": "küsi",
+              "meaning": "ask"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "minult",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "me"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "piletit",
+          "base": "pilet",
+          "parts": [
+            {
+              "text": "pileti",
+              "meaning": "ticket"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "dokumenti",
+          "base": "dokument",
+          "parts": [
+            {
+              "text": "dokumenti",
+              "meaning": "document",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "case-motion", "part-object", "pron-cases", "past"]
+    },
+    {
+      "id": "u08-l09-s19",
+      "et": "Kas sa sõidad tööle ühistranspordiga?",
+      "en": "Do you go to work by public transport?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "sõidad",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ühistranspordiga",
+          "base": "ühistransport",
+          "parts": [
+            {
+              "text": "ühis",
+              "meaning": "shared, public"
+            },
+            {
+              "text": "transpordi",
+              "meaning": "transport"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "case-motion", "ga"]
+    },
+    {
+      "id": "u08-l09-s20",
+      "et": "Tallinnas on ühistransport tallinlastele tasuta.",
+      "en": "In Tallinn public transport is free for Tallinn residents.",
+      "words": [
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ühistransport",
+          "base": "ühistransport",
+          "parts": [
+            {
+              "text": "ühis",
+              "meaning": "shared, public"
+            },
+            {
+              "text": "transport",
+              "meaning": "transport"
+            }
+          ]
+        },
+        {
+          "text": "tallinlastele",
+          "base": "tallinlane",
+          "parts": [
+            {
+              "text": "tallinlas",
+              "meaning": "person from Tallinn"
+            },
+            {
+              "text": "tele",
+              "meaning": "for (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "tasuta",
+          "base": "tasu",
+          "parts": [
+            {
+              "text": "tasu",
+              "meaning": "payment, fee"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "case-motion", "person-words", "ta", "plural-cases"]
+    },
+    {
+      "id": "u08-l09-s21",
+      "et": "Ühistranspordiga saab sõita bussi, trammi või trollibussiga.",
+      "en": "By public transport you can travel by bus, tram or trolleybus.",
+      "words": [
+        {
+          "text": "Ühistranspordiga",
+          "base": "ühistransport",
+          "parts": [
+            {
+              "text": "Ühis",
+              "meaning": "shared, public"
+            },
+            {
+              "text": "transpordi",
+              "meaning": "transport"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sõita",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "travel, go"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "bussi",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "trammi",
+          "base": "tramm",
+          "parts": [
+            {
+              "text": "trammi",
+              "meaning": "tram",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "trollibussiga",
+          "base": "trollibuss",
+          "parts": [
+            {
+              "text": "trollibussi",
+              "meaning": "trolleybus"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "ga", "saab-da"]
+    },
+    {
+      "id": "u08-l09-s22",
+      "et": "Trollibussi peatus on kohe nurga taga.",
+      "en": "The trolleybus stop is just round the corner.",
+      "words": [
+        {
+          "text": "Trollibussi",
+          "base": "trollibuss",
+          "parts": [
+            {
+              "text": "Trollibussi",
+              "meaning": "trolleybus",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "peatus",
+          "base": "peatus",
+          "parts": [
+            {
+              "text": "peatus",
+              "meaning": "stop"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        },
+        {
+          "text": "nurga",
+          "base": "nurk",
+          "parts": [
+            {
+              "text": "nurga",
+              "meaning": "corner",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "taga",
+          "base": "taga",
+          "parts": [
+            {
+              "text": "taga",
+              "meaning": "behind"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions"]
+    },
+    {
+      "id": "u08-l09-s23",
+      "et": "Mis liin sõidab siit raudteejaama?",
+      "en": "Which line goes from here to the railway station?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "liin",
+          "base": "liin",
+          "parts": [
+            {
+              "text": "liin",
+              "meaning": "line, route"
+            }
+          ]
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "siit",
+          "base": "siit",
+          "parts": [
+            {
+              "text": "siit",
+              "meaning": "from here"
+            }
+          ]
+        },
+        {
+          "text": "raudteejaama",
+          "base": "raudteejaam",
+          "parts": [
+            {
+              "text": "raudteejaama",
+              "meaning": "to the railway station",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "present", "place-adverbs", "short-illative"]
+    },
+    {
+      "id": "u08-l09-s24",
+      "et": "Liin number kolm on trollibuss, see läheb jaama.",
+      "en": "Line number three is a trolleybus, it goes to the station.",
+      "words": [
+        {
+          "text": "Liin",
+          "base": "liin",
+          "parts": [
+            {
+              "text": "Liin",
+              "meaning": "line, route"
+            }
+          ]
+        },
+        {
+          "text": "number",
+          "base": "number",
+          "parts": [
+            {
+              "text": "number",
+              "meaning": "number"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "trollibuss",
+          "base": "trollibuss",
+          "parts": [
+            {
+              "text": "trollibuss",
+              "meaning": "trolleybus"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "jaama",
+          "base": "jaam",
+          "parts": [
+            {
+              "text": "jaama",
+              "meaning": "to the station",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "numbers", "short-illative"]
+    },
+    {
+      "id": "u08-l09-s25",
+      "et": "Piletihind on bussis, trammis ja trollibussis sama.",
+      "en": "The fare is the same on the bus, the tram and the trolleybus.",
+      "words": [
+        {
+          "text": "Piletihind",
+          "base": "piletihind",
+          "parts": [
+            {
+              "text": "Pileti",
+              "meaning": "ticket"
+            },
+            {
+              "text": "hind",
+              "meaning": "price"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "bussis",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "trammis",
+          "base": "tramm",
+          "parts": [
+            {
+              "text": "trammi",
+              "meaning": "tram"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "trollibussis",
+          "base": "trollibuss",
+          "parts": [
+            {
+              "text": "trollibussi",
+              "meaning": "trolleybus"
+            },
+            {
+              "text": "s",
+              "meaning": "in, on",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "sama",
+          "base": "sama",
+          "parts": [
+            {
+              "text": "sama",
+              "meaning": "same"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "comparison-equal"]
+    },
+    {
+      "id": "u08-l09-s26",
+      "et": "Lastele on piletihind palju odavam.",
+      "en": "For children the fare is much cheaper.",
+      "words": [
+        {
+          "text": "Lastele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Las",
+              "meaning": "child"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "piletihind",
+          "base": "piletihind",
+          "parts": [
+            {
+              "text": "pileti",
+              "meaning": "ticket"
+            },
+            {
+              "text": "hind",
+              "meaning": "price"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "comparison", "plural-cases"]
+    }
+  ]
+}
