@@ -56,7 +56,17 @@ describe("diagrams", () => {
     expect(handAngles(2, 30)).toEqual({ hour: 75, minute: 180 });
     expect(handAngles(2, 15)).toEqual({ hour: 67.5, minute: 90 });
     render(<Diagram name="clock" />);
-    const label = screen.getByRole("img").getAttribute("aria-label");
+    const svg = screen.getByRole("img");
+    const hands = (name: string) =>
+      [...svg.querySelectorAll(`[data-hand="${name}"]`)].map((line) => {
+        const x = Number(line.getAttribute("x2"));
+        const y = Number(line.getAttribute("y2"));
+        return (Math.atan2(x, -y) * 180) / Math.PI;
+      });
+    // The faces in order: pool kolm, then veerand kolm.
+    expect(hands("hour").map((a) => Math.round(a * 10) / 10)).toEqual([75, 67.5]);
+    expect(hands("minute").map((a) => Math.round(a))).toEqual([180, 90]);
+    const label = svg.getAttribute("aria-label");
     expect(label).toContain("pool kolm is 2:30");
     expect(label).toContain("veerand kolm is 2:15");
   });

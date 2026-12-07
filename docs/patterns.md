@@ -15,11 +15,11 @@ day. `learned.ts` (`isLearned`, `summarisePatterns`) holds this.
 ## A pattern's page
 
 `#/patterns/<id>`. The pattern's title, whether it is produced or recognised only, its explanation
-(`backticks` shown as code), its diagram if it names one (below), then every sentence that uses it in curriculum order, with how many
-are learned. Each sentence is a `SentenceRow`: the Estonian with tappable words (a word opens its
-parts, the card's `WordParts`, so the display is the card's own), the English, a Play button when
-the sentence has audio, its notes, and a link to each pattern it uses. An unknown id says so and
-links back.
+(`backticks` shown as code), its diagram if it names one (below), then every sentence that uses it
+in curriculum order, with how many are learned. Each sentence is a `SentenceRow`: the Estonian with
+tappable words (a word opens its parts, the card's `WordParts`, so the display is the card's own),
+the English, a Play button when the sentence has audio, its notes, and a link to each pattern it
+uses. An unknown id says so and links back.
 
 ## Diagrams
 

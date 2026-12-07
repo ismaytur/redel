@@ -51,9 +51,9 @@ export function PlaceCases() {
       <circle class="d-dot" cx="160" cy="232" r="7" />
       <Arrow path="M30 206 Q100 194 143 228" end={[148, 232]} angle={38} />
       <Arrow path="M172 232 Q220 194 286 205" end={[292, 206]} angle={10} />
-      <Label x={52} y={150} ending="-le" meaning="onto" example="töö-le" />
-      <Label x={160} y={150} ending="-l" meaning="on" example="töö-l" />
-      <Label x={268} y={150} ending="-lt" meaning="off" example="töö-lt" />
+      <Label x={52} y={150} ending="-le" meaning="onto" example="laua-le" />
+      <Label x={160} y={150} ending="-l" meaning="on" example="laua-l" />
+      <Label x={268} y={150} ending="-lt" meaning="off" example="laua-lt" />
     </>
   );
 }

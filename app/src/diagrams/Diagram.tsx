@@ -15,8 +15,8 @@ const DRAWINGS: Record<DiagramName, Drawing> = {
   "place-cases": {
     alt:
       "Six place endings. Inside a box: -sse into (linna-sse), -s in (linna-s), " +
-      "-st out of (linna-st). On top of a surface: -le onto (töö-le), -l on (töö-l), " +
-      "-lt off (töö-lt).",
+      "-st out of (linna-st). On top of a table: -le onto (laua-le), -l on (laua-l), " +
+      "-lt off (laua-lt).",
     viewBox: "0 0 320 300",
     draw: PlaceCases,
   },
