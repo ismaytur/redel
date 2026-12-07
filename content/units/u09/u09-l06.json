@@ -1,0 +1,2013 @@
+{
+  "id": "u09-l06",
+  "sentences": [
+    {
+      "id": "u09-l06-s01",
+      "et": "Ma kuulan igal hommikul raadiost ilmateadet.",
+      "en": "Every morning I listen to the weather forecast on the radio.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kuulan",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "raadiost",
+          "base": "raadio",
+          "parts": [
+            {
+              "text": "raadio",
+              "meaning": "radio"
+            },
+            {
+              "text": "st",
+              "meaning": "from, out of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "ilmateadet",
+          "base": "ilmateade",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "weather"
+            },
+            {
+              "text": "teade",
+              "meaning": "report"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "case-motion", "part-object", "time-l"]
+    },
+    {
+      "id": "u09-l06-s02",
+      "et": "Ilmateade ütleb, et homme on ilus ilm.",
+      "en": "The forecast says the weather will be nice tomorrow.",
+      "words": [
+        {
+          "text": "Ilmateade",
+          "base": "ilmateade",
+          "parts": [
+            {
+              "text": "Ilma",
+              "meaning": "weather"
+            },
+            {
+              "text": "teade",
+              "meaning": "report"
+            }
+          ],
+          "note": "forecast"
+        },
+        {
+          "text": "ütleb",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilm",
+              "meaning": "weather"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "conj-et", "future"]
+    },
+    {
+      "id": "u09-l06-s03",
+      "et": "Kas sa kuulasid täna hommikul ilmateadet?",
+      "en": "Did you listen to the weather forecast this morning?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "kuulasid",
+          "base": "kuulama",
+          "parts": [
+            {
+              "text": "kuula",
+              "meaning": "listen"
+            },
+            {
+              "text": "sid",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ilmateadet",
+          "base": "ilmateade",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "weather"
+            },
+            {
+              "text": "teade",
+              "meaning": "report"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "part-object", "time-l", "past"]
+    },
+    {
+      "id": "u09-l06-s04",
+      "et": "Homme oodatakse vihma ja tugevat tuult.",
+      "en": "Rain and strong wind are expected tomorrow.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "oodatakse",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "ooda",
+              "meaning": "wait, expect"
+            },
+            {
+              "text": "takse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tugevat",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugeva",
+              "meaning": "strong"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuult",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "imp-present", "future"]
+    },
+    {
+      "id": "u09-l06-s05",
+      "et": "Öösel on null kuni viis kraadi külma.",
+      "en": "At night it will be zero to five degrees below zero.",
+      "words": [
+        {
+          "text": "Öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "Öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "null",
+          "base": "null",
+          "parts": [
+            {
+              "text": "null",
+              "meaning": "zero"
+            }
+          ]
+        },
+        {
+          "text": "kuni",
+          "base": "kuni",
+          "parts": [
+            {
+              "text": "kuni",
+              "meaning": "to, up to"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "kraadi",
+          "base": "kraad",
+          "parts": [
+            {
+              "text": "kraadi",
+              "meaning": "degree",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "külma",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külma",
+              "meaning": "cold (frost)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "part-number"]
+    },
+    {
+      "id": "u09-l06-s06",
+      "et": "Homme on taevas pilvine, kohati sajab vihma.",
+      "en": "Tomorrow the sky will be cloudy, with rain in places.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "taevas",
+          "base": "taevas",
+          "parts": [
+            {
+              "text": "taevas",
+              "meaning": "sky"
+            }
+          ]
+        },
+        {
+          "text": "pilvine",
+          "base": "pilvine",
+          "parts": [
+            {
+              "text": "pilv",
+              "meaning": "cloud"
+            },
+            {
+              "text": "ine",
+              "meaning": "-y"
+            }
+          ]
+        },
+        {
+          "text": "kohati",
+          "base": "kohati",
+          "parts": [
+            {
+              "text": "kohati",
+              "meaning": "in places"
+            }
+          ]
+        },
+        {
+          "text": "sajab",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "saja",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "future"]
+    },
+    {
+      "id": "u09-l06-s07",
+      "et": "Öösel ja hommikul on kohati udu.",
+      "en": "At night and in the morning there will be fog in places.",
+      "words": [
+        {
+          "text": "Öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "Öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kohati",
+          "base": "kohati",
+          "parts": [
+            {
+              "text": "kohati",
+              "meaning": "in places"
+            }
+          ]
+        },
+        {
+          "text": "udu",
+          "base": "udu",
+          "parts": [
+            {
+              "text": "udu",
+              "meaning": "fog"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "time-l"]
+    },
+    {
+      "id": "u09-l06-s08",
+      "et": "Rannikul puhub homme tugev tuul.",
+      "en": "A strong wind will blow on the coast tomorrow.",
+      "words": [
+        {
+          "text": "Rannikul",
+          "base": "rannik",
+          "parts": [
+            {
+              "text": "Ranniku",
+              "meaning": "coast"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "puhub",
+          "base": "puhuma",
+          "parts": [
+            {
+              "text": "puhu",
+              "meaning": "blow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "future"]
+    },
+    {
+      "id": "u09-l06-s09",
+      "et": "Saartel ja rannikul puhub tugev läänetuul.",
+      "en": "A strong west wind is blowing on the islands and the coast.",
+      "words": [
+        {
+          "text": "Saartel",
+          "base": "saar",
+          "parts": [
+            {
+              "text": "Saar",
+              "meaning": "island"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rannikul",
+          "base": "rannik",
+          "parts": [
+            {
+              "text": "ranniku",
+              "meaning": "coast"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "puhub",
+          "base": "puhuma",
+          "parts": [
+            {
+              "text": "puhu",
+              "meaning": "blow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
+            }
+          ]
+        },
+        {
+          "text": "läänetuul",
+          "base": "läänetuul",
+          "parts": [
+            {
+              "text": "lääne",
+              "meaning": "west"
+            },
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural-cases"]
+    },
+    {
+      "id": "u09-l06-s10",
+      "et": "Läänetuul toob Eestisse sageli vihma.",
+      "en": "The west wind often brings rain to Estonia.",
+      "words": [
+        {
+          "text": "Läänetuul",
+          "base": "läänetuul",
+          "parts": [
+            {
+              "text": "Lääne",
+              "meaning": "west"
+            },
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "toob",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "too",
+              "meaning": "bring"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Eestisse",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "sageli",
+          "base": "sageli",
+          "parts": [
+            {
+              "text": "sageli",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object"]
+    },
+    {
+      "id": "u09-l06-s11",
+      "et": "Läänetuul on niiske, sest see tuleb merelt.",
+      "en": "The west wind is damp because it comes from the sea.",
+      "words": [
+        {
+          "text": "Läänetuul",
+          "base": "läänetuul",
+          "parts": [
+            {
+              "text": "Lääne",
+              "meaning": "west"
+            },
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "niiske",
+          "base": "niiske",
+          "parts": [
+            {
+              "text": "niiske",
+              "meaning": "damp, humid"
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "merelt",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-motion", "sest"]
+    },
+    {
+      "id": "u09-l06-s12",
+      "et": "Idatuul toob talvel külma ilma.",
+      "en": "In winter the east wind brings cold weather.",
+      "words": [
+        {
+          "text": "Idatuul",
+          "base": "idatuul",
+          "parts": [
+            {
+              "text": "Ida",
+              "meaning": "east"
+            },
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "toob",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "too",
+              "meaning": "bring"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "külma",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külma",
+              "meaning": "cold (frost)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "time-l"]
+    },
+    {
+      "id": "u09-l06-s13",
+      "et": "Idatuul on talvel kuiv ja külm.",
+      "en": "In winter the east wind is dry and cold.",
+      "words": [
+        {
+          "text": "Idatuul",
+          "base": "idatuul",
+          "parts": [
+            {
+              "text": "Ida",
+              "meaning": "east"
+            },
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kuiv",
+          "base": "kuiv",
+          "parts": [
+            {
+              "text": "kuiv",
+              "meaning": "dry"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "time-l"]
+    },
+    {
+      "id": "u09-l06-s14",
+      "et": "Põhjatuul on ka suvel külm.",
+      "en": "The north wind is cold even in summer.",
+      "words": [
+        {
+          "text": "Põhjatuul",
+          "base": "põhjatuul",
+          "parts": [
+            {
+              "text": "Põhja",
+              "meaning": "north"
+            },
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "suvel",
+          "base": "suvi",
+          "parts": [
+            {
+              "text": "suve",
+              "meaning": "summer"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "time-l"]
+    },
+    {
+      "id": "u09-l06-s15",
+      "et": "Talvel toovad põhjatuul ja idatuul pakast.",
+      "en": "In winter the north and east winds bring frost.",
+      "words": [
+        {
+          "text": "Talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "Talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "toovad",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "too",
+              "meaning": "bring"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "põhjatuul",
+          "base": "põhjatuul",
+          "parts": [
+            {
+              "text": "põhja",
+              "meaning": "north"
+            },
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "idatuul",
+          "base": "idatuul",
+          "parts": [
+            {
+              "text": "ida",
+              "meaning": "east"
+            },
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "pakast",
+          "base": "pakane",
+          "parts": [
+            {
+              "text": "pakas",
+              "meaning": "frost"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l"]
+    },
+    {
+      "id": "u09-l06-s16",
+      "et": "Tuul puhub viis kuni kümme meetrit sekundis.",
+      "en": "The wind blows at five to ten metres per second.",
+      "words": [
+        {
+          "text": "Tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "Tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "puhub",
+          "base": "puhuma",
+          "parts": [
+            {
+              "text": "puhu",
+              "meaning": "blow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "kuni",
+          "base": "kuni",
+          "parts": [
+            {
+              "text": "kuni",
+              "meaning": "to, up to"
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "meetrit",
+          "base": "meeter",
+          "parts": [
+            {
+              "text": "meetri",
+              "meaning": "metre"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sekundis",
+          "base": "sekund",
+          "parts": [
+            {
+              "text": "sekundi",
+              "meaning": "second"
+            },
+            {
+              "text": "s",
+              "meaning": "in, per",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u09-l06-s17",
+      "et": "Rannikul on tuul kuni kakskümmend meetrit sekundis.",
+      "en": "On the coast the wind is up to twenty metres per second.",
+      "words": [
+        {
+          "text": "Rannikul",
+          "base": "rannik",
+          "parts": [
+            {
+              "text": "Ranniku",
+              "meaning": "coast"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "kuni",
+          "base": "kuni",
+          "parts": [
+            {
+              "text": "kuni",
+              "meaning": "to, up to"
+            }
+          ]
+        },
+        {
+          "text": "kakskümmend",
+          "base": "kakskümmend",
+          "parts": [
+            {
+              "text": "kakskümmend",
+              "meaning": "twenty"
+            }
+          ]
+        },
+        {
+          "text": "meetrit",
+          "base": "meeter",
+          "parts": [
+            {
+              "text": "meetri",
+              "meaning": "metre"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sekundis",
+          "base": "sekund",
+          "parts": [
+            {
+              "text": "sekundi",
+              "meaning": "second"
+            },
+            {
+              "text": "s",
+              "meaning": "in, per",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u09-l06-s18",
+      "et": "Õhtul tuul nõrgeneb ja vihm lõpeb.",
+      "en": "In the evening the wind dies down and the rain ends.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "nõrgeneb",
+          "base": "nõrgenema",
+          "parts": [
+            {
+              "text": "nõrgene",
+              "meaning": "weaken, die down"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vihm",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihm",
+              "meaning": "rain"
+            }
+          ]
+        },
+        {
+          "text": "lõpeb",
+          "base": "lõppema",
+          "parts": [
+            {
+              "text": "lõpe",
+              "meaning": "end"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "time-l"]
+    },
+    {
+      "id": "u09-l06-s19",
+      "et": "Öösel tuul tugevneb ja hakkab sadama.",
+      "en": "At night the wind gets stronger and it starts to rain.",
+      "words": [
+        {
+          "text": "Öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "Öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "tugevneb",
+          "base": "tugevnema",
+          "parts": [
+            {
+              "text": "tugevne",
+              "meaning": "get stronger"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sadama",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "ma-inf"]
+    },
+    {
+      "id": "u09-l06-s20",
+      "et": "Homme on vihmane ilm, võta vihmavari kaasa.",
+      "en": "Tomorrow will be rainy, take an umbrella with you.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vihmane",
+          "base": "vihmane",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain"
+            },
+            {
+              "text": "ne",
+              "meaning": "-y"
+            }
+          ]
+        },
+        {
+          "text": "ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilm",
+              "meaning": "weather"
+            }
+          ]
+        },
+        {
+          "text": "võta",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võta",
+              "meaning": "take",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "vihmavari",
+          "base": "vihmavari",
+          "parts": [
+            {
+              "text": "vihmavari",
+              "meaning": "umbrella (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "kaasa",
+          "base": "kaasa",
+          "parts": [
+            {
+              "text": "kaasa",
+              "meaning": "along (with someone)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "total-object", "imperative", "future"]
+    },
+    {
+      "id": "u09-l06-s21",
+      "et": "Täna on rannikul tuuline ja jahe.",
+      "en": "Today it's windy and cool on the coast.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "rannikul",
+          "base": "rannik",
+          "parts": [
+            {
+              "text": "ranniku",
+              "meaning": "coast"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuuline",
+          "base": "tuuline",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            },
+            {
+              "text": "ine",
+              "meaning": "-y"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jahe",
+          "base": "jahe",
+          "parts": [
+            {
+              "text": "jahe",
+              "meaning": "cool"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u09-l06-s22",
+      "et": "Eelmine talv oli väga lumine ja külm.",
+      "en": "Last winter was very snowy and cold.",
+      "words": [
+        {
+          "text": "Eelmine",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "Eelmine",
+              "meaning": "last, previous"
+            }
+          ]
+        },
+        {
+          "text": "talv",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "talv",
+              "meaning": "winter"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "lumine",
+          "base": "lumine",
+          "parts": [
+            {
+              "text": "lum",
+              "meaning": "snow"
+            },
+            {
+              "text": "ine",
+              "meaning": "-y"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "past"]
+    },
+    {
+      "id": "u09-l06-s23",
+      "et": "Homme on kohati sadu, õhtul on selge.",
+      "en": "Tomorrow there will be showers in places, the evening will be clear.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kohati",
+          "base": "kohati",
+          "parts": [
+            {
+              "text": "kohati",
+              "meaning": "in places"
+            }
+          ]
+        },
+        {
+          "text": "sadu",
+          "base": "sadu",
+          "parts": [
+            {
+              "text": "sadu",
+              "meaning": "shower (rain or snow)"
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "selge",
+          "base": "selge",
+          "parts": [
+            {
+              "text": "selge",
+              "meaning": "clear"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "time-l", "future"]
+    },
+    {
+      "id": "u09-l06-s24",
+      "et": "Pärast sadu läheb ilm jahedamaks.",
+      "en": "After the showers the weather gets cooler.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "sadu",
+          "base": "sadu",
+          "parts": [
+            {
+              "text": "sadu",
+              "meaning": "shower (rain or snow)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilm",
+              "meaning": "weather"
+            }
+          ]
+        },
+        {
+          "text": "jahedamaks",
+          "base": "jahedam",
+          "parts": [
+            {
+              "text": "jahedama",
+              "meaning": "cooler"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["comp", "tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "enne-parast", "comparison", "ks-become"]
+    }
+  ]
+}
