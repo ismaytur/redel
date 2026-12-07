@@ -1,0 +1,2839 @@
+{
+  "id": "u09-l14",
+  "sentences": [
+    {
+      "id": "u09-l14-s01",
+      "et": "Eesti maastik on tasane, siin ei ole kõrgeid mägesid.",
+      "en": "Estonia's landscape is flat, there are no high mountains here.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "maastik",
+          "base": "maastik",
+          "parts": [
+            {
+              "text": "maastik",
+              "meaning": "landscape"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tasane",
+          "base": "tasane",
+          "parts": [
+            {
+              "text": "tasane",
+              "meaning": "flat"
+            }
+          ]
+        },
+        {
+          "text": "siin",
+          "base": "siin",
+          "parts": [
+            {
+              "text": "siin",
+              "meaning": "here"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kõrgeid",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "kõrge",
+              "meaning": "high"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "mägesid",
+          "base": "mägi",
+          "parts": [
+            {
+              "text": "mäge",
+              "meaning": "mountain"
+            },
+            {
+              "text": "sid",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ei-ole", "part-neg", "place-adverbs", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l14-s02",
+      "et": "Põhja-Eestis on maastik tasane, seal on põllud ja rabad.",
+      "en": "In North Estonia the landscape is flat, there are fields and raised bogs there.",
+      "words": [
+        {
+          "text": "Põhja-Eestis",
+          "base": "Põhja-Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Põhja-Eesti",
+              "meaning": "North Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "maastik",
+          "base": "maastik",
+          "parts": [
+            {
+              "text": "maastik",
+              "meaning": "landscape"
+            }
+          ]
+        },
+        {
+          "text": "tasane",
+          "base": "tasane",
+          "parts": [
+            {
+              "text": "tasane",
+              "meaning": "flat"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "põllud",
+          "base": "põld",
+          "parts": [
+            {
+              "text": "põllu",
+              "meaning": "field"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rabad",
+          "base": "raba",
+          "parts": [
+            {
+              "text": "raba",
+              "meaning": "raised bog"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "place-adverbs", "plural", "place-names"]
+    },
+    {
+      "id": "u09-l14-s03",
+      "et": "Lõuna-Eesti maastik ei ole tasane, seal on künkad ja orud.",
+      "en": "South Estonia's landscape isn't flat, there are hills and valleys there.",
+      "words": [
+        {
+          "text": "Lõuna-Eesti",
+          "base": "Lõuna-Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Lõuna-Eesti",
+              "meaning": "South Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "maastik",
+          "base": "maastik",
+          "parts": [
+            {
+              "text": "maastik",
+              "meaning": "landscape"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "tasane",
+          "base": "tasane",
+          "parts": [
+            {
+              "text": "tasane",
+              "meaning": "flat"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "künkad",
+          "base": "küngas",
+          "parts": [
+            {
+              "text": "künka",
+              "meaning": "hill"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "orud",
+          "base": "org",
+          "parts": [
+            {
+              "text": "oru",
+              "meaning": "valley"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ei-ole", "conj-basic", "place-adverbs", "plural", "place-names"]
+    },
+    {
+      "id": "u09-l14-s04",
+      "et": "Haanja kõrgustikul on Eesti suurim mägi, Suur Munamägi.",
+      "en": "On the Haanja uplands is Estonia's biggest hill, Suur Munamägi.",
+      "words": [
+        {
+          "text": "Haanja",
+          "base": "Haanja",
+          "name": true,
+          "parts": [
+            {
+              "text": "Haanja",
+              "meaning": "Haanja",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõrgustikul",
+          "base": "kõrgustik",
+          "parts": [
+            {
+              "text": "kõrgustiku",
+              "meaning": "uplands"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "suurim",
+          "base": "suurim",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "im",
+              "meaning": "-est",
+              "label": ["super"]
+            }
+          ]
+        },
+        {
+          "text": "mägi",
+          "base": "mägi",
+          "parts": [
+            {
+              "text": "mägi",
+              "meaning": "hill, mountain"
+            }
+          ]
+        },
+        {
+          "text": "Suur",
+          "base": "Suur",
+          "name": true,
+          "parts": [
+            {
+              "text": "Suur",
+              "meaning": "Big"
+            }
+          ]
+        },
+        {
+          "text": "Munamägi",
+          "base": "Munamägi",
+          "name": true,
+          "parts": [
+            {
+              "text": "Munamägi",
+              "meaning": "Egg Hill"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "place-names", "superlative-im"]
+    },
+    {
+      "id": "u09-l14-s05",
+      "et": "Otepää kõrgustikul on palju künkaid, järvi ja metsi.",
+      "en": "On the Otepää uplands there are many hills, lakes and forests.",
+      "words": [
+        {
+          "text": "Otepää",
+          "base": "Otepää",
+          "name": true,
+          "parts": [
+            {
+              "text": "Otepää",
+              "meaning": "Otepää",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõrgustikul",
+          "base": "kõrgustik",
+          "parts": [
+            {
+              "text": "kõrgustiku",
+              "meaning": "uplands"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "künkaid",
+          "base": "küngas",
+          "parts": [
+            {
+              "text": "künka",
+              "meaning": "hill"
+            },
+            {
+              "text": "id",
+              "meaning": "(some, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "järvi",
+          "base": "järv",
+          "parts": [
+            {
+              "text": "järv",
+              "meaning": "lake"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "metsi",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "mets",
+              "meaning": "forest"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "plural",
+        "part-plural",
+        "part-amount",
+        "place-names"
+      ]
+    },
+    {
+      "id": "u09-l14-s06",
+      "et": "Künka nõlval kasvavad kuused, männid ja kased.",
+      "en": "Spruces, pines and birches grow on the slope of the hill.",
+      "words": [
+        {
+          "text": "Künka",
+          "base": "küngas",
+          "parts": [
+            {
+              "text": "Künka",
+              "meaning": "hill",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nõlval",
+          "base": "nõlv",
+          "parts": [
+            {
+              "text": "nõlva",
+              "meaning": "slope"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kasvavad",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kuused",
+          "base": "kuusk",
+          "parts": [
+            {
+              "text": "kuuse",
+              "meaning": "spruce"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "männid",
+          "base": "mänd",
+          "parts": [
+            {
+              "text": "männi",
+              "meaning": "pine"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kased",
+          "base": "kask",
+          "parts": [
+            {
+              "text": "kase",
+              "meaning": "birch"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l14-s07",
+      "et": "Talvel kelgutavad lapsed mäe nõlval.",
+      "en": "In winter children go sledging on the slope of the hill.",
+      "words": [
+        {
+          "text": "Talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "Talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kelgutavad",
+          "base": "kelgutama",
+          "parts": [
+            {
+              "text": "kelguta",
+              "meaning": "go sledging"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "mäe",
+          "base": "mägi",
+          "parts": [
+            {
+              "text": "mäe",
+              "meaning": "hill",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nõlval",
+          "base": "nõlv",
+          "parts": [
+            {
+              "text": "nõlva",
+              "meaning": "slope"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "time-l", "plural"]
+    },
+    {
+      "id": "u09-l14-s08",
+      "et": "Kõrgustiku nõlvadel on head suusarajad.",
+      "en": "There are good ski trails on the slopes of the uplands.",
+      "words": [
+        {
+          "text": "Kõrgustiku",
+          "base": "kõrgustik",
+          "parts": [
+            {
+              "text": "Kõrgustiku",
+              "meaning": "uplands",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nõlvadel",
+          "base": "nõlv",
+          "parts": [
+            {
+              "text": "nõlva",
+              "meaning": "slope"
+            },
+            {
+              "text": "del",
+              "meaning": "on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "suusarajad",
+          "base": "suusarada",
+          "parts": [
+            {
+              "text": "suusaraja",
+              "meaning": "ski trail"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "plural-cases"]
+    },
+    {
+      "id": "u09-l14-s09",
+      "et": "Orus voolab väike oja, selle ääres kasvavad vahtrad ja tammed.",
+      "en": "A small stream flows in the valley, maples and oaks grow beside it.",
+      "words": [
+        {
+          "text": "Orus",
+          "base": "org",
+          "parts": [
+            {
+              "text": "Oru",
+              "meaning": "valley"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "voolab",
+          "base": "voolama",
+          "parts": [
+            {
+              "text": "voola",
+              "meaning": "flow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "oja",
+          "base": "oja",
+          "parts": [
+            {
+              "text": "oja",
+              "meaning": "stream"
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ääres",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "ääre",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "s",
+              "meaning": "at, by",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kasvavad",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "vahtrad",
+          "base": "vaher",
+          "parts": [
+            {
+              "text": "vahtra",
+              "meaning": "maple"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tammed",
+          "base": "tamm",
+          "parts": [
+            {
+              "text": "tamme",
+              "meaning": "oak"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-where",
+        "postpositions",
+        "demonstratives",
+        "plural"
+      ]
+    },
+    {
+      "id": "u09-l14-s10",
+      "et": "Kevadel on ojas palju vett, mõnikord on isegi üleujutus.",
+      "en": "In spring there's a lot of water in the stream, sometimes there's even a flood.",
+      "words": [
+        {
+          "text": "Kevadel",
+          "base": "kevad",
+          "parts": [
+            {
+              "text": "Kevade",
+              "meaning": "spring"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ojas",
+          "base": "oja",
+          "parts": [
+            {
+              "text": "oja",
+              "meaning": "stream"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "mõnikord",
+          "base": "mõnikord",
+          "parts": [
+            {
+              "text": "mõnikord",
+              "meaning": "sometimes"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "isegi",
+          "base": "isegi",
+          "parts": [
+            {
+              "text": "isegi",
+              "meaning": "even"
+            }
+          ]
+        },
+        {
+          "text": "üleujutus",
+          "base": "üleujutus",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over"
+            },
+            {
+              "text": "ujutus",
+              "meaning": "flooding"
+            }
+          ],
+          "note": "flood"
+        }
+      ],
+      "patterns": ["olema", "case-where", "time-l", "part-amount"]
+    },
+    {
+      "id": "u09-l14-s11",
+      "et": "Allika vesi on nii puhas, et seda võib juua.",
+      "en": "The spring water is so clean that you can drink it.",
+      "words": [
+        {
+          "text": "Allika",
+          "base": "allikas",
+          "parts": [
+            {
+              "text": "Allika",
+              "meaning": "spring",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vesi",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "vesi",
+              "meaning": "water"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "nii",
+          "base": "nii",
+          "parts": [
+            {
+              "text": "nii",
+              "meaning": "so, such"
+            }
+          ]
+        },
+        {
+          "text": "puhas",
+          "base": "puhas",
+          "parts": [
+            {
+              "text": "puhas",
+              "meaning": "clean"
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "võib",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "can, may"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "juua",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "juu",
+              "meaning": "drink"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "da-inf", "conj-et"]
+    },
+    {
+      "id": "u09-l14-s12",
+      "et": "Põdrad ja hirved tulevad allika juurde vett jooma.",
+      "en": "Elks and deer come to the spring to drink water.",
+      "words": [
+        {
+          "text": "Põdrad",
+          "base": "põder",
+          "parts": [
+            {
+              "text": "Põdra",
+              "meaning": "elk"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hirved",
+          "base": "hirv",
+          "parts": [
+            {
+              "text": "hirve",
+              "meaning": "deer"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tulevad",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "allika",
+          "base": "allikas",
+          "parts": [
+            {
+              "text": "allika",
+              "meaning": "spring",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "jooma",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "postpositions", "plural", "ma-inf"]
+    },
+    {
+      "id": "u09-l14-s13",
+      "et": "Metsloomad vajavad puhast vett, näiteks allikast või ojast.",
+      "en": "Wild animals need clean water, for example from a spring or a stream.",
+      "words": [
+        {
+          "text": "Metsloomad",
+          "base": "metsloom",
+          "parts": [
+            {
+              "text": "Mets",
+              "meaning": "forest"
+            },
+            {
+              "text": "looma",
+              "meaning": "animal"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "vajavad",
+          "base": "vajama",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "need"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "puhast",
+          "base": "puhas",
+          "parts": [
+            {
+              "text": "puhas",
+              "meaning": "clean"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "näiteks",
+          "base": "näiteks",
+          "parts": [
+            {
+              "text": "näiteks",
+              "meaning": "for example"
+            }
+          ]
+        },
+        {
+          "text": "allikast",
+          "base": "allikas",
+          "parts": [
+            {
+              "text": "allika",
+              "meaning": "spring"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "ojast",
+          "base": "oja",
+          "parts": [
+            {
+              "text": "oja",
+              "meaning": "stream"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "part-object", "plural"]
+    },
+    {
+      "id": "u09-l14-s14",
+      "et": "Pargis on väike tiik, seal ujuvad pardid ja kalad.",
+      "en": "There's a small pond in the park, ducks and fish swim there.",
+      "words": [
+        {
+          "text": "Pargis",
+          "base": "park",
+          "parts": [
+            {
+              "text": "Pargi",
+              "meaning": "park"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "tiik",
+          "base": "tiik",
+          "parts": [
+            {
+              "text": "tiik",
+              "meaning": "pond"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "ujuvad",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "pardid",
+          "base": "part",
+          "parts": [
+            {
+              "text": "pardi",
+              "meaning": "duck"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kalad",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "case-where", "place-adverbs", "plural"]
+    },
+    {
+      "id": "u09-l14-s15",
+      "et": "Suvel õitsevad tiigi ääres lilled ja lendavad putukad.",
+      "en": "In summer flowers bloom and insects fly by the pond.",
+      "words": [
+        {
+          "text": "Suvel",
+          "base": "suvi",
+          "parts": [
+            {
+              "text": "Suve",
+              "meaning": "summer"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "õitsevad",
+          "base": "õitsema",
+          "parts": [
+            {
+              "text": "õitse",
+              "meaning": "bloom"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "tiigi",
+          "base": "tiik",
+          "parts": [
+            {
+              "text": "tiigi",
+              "meaning": "pond",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ääres",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "ääre",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "s",
+              "meaning": "at, by",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "lilled",
+          "base": "lill",
+          "parts": [
+            {
+              "text": "lille",
+              "meaning": "flower"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lendavad",
+          "base": "lendama",
+          "parts": [
+            {
+              "text": "lenda",
+              "meaning": "fly"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "putukad",
+          "base": "putukas",
+          "parts": [
+            {
+              "text": "putuka",
+              "meaning": "insect"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "time-l", "postpositions", "plural"]
+    },
+    {
+      "id": "u09-l14-s16",
+      "et": "Talvel tiik külmub ja lapsed uisutavad jääl.",
+      "en": "In winter the pond freezes and children skate on the ice.",
+      "words": [
+        {
+          "text": "Talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "Talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tiik",
+          "base": "tiik",
+          "parts": [
+            {
+              "text": "tiik",
+              "meaning": "pond"
+            }
+          ]
+        },
+        {
+          "text": "külmub",
+          "base": "külmuma",
+          "parts": [
+            {
+              "text": "külmu",
+              "meaning": "freeze"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "uisutavad",
+          "base": "uisutama",
+          "parts": [
+            {
+              "text": "uisuta",
+              "meaning": "skate"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "jääl",
+          "base": "jää",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "ice"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "time-l", "plural"]
+    },
+    {
+      "id": "u09-l14-s17",
+      "et": "Raba on suur märg soo, seal kasvab sammal.",
+      "en": "A raised bog is a big wet bog, moss grows there.",
+      "words": [
+        {
+          "text": "Raba",
+          "base": "raba",
+          "parts": [
+            {
+              "text": "Raba",
+              "meaning": "raised bog"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "märg",
+          "base": "märg",
+          "parts": [
+            {
+              "text": "märg",
+              "meaning": "wet"
+            }
+          ]
+        },
+        {
+          "text": "soo",
+          "base": "soo",
+          "parts": [
+            {
+              "text": "soo",
+              "meaning": "bog"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "kasvab",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sammal",
+          "base": "sammal",
+          "parts": [
+            {
+              "text": "sammal",
+              "meaning": "moss"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "place-adverbs"]
+    },
+    {
+      "id": "u09-l14-s18",
+      "et": "Rabas kasvavad jõhvikad, mustikad ja väikesed männid.",
+      "en": "Cranberries, blueberries and small pines grow in the raised bog.",
+      "words": [
+        {
+          "text": "Rabas",
+          "base": "raba",
+          "parts": [
+            {
+              "text": "Raba",
+              "meaning": "raised bog"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kasvavad",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "jõhvikad",
+          "base": "jõhvikas",
+          "parts": [
+            {
+              "text": "jõhvika",
+              "meaning": "cranberry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "mustikad",
+          "base": "mustikas",
+          "parts": [
+            {
+              "text": "mustika",
+              "meaning": "blueberry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "väikesed",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väikese",
+              "meaning": "small"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "männid",
+          "base": "mänd",
+          "parts": [
+            {
+              "text": "männi",
+              "meaning": "pine"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l14-s19",
+      "et": "Põhja-Eesti rannikul on kõrged kaljud, Pärnu rannas on pehme liiv.",
+      "en": "On the North Estonian coast there are high cliffs, on Pärnu beach there's soft sand.",
+      "words": [
+        {
+          "text": "Põhja-Eesti",
+          "base": "Põhja-Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Põhja-Eesti",
+              "meaning": "North Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "rannikul",
+          "base": "rannik",
+          "parts": [
+            {
+              "text": "ranniku",
+              "meaning": "coast"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõrged",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "kõrge",
+              "meaning": "high"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kaljud",
+          "base": "kalju",
+          "parts": [
+            {
+              "text": "kalju",
+              "meaning": "cliff"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "Pärnu",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "rannas",
+          "base": "rand",
+          "parts": [
+            {
+              "text": "ranna",
+              "meaning": "beach"
+            },
+            {
+              "text": "s",
+              "meaning": "on, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pehme",
+          "base": "pehme",
+          "parts": [
+            {
+              "text": "pehme",
+              "meaning": "soft"
+            }
+          ]
+        },
+        {
+          "text": "liiv",
+          "base": "liiv",
+          "parts": [
+            {
+              "text": "liiv",
+              "meaning": "sand"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "place-names"]
+    },
+    {
+      "id": "u09-l14-s20",
+      "et": "Kõrge kalju peal on kotka pesa.",
+      "en": "There's an eagle's nest on top of the high cliff.",
+      "words": [
+        {
+          "text": "Kõrge",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "Kõrge",
+              "meaning": "high"
+            }
+          ]
+        },
+        {
+          "text": "kalju",
+          "base": "kalju",
+          "parts": [
+            {
+              "text": "kalju",
+              "meaning": "cliff",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "peal",
+          "base": "peal",
+          "parts": [
+            {
+              "text": "peal",
+              "meaning": "on"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kotka",
+          "base": "kotkas",
+          "parts": [
+            {
+              "text": "kotka",
+              "meaning": "eagle's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pesa",
+          "base": "pesa",
+          "parts": [
+            {
+              "text": "pesa",
+              "meaning": "nest"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions"]
+    },
+    {
+      "id": "u09-l14-s21",
+      "et": "Lapsed ei tohi kaljule ronida, see on ohtlik.",
+      "en": "Children mustn't climb onto the cliff, it's dangerous.",
+      "words": [
+        {
+          "text": "Lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kaljule",
+          "base": "kalju",
+          "parts": [
+            {
+              "text": "kalju",
+              "meaning": "cliff"
+            },
+            {
+              "text": "le",
+              "meaning": "onto",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ronida",
+          "base": "ronima",
+          "parts": [
+            {
+              "text": "roni",
+              "meaning": "climb"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ohtlik",
+          "base": "ohtlik",
+          "parts": [
+            {
+              "text": "ohtlik",
+              "meaning": "dangerous"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "neg-verb", "plural", "modals"]
+    },
+    {
+      "id": "u09-l14-s22",
+      "et": "Väga suur kivi on rändrahn, Eestis on neid palju.",
+      "en": "A very big stone is a boulder, there are many of them in Estonia.",
+      "words": [
+        {
+          "text": "Väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "Väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "kivi",
+          "base": "kivi",
+          "parts": [
+            {
+              "text": "kivi",
+              "meaning": "stone"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "rändrahn",
+          "base": "rändrahn",
+          "parts": [
+            {
+              "text": "rändrahn",
+              "meaning": "boulder"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "neid",
+          "base": "see",
+          "parts": [
+            {
+              "text": "neid",
+              "meaning": "them (object)",
+              "label": ["pl", "part"],
+              "note": "partitive plural of see"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u09-l14-s23",
+      "et": "Ma istun rändrahnu peal ja vaatan ilusat maastikku.",
+      "en": "I sit on a boulder and look at the beautiful landscape.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "istun",
+          "base": "istuma",
+          "parts": [
+            {
+              "text": "istu",
+              "meaning": "sit"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "rändrahnu",
+          "base": "rändrahn",
+          "parts": [
+            {
+              "text": "rändrahnu",
+              "meaning": "boulder",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "peal",
+          "base": "peal",
+          "parts": [
+            {
+              "text": "peal",
+              "meaning": "on"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vaatan",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilusat",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "maastikku",
+          "base": "maastik",
+          "parts": [
+            {
+              "text": "maastikku",
+              "meaning": "landscape",
+              "label": ["part"],
+              "note": "irregular: the partitive of maastik"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "postpositions"]
+    },
+    {
+      "id": "u09-l14-s24",
+      "et": "Rändrahnud tõi siia jää, kui kliima oli väga külm.",
+      "en": "The ice brought the boulders here when the climate was very cold.",
+      "words": [
+        {
+          "text": "Rändrahnud",
+          "base": "rändrahn",
+          "parts": [
+            {
+              "text": "Rändrahnu",
+              "meaning": "boulder"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tõi",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "tõi",
+              "meaning": "brought",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of tooma"
+            }
+          ]
+        },
+        {
+          "text": "siia",
+          "base": "siia",
+          "parts": [
+            {
+              "text": "siia",
+              "meaning": "here (to)"
+            }
+          ]
+        },
+        {
+          "text": "jää",
+          "base": "jää",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "ice"
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "kliima",
+          "base": "kliima",
+          "parts": [
+            {
+              "text": "kliima",
+              "meaning": "climate"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "place-adverbs", "plural", "past", "conj-kui"]
+    },
+    {
+      "id": "u09-l14-s25",
+      "et": "Päikeselisel päeval on liiv kuum, aga vesi on jahe.",
+      "en": "On a sunny day the sand is hot, but the water is cool.",
+      "words": [
+        {
+          "text": "Päikeselisel",
+          "base": "päikeseline",
+          "parts": [
+            {
+              "text": "Päikeselise",
+              "meaning": "sunny"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "päeval",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "liiv",
+          "base": "liiv",
+          "parts": [
+            {
+              "text": "liiv",
+              "meaning": "sand"
+            }
+          ]
+        },
+        {
+          "text": "kuum",
+          "base": "kuum",
+          "parts": [
+            {
+              "text": "kuum",
+              "meaning": "hot"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "vesi",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "vesi",
+              "meaning": "water"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jahe",
+          "base": "jahe",
+          "parts": [
+            {
+              "text": "jahe",
+              "meaning": "cool"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "time-l"]
+    },
+    {
+      "id": "u09-l14-s26",
+      "et": "Tugev tuul puhub liiva rannalt metsa.",
+      "en": "A strong wind blows sand from the beach into the forest.",
+      "words": [
+        {
+          "text": "Tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "Tugev",
+              "meaning": "strong"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "puhub",
+          "base": "puhuma",
+          "parts": [
+            {
+              "text": "puhu",
+              "meaning": "blow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "liiva",
+          "base": "liiv",
+          "parts": [
+            {
+              "text": "liiva",
+              "meaning": "sand",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "rannalt",
+          "base": "rand",
+          "parts": [
+            {
+              "text": "ranna",
+              "meaning": "beach"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "metsa",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "into the forest",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "short-illative"]
+    }
+  ]
+}
