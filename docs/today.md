@@ -26,7 +26,7 @@ count and the install offer (`docs/offline.md`). While a new version installs, S
 - **In the session** each card is a `SentenceCard` in the mode the scheduler gives. An answer is
   saved at once (`recordAnswer`, and `recordTime`: the seconds since the card showed, at most
   `MAX_CARD_SECONDS` = 120, so a phone put down does not count as study). Again puts the sentence
-  back three cards later in Read (`afterAnswer`). A flag is saved with `flagSentence`. "End
+  back three cards later, in Read, or in Listen after a missed Recall (`afterAnswer`). A flag is saved with `flagSentence`. "End
   session" stops early. The card's sound plays at the stored `audioSpeed`.
 - **Summary** after the last card: reviews, new, minutes, how many answers
   were Again, the streak. "Back to Today" returns.
