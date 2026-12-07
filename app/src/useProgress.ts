@@ -1,4 +1,5 @@
 import { useRef, useState } from "preact/hooks";
+import { mergeProgress } from "./progress/merge";
 import { ProgressError } from "./progress/migrate";
 import { resetProgress } from "./progress/record";
 import type { Progress } from "./progress/schema";
@@ -18,6 +19,11 @@ export interface ProgressHandle {
    * is returned. Undefined when the save was refused.
    */
   change: (change: (progress: Progress) => Progress) => Progress | undefined;
+  /**
+   * Takes something back (an undone grade): the change is applied to the stored copy merged in,
+   * then stored as it is, since a merge would keep what is taken back. Undefined when refused.
+   */
+  restore: (change: (progress: Progress) => Progress) => Progress | undefined;
   /** Wipes what was learned (the settings stay), and stores that. */
   reset: () => void;
   /** Said to the learner: an unreadable stored copy was set aside, or a save was refused. */
@@ -52,6 +58,13 @@ export function useProgress(storage: KeyValueStorage, clock: Clock): ProgressHan
     notice,
     change: (change) => {
       return store((p) => saveProgress(storage, p, clock()), change(latestRef.current));
+    },
+    restore: (change) => {
+      const now = clock();
+      return store(
+        (p) => replaceProgress(storage, p),
+        change(mergeProgress(loadProgress(storage, now).progress, latestRef.current)),
+      );
     },
     reset: () => {
       store((p) => replaceProgress(storage, p), resetProgress(latestRef.current));

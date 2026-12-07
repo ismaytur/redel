@@ -73,9 +73,9 @@ describe("a session", () => {
   it("shows the cards one by one, saves each answer, and ends with a summary", () => {
     open(2);
     fireEvent.click(screen.getByRole("button", { name: "Start" }));
-    expect(screen.getByText("2 cards left")).toBeTruthy();
+    expect(screen.getByText("Card 1 of 2")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: /Good/ }));
-    expect(screen.getByText("1 card left")).toBeTruthy();
+    expect(screen.getByText("Card 2 of 2")).toBeTruthy();
     expect(Object.keys(stored().schedules)).toEqual(["u01-l01-s01"]);
     fireEvent.click(screen.getByRole("button", { name: /Easy/ }));
     expect(screen.getByRole("heading", { name: "Done for now" })).toBeTruthy();
@@ -90,7 +90,7 @@ describe("a session", () => {
     open(1);
     fireEvent.click(screen.getByRole("button", { name: "Start" }));
     fireEvent.click(screen.getByRole("button", { name: /Again/ }));
-    expect(screen.getByText("1 card left")).toBeTruthy();
+    expect(screen.getByText("Card 2 of 2")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: /Good/ }));
     expect(screen.getByText(/1 answer was Again/)).toBeTruthy();
     expect(screen.getByRole("list", { name: "This session" }).textContent).toBe(
@@ -140,7 +140,7 @@ describe("a session", () => {
     expect(screen.getByRole("list", { name: "This session" }).textContent).toBe(
       "0 reviews1 new0 min",
     );
-    fireEvent.click(screen.getByRole("button", { name: "Back to Today" }));
+    fireEvent.click(screen.getByRole("button", { name: "Back to Learn" }));
     expect(screen.getByRole("button", { name: "Start" })).toBeTruthy();
   });
 });
@@ -314,7 +314,7 @@ describe("the daily load", () => {
     expect(screen.getByText(/^100 to review · about/)).toBeTruthy();
     expect(screen.getByText("New sentences wait until the reviews are under 100.")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Start" }));
-    expect(screen.getByText("100 cards left")).toBeTruthy();
+    expect(screen.getByText("Card 1 of 100")).toBeTruthy();
   });
 
   it("says at the end how many reviews are still waiting", () => {
@@ -341,7 +341,7 @@ describe("the daily load", () => {
     open(10);
     expect(screen.getByRole("status").textContent).toContain("today's new sentences are done");
     fireEvent.click(screen.getByRole("button", { name: "Learn 5 more" }));
-    expect(screen.getByText("5 cards left")).toBeTruthy();
+    expect(screen.getByText("Card 1 of 5")).toBeTruthy();
     expect(stored().settings.newPerDay.value).toBe(1);
   });
 
