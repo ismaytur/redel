@@ -1,6 +1,7 @@
 import { z } from "zod";
-import { buildCurriculum, placeOf, type Curriculum } from "./load";
-import { LadderFile, PatternsFile, SENTENCE_ID } from "./schema";
+import { placeOf, type Curriculum } from "./load";
+import { laddersOf, Outline } from "./outline";
+import { LadderFile, PatternsFile, SENTENCE_ID, type Sentence } from "./schema";
 
 /** The content, loaded a unit at a time; order and patterns are there from the start. */
 export interface ContentSource {
@@ -15,7 +16,11 @@ export interface ContentSource {
 export type UnitLoaders = Readonly<Record<number, () => Promise<{ default: unknown }>>>;
 
 const Index = z.array(z.tuple([z.string().regex(SENTENCE_ID), z.number()]));
-const Unit = z.array(LadderFile);
+/** A unit's chunk: its ladders, and the words new in each sentence (worked out at build time). */
+export const UnitChunk = z.strictObject({
+  ladders: z.array(LadderFile),
+  marks: z.record(z.string().regex(SENTENCE_ID), z.array(z.int().nonnegative())),
+});
 
 export const unitOf = (sentenceId: string): number => placeOf(sentenceId).unit;
 
@@ -23,6 +28,7 @@ export function contentSource(
   patternsFile: unknown,
   sentenceIndex: unknown,
   loaders: UnitLoaders,
+  outline: unknown = [],
 ): ContentSource {
   const patterns = new Map(
     patternsFile === undefined
@@ -37,18 +43,34 @@ export function contentSource(
   const units = Object.keys(loaders)
     .map(Number)
     .sort((a, b) => a - b);
-  const loaded = new Map<number, Curriculum["sentences"]>();
-  let curriculum: Curriculum = { order, patterns, sentences: new Map() };
+  const ladders = laddersOf(Outline.parse(outline));
+  const loaded = new Map<number, { sentences: Sentence[]; marks: [string, number[]][] }>();
+  let curriculum: Curriculum = {
+    order,
+    patterns,
+    ladders,
+    sentences: new Map(),
+    marks: new Map(),
+  };
 
   const loadUnit = async (unit: number) => {
     const loader = loaders[unit];
     if (!loader || loaded.has(unit)) return;
-    const ladders = Unit.parse((await loader()).default);
-    loaded.set(unit, buildCurriculum(patternsFile, ladders).sentences);
+    const chunk = UnitChunk.parse((await loader()).default);
+    loaded.set(unit, {
+      sentences: chunk.ladders.flatMap((l) => l.sentences),
+      marks: Object.entries(chunk.marks),
+    });
     // Rebuilt as each unit arrives, so a loaded unit is always in current(); in unit order,
     // so the order does not depend on which arrived first.
-    const sentences = new Map(units.flatMap((u) => [...(loaded.get(u) ?? [])]));
-    curriculum = { order, patterns, sentences };
+    const parts = units.flatMap((u) => loaded.get(u) ?? []);
+    curriculum = {
+      order,
+      patterns,
+      ladders,
+      sentences: new Map(parts.flatMap((p) => p.sentences.map((s) => [s.id, s] as const))),
+      marks: new Map(parts.flatMap((p) => p.marks)),
+    };
   };
 
   return {

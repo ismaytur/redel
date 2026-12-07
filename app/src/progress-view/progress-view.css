@@ -18,6 +18,7 @@
 
 .figures,
 .units,
+.stories,
 .flagged {
   margin: 0;
   padding: 0;
@@ -72,5 +73,30 @@
 
 .flag-en,
 .flag-note {
+  color: var(--muted);
+}
+
+/* Each unit's story: a link once its sentences are all met. */
+.stories li {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch);
+}
+
+.stories a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch);
+  color: var(--accent);
+}
+
+.stories a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.story-locked {
   color: var(--muted);
 }

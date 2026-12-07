@@ -26,10 +26,16 @@ const ladder = (unit: number) => {
   };
 };
 
+/** A unit's chunk as the build makes it: its ladders and the words new in each sentence. */
+const chunk = (unit: number) => ({
+  ladders: [ladder(unit)],
+  marks: { [`u0${String(unit)}-l01-s01`]: [0] },
+});
+
 function twoUnits() {
   const loaders = {
-    1: vi.fn(() => Promise.resolve({ default: [ladder(1)] })),
-    2: vi.fn(() => Promise.resolve({ default: [ladder(2)] })),
+    1: vi.fn(() => Promise.resolve({ default: chunk(1) })),
+    2: vi.fn(() => Promise.resolve({ default: chunk(2) })),
   };
   const index = [
     ["u01-l01-s01", 0],
@@ -67,7 +73,7 @@ describe("content loaded a unit at a time", () => {
         ["u02-l01-s01", 0],
       ],
       {
-        1: () => Promise.resolve({ default: [ladder(1)] }),
+        1: () => Promise.resolve({ default: chunk(1) }),
         2: () => Promise.reject(new Error("offline")),
       },
     );
@@ -93,6 +99,35 @@ describe("content loaded a unit at a time", () => {
     render(<App storage={appStorage()} content={twoUnits().source} />);
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Progress");
     expect(await screen.findByText("Unit 2")).toBeTruthy();
+  });
+
+  it("has the titles from the start and each unit's marks once it is loaded", async () => {
+    const outline = [
+      { id: "u02", title: "Kodu", ladders: [{ id: "u02-l01", title: "Minu tuba", kind: "step" }] },
+    ];
+    const source = contentSource(
+      undefined,
+      [["u02-l01-s01", 0]],
+      { 2: () => Promise.resolve({ default: chunk(2) }) },
+      outline,
+    );
+    expect(source.current().ladders.get("u02-l01")).toEqual({
+      id: "u02-l01",
+      unit: 2,
+      unitTitle: "Kodu",
+      title: "Minu tuba",
+      kind: "step",
+    });
+    expect(source.current().marks.size).toBe(0);
+    const loaded = await source.load([2]);
+    expect(loaded.marks.get("u02-l01-s01")).toEqual([0]);
+  });
+
+  it("refuses a unit chunk without its marks", async () => {
+    const source = contentSource(undefined, [["u01-l01-s01", 0]], {
+      1: () => Promise.resolve({ default: [ladder(1)] }),
+    });
+    await expect(source.load([1])).rejects.toThrow();
   });
 
   it("says so when a unit cannot be loaded", async () => {

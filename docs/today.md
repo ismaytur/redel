@@ -23,18 +23,66 @@ count and the install offer (`docs/offline.md`). While a new version installs, S
   not change what is left:
   1. due reviews, oldest due date first (curriculum order among equals);
   2. new sentences in curriculum order, up to the day's limit minus those already started today;
-- **In the session** each card is a `SentenceCard` in the mode the scheduler gives. An answer is
+- **In the session** each card is a `SentenceCard` in the mode the scheduler gives, headed with
+  its unit and ladder ("Unit 6 · Toit · Restoranis"). On the first sentence of a ladder, shown
+  as a new sentence, the ladder's title stands under the header as a small heading ("New
+  ladder"); the first sentence is the ladder's first in curriculum order, whatever its number. A
+  new sentence has its new words marked (below). An answer is
   saved at once (`recordAnswer`, and `recordTime`: the seconds since the card showed, at most
   `MAX_CARD_SECONDS` = 120, so a phone put down does not count as study). Again puts the sentence
-  back three cards later, in Read, or in Listen after a missed Recall (`afterAnswer`). A flag is saved with `flagSentence`. "End
-  session" stops early. The card's sound plays at the stored `audioSpeed`.
+  back three cards later, in Read, or in Listen after a missed Recall (`afterAnswer`). A flag is
+  saved with `flagSentence`. "End session" stops early. The card's sound plays at the stored `audioSpeed`.
 - **Summary** after the last card: reviews, new, minutes, how many answers
-  were Again, the streak. "Back to Today" returns.
+  were Again, the streak. "Back to Today" returns. The story offer (below) shows here too.
+- **Story offer**: once every sentence of a story ladder has been met (has a schedule), Today
+  offers "Read and listen to the whole story", with the unit and the story's title, under the
+  plan and on the summary. It is the latest such story in curriculum order, so it stays until the
+  next story is met in full.
 - **Empty states**, with no Start: *no sentences yet* (no content), *every sentence introduced*
   and none due, *today's new sentences are done* (the limit is used up or 0, nothing due).
 
 A card whose sentence has gone from the content is skipped. The clock is injected (`Clock`), so
 tests set the day.
+
+## What is new in a sentence
+
+Worked out at build time from the whole course in curriculum order (`content/marks.ts`), with no
+field in the content. In a sentence, a word is marked as new when:
+
+- its base (lower-cased) appears for the first time in the course; names are never new words,
+  and a base twice in one sentence is marked once; or
+- the sentence brings in a pattern (it carries the pattern's note) and the word carries it: its
+  labels (`sg`, `nom`, `pres` aside) are a combination no earlier word outside a fixed phrase had
+  (`linna-s` for In, at; `käi-sin` for the past). Failing that, the word has the pattern's sign:
+  - a label of that sentence found in at least 60% of the pattern's sentences in its own ladder,
+    where, from there on, a sentence with the label is at least 2.5 times likelier than any to be
+    tagged with the pattern (`gen` for the genitive, `el` for About, `tr` for Become: endings
+    common later in the course); every such label counts;
+  - failing a label, the base that fits best of those found, from there on, in at least half the
+    sentences tagged with the pattern, at least half of whose sentences are tagged with it (`sest`
+    for Because, `ära` for Finished: ära).
+
+Of the 90 sentences that bring in patterns, three mark no carrier: Question words in cases, Who,
+which and I don't know where…, whose words differ from sentence to sentence.
+
+About half the sentences have a mark; a chain sentence that only changes a known form has none.
+
+## The story page
+
+`#/story/<ladder>` (`app/src/story/`), reached from Today's offer and from Progress, unit by
+unit. It shows the story's unit and title and all its sentences as one text: every word is a
+button that opens its parts right after its sentence, and a word keeps the punctuation after it on
+its line. In the running text a word is as wide as its letters, with an invisible 44px box around
+it as its target. **Show English** puts each sentence's English under it; it is hidden until asked.
+
+**Play** plays the sentences' own sound files back to back at the audio speed setting, marking
+the sentence playing; **Pause** stops it, **Resume** plays that sentence again from its start,
+**From the start** begins again at the first, and the sentence playing is kept on screen. A
+sentence without a file is skipped. Keys: space
+plays and pauses, r starts over (a focused button keeps its own keys). Leaving the page stops the
+sound. The back link returns to the tab it came from, Today or Progress.
+
+Reading is not graded: the page writes nothing to progress and changes no schedule.
 
 ## Settings
 
@@ -71,9 +119,10 @@ progress back; reset on every device, or this one then the other.
 
 ## Content in the app
 
-`content/bundled.ts` reads every ladder file (`content/units/*/u??-l??.json`) and
+`content/bundled.ts` reads every ladder file (`content/units/*/u??-l??.json`), the unit files and
 `content/patterns.json` at build time; `content/load.ts` validates them with the content format
 and gives the curriculum: sentences by id, the scheduler's view of them in curriculum order (a
 sentence's place comes from its id; one that stops at Listen, over 7 words or with a
-recognise-only pattern, is marked), and the patterns. `/audio/` serves `content/audio/` in the dev
+recognise-only pattern, is marked), the patterns, each ladder's title and kind with its unit's title
+(`content/outline.ts`), and each sentence's new words. `/audio/` serves `content/audio/` in the dev
 server and is copied into the build (`vite.config.ts`).
