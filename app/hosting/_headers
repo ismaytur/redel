@@ -3,10 +3,8 @@
 /*
   X-Robots-Tag: noindex
 
-# The worker and the version file decide what is current: never stored by a browser or the CDN.
+# The worker holds the version: never stored by a browser or the CDN.
 /sw.js
-  Cache-Control: no-store
-/version.json
   Cache-Control: no-store
 
 # Named by their contents, so a changed file has a new name.

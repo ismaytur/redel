@@ -11,7 +11,6 @@ const LONG = "Cache-Control: public, max-age=31536000, immutable";
 export const HEADERS: Record<string, string> = {
   "/*": "X-Robots-Tag: noindex",
   "/sw.js": NO_STORE,
-  "/version.json": NO_STORE,
   "/assets/*": LONG,
   "/audio/*": LONG,
 };
