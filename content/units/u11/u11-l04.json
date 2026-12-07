@@ -872,7 +872,7 @@
             {
               "text": "24",
               "meaning": "24th (written 24.)",
-              "note": "24. juunil = on the 24th of June"
+              "note": "24. veebruaril = on the 24th of February"
             }
           ]
         },
@@ -983,7 +983,7 @@
             },
             {
               "text": "nud",
-              "meaning": "(past, after ei)",
+              "meaning": "(have done, after olema)",
               "label": ["nud"]
             }
           ]
@@ -1167,8 +1167,8 @@
     },
     {
       "id": "u11-l04-s12",
-      "et": "Minu vanaisa isa võitles Vabadussõjas kaks aastat.",
-      "en": "My grandfather's father fought in the War of Independence for two years.",
+      "et": "Minu vanaisa isa võitles Vabadussõjas üle aasta.",
+      "en": "My grandfather's father fought in the War of Independence for over a year.",
       "words": [
         {
           "text": "Minu",
@@ -1232,32 +1232,29 @@
           ]
         },
         {
-          "text": "kaks",
-          "base": "kaks",
+          "text": "üle",
+          "base": "üle",
           "parts": [
             {
-              "text": "kaks",
-              "meaning": "two"
+              "text": "üle",
+              "meaning": "over, across"
             }
           ]
         },
         {
-          "text": "aastat",
+          "text": "aasta",
           "base": "aasta",
           "parts": [
             {
               "text": "aasta",
-              "meaning": "year"
-            },
-            {
-              "text": "t",
-              "meaning": "(after a number)",
-              "label": ["part"]
+              "meaning": "year",
+              "label": ["gen"]
             }
-          ]
+          ],
+          "note": "üle + genitive = more than"
         }
       ],
-      "patterns": ["genitive-pron", "compounds", "case-where", "numbers", "part-number", "past"],
+      "patterns": ["genitive-pron", "compounds", "case-where", "past"],
       "audio": "0f5c3e68b6d5ff18.mp3"
     },
     {
@@ -1357,13 +1354,13 @@
           ]
         }
       ],
-      "patterns": ["case-where", "case-motion", "past", "total-object", "plural-cases"],
+      "patterns": ["case-where", "case-motion", "past", "total-object", "plural-cases", "relative"],
       "audio": "34163ae6688217a9.mp3"
     },
     {
       "id": "u11-l04-s14",
       "et": "1920. aastal oli sõda lõppenud ja Eesti oli vaba.",
-      "en": "By 1920 the war had ended and Estonia was free.",
+      "en": "In 1920 the war had ended and Estonia was free.",
       "words": [
         {
           "text": "1920",
@@ -1758,8 +1755,8 @@
     },
     {
       "id": "u11-l04-s18",
-      "et": "See okupatsioon kestis peaaegu viiskümmend aastat.",
-      "en": "This occupation lasted almost fifty years.",
+      "et": "See okupatsioon kestis umbes viiskümmend aastat.",
+      "en": "This occupation lasted about fifty years.",
       "words": [
         {
           "text": "See",
@@ -1797,12 +1794,12 @@
           ]
         },
         {
-          "text": "peaaegu",
-          "base": "peaaegu",
+          "text": "umbes",
+          "base": "umbes",
           "parts": [
             {
-              "text": "peaaegu",
-              "meaning": "almost"
+              "text": "umbes",
+              "meaning": "about"
             }
           ]
         },
@@ -2316,8 +2313,8 @@
     },
     {
       "id": "u11-l04-s24",
-      "et": "Inimesed olid vabadust oodanud peaaegu viiskümmend aastat.",
-      "en": "People had waited for freedom for almost fifty years.",
+      "et": "Inimesed olid vabadust oodanud umbes viiskümmend aastat.",
+      "en": "People had waited for freedom for about fifty years.",
       "words": [
         {
           "text": "Inimesed",
@@ -2380,12 +2377,12 @@
           ]
         },
         {
-          "text": "peaaegu",
-          "base": "peaaegu",
+          "text": "umbes",
+          "base": "umbes",
           "parts": [
             {
-              "text": "peaaegu",
-              "meaning": "almost"
+              "text": "umbes",
+              "meaning": "about"
             }
           ]
         },

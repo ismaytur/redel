@@ -540,13 +540,13 @@
             },
             {
               "text": "st",
-              "meaning": "from",
+              "meaning": "about",
               "label": ["el"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "case-motion", "demonstratives"],
+      "patterns": ["olema", "case-motion", "demonstratives", "st-about"],
       "audio": "8bad17eb27b33eee.mp3"
     },
     {
@@ -622,7 +622,7 @@
             },
             {
               "text": "ga",
-              "meaning": "with",
+              "meaning": "in (taking)",
               "label": ["kom"]
             }
           ]
@@ -809,13 +809,13 @@
             },
             {
               "text": "st",
-              "meaning": "from",
+              "meaning": "about",
               "label": ["el"]
             }
           ]
         }
       ],
-      "patterns": ["compounds", "case-motion", "oma", "past", "total-object"],
+      "patterns": ["compounds", "case-motion", "oma", "st-about", "past", "total-object"],
       "audio": "64e9133bb4880c5b.mp3"
     },
     {
@@ -1573,7 +1573,7 @@
           "parts": [
             {
               "text": "mi",
-              "meaning": "what"
+              "meaning": "which, that"
             },
             {
               "text": "da",
@@ -1608,7 +1608,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "q-cases", "past"],
+      "patterns": ["olema", "past", "relative", "relative-cases"],
       "audio": "a3fd308e8d7c18b4.mp3"
     },
     {
@@ -2109,7 +2109,14 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "part-object", "q-cases", "imp-present"],
+      "patterns": [
+        "olema",
+        "case-where",
+        "part-object",
+        "imp-present",
+        "relative",
+        "relative-cases"
+      ],
       "audio": "63941987fb2c7725.mp3"
     },
     {

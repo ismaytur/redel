@@ -3,8 +3,8 @@
   "sentences": [
     {
       "id": "u11-l01-s01",
-      "et": "Eestis elab umbes 1,3 miljonit inimest.",
-      "en": "About 1.3 million people live in Estonia.",
+      "et": "Eestis elab umbes 1,4 miljonit inimest.",
+      "en": "About 1.4 million people live in Estonia.",
       "words": [
         {
           "text": "Eestis",
@@ -58,12 +58,12 @@
           ]
         },
         {
-          "text": "3",
-          "base": "3",
+          "text": "4",
+          "base": "4",
           "parts": [
             {
-              "text": "3",
-              "meaning": ".3 (1,3 = 1.3, read üks koma kolm)"
+              "text": "4",
+              "meaning": ".4 (1,4 = 1.4, read üks koma neli)"
             }
           ]
         },
@@ -77,7 +77,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
@@ -92,19 +92,19 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["present", "case-where", "part-object"],
+      "patterns": ["present", "case-where", "part-object", "part-number"],
       "audio": "cb17470c167aa102.mp3"
     },
     {
       "id": "u11-l01-s02",
-      "et": "Eestis on umbes 1,3 miljonit elanikku.",
-      "en": "Estonia has about 1.3 million inhabitants.",
+      "et": "Eestis on umbes 1,4 miljonit elanikku.",
+      "en": "Estonia has about 1.4 million inhabitants.",
       "words": [
         {
           "text": "Eestis",
@@ -155,12 +155,12 @@
           ]
         },
         {
-          "text": "3",
-          "base": "3",
+          "text": "4",
+          "base": "4",
           "parts": [
             {
-              "text": "3",
-              "meaning": ".3 (1,3 = 1.3, read üks koma kolm)"
+              "text": "4",
+              "meaning": ".4 (1,4 = 1.4, read üks koma neli)"
             }
           ]
         },
@@ -174,7 +174,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
@@ -192,7 +192,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "part-object"],
+      "patterns": ["olema", "case-where", "part-object", "part-number"],
       "audio": "97d3ad6230b67b75.mp3"
     },
     {
@@ -1313,8 +1313,8 @@
     },
     {
       "id": "u11-l01-s14",
-      "et": "Igal Eesti kodanikul on Eesti pass.",
-      "en": "Every Estonian citizen has an Estonian passport.",
+      "et": "Igal Eesti kodanikul on õigus saada Eesti pass.",
+      "en": "Every Estonian citizen has the right to get an Estonian passport.",
       "words": [
         {
           "text": "Igal",
@@ -1371,6 +1371,31 @@
           ]
         },
         {
+          "text": "õigus",
+          "base": "õigus",
+          "parts": [
+            {
+              "text": "õigus",
+              "meaning": "right"
+            }
+          ]
+        },
+        {
+          "text": "saada",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
           "text": "Eesti",
           "base": "Eesti",
           "name": true,
@@ -1393,7 +1418,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where"],
+      "patterns": ["olema", "case-where", "da-inf"],
       "audio": "578a23789352a82c.mp3"
     },
     {
@@ -1716,8 +1741,8 @@
     },
     {
       "id": "u11-l01-s18",
-      "et": "Eesti on demokraatia, kus inimesed valivad ise oma valitsuse.",
-      "en": "Estonia is a democracy where people choose their own government.",
+      "et": "Eesti on demokraatia, kus inimesed valivad ise oma parlamendi.",
+      "en": "Estonia is a democracy where people choose their own parliament.",
       "words": [
         {
           "text": "Eesti",
@@ -1813,18 +1838,18 @@
           ]
         },
         {
-          "text": "valitsuse",
-          "base": "valitsus",
+          "text": "parlamendi",
+          "base": "parlament",
           "parts": [
             {
-              "text": "valitsuse",
-              "meaning": "government",
+              "text": "parlamendi",
+              "meaning": "parliament (whole object)",
               "label": ["gen"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "present", "plural", "oma", "reflexive"],
+      "patterns": ["olema", "present", "plural", "oma", "total-object", "reflexive", "relative"],
       "audio": "2aa82e9f47aabd12.mp3"
     },
     {

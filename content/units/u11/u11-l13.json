@@ -286,7 +286,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "case-where", "plural", "oma"],
+      "patterns": ["olema", "present", "case-where", "plural", "oma", "relative"],
       "audio": "b6e9fd38044e6f5b.mp3"
     },
     {
@@ -861,7 +861,7 @@
             {
               "text": "raha",
               "meaning": "money",
-              "label": ["part"]
+              "label": ["gen"]
             }
           ]
         },
@@ -876,7 +876,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "neg-verb", "part-neg", "relative"],
+      "patterns": ["olema", "neg-verb", "relative"],
       "audio": "15884cfe8e8f8443.mp3"
     },
     {
@@ -1614,8 +1614,8 @@
     },
     {
       "id": "u11-l13-s17",
-      "et": "Kõik annetused lähevad lastehaigla uuele majale.",
-      "en": "All the donations go to the children's hospital's new building.",
+      "et": "Kõik annetused lähevad lastehaigla uue maja jaoks.",
+      "en": "All the donations go towards the children's hospital's new building.",
       "words": [
         {
           "text": "Kõik",
@@ -1669,37 +1669,39 @@
           ]
         },
         {
-          "text": "uuele",
+          "text": "uue",
           "base": "uus",
           "parts": [
             {
               "text": "uue",
-              "meaning": "new"
-            },
-            {
-              "text": "le",
-              "meaning": "to",
-              "label": ["all"]
+              "meaning": "new",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "majale",
+          "text": "maja",
           "base": "maja",
           "parts": [
             {
               "text": "maja",
-              "meaning": "house"
-            },
+              "meaning": "house",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jaoks",
+          "base": "jaoks",
+          "parts": [
             {
-              "text": "le",
-              "meaning": "to",
-              "label": ["all"]
+              "text": "jaoks",
+              "meaning": "for"
             }
           ]
         }
       ],
-      "patterns": ["present", "case-motion", "plural", "indefinite"],
+      "patterns": ["present", "plural", "indefinite"],
       "audio": "7f88c230ba09551e.mp3"
     },
     {
@@ -1800,7 +1802,7 @@
           "parts": [
             {
               "text": "Ka",
-              "meaning": "also, too"
+              "meaning": "even"
             }
           ]
         },
@@ -1966,7 +1968,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "part-object", "plural", "part-plural"],
+      "patterns": ["olema", "present", "part-object", "plural", "part-plural", "relative"],
       "audio": "de21051a5bee52cc.mp3"
     },
     {

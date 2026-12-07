@@ -655,7 +655,7 @@
     },
     {
       "id": "u11-l09-s07",
-      "et": "Talupojad ei olnud vabad, nad elasid orjuses.",
+      "et": "Talupojad ei olnud vabad, nad elasid pärisorjuses.",
       "en": "The peasants were not free; they lived in serfdom.",
       "words": [
         {
@@ -741,19 +741,24 @@
           ]
         },
         {
-          "text": "orjuses",
-          "base": "orjus",
+          "text": "pärisorjuses",
+          "base": "pärisorjus",
           "parts": [
             {
+              "text": "päris",
+              "meaning": "real, hereditary"
+            },
+            {
               "text": "orjuse",
-              "meaning": "serfdom"
+              "meaning": "slavery"
             },
             {
               "text": "s",
               "meaning": "in",
               "label": ["in"]
             }
-          ]
+          ],
+          "note": "pärisorjus = serfdom"
         }
       ],
       "patterns": ["pronouns", "olema", "case-where", "plural", "past", "neg-past"],
@@ -761,15 +766,15 @@
     },
     {
       "id": "u11-l09-s08",
-      "et": "Orjuse ajal ei tohtinud talupojad mõisast lahkuda.",
+      "et": "Pärisorjuse ajal ei tohtinud talupojad mõisast lahkuda.",
       "en": "During serfdom the peasants were not allowed to leave the manor.",
       "words": [
         {
-          "text": "Orjuse",
-          "base": "orjus",
+          "text": "Pärisorjuse",
+          "base": "pärisorjus",
           "parts": [
             {
-              "text": "Orjuse",
+              "text": "Pärisorjuse",
               "meaning": "serfdom",
               "label": ["gen"]
             }
@@ -866,16 +871,20 @@
     },
     {
       "id": "u11-l09-s09",
-      "et": "Orjus lõppes Eestis alles 19. sajandil.",
+      "et": "Pärisorjus lõppes Eestis alles 19. sajandil.",
       "en": "Serfdom ended in Estonia only in the 19th century.",
       "words": [
         {
-          "text": "Orjus",
-          "base": "orjus",
+          "text": "Pärisorjus",
+          "base": "pärisorjus",
           "parts": [
             {
-              "text": "Orjus",
-              "meaning": "serfdom"
+              "text": "Päris",
+              "meaning": "real, hereditary"
+            },
+            {
+              "text": "orjus",
+              "meaning": "slavery"
             }
           ]
         },
@@ -1832,7 +1841,7 @@
     },
     {
       "id": "u11-l09-s18",
-      "et": "Ajaloolased on vabadussõjast kirjutanud palju raamatuid.",
+      "et": "Ajaloolased on Vabadussõjast kirjutanud palju raamatuid.",
       "en": "Historians have written many books about the War of Independence.",
       "words": [
         {
@@ -1863,16 +1872,16 @@
           ]
         },
         {
-          "text": "vabadussõjast",
+          "text": "Vabadussõjast",
           "base": "vabadussõda",
           "parts": [
             {
-              "text": "vabadussõja",
+              "text": "Vabadussõja",
               "meaning": "War of Independence"
             },
             {
               "text": "st",
-              "meaning": "from",
+              "meaning": "about",
               "label": ["el"]
             }
           ]
@@ -1918,7 +1927,15 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-motion", "part-object", "plural", "part-plural", "perfect"],
+      "patterns": [
+        "olema",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "st-about",
+        "perfect"
+      ],
       "audio": "5783fa3e8c814bf8.mp3"
     },
     {

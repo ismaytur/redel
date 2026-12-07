@@ -157,11 +157,11 @@
           "parts": [
             {
               "text": "puu",
-              "meaning": "tree"
+              "meaning": "wood"
             },
             {
               "text": "st",
-              "meaning": "from",
+              "meaning": "(made) of",
               "label": ["el"]
             }
           ]
@@ -242,7 +242,7 @@
             },
             {
               "text": "st",
-              "meaning": "from",
+              "meaning": "(made) of",
               "label": ["el"]
             }
           ]
@@ -323,7 +323,7 @@
             },
             {
               "text": "st",
-              "meaning": "from",
+              "meaning": "(made) of",
               "label": ["el"]
             }
           ]
@@ -1054,8 +1054,8 @@
     },
     {
       "id": "u11-l03-s12",
-      "et": "Etenduse piletid olid juba nädal aega varem müüdud.",
-      "en": "The tickets for the performance had been sold a week earlier.",
+      "et": "Etenduse piletid olid juba nädal aega varem välja müüdud.",
+      "en": "The tickets for the performance had been sold out a week earlier.",
       "words": [
         {
           "text": "Etenduse",
@@ -1140,6 +1140,16 @@
           ]
         },
         {
+          "text": "välja",
+          "base": "välja",
+          "parts": [
+            {
+              "text": "välja",
+              "meaning": "out"
+            }
+          ]
+        },
+        {
           "text": "müüdud",
           "base": "müüma",
           "parts": [
@@ -1155,7 +1165,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "part-object", "plural", "past", "tud-passive"],
+      "patterns": ["olema", "part-object", "plural", "particle-verbs", "past", "tud-passive"],
       "audio": "aae21d151fc8951a.mp3"
     },
     {
@@ -1332,7 +1342,7 @@
           "parts": [
             {
               "text": "tagasi",
-              "meaning": "back"
+              "meaning": "ago"
             }
           ]
         }

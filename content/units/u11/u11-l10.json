@@ -82,7 +82,7 @@
           "parts": [
             {
               "text": "mäe",
-              "meaning": "mountain"
+              "meaning": "hill"
             },
             {
               "text": "le",
@@ -430,7 +430,7 @@
     },
     {
       "id": "u11-l10-s05",
-      "et": "Mardipäeval käivad lapsed kodudes laulmas ja saavad vastu komme.",
+      "et": "Mardipäeval käivad lapsed kodudes laulmas ja saavad vastu kommi.",
       "en": "On St Martin's Day children go round homes singing and get sweets in return.",
       "words": [
         {
@@ -545,17 +545,13 @@
           "note": "vastu saama = get in return"
         },
         {
-          "text": "komme",
+          "text": "kommi",
           "base": "komm",
           "parts": [
             {
-              "text": "komm",
-              "meaning": "sweet"
-            },
-            {
-              "text": "e",
-              "meaning": "(some, plural)",
-              "label": ["pl", "part"]
+              "text": "kommi",
+              "meaning": "sweets",
+              "label": ["part"]
             }
           ]
         }
@@ -567,7 +563,6 @@
         "part-object",
         "plural",
         "mas",
-        "part-plural",
         "plural-cases"
       ],
       "audio": "534ac185bf16103d.mp3"
@@ -1409,7 +1404,7 @@
     {
       "id": "u11-l10-s14",
       "et": "Lapsed teevad piparkookidest väikese maja ja kuuse.",
-      "en": "The children make a little house and a fir tree out of gingerbread.",
+      "en": "The children make a little house and a spruce tree out of gingerbread.",
       "words": [
         {
           "text": "Lapsed",
@@ -1462,9 +1457,8 @@
           "parts": [
             {
               "text": "väikese",
-              "meaning": "small",
-              "label": ["gen"],
-              "note": "before -ga the adjective takes this form"
+              "meaning": "small (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1495,7 +1489,7 @@
           "parts": [
             {
               "text": "kuuse",
-              "meaning": "fir tree (whole object)",
+              "meaning": "spruce (whole object)",
               "label": ["gen"]
             }
           ]
@@ -1987,32 +1981,56 @@
     },
     {
       "id": "u11-l10-s20",
-      "et": "Jaanipäeva õhtul tehakse külades suur jaanituli.",
-      "en": "On Midsummer evening a big bonfire is made in the villages.",
+      "et": "Jaaniõhtul, päev enne jaanipäeva, tehakse külades suur jaanituli.",
+      "en": "On Midsummer Eve, the day before Midsummer Day, a big bonfire is made in the villages.",
       "words": [
         {
-          "text": "Jaanipäeva",
-          "base": "jaanipäev",
+          "text": "Jaaniõhtul",
+          "base": "jaaniõhtu",
           "parts": [
             {
-              "text": "Jaanipäeva",
-              "meaning": "Midsummer Day's",
-              "label": ["gen"]
+              "text": "Jaani",
+              "meaning": "Midsummer (St John's)"
+            },
+            {
+              "text": "õhtu",
+              "meaning": "Eve, evening"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
             }
           ]
         },
         {
-          "text": "õhtul",
-          "base": "õhtu",
+          "text": "päev",
+          "base": "päev",
           "parts": [
             {
-              "text": "õhtu",
-              "meaning": "evening"
-            },
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        },
+        {
+          "text": "enne",
+          "base": "enne",
+          "parts": [
             {
-              "text": "l",
-              "meaning": "in",
-              "label": ["ad"]
+              "text": "enne",
+              "meaning": "before"
+            }
+          ]
+        },
+        {
+          "text": "jaanipäeva",
+          "base": "jaanipäev",
+          "parts": [
+            {
+              "text": "jaanipäeva",
+              "meaning": "Midsummer Day",
+              "label": ["part"]
             }
           ]
         },
@@ -2067,38 +2085,30 @@
           ]
         }
       ],
-      "patterns": ["case-where", "time-l", "plural-cases", "imp-present"],
+      "patterns": ["case-where", "enne-parast", "plural-cases", "imp-present"],
       "audio": "2039095e9ece24bc.mp3"
     },
     {
       "id": "u11-l10-s21",
-      "et": "Jaanitule ääres lauldakse ja tantsitakse terve öö.",
-      "en": "People sing and dance by the Midsummer bonfire all night.",
+      "et": "Jaaniõhtul lauldakse ja tantsitakse jaanitule ääres terve öö.",
+      "en": "On Midsummer Eve people sing and dance by the bonfire all night.",
       "words": [
         {
-          "text": "Jaanitule",
-          "base": "jaanituli",
+          "text": "Jaaniõhtul",
+          "base": "jaaniõhtu",
           "parts": [
             {
-              "text": "Jaanitule",
-              "meaning": "Midsummer bonfire",
-              "label": ["gen"]
-            }
-          ],
-          "note": "genitive + ääres = by"
-        },
-        {
-          "text": "ääres",
-          "base": "äär",
-          "parts": [
-            {
-              "text": "ääre",
-              "meaning": "edge, side"
+              "text": "Jaani",
+              "meaning": "Midsummer (St John's)"
             },
             {
-              "text": "s",
-              "meaning": "at, by",
-              "label": ["in"]
+              "text": "õhtu",
+              "meaning": "Eve, evening"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
             }
           ]
         },
@@ -2139,6 +2149,33 @@
               "text": "takse",
               "meaning": "(people, no one named)",
               "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "jaanitule",
+          "base": "jaanituli",
+          "parts": [
+            {
+              "text": "jaanitule",
+              "meaning": "Midsummer bonfire",
+              "label": ["gen"]
+            }
+          ],
+          "note": "genitive + ääres = by"
+        },
+        {
+          "text": "ääres",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "ääre",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "s",
+              "meaning": "at, by",
+              "label": ["in"]
             }
           ]
         },

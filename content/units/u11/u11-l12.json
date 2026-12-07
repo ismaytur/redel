@@ -215,8 +215,7 @@
               "meaning": "article",
               "label": ["gen"]
             }
-          ],
-          "note": "the whole object"
+          ]
         },
         {
           "text": "pealkiri",
@@ -600,8 +599,7 @@
               "meaning": "article",
               "label": ["gen"]
             }
-          ],
-          "note": "the whole object"
+          ]
         },
         {
           "text": "all",
@@ -1349,7 +1347,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
@@ -1364,13 +1362,13 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["part-object", "past"],
+      "patterns": ["part-object", "part-number", "past"],
       "audio": "a53607f4f66c7c0e.mp3"
     },
     {
@@ -1959,7 +1957,7 @@
             },
             {
               "text": "nud",
-              "meaning": "(past, after ei)",
+              "meaning": "(have done, after olema)",
               "label": ["nud"]
             }
           ]
@@ -2075,7 +2073,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
@@ -2139,7 +2137,7 @@
             },
             {
               "text": "st",
-              "meaning": "from",
+              "meaning": "about",
               "label": ["el"]
             }
           ]
@@ -2167,7 +2165,7 @@
           ]
         }
       ],
-      "patterns": ["case-motion", "past", "total-object"],
+      "patterns": ["case-motion", "st-about", "past", "total-object"],
       "audio": "9806e8e89e6e5e77.mp3"
     },
     {

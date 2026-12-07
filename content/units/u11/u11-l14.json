@@ -946,7 +946,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "case-where", "part-object", "imp-present"],
+      "patterns": ["olema", "conj-basic", "case-where", "part-object", "imp-present", "relative"],
       "audio": "7bdba7179931b75f.mp3"
     },
     {
@@ -1116,7 +1116,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "part-object"],
+      "patterns": ["olema", "case-where", "part-object", "part-number"],
       "audio": "f936c890d5298cb7.mp3"
     },
     {
@@ -1348,7 +1348,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-motion", "part-object", "ni"],
+      "patterns": ["present", "case-motion", "part-object", "part-number", "ni"],
       "audio": "6288bf6e751d76cc.mp3"
     },
     {
@@ -1418,7 +1418,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after mitu)",
               "label": ["part"]
             }
           ]
@@ -1433,7 +1433,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after mitu)",
               "label": ["part"]
             }
           ]
@@ -1530,8 +1530,7 @@
             {
               "text": "suure",
               "meaning": "big",
-              "label": ["gen"],
-              "note": "before -ga the adjective takes this form"
+              "label": ["gen"]
             }
           ]
         },
@@ -1886,8 +1885,7 @@
             {
               "text": "suure",
               "meaning": "big",
-              "label": ["gen"],
-              "note": "before -ga the adjective takes this form"
+              "label": ["gen"]
             }
           ]
         },

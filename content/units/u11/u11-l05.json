@@ -172,21 +172,25 @@
     },
     {
       "id": "u11-l05-s03",
-      "et": "Noored hüppavad üle jaanitule, see on vana komme.",
-      "en": "Young people jump over the Midsummer bonfire; it's an old custom.",
+      "et": "Jaaniõhtul hüppavad noored üle jaanitule, see on vana komme.",
+      "en": "On Midsummer Eve young people jump over the bonfire; it's an old custom.",
       "words": [
         {
-          "text": "Noored",
-          "base": "noor",
+          "text": "Jaaniõhtul",
+          "base": "jaaniõhtu",
           "parts": [
             {
-              "text": "Noore",
-              "meaning": "young"
+              "text": "Jaani",
+              "meaning": "Midsummer (St John's)"
             },
             {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
+              "text": "õhtu",
+              "meaning": "Eve, evening"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
             }
           ]
         },
@@ -202,6 +206,21 @@
               "text": "vad",
               "meaning": "they",
               "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "noored",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noore",
+              "meaning": "young"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         },
@@ -225,7 +244,7 @@
               "label": ["gen"]
             }
           ],
-          "note": "genitive + ääres = by"
+          "note": "genitive + üle = over"
         },
         {
           "text": "see",
@@ -270,13 +289,13 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "plural"],
+      "patterns": ["olema", "present", "case-where", "plural"],
       "audio": "21c984dcf068ca3a.mp3"
     },
     {
       "id": "u11-l05-s04",
       "et": "Jõulude ajal on kodus kuusk ja küünlad.",
-      "en": "At Christmas there's a fir tree and candles at home.",
+      "en": "At Christmas there's a spruce tree and candles at home.",
       "words": [
         {
           "text": "Jõulude",
@@ -848,7 +867,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(a wish)",
               "label": ["part"]
             }
           ],
@@ -864,7 +883,7 @@
             },
             {
               "text": "t",
-              "meaning": "(after a number)",
+              "meaning": "(a wish)",
               "label": ["part"]
             }
           ],
@@ -876,38 +895,47 @@
     },
     {
       "id": "u11-l05-s10",
-      "et": "Uue aasta öösel on linnas ilutulestik.",
-      "en": "On New Year's night there are fireworks in town.",
+      "et": "Aasta viimasel ööl on linnas ilutulestik.",
+      "en": "On the last night of the year there are fireworks in town.",
       "words": [
         {
-          "text": "Uue",
-          "base": "uus",
-          "parts": [
-            {
-              "text": "Uue",
-              "meaning": "new",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "aasta",
+          "text": "Aasta",
           "base": "aasta",
           "parts": [
             {
-              "text": "aasta",
+              "text": "Aasta",
               "meaning": "year's, of the year",
               "label": ["gen"]
             }
           ]
         },
         {
-          "text": "öösel",
-          "base": "öösel",
+          "text": "viimasel",
+          "base": "viimane",
           "parts": [
             {
-              "text": "öösel",
-              "meaning": "at night"
+              "text": "viimase",
+              "meaning": "last"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ööl",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
             }
           ]
         },
@@ -949,7 +977,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where"],
+      "patterns": ["olema", "case-where", "time-l"],
       "audio": "39edc5307d7a2a8f.mp3"
     },
     {
@@ -1073,7 +1101,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(a wish)",
               "label": ["part"]
             }
           ],
@@ -1089,7 +1117,7 @@
             },
             {
               "text": "t",
-              "meaning": "(after a number)",
+              "meaning": "(a wish)",
               "label": ["part"]
             }
           ],
@@ -1157,7 +1185,7 @@
             {
               "text": "24",
               "meaning": "24th (written 24.)",
-              "note": "24. juunil = on the 24th of June"
+              "note": "24. veebruaril = on the 24th of February"
             }
           ]
         },
@@ -1596,64 +1624,47 @@
     },
     {
       "id": "u11-l05-s17",
-      "et": "Uue aasta öösel ilutulestikku vaadata on vana komme.",
-      "en": "Watching fireworks on New Year's night is an old custom.",
+      "et": "Aasta viimasel ööl on vana komme vaadata ilutulestikku.",
+      "en": "On the last night of the year it is an old custom to watch fireworks.",
       "words": [
         {
-          "text": "Uue",
-          "base": "uus",
-          "parts": [
-            {
-              "text": "Uue",
-              "meaning": "new",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "aasta",
+          "text": "Aasta",
           "base": "aasta",
           "parts": [
             {
-              "text": "aasta",
+              "text": "Aasta",
               "meaning": "year's, of the year",
               "label": ["gen"]
             }
           ]
         },
         {
-          "text": "öösel",
-          "base": "öösel",
+          "text": "viimasel",
+          "base": "viimane",
           "parts": [
             {
-              "text": "öösel",
-              "meaning": "at night"
-            }
-          ]
-        },
-        {
-          "text": "ilutulestikku",
-          "base": "ilutulestik",
-          "parts": [
-            {
-              "text": "ilutulestikku",
-              "meaning": "fireworks (object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "vaadata",
-          "base": "vaatama",
-          "parts": [
-            {
-              "text": "vaada",
-              "meaning": "watch, look"
+              "text": "viimase",
+              "meaning": "last"
             },
             {
-              "text": "ta",
-              "meaning": "to",
-              "label": ["da"]
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ööl",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
             }
           ]
         },
@@ -1688,9 +1699,35 @@
               "meaning": "custom"
             }
           ]
+        },
+        {
+          "text": "vaadata",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaada",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ilutulestikku",
+          "base": "ilutulestik",
+          "parts": [
+            {
+              "text": "ilutulestikku",
+              "meaning": "fireworks (object)",
+              "label": ["part"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "part-object", "da-inf", "da-subject"],
+      "patterns": ["olema", "case-where", "part-object", "time-l", "da-inf", "da-subject"],
       "audio": "97a1e0e0cc6174be.mp3"
     },
     {
@@ -1997,32 +2034,21 @@
     },
     {
       "id": "u11-l05-s21",
-      "et": "Laulupeo lõpus laulavad kõik koos Eesti hümni.",
-      "en": "At the end of the song festival everybody sings the Estonian anthem together.",
+      "et": "Laulupeol laulavad kõik koos Eesti hümni.",
+      "en": "At the song festival everybody sings the Estonian anthem together.",
       "words": [
         {
-          "text": "Laulupeo",
+          "text": "Laulupeol",
           "base": "laulupidu",
           "parts": [
             {
               "text": "Laulupeo",
-              "meaning": "song festival's",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "lõpus",
-          "base": "lõpp",
-          "parts": [
-            {
-              "text": "lõpu",
-              "meaning": "end"
+              "meaning": "song festival"
             },
             {
-              "text": "s",
-              "meaning": "at, in",
-              "label": ["in"]
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
             }
           ]
         },
@@ -2267,11 +2293,11 @@
     },
     {
       "id": "u11-l05-s24",
-      "et": "Igal maakonnal on oma rahvariided ja oma laulud.",
-      "en": "Every county has its own folk costumes and its own songs.",
+      "et": "Igas Eesti piirkonnas on oma rahvariided ja oma laulud.",
+      "en": "Every region of Estonia has its own folk costumes and its own songs.",
       "words": [
         {
-          "text": "Igal",
+          "text": "Igas",
           "base": "iga",
           "parts": [
             {
@@ -2279,24 +2305,36 @@
               "meaning": "every"
             },
             {
-              "text": "l",
-              "meaning": "on, at",
-              "label": ["ad"]
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         },
         {
-          "text": "maakonnal",
-          "base": "maakond",
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
           "parts": [
             {
-              "text": "maakonna",
-              "meaning": "county"
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "piirkonnas",
+          "base": "piirkond",
+          "parts": [
+            {
+              "text": "piirkonna",
+              "meaning": "area"
             },
             {
-              "text": "l",
-              "meaning": "at, on",
-              "label": ["ad"]
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         },

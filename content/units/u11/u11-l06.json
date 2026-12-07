@@ -515,8 +515,8 @@
     },
     {
       "id": "u11-l06-s07",
-      "et": "Etendus olevat nii populaarne, et kõik piletid on müüdud.",
-      "en": "The performance is said to be so popular that all the tickets are sold.",
+      "et": "Etendus olevat nii populaarne, et kõik piletid on välja müüdud.",
+      "en": "The performance is said to be so popular that all the tickets are sold out.",
       "words": [
         {
           "text": "Etendus",
@@ -611,6 +611,16 @@
           ]
         },
         {
+          "text": "välja",
+          "base": "välja",
+          "parts": [
+            {
+              "text": "välja",
+              "meaning": "out"
+            }
+          ]
+        },
+        {
           "text": "müüdud",
           "base": "müüma",
           "parts": [
@@ -626,7 +636,15 @@
           ]
         }
       ],
-      "patterns": ["olema", "plural", "conj-et", "indefinite", "tud-passive", "kaudne"],
+      "patterns": [
+        "olema",
+        "plural",
+        "particle-verbs",
+        "conj-et",
+        "indefinite",
+        "tud-passive",
+        "kaudne"
+      ],
       "audio": "08794cc6d46ddeff.mp3"
     },
     {
@@ -802,7 +820,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
@@ -1090,13 +1108,13 @@
             },
             {
               "text": "st",
-              "meaning": "from",
+              "meaning": "about",
               "label": ["el"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "case-motion", "past"],
+      "patterns": ["olema", "case-where", "case-motion", "st-about", "past"],
       "audio": "0a19c6508c809ceb.mp3"
     },
     {

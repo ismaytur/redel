@@ -1220,7 +1220,7 @@
           "parts": [
             {
               "text": "ära",
-              "meaning": "up, away (all of it)"
+              "meaning": "off"
             }
           ]
         }
@@ -1329,7 +1329,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "plural-cases", "pluperfect", "conj-text"],
+      "patterns": ["olema", "case-where", "past", "neg-past", "plural-cases", "conj-text"],
       "audio": "516b2dba03ccd339.mp3"
     },
     {
@@ -1574,8 +1574,9 @@
         "olema",
         "case-motion",
         "numbers",
+        "past",
+        "neg-past",
         "modals",
-        "pluperfect",
         "conj-text"
       ],
       "audio": "0c0586e8be2a6c38.mp3"

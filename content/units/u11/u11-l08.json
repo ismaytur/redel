@@ -190,13 +190,13 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "part-object"],
+      "patterns": ["olema", "case-where", "part-object", "part-number"],
       "audio": "81c43e79ecdbc2fe.mp3"
     },
     {
@@ -253,7 +253,7 @@
           "parts": [
             {
               "text": "ke",
-              "meaning": "who"
+              "meaning": "whom"
             },
             {
               "text": "da",
@@ -288,7 +288,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "q-cases"],
+      "patterns": ["olema", "present", "relative", "relative-cases"],
       "audio": "91fac05e207d2a0e.mp3"
     },
     {
@@ -468,7 +468,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "plural", "saab-da"],
+      "patterns": ["conj-basic", "present", "case-where", "plural", "da-inf"],
       "audio": "6dc2b6f718c7bc90.mp3"
     },
     {
@@ -1160,7 +1160,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after mitu)",
               "label": ["part"]
             }
           ]
