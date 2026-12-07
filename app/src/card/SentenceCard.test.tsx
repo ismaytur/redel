@@ -549,3 +549,37 @@ describe("a new sentence or mode starts a fresh card", () => {
     expect(player.played).toHaveLength(2);
   });
 });
+
+describe("the line under the grade buttons", () => {
+  it("says what each grade means in Read", () => {
+    show("read");
+    const group = screen.getByRole("group", { name: "How did it go?" });
+    const line = document.getElementById(group.getAttribute("aria-describedby") ?? "");
+    expect(line?.textContent).toBe(
+      "Again: didn't follow it · Good: understood it with the help · Easy: knew it already",
+    );
+  });
+
+  it("says in Listen that Good means understood before seeing the text", () => {
+    show("listen");
+    fireEvent.click(button(/Show text/));
+    expect(screen.getByText("Good: understood it before seeing the text")).toBeTruthy();
+    expect(screen.queryByText(/understood it with the help/)).toBeNull();
+  });
+
+  it("says in Recall that Good means said or wrote it right", () => {
+    show("recall", { schedule: box4 });
+    fireEvent.click(button(/Show answer/));
+    expect(screen.getByText("Good: said or wrote it right")).toBeTruthy();
+  });
+
+  it("is not shown before the answer, with the grade buttons", () => {
+    show("recall", { schedule: box4 });
+    expect(screen.queryByText("Good: said or wrote it right")).toBeNull();
+  });
+
+  it("Listen's prompt says to understand it, then show the text", () => {
+    show("listen");
+    expect(screen.getByText("Listen and try to understand it. Then show the text.")).toBeTruthy();
+  });
+});

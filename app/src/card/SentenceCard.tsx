@@ -41,6 +41,13 @@ export interface SentenceCardProps {
 
 const MODE_LABEL: Record<Mode, string> = { read: "Read", listen: "Listen", recall: "Recall" };
 const GRADE_LABEL: Record<Grade, string> = { again: "Again", good: "Good", easy: "Easy" };
+/** One line under the grade buttons: what each grade means in this mode. */
+export const GRADE_HELP: Record<Mode, string> = {
+  read: "Again: didn't follow it · Good: understood it with the help · Easy: knew it already",
+  listen: "Good: understood it before seeing the text",
+  recall: "Good: said or wrote it right",
+};
+const LISTEN_PROMPT = "Listen and try to understand it. Then show the text.";
 const NO_AUDIO = "There is no sound for this sentence yet.";
 const BLOCKED = "The browser held the sound back. Tap Replay to hear it.";
 const FAILED = "The sound would not play. Tap Replay to try again.";
@@ -271,7 +278,7 @@ function Card(props: SentenceCardProps) {
         </form>
       )}
 
-      {mode === "listen" && !revealed && <p class="card-hint">Listen first. The text is hidden.</p>}
+      {mode === "listen" && !revealed && <p class="card-hint">{LISTEN_PROMPT}</p>}
 
       {!revealed && sound}
       {early}
@@ -319,7 +326,12 @@ function Card(props: SentenceCardProps) {
           {word ? <WordParts word={word} /> : <p class="card-hint">Tap a word to see its parts.</p>}
           <Notes sentence={sentence} patterns={props.patterns} href={props.patternHref} />
 
-          <div class="grades" role="group" aria-label="How did it go?">
+          <div
+            class="grades"
+            role="group"
+            aria-label="How did it go?"
+            aria-describedby="card-grade-help"
+          >
             {GRADES.map((answer, index) => (
               <button
                 key={answer}
@@ -335,6 +347,9 @@ function Card(props: SentenceCardProps) {
               </button>
             ))}
           </div>
+          <p id="card-grade-help" class="grades-help">
+            {GRADE_HELP[mode]}
+          </p>
         </>
       )}
 
