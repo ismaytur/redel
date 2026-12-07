@@ -159,7 +159,7 @@ const SCREENS: Record<IntroStep, (newPerDay: number) => Screen> = {
     body: (
       <>
         <p>
-          Press <strong>Start</strong> on Today. Sentences due for review come first, then{" "}
+          Press <strong>Start</strong> on Learn. Sentences due for review come first, then{" "}
           {newSentences(newPerDay)}. At first that takes about {dayMinutes(newPerDay)} minutes.
         </p>
         <p>
@@ -188,7 +188,7 @@ const SCREENS: Record<IntroStep, (newPerDay: number) => Screen> = {
             <strong>Recall</strong>: see the English, then say or type the Estonian.
           </li>
         </ul>
-        <p>Help, from Today or Settings, explains it all again and shows this intro.</p>
+        <p>Help, from Learn or Settings, explains it all again and shows this intro.</p>
       </>
     ),
   }),

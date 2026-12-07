@@ -213,6 +213,19 @@ describe("Help", () => {
     expect(screen.getByRole("region", { name: "Exam practice" }).textContent).toContain("Claude");
   });
 
+  it("names the Learn tab, and tells of Undo, its keys and Continue", () => {
+    location.hash = "#/help";
+    open(appStorage());
+    const page = document.querySelector(".help")?.textContent ?? "";
+    expect(page).not.toMatch(/\bToday\b/);
+    expect(screen.getByRole("region", { name: "What the grades mean" }).textContent).toMatch(
+      /Undo.*Continue/,
+    );
+    expect(screen.getByRole("region", { name: "Keyboard shortcuts" }).textContent).toContain(
+      "Undo the last grade",
+    );
+  });
+
   it("opens the intro again, and closing it returns to Help", () => {
     location.hash = "#/help";
     const storage = open(appStorage());

@@ -17,6 +17,7 @@ const KEYS: readonly (readonly [string, string])[] = [
   ["space", "Show the text or the answer; then Good (or the outlined grade after a Recall check)"],
   ["Enter", "Recall: check what you typed, or show the answer when the field is empty"],
   ["1  2  3", "Again, Good, Easy"],
+  ["u  or  Ctrl/Cmd+Z", "Undo the last grade, for a few seconds after it"],
   ["r", "Replay the sound"],
   ["s (hold)", "Record yourself; let go to hear yourself, then the voice"],
   ["←  →  Esc", "In the intro: back, next, skip"],
@@ -96,6 +97,11 @@ export const HELP_SECTIONS: readonly HelpSection[] = [
           Recall). Good moves it on; Easy moves it further. Each button shows when the sentence
           would come back.
         </p>
+        <p>
+          Tapped the wrong one? <strong>Undo</strong> shows for a few seconds after each grade and
+          puts the card back as it was. Leave a session for another screen and{" "}
+          <strong>Continue</strong> on Learn picks it up at the same card, the same day.
+        </p>
       </>
     ),
   },
@@ -131,7 +137,7 @@ export const HELP_SECTIONS: readonly HelpSection[] = [
         </p>
         <p>
           In Settings, <strong>Export</strong> saves your progress to a dated file; keep it
-          somewhere safe, like iCloud Drive. Today reminds you after 14 days without one.
+          somewhere safe, like iCloud Drive. Learn reminds you after 14 days without one.
         </p>
         <p>
           To move to another device, or to bring two together, export on one and choose{" "}
@@ -152,7 +158,7 @@ export const HELP_SECTIONS: readonly HelpSection[] = [
       <>
         <p>
           Once Redel is open, it saves the whole course, sound included, on the device (about 50
-          MB). Today shows how far that has got. After that every sentence works without a
+          MB). Learn shows how far that has got. After that every sentence works without a
           connection.
         </p>
         <p>
