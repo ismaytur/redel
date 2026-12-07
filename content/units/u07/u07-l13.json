@@ -371,7 +371,7 @@
     {
       "id": "u07-l13-s05",
       "et": "Linnas on elu kiire ja närviline.",
-      "en": "Life in the city is fast and nervous.",
+      "en": "Life in the city is fast and stressful.",
       "words": [
         {
           "text": "Linnas",
@@ -548,8 +548,8 @@
     },
     {
       "id": "u07-l13-s07",
-      "et": "Tööl on palju pinget ja stressi.",
-      "en": "There's a lot of tension and stress at work.",
+      "et": "Tööl on palju pinget ja õhtul on suur väsimus.",
+      "en": "There's a lot of tension at work and in the evening I'm very tired.",
       "words": [
         {
           "text": "Tööl",
@@ -614,19 +614,55 @@
           ]
         },
         {
-          "text": "stressi",
-          "base": "stress",
+          "text": "õhtul",
+          "base": "õhtu",
           "parts": [
             {
-              "text": "stressi",
-              "meaning": "stress",
-              "label": ["part"]
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "väsimus",
+          "base": "väsimus",
+          "parts": [
+            {
+              "text": "väsimus",
+              "meaning": "tiredness"
             }
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "case-where", "part-amount"],
-      "audio": "dbed68b476e9e76c.mp3"
+      "patterns": ["olema", "conj-basic", "case-where", "time-l", "part-amount"],
+      "audio": "78d61f0f503a1e21.mp3"
     },
     {
       "id": "u07-l13-s08",
@@ -1264,7 +1300,7 @@
             },
             {
               "text": "vaigisti",
-              "meaning": "silencer"
+              "meaning": "soother"
             },
             {
               "text": "t",
@@ -1405,8 +1441,8 @@
     },
     {
       "id": "u07-l13-s16",
-      "et": "Kui ma tunnen väsimust, olen ma kiiresti vihane.",
-      "en": "When I feel tired, I get angry quickly.",
+      "et": "Kui ma olen väsinud, saan ma kiiresti vihaseks.",
+      "en": "When I'm tired, I get angry quickly.",
       "words": [
         {
           "text": "Kui",
@@ -1429,12 +1465,12 @@
           ]
         },
         {
-          "text": "tunnen",
-          "base": "tundma",
+          "text": "olen",
+          "base": "olema",
           "parts": [
             {
-              "text": "tunne",
-              "meaning": "feel"
+              "text": "ole",
+              "meaning": "be"
             },
             {
               "text": "n",
@@ -1444,27 +1480,22 @@
           ]
         },
         {
-          "text": "väsimust",
-          "base": "väsimus",
+          "text": "väsinud",
+          "base": "väsinud",
           "parts": [
             {
-              "text": "väsimus",
-              "meaning": "tiredness"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
+              "text": "väsinud",
+              "meaning": "tired"
             }
           ]
         },
         {
-          "text": "olen",
-          "base": "olema",
+          "text": "saan",
+          "base": "saama",
           "parts": [
             {
-              "text": "ole",
-              "meaning": "be"
+              "text": "saa",
+              "meaning": "become, get"
             },
             {
               "text": "n",
@@ -1494,18 +1525,23 @@
           ]
         },
         {
-          "text": "vihane",
+          "text": "vihaseks",
           "base": "vihane",
           "parts": [
             {
-              "text": "vihane",
+              "text": "vihase",
               "meaning": "angry"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "part-object", "adverbs"],
-      "audio": "a8b41451cee3150e.mp3"
+      "patterns": ["pronouns", "olema", "present", "adverbs", "ks-become"],
+      "audio": "4819f0012f45971a.mp3"
     },
     {
       "id": "u07-l13-s17",
@@ -1896,15 +1932,50 @@
     },
     {
       "id": "u07-l13-s21",
-      "et": "Ema rahustas last, kes nuttis.",
-      "en": "Mother calmed the child who was crying.",
+      "et": "Laps nuttis ja ema rahustas teda.",
+      "en": "The child was crying and his mother calmed him.",
       "words": [
         {
-          "text": "Ema",
+          "text": "Laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "nuttis",
+          "base": "nutma",
+          "parts": [
+            {
+              "text": "nutt",
+              "meaning": "cry"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ema",
           "base": "ema",
           "parts": [
             {
-              "text": "Ema",
+              "text": "ema",
               "meaning": "mother"
             }
           ]
@@ -1925,45 +1996,20 @@
           ]
         },
         {
-          "text": "last",
-          "base": "laps",
+          "text": "teda",
+          "base": "tema",
           "parts": [
             {
-              "text": "last",
-              "meaning": "child",
+              "text": "teda",
+              "meaning": "him, her",
               "label": ["part"],
-              "note": "irregular: laps, last"
-            }
-          ]
-        },
-        {
-          "text": "kes",
-          "base": "kes",
-          "parts": [
-            {
-              "text": "kes",
-              "meaning": "who"
-            }
-          ]
-        },
-        {
-          "text": "nuttis",
-          "base": "nutma",
-          "parts": [
-            {
-              "text": "nutt",
-              "meaning": "cry"
-            },
-            {
-              "text": "is",
-              "meaning": "he, she (past)",
-              "label": ["3sg", "past"]
+              "note": "partitive of tema"
             }
           ]
         }
       ],
-      "patterns": ["part-object", "past"],
-      "audio": "74ee31b2b30afaa2.mp3"
+      "patterns": ["conj-basic", "part-object", "pron-cases", "past"],
+      "audio": "a301dafe2eded5af.mp3"
     },
     {
       "id": "u07-l13-s22",

@@ -510,7 +510,7 @@
               "meaning": "towards"
             }
           ],
-          "note": "põhja poole = towards the north"
+          "note": "genitive + poole = towards"
         },
         {
           "text": "turismiinfo",
@@ -770,7 +770,7 @@
           "parts": [
             {
               "text": "Eesti",
-              "meaning": "Estonian",
+              "meaning": "Estonia's",
               "label": ["gen"]
             }
           ]
@@ -829,7 +829,7 @@
           "parts": [
             {
               "text": "Eesti",
-              "meaning": "Estonian",
+              "meaning": "Estonia's",
               "label": ["gen"]
             }
           ]
@@ -941,11 +941,12 @@
         },
         {
           "text": "Läti",
-          "base": "läti",
+          "base": "Läti",
+          "name": true,
           "parts": [
             {
               "text": "Läti",
-              "meaning": "Latvian"
+              "meaning": "Latvia"
             }
           ]
         },

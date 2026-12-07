@@ -564,8 +564,8 @@
     },
     {
       "id": "u07-l09-s07",
-      "et": "Mul on iiveldus ja pearinglus, ma ei saa süüa.",
-      "en": "I feel sick and dizzy, I can't eat.",
+      "et": "Mul on iiveldus, ma ei saa süüa.",
+      "en": "I feel sick, I can't eat.",
       "words": [
         {
           "text": "Mul",
@@ -603,31 +603,6 @@
               "meaning": "nausea"
             }
           ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "pearinglus",
-          "base": "pearinglus",
-          "parts": [
-            {
-              "text": "pea",
-              "meaning": "head"
-            },
-            {
-              "text": "ringlus",
-              "meaning": "going round"
-            }
-          ],
-          "note": "pearinglus = dizziness"
         },
         {
           "text": "ma",
@@ -673,8 +648,8 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic", "neg-verb", "mul-on", "da-inf"],
-      "audio": "832533aaf36c9996.mp3"
+      "patterns": ["pronouns", "olema", "neg-verb", "mul-on", "da-inf"],
+      "audio": "5f5d7bf9f623afa6.mp3"
     },
     {
       "id": "u07-l09-s08",

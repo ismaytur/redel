@@ -645,18 +645,15 @@
           "base": "hambavalu",
           "parts": [
             {
-              "text": "hamba",
-              "meaning": "tooth's"
-            },
-            {
-              "text": "valu",
-              "meaning": "pain"
+              "text": "hambavalu",
+              "meaning": "toothache",
+              "label": ["part"],
+              "note": "after ei ole"
             }
-          ],
-          "note": "hambavalu = toothache"
+          ]
         }
       ],
-      "patterns": ["ei-ole", "enne-parast"],
+      "patterns": ["ei-ole", "part-neg", "enne-parast"],
       "audio": "0b7b9c086337b8c4.mp3"
     },
     {

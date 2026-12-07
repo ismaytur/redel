@@ -880,8 +880,8 @@
     },
     {
       "id": "u08-l09-s11",
-      "et": "Infotahvlil on rongide väljumine ja saabumine.",
-      "en": "The trains' departures and arrivals are on the information board.",
+      "et": "Infotahvlil on rongide väljumise ja saabumise ajad.",
+      "en": "The trains' departure and arrival times are on the information board.",
       "words": [
         {
           "text": "Infotahvlil",
@@ -930,16 +930,13 @@
           ]
         },
         {
-          "text": "väljumine",
+          "text": "väljumise",
           "base": "väljumine",
           "parts": [
             {
-              "text": "välju",
-              "meaning": "depart"
-            },
-            {
-              "text": "mine",
-              "meaning": "-ing (the act)"
+              "text": "väljumise",
+              "meaning": "departure's",
+              "label": ["gen"]
             }
           ]
         },
@@ -954,22 +951,34 @@
           ]
         },
         {
-          "text": "saabumine",
+          "text": "saabumise",
           "base": "saabumine",
           "parts": [
             {
-              "text": "saabu",
-              "meaning": "arrive"
+              "text": "saabumise",
+              "meaning": "arrival's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajad",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
             },
             {
-              "text": "mine",
-              "meaning": "-ing (the act)"
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "case-where", "mine-noun", "plural-cases"],
-      "audio": "ec90d9dbc798cf89.mp3"
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "mine-noun", "plural-cases"],
+      "audio": "669d04eb0d6cb28e.mp3"
     },
     {
       "id": "u08-l09-s12",
@@ -1422,7 +1431,7 @@
             },
             {
               "text": "t",
-              "meaning": "(after a number)",
+              "meaning": "(object)",
               "label": ["part"]
             }
           ]

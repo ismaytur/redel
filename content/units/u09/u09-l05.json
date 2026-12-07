@@ -1905,8 +1905,8 @@
     },
     {
       "id": "u09-l05-s24",
-      "et": "Lehm sööb muru ja hobune ka.",
-      "en": "The cow eats grass and so does the horse.",
+      "et": "Lehm sööb heina ja hobune ka.",
+      "en": "The cow eats hay and so does the horse.",
       "words": [
         {
           "text": "Lehm",
@@ -1934,12 +1934,12 @@
           ]
         },
         {
-          "text": "muru",
-          "base": "muru",
+          "text": "heina",
+          "base": "hein",
           "parts": [
             {
-              "text": "muru",
-              "meaning": "grass, lawn",
+              "text": "heina",
+              "meaning": "hay",
               "label": ["part"]
             }
           ]
@@ -1976,7 +1976,7 @@
         }
       ],
       "patterns": ["conj-basic", "present", "part-object"],
-      "audio": "f87523511bf14ce4.mp3"
+      "audio": "fdff343e97db96db.mp3"
     }
   ]
 }

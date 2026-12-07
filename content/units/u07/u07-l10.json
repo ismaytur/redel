@@ -642,7 +642,7 @@
     },
     {
       "id": "u07-l10-s09",
-      "et": "Kirurg opereeris eile mu küünarnuki.",
+      "et": "Kirurg opereeris eile mu küünarnukki.",
       "en": "The surgeon operated on my elbow yesterday.",
       "words": [
         {
@@ -692,19 +692,19 @@
           ]
         },
         {
-          "text": "küünarnuki",
+          "text": "küünarnukki",
           "base": "küünarnukk",
           "parts": [
             {
-              "text": "küünarnuki",
-              "meaning": "elbow (whole object)",
-              "label": ["gen"]
+              "text": "küünarnukki",
+              "meaning": "elbow (object)",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["genitive-pron", "past", "total-object"],
-      "audio": "f3ce651e33832fd2.mp3"
+      "patterns": ["genitive-pron", "part-object", "past"],
+      "audio": "fe22c8a9db68216d.mp3"
     },
     {
       "id": "u07-l10-s10",
@@ -772,7 +772,7 @@
           "parts": [
             {
               "text": "tundi",
-              "meaning": "hour",
+              "meaning": "hour (after a number)",
               "label": ["part"]
             }
           ]

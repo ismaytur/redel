@@ -1412,21 +1412,27 @@
     },
     {
       "id": "u07-l05-s19",
-      "et": "Mul on tervislik elu: söön hästi ja liigun palju.",
+      "et": "Minu elu on tervislik: söön hästi ja liigun palju.",
       "en": "I live a healthy life: I eat well and move a lot.",
       "words": [
         {
-          "text": "Mul",
+          "text": "Minu",
           "base": "mina",
           "parts": [
             {
-              "text": "Mu",
-              "meaning": "I, me"
-            },
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "elu",
+          "base": "elu",
+          "parts": [
             {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
+              "text": "elu",
+              "meaning": "life"
             }
           ]
         },
@@ -1456,16 +1462,6 @@
             }
           ],
           "note": "tervislik = healthy"
-        },
-        {
-          "text": "elu",
-          "base": "elu",
-          "parts": [
-            {
-              "text": "elu",
-              "meaning": "life"
-            }
-          ]
         },
         {
           "text": "söön",
@@ -1528,8 +1524,8 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "present", "mul-on"],
-      "audio": "130b8a18c55afb33.mp3"
+      "patterns": ["olema", "genitive-pron", "conj-basic", "present"],
+      "audio": "ff30d71f98e03fb2.mp3"
     },
     {
       "id": "u07-l05-s20",

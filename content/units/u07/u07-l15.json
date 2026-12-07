@@ -781,33 +781,38 @@
     },
     {
       "id": "u07-l15-s09",
-      "et": "Haiguste eest kaitseb mind tervislik eluviis, ma pesen ka tihti käsi.",
-      "en": "A healthy lifestyle protects me from illness, and I also wash my hands often.",
+      "et": "Tervislik eluviis kaitseb mind haiguste eest ja ma pesen tihti käsi.",
+      "en": "A healthy lifestyle protects me from illness, and I wash my hands often.",
       "words": [
         {
-          "text": "Haiguste",
-          "base": "haigus",
+          "text": "Tervislik",
+          "base": "tervislik",
           "parts": [
             {
-              "text": "Haigus",
-              "meaning": "illness"
+              "text": "Tervis",
+              "meaning": "health"
             },
             {
-              "text": "te",
-              "meaning": "of (plural)",
-              "label": ["pl", "gen"]
+              "text": "lik",
+              "meaning": "-y, -ful"
             }
-          ]
+          ],
+          "note": "tervislik = healthy"
         },
         {
-          "text": "eest",
-          "base": "eest",
+          "text": "eluviis",
+          "base": "eluviis",
           "parts": [
             {
-              "text": "eest",
-              "meaning": "against, for"
+              "text": "elu",
+              "meaning": "life's"
+            },
+            {
+              "text": "viis",
+              "meaning": "way"
             }
-          ]
+          ],
+          "note": "eluviis = lifestyle"
         },
         {
           "text": "kaitseb",
@@ -837,34 +842,39 @@
           ]
         },
         {
-          "text": "tervislik",
-          "base": "tervislik",
+          "text": "haiguste",
+          "base": "haigus",
           "parts": [
             {
-              "text": "tervis",
-              "meaning": "health"
+              "text": "haigus",
+              "meaning": "illness"
             },
             {
-              "text": "lik",
-              "meaning": "-y, -ful"
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
             }
-          ],
-          "note": "tervislik = healthy"
+          ]
         },
         {
-          "text": "eluviis",
-          "base": "eluviis",
+          "text": "eest",
+          "base": "eest",
           "parts": [
             {
-              "text": "elu",
-              "meaning": "life's"
-            },
-            {
-              "text": "viis",
-              "meaning": "way"
+              "text": "eest",
+              "meaning": "against, for"
             }
-          ],
-          "note": "eluviis = lifestyle"
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
         },
         {
           "text": "ma",
@@ -888,16 +898,6 @@
               "text": "n",
               "meaning": "I",
               "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "ka",
-          "base": "ka",
-          "parts": [
-            {
-              "text": "ka",
-              "meaning": "also, too"
             }
           ]
         },
@@ -934,7 +934,7 @@
         "pron-cases",
         "plural-cases"
       ],
-      "audio": "5e99255beca2c865.mp3"
+      "audio": "0c0e26683b5d5ff3.mp3"
     },
     {
       "id": "u07-l15-s10",
@@ -1423,8 +1423,8 @@
     },
     {
       "id": "u07-l15-s14",
-      "et": "Antibiootikumil oli kõrvaltoime: mul oli iiveldus.",
-      "en": "The antibiotic had a side effect: I felt sick.",
+      "et": "Antibiootikumil oli kõrvaltoime: mul oli iiveldus ja pearinglus.",
+      "en": "The antibiotic had a side effect: I felt sick and dizzy.",
       "words": [
         {
           "text": "Antibiootikumil",
@@ -1509,10 +1509,35 @@
               "meaning": "nausea"
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pearinglus",
+          "base": "pearinglus",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "head"
+            },
+            {
+              "text": "ringlus",
+              "meaning": "going round"
+            }
+          ],
+          "note": "pearinglus = dizziness"
         }
       ],
-      "patterns": ["olema", "case-where", "mul-on", "past"],
-      "audio": "d8742af70b4bf762.mp3"
+      "patterns": ["olema", "conj-basic", "case-where", "mul-on", "past"],
+      "audio": "5cbe5091ec435155.mp3"
     },
     {
       "id": "u07-l15-s15",

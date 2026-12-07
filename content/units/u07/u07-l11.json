@@ -603,7 +603,7 @@
             },
             {
               "text": "vaigisti",
-              "meaning": "silencer"
+              "meaning": "soother"
             }
           ],
           "note": "valuvaigisti = painkiller"
@@ -729,7 +729,7 @@
             },
             {
               "text": "vaigisti",
-              "meaning": "silencer"
+              "meaning": "soother"
             },
             {
               "text": "t",
@@ -767,7 +767,7 @@
             },
             {
               "text": "vaigisti",
-              "meaning": "silencer"
+              "meaning": "soother"
             }
           ],
           "note": "valuvaigisti = painkiller"
@@ -827,11 +827,11 @@
     },
     {
       "id": "u07-l11-s10",
-      "et": "Lapsel on siirupit lihtsam võtta kui tablette.",
-      "en": "It's easier for a child to take syrup than pills.",
+      "et": "Lapsele on siirup parem ja lihtsam kui tabletid.",
+      "en": "For a child, syrup is better and easier than pills.",
       "words": [
         {
-          "text": "Lapsel",
+          "text": "Lapsele",
           "base": "laps",
           "parts": [
             {
@@ -839,9 +839,9 @@
               "meaning": "child"
             },
             {
-              "text": "l",
-              "meaning": "at, on (has)",
-              "label": ["ad"]
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
             }
           ]
         },
@@ -858,17 +858,33 @@
           ]
         },
         {
-          "text": "siirupit",
+          "text": "siirup",
           "base": "siirup",
           "parts": [
             {
-              "text": "siirupi",
+              "text": "siirup",
               "meaning": "syrup"
-            },
+            }
+          ]
+        },
+        {
+          "text": "parem",
+          "base": "parem",
+          "parts": [
             {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
+              "text": "parem",
+              "meaning": "better",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
@@ -888,21 +904,6 @@
           ]
         },
         {
-          "text": "võtta",
-          "base": "võtma",
-          "parts": [
-            {
-              "text": "võtt",
-              "meaning": "take"
-            },
-            {
-              "text": "a",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
-        },
-        {
           "text": "kui",
           "base": "kui",
           "parts": [
@@ -913,31 +914,23 @@
           ]
         },
         {
-          "text": "tablette",
+          "text": "tabletid",
           "base": "tablett",
           "parts": [
             {
-              "text": "tablett",
+              "text": "tableti",
               "meaning": "pill"
             },
             {
-              "text": "e",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         }
       ],
-      "patterns": [
-        "olema",
-        "case-where",
-        "part-object",
-        "plural",
-        "da-inf",
-        "part-plural",
-        "comparison"
-      ],
-      "audio": "2a09bf621f340e89.mp3"
+      "patterns": ["olema", "conj-basic", "case-motion", "plural", "comparison"],
+      "audio": "71b2f9fe9fc3f124.mp3"
     },
     {
       "id": "u07-l11-s11",
@@ -1752,7 +1745,7 @@
     },
     {
       "id": "u07-l11-s21",
-      "et": "Põletiku vastu kirjutas arst mulle antibiootikumi.",
+      "et": "Põletiku vastu kirjutas arst mulle välja antibiootikumi.",
       "en": "For the inflammation the doctor prescribed me an antibiotic.",
       "words": [
         {
@@ -1817,6 +1810,16 @@
           ]
         },
         {
+          "text": "välja",
+          "base": "välja",
+          "parts": [
+            {
+              "text": "välja",
+              "meaning": "out"
+            }
+          ]
+        },
+        {
           "text": "antibiootikumi",
           "base": "antibiootikum",
           "parts": [
@@ -1828,8 +1831,8 @@
           ]
         }
       ],
-      "patterns": ["case-motion", "pron-cases", "past", "total-object"],
-      "audio": "c9dd1d0bd18ab894.mp3"
+      "patterns": ["case-motion", "particle-verbs", "pron-cases", "past", "total-object"],
+      "audio": "91bd7d7a98d42dec.mp3"
     },
     {
       "id": "u07-l11-s22",

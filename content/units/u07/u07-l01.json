@@ -887,15 +887,25 @@
     },
     {
       "id": "u07-l01-s11",
-      "et": "Laps on jälle terve ja käib koolis.",
-      "en": "The child is well again and goes to school.",
+      "et": "Haige laps on kodus ja tal on igav.",
+      "en": "The sick child is at home and is bored.",
       "words": [
         {
-          "text": "Laps",
+          "text": "Haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "Haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "laps",
           "base": "laps",
           "parts": [
             {
-              "text": "Laps",
+              "text": "laps",
               "meaning": "child"
             }
           ]
@@ -913,22 +923,17 @@
           ]
         },
         {
-          "text": "jälle",
-          "base": "jälle",
+          "text": "kodus",
+          "base": "kodu",
           "parts": [
             {
-              "text": "jälle",
-              "meaning": "again"
-            }
-          ]
-        },
-        {
-          "text": "terve",
-          "base": "terve",
-          "parts": [
+              "text": "kodu",
+              "meaning": "home"
+            },
             {
-              "text": "terve",
-              "meaning": "healthy, well"
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
             }
           ]
         },
@@ -943,38 +948,45 @@
           ]
         },
         {
-          "text": "käib",
-          "base": "käima",
+          "text": "tal",
+          "base": "tema",
           "parts": [
             {
-              "text": "käi",
-              "meaning": "go, visit"
+              "text": "ta",
+              "meaning": "he, she"
             },
             {
-              "text": "b",
-              "meaning": "he, she, it",
-              "label": ["3sg"]
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
             }
           ]
         },
         {
-          "text": "koolis",
-          "base": "kool",
+          "text": "on",
+          "base": "olema",
           "parts": [
             {
-              "text": "kooli",
-              "meaning": "school"
-            },
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "igav",
+          "base": "igav",
+          "parts": [
             {
-              "text": "s",
-              "meaning": "in, at",
-              "label": ["in"]
+              "text": "igav",
+              "meaning": "boring"
             }
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "present", "case-where"],
-      "audio": "051c172240603374.mp3"
+      "patterns": ["olema", "conj-basic", "case-where", "mul-on"],
+      "audio": "5a40c6b49befe1c4.mp3"
     },
     {
       "id": "u07-l01-s12",

@@ -1365,7 +1365,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after pärast)",
               "label": ["part"]
             }
           ]
@@ -1685,7 +1685,7 @@
     },
     {
       "id": "u08-l10-s21",
-      "et": "Lennuk maandub, stjuardess palub kõigil istuda.",
+      "et": "Lennuk maandub, stjuardess palub kõiki istuda.",
       "en": "The plane is landing, the flight attendant asks everyone to sit down.",
       "words": [
         {
@@ -1739,17 +1739,13 @@
           ]
         },
         {
-          "text": "kõigil",
+          "text": "kõiki",
           "base": "kõik",
           "parts": [
             {
-              "text": "kõigi",
-              "meaning": "all, everyone"
-            },
-            {
-              "text": "l",
-              "meaning": "on, (have)",
-              "label": ["pl", "ad"]
+              "text": "kõiki",
+              "meaning": "all (object)",
+              "label": ["pl", "part"]
             }
           ]
         },
@@ -1769,8 +1765,8 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "da-inf", "indefinite", "plural-cases"],
-      "audio": "3b0a276f7a9859a2.mp3"
+      "patterns": ["present", "part-object", "plural", "da-inf", "indefinite"],
+      "audio": "c21131f60b49e9a1.mp3"
     },
     {
       "id": "u08-l10-s22",
@@ -1947,7 +1943,7 @@
           "parts": [
             {
               "text": "läbi",
-              "meaning": "done, cooked through"
+              "meaning": "through"
             }
           ]
         }

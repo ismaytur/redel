@@ -2625,21 +2625,16 @@
     },
     {
       "id": "u09-l14-s24",
-      "et": "Rändrahnud tõi siia jää, kui kliima oli väga külm.",
+      "et": "Jää tõi rändrahnud siia, kui kliima oli väga külm.",
       "en": "The ice brought the boulders here when the climate was very cold.",
       "words": [
         {
-          "text": "Rändrahnud",
-          "base": "rändrahn",
+          "text": "Jää",
+          "base": "jää",
           "parts": [
             {
-              "text": "Rändrahnu",
-              "meaning": "boulder"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
+              "text": "Jää",
+              "meaning": "ice"
             }
           ]
         },
@@ -2656,22 +2651,27 @@
           ]
         },
         {
+          "text": "rändrahnud",
+          "base": "rändrahn",
+          "parts": [
+            {
+              "text": "rändrahnu",
+              "meaning": "boulder"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
           "text": "siia",
           "base": "siia",
           "parts": [
             {
               "text": "siia",
               "meaning": "here (to)"
-            }
-          ]
-        },
-        {
-          "text": "jää",
-          "base": "jää",
-          "parts": [
-            {
-              "text": "jää",
-              "meaning": "ice"
             }
           ]
         },
@@ -2732,7 +2732,7 @@
         }
       ],
       "patterns": ["olema", "place-adverbs", "plural", "past", "conj-kui"],
-      "audio": "401131f900af76b3.mp3"
+      "audio": "8acb3aa275ac0332.mp3"
     },
     {
       "id": "u09-l14-s25",

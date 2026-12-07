@@ -122,7 +122,7 @@
               "meaning": "towards"
             }
           ],
-          "note": "põhja poole = towards the north"
+          "note": "genitive + poole = towards"
         }
       ],
       "patterns": [
@@ -137,7 +137,7 @@
     },
     {
       "id": "u08-l15-s02",
-      "et": "Kiirteel oli pikk ummik, sest seal oli teetöö.",
+      "et": "Kiirteel oli pikk ummik, sest seal olid teetööd.",
       "en": "There was a long traffic jam on the motorway, because there were roadworks there.",
       "words": [
         {
@@ -215,7 +215,7 @@
           ]
         },
         {
-          "text": "oli",
+          "text": "olid",
           "base": "olema",
           "parts": [
             {
@@ -223,14 +223,14 @@
               "meaning": "be"
             },
             {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
+              "text": "id",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
         {
-          "text": "teetöö",
+          "text": "teetööd",
           "base": "teetöö",
           "parts": [
             {
@@ -240,13 +240,17 @@
             {
               "text": "töö",
               "meaning": "work"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
-          ],
-          "note": "teetöö = roadworks"
+          ]
         }
       ],
-      "patterns": ["olema", "case-where", "place-adverbs", "sest", "past"],
-      "audio": "e624fdceac984290.mp3"
+      "patterns": ["olema", "case-where", "place-adverbs", "plural", "sest", "past"],
+      "audio": "93a3b5b161a46725.mp3"
     },
     {
       "id": "u08-l15-s03",
@@ -1305,7 +1309,7 @@
               "meaning": "towards"
             }
           ],
-          "note": "põhja poole = towards the north"
+          "note": "genitive + poole = towards"
         },
         {
           "text": "Narvasse",

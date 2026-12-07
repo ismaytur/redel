@@ -1384,8 +1384,8 @@
     },
     {
       "id": "u08-l14-s15",
-      "et": "Rannatoolis on hea päevitada ja raamatut lugeda.",
-      "en": "In a beach chair it's nice to sunbathe and read a book.",
+      "et": "Rannatoolis päevitan ma ja loen raamatut.",
+      "en": "In a beach chair I sunbathe and read a book.",
       "words": [
         {
           "text": "Rannatoolis",
@@ -1407,29 +1407,7 @@
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "hea",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "hea",
-              "meaning": "good"
-            }
-          ]
-        },
-        {
-          "text": "päevitada",
+          "text": "päevitan",
           "base": "päevitama",
           "parts": [
             {
@@ -1437,9 +1415,19 @@
               "meaning": "sunbathe"
             },
             {
-              "text": "da",
-              "meaning": "to",
-              "label": ["da"]
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
             }
           ]
         },
@@ -1450,6 +1438,21 @@
             {
               "text": "ja",
               "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "loen",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "loe",
+              "meaning": "read"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
             }
           ]
         },
@@ -1467,25 +1470,10 @@
               "label": ["part"]
             }
           ]
-        },
-        {
-          "text": "lugeda",
-          "base": "lugema",
-          "parts": [
-            {
-              "text": "luge",
-              "meaning": "read"
-            },
-            {
-              "text": "da",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "case-where", "part-object", "da-inf"],
-      "audio": "c997873e247caaeb.mp3"
+      "patterns": ["pronouns", "conj-basic", "present", "case-where", "part-object"],
+      "audio": "b3c9807db50038c8.mp3"
     },
     {
       "id": "u08-l14-s16",

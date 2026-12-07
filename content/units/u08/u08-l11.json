@@ -1049,17 +1049,16 @@
         },
         {
           "text": "võid",
-          "base": "või",
+          "base": "võima",
           "parts": [
             {
               "text": "või",
-              "meaning": "butter"
+              "meaning": "can, may"
             },
             {
               "text": "d",
-              "meaning": "(object)",
-              "label": ["part"],
-              "note": "või also means \"or\""
+              "meaning": "you",
+              "label": ["2sg"]
             }
           ]
         },
@@ -1100,7 +1099,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "part-object", "da-inf", "ta"],
+      "patterns": ["pronouns", "present", "part-object", "da-inf", "ta"],
       "audio": "2010280d7f2f454b.mp3"
     },
     {
@@ -1626,14 +1625,15 @@
           "parts": [
             {
               "text": "tule",
-              "meaning": "come"
+              "meaning": "one has to"
             },
             {
               "text": "b",
-              "meaning": "he, she, it",
+              "meaning": "it",
               "label": ["3sg"]
             }
-          ]
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
         },
         {
           "text": "teha",
@@ -1908,7 +1908,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "get"
+              "meaning": "can"
             },
             {
               "text": "n",

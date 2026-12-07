@@ -640,8 +640,8 @@
     },
     {
       "id": "u08-l03-s09",
-      "et": "Ma sõidan homme Londonisse lennukiga.",
-      "en": "I'm flying to London tomorrow.",
+      "et": "Ma sõidan homme lennukiga Londonisse. Head reisi!",
+      "en": "I'm flying to London tomorrow. Have a good trip!",
       "words": [
         {
           "text": "Ma",
@@ -679,6 +679,21 @@
           ]
         },
         {
+          "text": "lennukiga",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "lennuki",
+              "meaning": "plane"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
           "text": "Londonisse",
           "base": "London",
           "name": true,
@@ -695,23 +710,36 @@
           ]
         },
         {
-          "text": "lennukiga",
-          "base": "lennuk",
+          "text": "Head",
+          "base": "hea",
           "parts": [
             {
-              "text": "lennuki",
-              "meaning": "plane"
+              "text": "Hea",
+              "meaning": "good"
             },
             {
-              "text": "ga",
-              "meaning": "by",
-              "label": ["kom"]
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
             }
-          ]
+          ],
+          "phrase": "head reisi"
+        },
+        {
+          "text": "reisi",
+          "base": "reis",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "trip (a wish)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head reisi"
         }
       ],
       "patterns": ["pronouns", "present", "case-motion", "ga"],
-      "audio": "b07b339ab5c5f425.mp3"
+      "audio": "ab756fef620ee932.mp3"
     },
     {
       "id": "u08-l03-s10",
@@ -882,8 +910,8 @@
     },
     {
       "id": "u08-l03-s12",
-      "et": "Kas eelistate reisida auto, bussi või lennukiga?",
-      "en": "Do you prefer to travel by car, bus or plane?",
+      "et": "Kas eelistate sõita autoga, bussiga või lennukiga?",
+      "en": "Do you prefer to go by car, bus or plane?",
       "words": [
         {
           "text": "Kas",
@@ -911,39 +939,47 @@
           ]
         },
         {
-          "text": "reisida",
-          "base": "reisima",
+          "text": "sõita",
+          "base": "sõitma",
           "parts": [
             {
-              "text": "reisi",
-              "meaning": "travel"
+              "text": "sõit",
+              "meaning": "travel, go"
             },
             {
-              "text": "da",
+              "text": "a",
               "meaning": "to",
               "label": ["da"]
             }
           ]
         },
         {
-          "text": "auto",
+          "text": "autoga",
           "base": "auto",
           "parts": [
             {
               "text": "auto",
-              "meaning": "car",
-              "label": ["gen"]
+              "meaning": "car"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         },
         {
-          "text": "bussi",
+          "text": "bussiga",
           "base": "buss",
           "parts": [
             {
               "text": "bussi",
-              "meaning": "bus",
-              "label": ["gen"]
+              "meaning": "bus"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         },
@@ -974,7 +1010,7 @@
         }
       ],
       "patterns": ["questions", "conj-basic", "present", "ga", "da-inf"],
-      "audio": "e67505dc925738d0.mp3"
+      "audio": "b9d3061379ebaccc.mp3"
     },
     {
       "id": "u08-l03-s13",
