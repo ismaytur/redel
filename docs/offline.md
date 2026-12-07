@@ -11,6 +11,8 @@ download), `app/plugins/` (the build's side).
 - **iPhone and iPad**: the browser cannot be asked to install, so Today says the steps: Share, then
   Add to Home Screen. The home-screen app may keep its own progress, apart from Safari's: install
   before starting.
+- On iPhone and iPad the first-run intro also opens with "Add Redel to your Home Screen first"
+  (`docs/help.md`), since the offer on Today sits below Start.
 - Not now hides the offer for good (`redel.install-dismissed` in localStorage). It is never shown
   in the installed app or during a session.
 

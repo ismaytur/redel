@@ -2,7 +2,7 @@ import { cleanup, fireEvent, render, screen } from "@testing-library/preact";
 import { act } from "preact/test-utils";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { App } from "../App";
-import { fixtureCurriculum, memoryStorage } from "../testing";
+import { fixtureCurriculum, appStorage } from "../testing";
 import { downloadWatch, installOffer, updateWatch, type Device } from "./offers";
 import { UPDATE_WAIT_MS } from "./useUpdate";
 
@@ -11,7 +11,7 @@ afterEach(cleanup);
 const desktop: Device = { userAgent: "Mozilla/5.0 (X11)", maxTouchPoints: 0, standalone: false };
 const iphone: Device = { userAgent: "Mozilla/5.0 (iPhone)", maxTouchPoints: 5, standalone: false };
 
-function show(device: Device, storage = memoryStorage()) {
+function show(device: Device, storage = appStorage()) {
   const target = new EventTarget();
   render(
     <App storage={storage} content={fixtureCurriculum(3)} install={installOffer(target, device)} />,
@@ -47,7 +47,7 @@ describe("installing", () => {
   });
 
   it("stays away after Not now", () => {
-    const storage = memoryStorage();
+    const storage = appStorage();
     show(iphone, storage);
     fireEvent.click(screen.getByRole("button", { name: "Not now" }));
     cleanup();
@@ -102,7 +102,7 @@ function fakeContainer(controlled: boolean, waiting: FakeWorker | null = null) {
 describe("updating", () => {
   const open = async (controlled: boolean, waiting: FakeWorker | null = null) => {
     const fake = fakeContainer(controlled, waiting);
-    render(<App storage={memoryStorage()} content={fixtureCurriculum(3)} update={fake.watch} />);
+    render(<App storage={appStorage()} content={fixtureCurriculum(3)} update={fake.watch} />);
     await act(() => Promise.resolve());
     return fake;
   };
@@ -186,7 +186,7 @@ describe("the offline download", () => {
       startMessages: () => undefined,
     });
     const download = downloadWatch(container as unknown as ServiceWorkerContainer);
-    render(<App storage={memoryStorage()} content={fixtureCurriculum(3)} download={download} />);
+    render(<App storage={appStorage()} content={fixtureCurriculum(3)} download={download} />);
     await act(() => Promise.resolve());
     const hear = (done: number, state: string) =>
       act(() => {

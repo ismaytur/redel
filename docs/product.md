@@ -26,6 +26,7 @@ content to B1 ships inside it.
 
 **Learning (daily)**
 - Today: one button (`docs/today.md`). Due reviews first, then the day's new sentences (a set number).
+- A first-run intro and a Help page explain the method, the grades and the keys (`docs/help.md`).
 - Sentence card in three modes: Read (text + audio + parts), Listen (audio first, then text),
   Recall (English shown; say or type the Estonian; typed answers are compared letter by letter,
   missing ä/õ/ö/ü marked).

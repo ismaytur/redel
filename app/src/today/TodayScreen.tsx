@@ -206,9 +206,14 @@ function Home(props: TodayScreenProps & { onStart: () => void; session: Session 
     <div class="today">
       <header class="today-head">
         <h1>Today</h1>
-        <a class="today-settings" href="#/settings">
-          Settings
-        </a>
+        <div class="today-links">
+          <a class="today-settings" href="#/help">
+            Help
+          </a>
+          <a class="today-settings" href="#/settings">
+            Settings
+          </a>
+        </div>
       </header>
       <p class="today-streak">
         <strong>{days}</strong> {days === 1 ? "day" : "days"} in a row

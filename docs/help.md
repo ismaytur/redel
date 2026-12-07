@@ -1,0 +1,72 @@
+# Intro and Help
+
+How the app explains itself: a first-run intro, a Help page, and a line under the grade buttons.
+The code: `app/src/help/` (the intro, Help, their drawings) and `app/src/card/SentenceCard.tsx`
+(the grade line).
+
+## The intro
+
+Shown once on a device, over whatever screen opened, with no bottom navigation. Finishing or
+skipping it sets `redel.intro-seen` in localStorage, so it is not shown again on that device (the
+iPhone Home Screen app has its own storage, so it shows the intro once there too). Help's "Show
+the intro again" opens it; closing it returns to Help.
+
+| Screen | Says |
+|---|---|
+| Add Redel to your Home Screen first | Only on an iPhone or iPad browser outside the Home Screen app: Share, then Add to Home Screen; the Home Screen app keeps its own progress, and progress already made here moves with Export and Import. One button, **Not now**, goes on. |
+| Estonian from zero to B1, a sentence at a time | What Redel is; a ladder, one new thing per sentence, with a drawing of a ladder of four sentences |
+| Tap any word to see its parts | `koolis` = `kooli` (school) + `-s` (in); patterns have a note the first time |
+| Your day: one button | Reviews first, then the day's new sentences (the learner's setting), about a minute per new sentence at first, five at least (`dayMinutes`); what the grades do, and to be honest |
+| Read, then Listen, then Recall | A drawing of the three modes and when each comes (Listen from about day 4, Recall from about week 4, answering Good every time); where Help is |
+
+Each screen counts "2 of 4", with **Next** (the last says **Start learning**), **Back** and
+**Skip**. On a desk, → and ← move and Esc skips. Each new screen's heading takes focus, so a
+screen reader starts there.
+
+The Home Screen step follows the install offer (`docs/offline.md`): it is shown where the offer is
+the iOS steps, which is every iOS browser outside the Home Screen app (all of them can Add to Home
+Screen). It is read once, as the intro opens. The quieter offer on Today stays as it was.
+
+## Help
+
+`#/help`, linked from the Today header ("Help", beside "Settings") and from Settings ("Help: how
+Redel works"). Like Settings, it is not in the bottom navigation, and Today stays the current tab.
+
+It opens with its contents, then "Show the intro again", then the sections:
+
+- **The method**: ladders (with the ladder drawing), parts, patterns, the schedule, and the three
+  modes (with the modes drawing).
+- **What the grades mean**, per mode, and what Again, Good and Easy do.
+- **Keyboard shortcuts**: the card's keys (`docs/card.md`) and the intro's. Shown on touch screens
+  too, unlike the card's key hints.
+- **Backup and moving devices**: progress stays in the browser; Export, Import (merges), the
+  14-day reminder, and the iPhone Home Screen app's separate progress (`docs/progress.md`).
+- **Offline**: the whole course is saved on the device; updates apply by themselves
+  (`docs/offline.md`).
+- **Flagging a sentence**: what a flag does (kept with progress and backups for a later fix; the
+  schedule is not changed).
+- **Exam practice**: not in the app yet; the Harno sample tasks and Claude sessions for now.
+
+**Adding a topic** is one more entry in `HELP_SECTIONS` (`app/src/help/HelpScreen.tsx`): an id,
+a title and its body. `#/help/<id>` opens Help scrolled to that section, so another screen can
+link to it; tapping a topic in the contents scrolls to it every time, even when the hash already
+names it.
+
+## The drawings
+
+`app/src/help/pictures.tsx`: inline SVGs with an `aria-label` that says what they show. Their
+lines, boxes and text take their colours from the design tokens in `help.css` (`--text`,
+`--muted`, `--accent`, `--surface`), so they follow dark mode.
+
+## The grade line
+
+Under the grade buttons, one line for the mode, which the grade group names with
+`aria-describedby`:
+
+| Mode | Line |
+|---|---|
+| Read | Again: didn't follow it · Good: understood it with the help · Easy: knew it already |
+| Listen | Good: understood it before seeing the text |
+| Recall | Good: said or wrote it right |
+
+Listen's prompt, before the text shows: "Listen and try to understand it. Then show the text."

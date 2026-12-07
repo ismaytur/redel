@@ -115,6 +115,11 @@ Topics are the handbook's B1 topic blocks (section 4.2).
 In teaching order. Ladder = where the pattern is introduced and its note sits. Ids are fixed:
 content refers to them.
 
+Patterns whose page has a diagram (the app draws these by name):
+
+- Diagram `place-cases`: `case-where`, `case-motion`.
+- Diagram `clock`: `clock`.
+
 | # | Id | Title | Rule | Ladder | P/R |
 |---|---|---|---|---|---|
 | 1 | `sounds` | Reading aloud | One letter, one sound; stress on the first syllable; a doubled letter is held longer and changes the word (`sada` 100, `saada` send). | u01-l01 | P |

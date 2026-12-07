@@ -7,7 +7,7 @@ import { recordAnswer } from "../progress/record";
 import { emptyProgress } from "../progress/schema";
 import { loadProgress, PROGRESS_KEY, saveProgress } from "../progress/store";
 import type { UpdateWatch } from "../pwa/offers";
-import { ladderCurriculum, memoryStorage } from "../testing";
+import { appStorage, ladderCurriculum } from "../testing";
 import { StoryScreen } from "./StoryScreen";
 
 // jsdom does not lay out, so it has no scrolling; the page asks for it while playing.
@@ -211,7 +211,7 @@ describe("the story page in the app", () => {
   };
 
   it("opens from its address, and reading it changes no progress", () => {
-    const storage = memoryStorage();
+    const storage = appStorage();
     const now = new Date(2027, 2, 2, 9, 0);
     saveProgress(storage, met(), now);
     const before = storage.items.get(PROGRESS_KEY);
@@ -226,7 +226,7 @@ describe("the story page in the app", () => {
 
   it("goes back to the tab it was opened from", async () => {
     location.hash = "#/progress";
-    render(<App storage={memoryStorage()} content={curriculum} />);
+    render(<App storage={appStorage()} content={curriculum} />);
     await act(() => {
       location.hash = "#/story/u01-l02";
       dispatchEvent(new HashChangeEvent("hashchange"));
@@ -246,7 +246,7 @@ describe("the story page in the app", () => {
       return () => undefined;
     };
     location.hash = "#/story/u01-l02";
-    render(<App storage={memoryStorage()} content={curriculum} update={update} />);
+    render(<App storage={appStorage()} content={curriculum} update={update} />);
     expect(apply).not.toHaveBeenCalled();
     await act(() => {
       location.hash = "#/today";

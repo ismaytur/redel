@@ -1,4 +1,5 @@
 import { buildCurriculum, type Curriculum } from "./content/load";
+import { INTRO_SEEN_KEY } from "./help/first-run";
 import type { KeyValueStorage } from "./progress/store";
 
 export function memoryStorage(): KeyValueStorage & { items: Map<string, string> } {
@@ -23,6 +24,13 @@ export function fixtureCurriculum(count: number): Curriculum {
     };
   });
   return buildCurriculum(undefined, count === 0 ? [] : [{ id: "u01-l01", sentences }]);
+}
+
+/** Storage for rendering the whole app past the first-run intro, as on a device that has seen it. */
+export function appStorage(): KeyValueStorage & { items: Map<string, string> } {
+  const storage = memoryStorage();
+  storage.setItem(INTRO_SEEN_KEY, "1");
+  return storage;
 }
 
 const word = (text: string, base: string, meaning: string, name?: true) => ({

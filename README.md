@@ -9,6 +9,7 @@ with every word shown in its parts, spaced repetition and audio.
 - Scheduling and stored progress: `docs/progress.md`
 - The sentence card (Read, Listen, Recall): `docs/card.md`
 - Today, sessions and Settings: `docs/today.md`
+- The first-run intro, Help and the grade line: `docs/help.md`
 - Audio generation and pruning: `docs/audio.md`
 - Install and offline use: `docs/offline.md`
 - Hosting and deploying: `docs/hosting.md`

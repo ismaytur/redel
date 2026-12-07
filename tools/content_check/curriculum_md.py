@@ -9,6 +9,7 @@ GLANCE_ROW = re.compile(r"^\| (\d+) \| .+? \| .+? \| .+? \| \d+ \| [\d,]+ \| ([\
 PATTERN_ROW = re.compile(
     r"^\| (\d+) \| `([a-z0-9-]+)` \| (.+?) \| (.+) \| (u\d{2}-l\d{2}) \| ([PR]) \|$"
 )
+DIAGRAM_LINE = re.compile(r"^- Diagram `([a-z0-9-]+)`: (.+)\.$")
 LADDER_ROW = re.compile(r"^\| (u\d{2}-l\d{2}) \| (.+?) \| .* \| (\d+) \|$")
 ANCHOR_LINE = re.compile(r"^- ([^:]+): (.+)$")
 BAND = re.compile(r"(\d+)-(\d+): (\d+)-(\d+)")
@@ -49,6 +50,7 @@ def parse(text: str) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
     units: dict[str, dict[str, Any]] = {}
     unit: dict[str, Any] | None = None
     in_anchors = False
+    diagrams: dict[str, str] = {}
 
     i = 0
     while i < len(lines):
@@ -65,6 +67,9 @@ def parse(text: str) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
                     "ladder": m.group(5),
                 }
             )
+        elif m := DIAGRAM_LINE.match(line):
+            for pattern_id in _split_list(m.group(2)):
+                diagrams[pattern_id.strip("`")] = m.group(1)
         elif m := UNIT_HEADING.match(line):
             number = int(m.group(1))
             if number not in targets or number not in bands:
@@ -113,6 +118,11 @@ def parse(text: str) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
 
     if not patterns:
         raise CurriculumError("the pattern table (section 4) is missing")
+    by_id = {p["id"]: p for p in patterns}
+    for pattern_id, name in diagrams.items():
+        if pattern_id not in by_id:
+            raise CurriculumError(f'the diagram "{name}" names no pattern "{pattern_id}"')
+        by_id[pattern_id]["diagram"] = name
     if not units:
         raise CurriculumError("no '### Unit N. Title: English' sections were found")
     return {"patterns": patterns}, units

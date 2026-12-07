@@ -21,6 +21,11 @@
               "type": "string",
               "pattern": "^u\\d{2}-l\\d{2}$",
               "description": "The ladder that introduces it."
+            },
+            "diagram": {
+              "description": "The diagram on the pattern's page.",
+              "type": "string",
+              "enum": ["place-cases", "clock"]
             }
           },
           "required": ["id", "title", "explanation", "kind", "ladder"],
@@ -228,6 +233,12 @@
                 "required": ["text", "base", "parts"],
                 "additionalProperties": false
               }
+            },
+            "alt": {
+              "description": "Other right wordings Recall accepts; no audio.",
+              "minItems": 1,
+              "type": "array",
+              "items": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" }
             },
             "patterns": {
               "type": "array",
