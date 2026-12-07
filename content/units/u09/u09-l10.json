@@ -880,36 +880,42 @@
     },
     {
       "id": "u09-l10-s11",
-      "et": "Heina tegemiseks peab ilm olema kuiv.",
-      "en": "For making hay the weather has to be dry.",
+      "et": "Kui teeme heina, peab ilm olema kuiv.",
+      "en": "When we make hay, the weather has to be dry.",
       "words": [
         {
-          "text": "Heina",
-          "base": "hein",
+          "text": "Kui",
+          "base": "kui",
           "parts": [
             {
-              "text": "Heina",
-              "meaning": "hay",
-              "label": ["part"]
+              "text": "Kui",
+              "meaning": "when, if"
             }
           ]
         },
         {
-          "text": "tegemiseks",
-          "base": "tegemine",
+          "text": "teeme",
+          "base": "tegema",
           "parts": [
             {
-              "text": "tege",
+              "text": "tee",
               "meaning": "do, make"
             },
             {
-              "text": "mise",
-              "meaning": "-ing"
-            },
+              "text": "me",
+              "meaning": "we, let's",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "heina",
+          "base": "hein",
+          "parts": [
             {
-              "text": "ks",
-              "meaning": "for",
-              "label": ["tr"]
+              "text": "heina",
+              "meaning": "hay",
+              "label": ["part"]
             }
           ]
         },
@@ -964,7 +970,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "part-object", "ma-inf", "mine-noun", "ks-for"]
+      "patterns": ["olema", "present", "part-object", "ma-inf", "conj-kui"]
     },
     {
       "id": "u09-l10-s12",

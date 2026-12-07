@@ -1,0 +1,2364 @@
+{
+  "id": "u09-l11",
+  "sentences": [
+    {
+      "id": "u09-l11-s01",
+      "et": "Eesti metsades elab palju metsloomi ja linde.",
+      "en": "Lots of wild animals and birds live in Estonia's forests.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "metsades",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "metsloomi",
+          "base": "metsloom",
+          "parts": [
+            {
+              "text": "mets",
+              "meaning": "forest"
+            },
+            {
+              "text": "loom",
+              "meaning": "animal"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "linde",
+          "base": "lind",
+          "parts": [
+            {
+              "text": "lind",
+              "meaning": "bird"
+            },
+            {
+              "text": "e",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u09-l11-s02",
+      "et": "Suurimad metsloomad on põder, karu ja hirv.",
+      "en": "The biggest wild animals are the elk, the bear and the deer.",
+      "words": [
+        {
+          "text": "Suurimad",
+          "base": "suurim",
+          "parts": [
+            {
+              "text": "Suur",
+              "meaning": "big"
+            },
+            {
+              "text": "ima",
+              "meaning": "-est",
+              "label": ["super"]
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "metsloomad",
+          "base": "metsloom",
+          "parts": [
+            {
+              "text": "mets",
+              "meaning": "forest"
+            },
+            {
+              "text": "looma",
+              "meaning": "animal"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "põder",
+          "base": "põder",
+          "parts": [
+            {
+              "text": "põder",
+              "meaning": "elk, moose"
+            }
+          ]
+        },
+        {
+          "text": "karu",
+          "base": "karu",
+          "parts": [
+            {
+              "text": "karu",
+              "meaning": "bear"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hirv",
+          "base": "hirv",
+          "parts": [
+            {
+              "text": "hirv",
+              "meaning": "deer"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "plural", "superlative-im"]
+    },
+    {
+      "id": "u09-l11-s03",
+      "et": "Metsas elavad ka metssead, ilvesed ja hundid.",
+      "en": "Wild boars, lynxes and wolves also live in the forest.",
+      "words": [
+        {
+          "text": "Metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "Metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "metssead",
+          "base": "metssiga",
+          "parts": [
+            {
+              "text": "mets",
+              "meaning": "forest"
+            },
+            {
+              "text": "sea",
+              "meaning": "pig"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ],
+          "note": "wild boars"
+        },
+        {
+          "text": "ilvesed",
+          "base": "ilves",
+          "parts": [
+            {
+              "text": "ilvese",
+              "meaning": "lynx"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hundid",
+          "base": "hunt",
+          "parts": [
+            {
+              "text": "hundi",
+              "meaning": "wolf"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l11-s04",
+      "et": "Hirved ja metssead käivad öösel põldudel söömas.",
+      "en": "Deer and wild boars go to eat in the fields at night.",
+      "words": [
+        {
+          "text": "Hirved",
+          "base": "hirv",
+          "parts": [
+            {
+              "text": "Hirve",
+              "meaning": "deer"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "metssead",
+          "base": "metssiga",
+          "parts": [
+            {
+              "text": "mets",
+              "meaning": "forest"
+            },
+            {
+              "text": "sea",
+              "meaning": "pig"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ],
+          "note": "wild boars"
+        },
+        {
+          "text": "käivad",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (regularly)"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "põldudel",
+          "base": "põld",
+          "parts": [
+            {
+              "text": "põldu",
+              "meaning": "field"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "söömas",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "mas",
+              "meaning": "(out) doing",
+              "label": ["mas"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural", "mas", "plural-cases"]
+    },
+    {
+      "id": "u09-l11-s05",
+      "et": "Ilves näeb välja nagu suur kass.",
+      "en": "A lynx looks like a big cat.",
+      "words": [
+        {
+          "text": "Ilves",
+          "base": "ilves",
+          "parts": [
+            {
+              "text": "Ilves",
+              "meaning": "lynx"
+            }
+          ]
+        },
+        {
+          "text": "näeb",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näe",
+              "meaning": "see"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "välja",
+          "base": "välja",
+          "parts": [
+            {
+              "text": "välja",
+              "meaning": "out"
+            }
+          ]
+        },
+        {
+          "text": "nagu",
+          "base": "nagu",
+          "parts": [
+            {
+              "text": "nagu",
+              "meaning": "like, as"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "kass",
+          "base": "kass",
+          "parts": [
+            {
+              "text": "kass",
+              "meaning": "cat"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "particle-verbs", "comparison-equal"],
+      "notes": [
+        {
+          "text": "näeb välja = looks (like)."
+        }
+      ]
+    },
+    {
+      "id": "u09-l11-s06",
+      "et": "Karu, hunti ja ilvest näeb metsas harva.",
+      "en": "You rarely see a bear, a wolf or a lynx in the forest.",
+      "words": [
+        {
+          "text": "Karu",
+          "base": "karu",
+          "parts": [
+            {
+              "text": "Karu",
+              "meaning": "bear",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "hunti",
+          "base": "hunt",
+          "parts": [
+            {
+              "text": "hunti",
+              "meaning": "wolf",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ilvest",
+          "base": "ilves",
+          "parts": [
+            {
+              "text": "ilves",
+              "meaning": "lynx"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "näeb",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näe",
+              "meaning": "see"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "harva",
+          "base": "harva",
+          "parts": [
+            {
+              "text": "harva",
+              "meaning": "rarely"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u09-l11-s07",
+      "et": "Rebane ja jänes elavad ka linna lähedal.",
+      "en": "Foxes and hares also live near the town.",
+      "words": [
+        {
+          "text": "Rebane",
+          "base": "rebane",
+          "parts": [
+            {
+              "text": "Rebane",
+              "meaning": "fox"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jänes",
+          "base": "jänes",
+          "parts": [
+            {
+              "text": "jänes",
+              "meaning": "hare"
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "linna",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lähedal",
+          "base": "lähedal",
+          "parts": [
+            {
+              "text": "lähedal",
+              "meaning": "near"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "postpositions"]
+    },
+    {
+      "id": "u09-l11-s08",
+      "et": "Talvel magavad siil ja karu pikka und.",
+      "en": "In winter the hedgehog and the bear sleep a long sleep.",
+      "words": [
+        {
+          "text": "Talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "Talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "magavad",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "siil",
+          "base": "siil",
+          "parts": [
+            {
+              "text": "siil",
+              "meaning": "hedgehog"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "karu",
+          "base": "karu",
+          "parts": [
+            {
+              "text": "karu",
+              "meaning": "bear"
+            }
+          ]
+        },
+        {
+          "text": "pikka",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikka",
+              "meaning": "long",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "und",
+          "base": "uni",
+          "parts": [
+            {
+              "text": "und",
+              "meaning": "sleep (object)",
+              "label": ["part"],
+              "note": "irregular: the partitive of uni"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l"]
+    },
+    {
+      "id": "u09-l11-s09",
+      "et": "Orav korjab sügisel seeni ja pähkleid.",
+      "en": "In autumn the squirrel gathers mushrooms and nuts.",
+      "words": [
+        {
+          "text": "Orav",
+          "base": "orav",
+          "parts": [
+            {
+              "text": "Orav",
+              "meaning": "squirrel"
+            }
+          ]
+        },
+        {
+          "text": "korjab",
+          "base": "korjama",
+          "parts": [
+            {
+              "text": "korja",
+              "meaning": "gather"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sügisel",
+          "base": "sügis",
+          "parts": [
+            {
+              "text": "sügise",
+              "meaning": "autumn"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "seeni",
+          "base": "seen",
+          "parts": [
+            {
+              "text": "seen",
+              "meaning": "mushroom"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pähkleid",
+          "base": "pähkel",
+          "parts": [
+            {
+              "text": "pähkle",
+              "meaning": "nut"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "time-l",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u09-l11-s10",
+      "et": "Pargis elavad oravad, siilid ja tuvid.",
+      "en": "Squirrels, hedgehogs and pigeons live in the park.",
+      "words": [
+        {
+          "text": "Pargis",
+          "base": "park",
+          "parts": [
+            {
+              "text": "Pargi",
+              "meaning": "park"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "oravad",
+          "base": "orav",
+          "parts": [
+            {
+              "text": "orava",
+              "meaning": "squirrel"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "siilid",
+          "base": "siil",
+          "parts": [
+            {
+              "text": "siili",
+              "meaning": "hedgehog"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tuvid",
+          "base": "tuvi",
+          "parts": [
+            {
+              "text": "tuvi",
+              "meaning": "pigeon"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l11-s11",
+      "et": "Linnas elavad tuvid, varesed ja kajakad.",
+      "en": "Pigeons, crows and seagulls live in town.",
+      "words": [
+        {
+          "text": "Linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "Linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "tuvid",
+          "base": "tuvi",
+          "parts": [
+            {
+              "text": "tuvi",
+              "meaning": "pigeon"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "varesed",
+          "base": "vares",
+          "parts": [
+            {
+              "text": "varese",
+              "meaning": "crow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kajakad",
+          "base": "kajakas",
+          "parts": [
+            {
+              "text": "kajaka",
+              "meaning": "seagull"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l11-s12",
+      "et": "Pargis söövad tuvid ja varesed leiba.",
+      "en": "In the park pigeons and crows eat bread.",
+      "words": [
+        {
+          "text": "Pargis",
+          "base": "park",
+          "parts": [
+            {
+              "text": "Pargi",
+              "meaning": "park"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "söövad",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "tuvid",
+          "base": "tuvi",
+          "parts": [
+            {
+              "text": "tuvi",
+              "meaning": "pigeon"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "varesed",
+          "base": "vares",
+          "parts": [
+            {
+              "text": "varese",
+              "meaning": "crow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "leiba",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "leiba",
+              "meaning": "bread",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural"]
+    },
+    {
+      "id": "u09-l11-s13",
+      "et": "Mere ääres lendavad kajakad ja kotkad.",
+      "en": "Seagulls and eagles fly by the sea.",
+      "words": [
+        {
+          "text": "Mere",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "Mere",
+              "meaning": "sea",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ääres",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "ääre",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ],
+          "note": "mere ääres = by the sea"
+        },
+        {
+          "text": "lendavad",
+          "base": "lendama",
+          "parts": [
+            {
+              "text": "lenda",
+              "meaning": "fly"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kajakad",
+          "base": "kajakas",
+          "parts": [
+            {
+              "text": "kajaka",
+              "meaning": "seagull"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kotkad",
+          "base": "kotkas",
+          "parts": [
+            {
+              "text": "kotka",
+              "meaning": "eagle"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "postpositions", "plural"]
+    },
+    {
+      "id": "u09-l11-s14",
+      "et": "Kotkas on suur ja tugev lind.",
+      "en": "The eagle is a big and strong bird.",
+      "words": [
+        {
+          "text": "Kotkas",
+          "base": "kotkas",
+          "parts": [
+            {
+              "text": "Kotkas",
+              "meaning": "eagle"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
+            }
+          ]
+        },
+        {
+          "text": "lind",
+          "base": "lind",
+          "parts": [
+            {
+              "text": "lind",
+              "meaning": "bird"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u09-l11-s15",
+      "et": "Kevadel laulavad metsas kägu ja ööbik.",
+      "en": "In spring the cuckoo and the nightingale sing in the forest.",
+      "words": [
+        {
+          "text": "Kevadel",
+          "base": "kevad",
+          "parts": [
+            {
+              "text": "Kevade",
+              "meaning": "spring"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "laulavad",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laula",
+              "meaning": "sing"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kägu",
+          "base": "kägu",
+          "parts": [
+            {
+              "text": "kägu",
+              "meaning": "cuckoo"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ööbik",
+          "base": "ööbik",
+          "parts": [
+            {
+              "text": "ööbik",
+              "meaning": "nightingale"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "time-l"]
+    },
+    {
+      "id": "u09-l11-s16",
+      "et": "Kägu ei tee ise pesa.",
+      "en": "The cuckoo doesn't make its own nest.",
+      "words": [
+        {
+          "text": "Kägu",
+          "base": "kägu",
+          "parts": [
+            {
+              "text": "Kägu",
+              "meaning": "cuckoo"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tee",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "ise",
+          "base": "ise",
+          "parts": [
+            {
+              "text": "ise",
+              "meaning": "self, oneself"
+            }
+          ]
+        },
+        {
+          "text": "pesa",
+          "base": "pesa",
+          "parts": [
+            {
+              "text": "pesa",
+              "meaning": "nest",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["neg-verb", "part-neg", "reflexive"]
+    },
+    {
+      "id": "u09-l11-s17",
+      "et": "Ööbik laulab öösel ja kägu kukub hommikul.",
+      "en": "The nightingale sings at night and the cuckoo calls in the morning.",
+      "words": [
+        {
+          "text": "Ööbik",
+          "base": "ööbik",
+          "parts": [
+            {
+              "text": "Ööbik",
+              "meaning": "nightingale"
+            }
+          ]
+        },
+        {
+          "text": "laulab",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laula",
+              "meaning": "sing, crow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kägu",
+          "base": "kägu",
+          "parts": [
+            {
+              "text": "kägu",
+              "meaning": "cuckoo"
+            }
+          ]
+        },
+        {
+          "text": "kukub",
+          "base": "kukkuma",
+          "parts": [
+            {
+              "text": "kuku",
+              "meaning": "call (of a cuckoo)"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "time-l"],
+      "notes": [
+        {
+          "text": "kukkuma = fall, also (of a cuckoo) call."
+        }
+      ]
+    },
+    {
+      "id": "u09-l11-s18",
+      "et": "Pääsukesed teevad pesa maja katuse alla.",
+      "en": "Swallows make their nests under the roof of the house.",
+      "words": [
+        {
+          "text": "Pääsukesed",
+          "base": "pääsuke",
+          "parts": [
+            {
+              "text": "Pääsukese",
+              "meaning": "swallow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "teevad",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "pesa",
+          "base": "pesa",
+          "parts": [
+            {
+              "text": "pesa",
+              "meaning": "nest",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "maja",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "katuse",
+          "base": "katus",
+          "parts": [
+            {
+              "text": "katuse",
+              "meaning": "roof",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "alla",
+          "base": "alla",
+          "parts": [
+            {
+              "text": "alla",
+              "meaning": "under (to)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "postpositions", "plural"]
+    },
+    {
+      "id": "u09-l11-s19",
+      "et": "Sügisel lendavad pääsukesed, haned ja pardid lõunasse.",
+      "en": "In autumn swallows, geese and ducks fly south.",
+      "words": [
+        {
+          "text": "Sügisel",
+          "base": "sügis",
+          "parts": [
+            {
+              "text": "Sügise",
+              "meaning": "autumn"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "lendavad",
+          "base": "lendama",
+          "parts": [
+            {
+              "text": "lenda",
+              "meaning": "fly"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "pääsukesed",
+          "base": "pääsuke",
+          "parts": [
+            {
+              "text": "pääsukese",
+              "meaning": "swallow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "haned",
+          "base": "hani",
+          "parts": [
+            {
+              "text": "hane",
+              "meaning": "goose"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pardid",
+          "base": "part",
+          "parts": [
+            {
+              "text": "pardi",
+              "meaning": "duck"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lõunasse",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "lõuna",
+              "meaning": "south"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ],
+          "note": "lõuna = lunch, also south"
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "time-l", "plural"]
+    },
+    {
+      "id": "u09-l11-s20",
+      "et": "Soos ja järve ääres elavad konnad ja maod.",
+      "en": "Frogs and snakes live in the bog and by the lake.",
+      "words": [
+        {
+          "text": "Soos",
+          "base": "soo",
+          "parts": [
+            {
+              "text": "Soo",
+              "meaning": "bog, marsh"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "järve",
+          "base": "järv",
+          "parts": [
+            {
+              "text": "järve",
+              "meaning": "lake",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ääres",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "ääre",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ],
+          "note": "mere ääres = by the sea"
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "konnad",
+          "base": "konn",
+          "parts": [
+            {
+              "text": "konna",
+              "meaning": "frog"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "maod",
+          "base": "madu",
+          "parts": [
+            {
+              "text": "mao",
+              "meaning": "snake"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "postpositions", "plural"]
+    },
+    {
+      "id": "u09-l11-s21",
+      "et": "Konn sööb kärbseid, sääski ja sipelgaid.",
+      "en": "The frog eats flies, mosquitoes and ants.",
+      "words": [
+        {
+          "text": "Konn",
+          "base": "konn",
+          "parts": [
+            {
+              "text": "Konn",
+              "meaning": "frog"
+            }
+          ]
+        },
+        {
+          "text": "sööb",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kärbseid",
+          "base": "kärbes",
+          "parts": [
+            {
+              "text": "kärbse",
+              "meaning": "fly"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "sääski",
+          "base": "sääsk",
+          "parts": [
+            {
+              "text": "sääsk",
+              "meaning": "mosquito"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sipelgaid",
+          "base": "sipelgas",
+          "parts": [
+            {
+              "text": "sipelga",
+              "meaning": "ant"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l11-s22",
+      "et": "Mõni madu on ohtlik, ole metsas ettevaatlik.",
+      "en": "Some snakes are dangerous, be careful in the forest.",
+      "words": [
+        {
+          "text": "Mõni",
+          "base": "mõni",
+          "parts": [
+            {
+              "text": "Mõni",
+              "meaning": "some, any"
+            }
+          ]
+        },
+        {
+          "text": "madu",
+          "base": "madu",
+          "parts": [
+            {
+              "text": "madu",
+              "meaning": "snake"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ohtlik",
+          "base": "ohtlik",
+          "parts": [
+            {
+              "text": "ohtlik",
+              "meaning": "dangerous"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be (!)",
+              "label": ["2sg", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ettevaatlik",
+          "base": "ettevaatlik",
+          "parts": [
+            {
+              "text": "ettevaatlik",
+              "meaning": "careful"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "imperative", "indefinite"]
+    },
+    {
+      "id": "u09-l11-s23",
+      "et": "Põllul elavad hiired, rebased ja jänesed.",
+      "en": "Mice, foxes and hares live in the field.",
+      "words": [
+        {
+          "text": "Põllul",
+          "base": "põld",
+          "parts": [
+            {
+              "text": "Põllu",
+              "meaning": "field"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "hiired",
+          "base": "hiir",
+          "parts": [
+            {
+              "text": "hiire",
+              "meaning": "mouse"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "rebased",
+          "base": "rebane",
+          "parts": [
+            {
+              "text": "rebase",
+              "meaning": "fox"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jänesed",
+          "base": "jänes",
+          "parts": [
+            {
+              "text": "jänese",
+              "meaning": "hare"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l11-s24",
+      "et": "Väike kassipoeg mängib aias hiirega.",
+      "en": "The little kitten plays with a mouse in the garden.",
+      "words": [
+        {
+          "text": "Väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "Väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "kassipoeg",
+          "base": "kassipoeg",
+          "parts": [
+            {
+              "text": "kassi",
+              "meaning": "cat"
+            },
+            {
+              "text": "poeg",
+              "meaning": "son, young"
+            }
+          ],
+          "note": "kitten"
+        },
+        {
+          "text": "mängib",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "aias",
+          "base": "aed",
+          "parts": [
+            {
+              "text": "aia",
+              "meaning": "garden"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "hiirega",
+          "base": "hiir",
+          "parts": [
+            {
+              "text": "hiire",
+              "meaning": "mouse"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ga"]
+    },
+    {
+      "id": "u09-l11-s25",
+      "et": "Metsas elavad sipelgad suures pesas.",
+      "en": "Ants live in a big nest in the forest.",
+      "words": [
+        {
+          "text": "Metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "Metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "sipelgad",
+          "base": "sipelgas",
+          "parts": [
+            {
+              "text": "sipelga",
+              "meaning": "ant"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "suures",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "pesas",
+          "base": "pesa",
+          "parts": [
+            {
+              "text": "pesa",
+              "meaning": "nest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l11-s26",
+      "et": "Toa nurgas elab suur ämblik.",
+      "en": "A big spider lives in the corner of the room.",
+      "words": [
+        {
+          "text": "Toa",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "Toa",
+              "meaning": "room",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nurgas",
+          "base": "nurk",
+          "parts": [
+            {
+              "text": "nurga",
+              "meaning": "corner"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "ämblik",
+          "base": "ämblik",
+          "parts": [
+            {
+              "text": "ämblik",
+              "meaning": "spider"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "postpositions"]
+    }
+  ]
+}
