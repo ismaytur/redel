@@ -56,9 +56,9 @@ def bases(content: Content, morph: Morph) -> dict[str, Base]:
         for ladder in unit.ladders:
             for sentence in ladder.data["sentences"]:
                 for word in sentence["words"]:
-                    if word.get("name"):
-                        continue
                     base = word["base"]
+                    if word.get("name") or any(c.isdigit() for c in base):
+                        continue  # names and numbers in digits (1990, 9-17) have none
                     pos = {r.partofspeech for r in morph.readings(word["text"]) if r.lemma == base}
                     if _kind(pos):
                         found.setdefault(base, set()).update(pos)
@@ -99,6 +99,22 @@ def _overrides(content: Content) -> dict[str, dict[str, Any]]:
     return content.forms.data["overrides"] if content.forms else {}
 
 
+def word_key(lemma: str, text: str) -> str:
+    """Where a word's own key forms sit in `forms`: `koor koorega`, for a base with two senses."""
+    return f"{lemma} {text.lower()}"
+
+
+def _word_texts(content: Content) -> dict[str, set[str]]:
+    """Each base's words, as written (lowercased)."""
+    texts: dict[str, set[str]] = {}
+    for unit in content.units:
+        for ladder in unit.ladders:
+            for sentence in ladder.data["sentences"]:
+                for word in sentence["words"]:
+                    texts.setdefault(word["base"], set()).add(word["text"].lower())
+    return texts
+
+
 def expected(content: Content, morph: Morph) -> tuple[dict[str, KeyForms], list[str]]:
     """What forms.json's `forms` should hold, and the bases it can't fill (no override, and the
     synthesiser undecided), each with what the synthesiser said."""
@@ -110,6 +126,8 @@ def expected(content: Content, morph: Morph) -> tuple[dict[str, KeyForms], list[
         if override is not None:
             if "forms" in override:
                 forms[lemma] = tuple(override["forms"])  # type: ignore[assignment]
+            for text, word_forms in override.get("words", {}).items():
+                forms[word_key(lemma, text)] = tuple(word_forms)  # type: ignore[assignment]
             continue
         made = generated(base, morph)
         if made is None:
@@ -157,6 +175,7 @@ def check_forms(content: Content, morph: Morph) -> Iterator[Problem]:
         return Problem(file, "", lemma, message, rule)
 
     used = bases(content, morph)
+    texts = _word_texts(content)
     for lemma, override in _overrides(content).items():
         base = used.get(lemma)
         if base is None:
@@ -166,6 +185,16 @@ def check_forms(content: Content, morph: Morph) -> Iterator[Problem]:
                 "forms-override",
             )
             continue
+        for text, word_forms in override.get("words", {}).items():
+            if text != text.lower() or text not in texts.get(lemma, set()):
+                yield problem(
+                    lemma,
+                    f'gives forms for the word "{text}", but no word of the course with this '
+                    "base is written so (lowercase)",
+                    "forms-override",
+                )
+            elif wrong := _override_problem(lemma, word_forms, base, morph):
+                yield problem(lemma, f'for "{text}" {wrong}', "forms-override")
         if "forms" not in override:
             if "note" not in override:
                 yield problem(

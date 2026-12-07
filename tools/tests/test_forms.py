@@ -7,7 +7,8 @@ from pathlib import Path
 
 import pytest
 
-from content_check.forms import main
+from content_check.forms import bases, main
+from content_check.load import load
 
 from .conftest import FIXTURE, Fixture, Json
 from .test_rules import only
@@ -117,3 +118,43 @@ def test_the_command_names_the_bases_it_cant_decide(
     out = capsys.readouterr().out
     assert "no key forms for kool: genitive koola or kooli; partitive koola or kooli" in out
     assert "7 bases, 1 undecided" in out
+
+
+def test_a_number_in_digits_has_no_key_forms(fixture: Fixture) -> None:
+    def digits(sentence: Json) -> None:
+        sentence["et"] = "Ma elan 1990."
+        sentence["words"][2] = {
+            "text": "1990",
+            "base": "1990",
+            "parts": [{"text": "1990", "meaning": "1990"}],
+        }
+
+    fixture.sentence(3, digits)
+    found = bases(load(fixture.root), fixture.morph)
+    assert "1990" not in found
+    assert "elama" in found
+
+
+def _koolis_words(fixture: Fixture, words: Json) -> None:
+    fixture.edit("forms.json", lambda d: d["overrides"]["kool"].update(words=words))
+    fixture.write_forms()
+
+
+def test_a_word_may_have_forms_of_its_own_for_a_base_with_two_senses(fixture: Fixture) -> None:
+    _koolis_words(fixture, {"koolis": ["kool", "koola", "koola"]})
+    assert fixture.problems() == []
+    forms = json.loads((fixture.root / "forms.json").read_text(encoding="utf-8"))["forms"]
+    assert forms["kool koolis"] == ["kool", "koola", "koola"]
+    assert forms["kool"] == ["kool", "kooli", "kooli"]
+
+
+def test_a_words_own_forms_are_checked_like_an_override(fixture: Fixture) -> None:
+    _koolis_words(fixture, {"koolis": ["kool", "koolis", "kooli"]})
+    [message] = only(fixture, "forms-override")
+    assert 'for "koolis" is overridden with "koolis", which is not the genitive of kool' in message
+
+
+def test_a_words_own_forms_must_name_a_word_of_the_course(fixture: Fixture) -> None:
+    _koolis_words(fixture, {"koolil": ["kool", "kooli", "kooli"]})
+    [message] = only(fixture, "forms-override")
+    assert 'gives forms for the word "koolil", but no word of the course' in message

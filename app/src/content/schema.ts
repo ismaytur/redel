@@ -238,12 +238,18 @@ export const FormsFile = z.strictObject({
       z.strictObject({
         forms: KeyForms.optional().describe("The forms to show; none for a word with no others."),
         note: text.optional().describe("Why the synthesiser's answer is not used."),
+        words: z
+          .record(text, KeyForms)
+          .optional()
+          .describe("A word's own forms, by the word as written: a base with two senses."),
       }),
     )
     .describe("Written by hand, for bases the synthesiser gets wrong or can't decide."),
   forms: z
     .record(text, KeyForms)
-    .describe("Written by ./redel content:forms, overrides included; don't edit by hand."),
+    .describe(
+      "Written by ./redel content:forms, overrides included (a word's own under 'base word'); don't edit by hand.",
+    ),
 });
 export type FormsFile = z.infer<typeof FormsFile>;
 

@@ -759,6 +759,22 @@
               "description": "Why the synthesiser's answer is not used.",
               "type": "string",
               "pattern": "^\\S(?:.*\\S)?$"
+            },
+            "words": {
+              "description": "A word's own forms, by the word as written: a base with two senses.",
+              "type": "object",
+              "propertyNames": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+              "additionalProperties": {
+                "type": "array",
+                "prefixItems": [
+                  { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+                  { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+                  { "type": "string", "pattern": "^\\S(?:.*\\S)?$" }
+                ],
+                "items": false,
+                "minItems": 3,
+                "maxItems": 3
+              }
             }
           },
           "additionalProperties": false
@@ -779,7 +795,7 @@
           "minItems": 3,
           "maxItems": 3
         },
-        "description": "Written by ./redel content:forms, overrides included; don't edit by hand."
+        "description": "Written by ./redel content:forms, overrides included (a word's own under 'base word'); don't edit by hand."
       }
     },
     "required": ["overrides", "forms"],
