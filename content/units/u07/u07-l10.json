@@ -1,0 +1,1935 @@
+{
+  "id": "u07-l10",
+  "sentences": [
+    {
+      "id": "u07-l10-s01",
+      "et": "Haiglas on palju patsiente ja arste.",
+      "en": "There are many patients and doctors in the hospital.",
+      "words": [
+        {
+          "text": "Haiglas",
+          "base": "haigla",
+          "parts": [
+            {
+              "text": "Haigla",
+              "meaning": "hospital"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "patsiente",
+          "base": "patsient",
+          "parts": [
+            {
+              "text": "patsient",
+              "meaning": "patient"
+            },
+            {
+              "text": "e",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "arste",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "arst",
+              "meaning": "doctor"
+            },
+            {
+              "text": "e",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "existential",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u07-l10-s02",
+      "et": "Patsient lamab haiglas neljandas palatis.",
+      "en": "The patient is lying in ward four in the hospital.",
+      "words": [
+        {
+          "text": "Patsient",
+          "base": "patsient",
+          "parts": [
+            {
+              "text": "Patsient",
+              "meaning": "patient"
+            }
+          ]
+        },
+        {
+          "text": "lamab",
+          "base": "lamama",
+          "parts": [
+            {
+              "text": "lama",
+              "meaning": "lie"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "haiglas",
+          "base": "haigla",
+          "parts": [
+            {
+              "text": "haigla",
+              "meaning": "hospital"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "neljandas",
+          "base": "neljas",
+          "parts": [
+            {
+              "text": "neljanda",
+              "meaning": "fourth"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "palatis",
+          "base": "palat",
+          "parts": [
+            {
+              "text": "palati",
+              "meaning": "ward"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ordinals"]
+    },
+    {
+      "id": "u07-l10-s03",
+      "et": "Te peate kaks päeva palatis lamama.",
+      "en": "You have to lie in the ward for two days.",
+      "words": [
+        {
+          "text": "Te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "Te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "peate",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "päeva",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "palatis",
+          "base": "palat",
+          "parts": [
+            {
+              "text": "palati",
+              "meaning": "ward"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "lamama",
+          "base": "lamama",
+          "parts": [
+            {
+              "text": "lama",
+              "meaning": "lie"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "numbers", "part-number", "ma-inf"]
+    },
+    {
+      "id": "u07-l10-s04",
+      "et": "Vanaisa lamab juba kaks päeva haiglas.",
+      "en": "Grandfather has been lying in hospital for two days now.",
+      "words": [
+        {
+          "text": "Vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "Vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "lamab",
+          "base": "lamama",
+          "parts": [
+            {
+              "text": "lama",
+              "meaning": "lie"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "päeva",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "haiglas",
+          "base": "haigla",
+          "parts": [
+            {
+              "text": "haigla",
+              "meaning": "hospital"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u07-l10-s05",
+      "et": "Ooteruumis ootab täna palju inimesi.",
+      "en": "Many people are waiting in the waiting room today.",
+      "words": [
+        {
+          "text": "Ooteruumis",
+          "base": "ooteruum",
+          "parts": [
+            {
+              "text": "Oote",
+              "meaning": "waiting"
+            },
+            {
+              "text": "ruumi",
+              "meaning": "room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ootab",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "inimesi",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "i",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u07-l10-s06",
+      "et": "Ma ootasin ooteruumis kaks tundi.",
+      "en": "I waited in the waiting room for two hours.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ootasin",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ooteruumis",
+          "base": "ooteruum",
+          "parts": [
+            {
+              "text": "oote",
+              "meaning": "waiting"
+            },
+            {
+              "text": "ruumi",
+              "meaning": "room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "numbers", "part-number", "past"]
+    },
+    {
+      "id": "u07-l10-s07",
+      "et": "Perearst andis mulle saatekirja kirurgi juurde.",
+      "en": "The family doctor gave me a referral to the surgeon.",
+      "words": [
+        {
+          "text": "Perearst",
+          "base": "perearst",
+          "parts": [
+            {
+              "text": "Pere",
+              "meaning": "family"
+            },
+            {
+              "text": "arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "andis",
+          "base": "andma",
+          "parts": [
+            {
+              "text": "and",
+              "meaning": "give"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "saatekirja",
+          "base": "saatekiri",
+          "parts": [
+            {
+              "text": "saatekirja",
+              "meaning": "referral (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kirurgi",
+          "base": "kirurg",
+          "parts": [
+            {
+              "text": "kirurgi",
+              "meaning": "surgeon's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "postpositions", "pron-cases", "past", "total-object"]
+    },
+    {
+      "id": "u07-l10-s08",
+      "et": "Kirurgi juurde on vaja saatekirja.",
+      "en": "You need a referral to see the surgeon.",
+      "words": [
+        {
+          "text": "Kirurgi",
+          "base": "kirurg",
+          "parts": [
+            {
+              "text": "Kirurgi",
+              "meaning": "surgeon's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "saatekirja",
+          "base": "saatekiri",
+          "parts": [
+            {
+              "text": "saatekirja",
+              "meaning": "referral",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "postpositions", "vaja"]
+    },
+    {
+      "id": "u07-l10-s09",
+      "et": "Kirurg opereeris eile mu põlve.",
+      "en": "The surgeon operated on my knee yesterday.",
+      "words": [
+        {
+          "text": "Kirurg",
+          "base": "kirurg",
+          "parts": [
+            {
+              "text": "Kirurg",
+              "meaning": "surgeon"
+            }
+          ]
+        },
+        {
+          "text": "opereeris",
+          "base": "opereerima",
+          "parts": [
+            {
+              "text": "opereeri",
+              "meaning": "operate"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "põlve",
+          "base": "põlv",
+          "parts": [
+            {
+              "text": "põlve",
+              "meaning": "knee (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "past", "total-object"]
+    },
+    {
+      "id": "u07-l10-s10",
+      "et": "Operatsioon kestis kaks ja pool tundi.",
+      "en": "The operation lasted two and a half hours.",
+      "words": [
+        {
+          "text": "Operatsioon",
+          "base": "operatsioon",
+          "parts": [
+            {
+              "text": "Operatsioon",
+              "meaning": "operation"
+            }
+          ]
+        },
+        {
+          "text": "kestis",
+          "base": "kestma",
+          "parts": [
+            {
+              "text": "kest",
+              "meaning": "last"
+            },
+            {
+              "text": "is",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pool",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "pool",
+              "meaning": "half"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "part-object", "numbers", "past"]
+    },
+    {
+      "id": "u07-l10-s11",
+      "et": "Isa operatsioon läks väga hästi.",
+      "en": "Father's operation went very well.",
+      "words": [
+        {
+          "text": "Isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "Isa",
+              "meaning": "father"
+            }
+          ]
+        },
+        {
+          "text": "operatsioon",
+          "base": "operatsioon",
+          "parts": [
+            {
+              "text": "operatsioon",
+              "meaning": "operation"
+            }
+          ]
+        },
+        {
+          "text": "läks",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läks",
+              "meaning": "went",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of minema"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["past"]
+    },
+    {
+      "id": "u07-l10-s12",
+      "et": "Kirurg opereerib iga päev mitu patsienti.",
+      "en": "The surgeon operates on several patients every day.",
+      "words": [
+        {
+          "text": "Kirurg",
+          "base": "kirurg",
+          "parts": [
+            {
+              "text": "Kirurg",
+              "meaning": "surgeon"
+            }
+          ]
+        },
+        {
+          "text": "opereerib",
+          "base": "opereerima",
+          "parts": [
+            {
+              "text": "opereeri",
+              "meaning": "operate"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        },
+        {
+          "text": "mitu",
+          "base": "mitu",
+          "parts": [
+            {
+              "text": "mitu",
+              "meaning": "how many"
+            }
+          ]
+        },
+        {
+          "text": "patsienti",
+          "base": "patsient",
+          "parts": [
+            {
+              "text": "patsienti",
+              "meaning": "patient",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number"]
+    },
+    {
+      "id": "u07-l10-s13",
+      "et": "Pärast õnnetust saatis arst mind röntgenisse.",
+      "en": "After the accident the doctor sent me for an X-ray.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "õnnetust",
+          "base": "õnnetus",
+          "parts": [
+            {
+              "text": "õnnetus",
+              "meaning": "accident"
+            },
+            {
+              "text": "t",
+              "meaning": "(after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "saatis",
+          "base": "saatma",
+          "parts": [
+            {
+              "text": "saat",
+              "meaning": "send"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "arst",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "röntgenisse",
+          "base": "röntgen",
+          "parts": [
+            {
+              "text": "röntgeni",
+              "meaning": "X-ray"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "part-object", "enne-parast", "pron-cases", "past"]
+    },
+    {
+      "id": "u07-l10-s14",
+      "et": "Röntgen näitas, et luu on katki.",
+      "en": "The X-ray showed that the bone is broken.",
+      "words": [
+        {
+          "text": "Röntgen",
+          "base": "röntgen",
+          "parts": [
+            {
+              "text": "Röntgen",
+              "meaning": "X-ray"
+            }
+          ]
+        },
+        {
+          "text": "näitas",
+          "base": "näitama",
+          "parts": [
+            {
+              "text": "näita",
+              "meaning": "show"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "luu",
+          "base": "luu",
+          "parts": [
+            {
+              "text": "luu",
+              "meaning": "bone"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "past", "conj-et"]
+    },
+    {
+      "id": "u07-l10-s15",
+      "et": "Röntgen näitas, et jalg on terve.",
+      "en": "The X-ray showed that the leg is fine.",
+      "words": [
+        {
+          "text": "Röntgen",
+          "base": "röntgen",
+          "parts": [
+            {
+              "text": "Röntgen",
+              "meaning": "X-ray"
+            }
+          ]
+        },
+        {
+          "text": "näitas",
+          "base": "näitama",
+          "parts": [
+            {
+              "text": "näita",
+              "meaning": "show"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "jalg",
+          "base": "jalg",
+          "parts": [
+            {
+              "text": "jalg",
+              "meaning": "leg, foot"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "terve",
+          "base": "terve",
+          "parts": [
+            {
+              "text": "terve",
+              "meaning": "healthy, well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "past", "conj-et"]
+    },
+    {
+      "id": "u07-l10-s16",
+      "et": "Kas sul on termomeeter? Mõõda palavikku!",
+      "en": "Do you have a thermometer? Take your temperature!",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "termomeeter",
+          "base": "termomeeter",
+          "parts": [
+            {
+              "text": "termomeeter",
+              "meaning": "thermometer"
+            }
+          ]
+        },
+        {
+          "text": "Mõõda",
+          "base": "mõõtma",
+          "parts": [
+            {
+              "text": "Mõõda",
+              "meaning": "measure (!)",
+              "label": ["2sg", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "palavikku",
+          "base": "palavik",
+          "parts": [
+            {
+              "text": "palavikku",
+              "meaning": "fever (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "mul-on", "imperative"]
+    },
+    {
+      "id": "u07-l10-s17",
+      "et": "Ma ostsin apteegist uue termomeetri.",
+      "en": "I bought a new thermometer at the pharmacy.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "apteegist",
+          "base": "apteek",
+          "parts": [
+            {
+              "text": "apteegi",
+              "meaning": "pharmacy"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "termomeetri",
+          "base": "termomeeter",
+          "parts": [
+            {
+              "text": "termomeetri",
+              "meaning": "thermometer (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u07-l10-s18",
+      "et": "Õde pani mu haavale sideme.",
+      "en": "The nurse put a bandage on my wound.",
+      "words": [
+        {
+          "text": "Õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "Õde",
+              "meaning": "nurse"
+            }
+          ]
+        },
+        {
+          "text": "pani",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pani",
+              "meaning": "put (past)",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of panema"
+            }
+          ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "haavale",
+          "base": "haav",
+          "parts": [
+            {
+              "text": "haava",
+              "meaning": "wound"
+            },
+            {
+              "text": "le",
+              "meaning": "onto",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "sideme",
+          "base": "side",
+          "parts": [
+            {
+              "text": "sideme",
+              "meaning": "bandage (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u07-l10-s19",
+      "et": "Sidet tuleb vahetada iga päev.",
+      "en": "The bandage should be changed every day.",
+      "words": [
+        {
+          "text": "Sidet",
+          "base": "side",
+          "parts": [
+            {
+              "text": "Side",
+              "meaning": "bandage"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "vahetada",
+          "base": "vahetama",
+          "parts": [
+            {
+              "text": "vaheta",
+              "meaning": "change"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "tuleb"]
+    },
+    {
+      "id": "u07-l10-s20",
+      "et": "Mu jalg on kipsis ja ma kõnnin karkudega.",
+      "en": "My leg is in plaster and I walk with crutches.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jalg",
+          "base": "jalg",
+          "parts": [
+            {
+              "text": "jalg",
+              "meaning": "leg, foot"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kipsis",
+          "base": "kips",
+          "parts": [
+            {
+              "text": "kipsi",
+              "meaning": "plaster cast"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kõnnin",
+          "base": "kõndima",
+          "parts": [
+            {
+              "text": "kõnni",
+              "meaning": "walk"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "karkudega",
+          "base": "kark",
+          "parts": [
+            {
+              "text": "karku",
+              "meaning": "crutch"
+            },
+            {
+              "text": "dega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "genitive-pron",
+        "conj-basic",
+        "present",
+        "case-where",
+        "ga",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u07-l10-s21",
+      "et": "Ilma karkudeta ma ei saa kõndida.",
+      "en": "I can't walk without crutches.",
+      "words": [
+        {
+          "text": "Ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "Ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "karkudeta",
+          "base": "kark",
+          "parts": [
+            {
+              "text": "karku",
+              "meaning": "crutch"
+            },
+            {
+              "text": "deta",
+              "meaning": "without (plural)",
+              "label": ["pl", "ab"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kõndida",
+          "base": "kõndima",
+          "parts": [
+            {
+              "text": "kõndi",
+              "meaning": "walk"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "da-inf", "ta", "plural-cases"]
+    },
+    {
+      "id": "u07-l10-s22",
+      "et": "Vanaisa ei saa kõndida, ta sõidab ratastooliga.",
+      "en": "Grandfather can't walk, he gets around in a wheelchair.",
+      "words": [
+        {
+          "text": "Vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "Vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kõndida",
+          "base": "kõndima",
+          "parts": [
+            {
+              "text": "kõndi",
+              "meaning": "walk"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ratastooliga",
+          "base": "ratastool",
+          "parts": [
+            {
+              "text": "ratas",
+              "meaning": "wheel"
+            },
+            {
+              "text": "tooli",
+              "meaning": "chair"
+            },
+            {
+              "text": "ga",
+              "meaning": "with, in",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "compounds", "present", "neg-verb", "ga", "da-inf"]
+    },
+    {
+      "id": "u07-l10-s23",
+      "et": "Eesti meditsiin on hea ja moodne.",
+      "en": "Estonian medicine is good and modern.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonian",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "meditsiin",
+          "base": "meditsiin",
+          "parts": [
+            {
+              "text": "meditsiin",
+              "meaning": "medicine (the science)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "moodne",
+          "base": "moodne",
+          "parts": [
+            {
+              "text": "moodne",
+              "meaning": "modern"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u07-l10-s24",
+      "et": "Mu tütar õpib Tartus meditsiini.",
+      "en": "My daughter studies medicine in Tartu.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tütar",
+          "base": "tütar",
+          "parts": [
+            {
+              "text": "tütar",
+              "meaning": "daughter"
+            }
+          ]
+        },
+        {
+          "text": "õpib",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õpi",
+              "meaning": "study, learn"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "meditsiini",
+          "base": "meditsiin",
+          "parts": [
+            {
+              "text": "meditsiini",
+              "meaning": "medicine (the science)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u07-l10-s25",
+      "et": "Haiglas sain ma kiiresti abi.",
+      "en": "At the hospital I got help quickly.",
+      "words": [
+        {
+          "text": "Haiglas",
+          "base": "haigla",
+          "parts": [
+            {
+              "text": "Haigla",
+              "meaning": "hospital"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "sain",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        },
+        {
+          "text": "abi",
+          "base": "abi",
+          "parts": [
+            {
+              "text": "abi",
+              "meaning": "help"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "adverbs", "past"]
+    }
+  ]
+}
