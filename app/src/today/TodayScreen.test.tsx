@@ -162,6 +162,23 @@ describe("the summary and the card's labels", () => {
   });
 });
 
+describe("a pattern note in a session", () => {
+  it("says New pattern all through the first day, and Pattern the day after", () => {
+    const content = fixtureCurriculum(1);
+    const sentence = content.sentences.get("u01-l01-s01");
+    if (sentence) sentence.notes = [{ pattern: "case-where", text: "-s = in." }];
+    render(<App storage={storage} clock={clock} content={content} />);
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    fireEvent.click(screen.getByRole("button", { name: /Again/ }));
+    expect(screen.getByRole("link", { name: /^New pattern:/ })).toBeTruthy();
+    cleanup();
+    now = new Date(2027, 2, 2, 9, 0);
+    render(<App storage={storage} clock={clock} content={content} />);
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    expect(screen.getByRole("link", { name: /^Pattern:/ })).toBeTruthy();
+  });
+});
+
 describe("the exam task", () => {
   it("is not offered, whatever the exam date", () => {
     saveProgress(storage, changeSetting(emptyProgress(), "examDate", "2027-07-20", now), now);
