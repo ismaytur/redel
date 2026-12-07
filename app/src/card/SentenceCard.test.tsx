@@ -392,6 +392,27 @@ describe("Recall", () => {
     expect(onGrade).toHaveBeenCalledWith("good");
   });
 
+  it("another word order is Also correct, shows the course's wording and outlines Good", () => {
+    show("recall");
+    type("koolis käin ma");
+    fireEvent.click(button("Check"));
+    expect(screen.getByRole("status").textContent).toBe("Also correct.");
+    expect(document.querySelector(".compare")?.textContent).toContain(
+      "The course says: Ma käin koolis.",
+    );
+    expect(document.querySelector(".compare-row")).toBeNull();
+    expect(document.querySelector(".grade--suggested")?.textContent).toContain("Good");
+    key(" ");
+    expect(onGrade).toHaveBeenCalledWith("good");
+  });
+
+  it("an alt the sentence gives is Also correct", () => {
+    show("recall", { sentence: { ...sentence, alt: ["Ma lähen kooli."] } });
+    type("ma lähen kooli");
+    fireEvent.click(button("Check"));
+    expect(screen.getByRole("status").textContent).toBe("Also correct.");
+  });
+
   it("Enter submits the typed answer", () => {
     show("recall");
     type("ma käin koolis");

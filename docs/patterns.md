@@ -15,11 +15,27 @@ day. `learned.ts` (`isLearned`, `summarisePatterns`) holds this.
 ## A pattern's page
 
 `#/patterns/<id>`. The pattern's title, whether it is produced or recognised only, its explanation
-(`backticks` shown as code), then every sentence that uses it in curriculum order, with how many
-are learned. Each sentence is a `SentenceRow`: the Estonian with tappable words (a word opens its
-parts, the card's `WordParts`, so the display is the card's own), the English, a Play button when
-the sentence has audio, its notes, and a link to each pattern it uses. An unknown id says so and
-links back.
+(`backticks` shown as code), its diagram if it names one (below), then every sentence that uses it
+in curriculum order, with how many are learned. Each sentence is a `SentenceRow`: the Estonian with
+tappable words (a word opens its parts, the card's `WordParts`, so the display is the card's own),
+the English, a Play button when the sentence has audio, its notes, and a link to each pattern it
+uses. An unknown id says so and links back.
+
+## Diagrams
+
+Hand-drawn inline SVGs in `app/src/diagrams/`, coloured by the design tokens (so they follow dark
+mode), drawn on a 320-wide canvas that fits a 360px screen. `<Diagram name="…" />` draws one; its
+`aria-label` says everything the picture says. No pictures on cards.
+
+| Name          | Shows                                                        | On                          |
+| ------------- | ------------------------------------------------------------ | --------------------------- |
+| `place-cases` | `-sse, -s, -st` through a box; `-le, -l, -lt` on a surface   | `case-where`, `case-motion` |
+| `clock`       | `pool kolm` (2:30) and `veerand kolm` (2:15) on clock faces  | `clock`                     |
+
+A pattern names its diagram in `docs/curriculum.md` (section 4), which `./redel
+content:curriculum` writes to `patterns.json`. A new diagram is added to `DIAGRAMS`
+(`app/src/content/schema.ts`), drawn, and the JSON Schema rewritten (`./redel content:schema`);
+the types refuse a name with no drawing and the content check a name not in the list.
 
 ## Search
 

@@ -38,6 +38,18 @@ describe("content format", () => {
     }
   });
 
+  it("a sentence may give alt wordings, but not an empty list of them", () => {
+    const withAlt = (alt: string[]) => {
+      const ladder = LadderFile.parse(fixtureLadder());
+      return LadderFile.safeParse({
+        ...ladder,
+        sentences: ladder.sentences.map((sentence) => ({ ...sentence, alt })),
+      }).success;
+    };
+    expect(withAlt(["Mina olen Anna."])).toBe(true);
+    expect(withAlt([])).toBe(false);
+  });
+
   it("accepts every file in content/", () => {
     expect(Object.keys(content).length).toBeGreaterThanOrEqual(13);
     for (const [path, data] of Object.entries(content)) {

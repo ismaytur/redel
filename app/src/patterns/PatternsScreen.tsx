@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { AudioPlayer } from "../card/audio";
 import type { Curriculum } from "../content/load";
+import { Diagram } from "../diagrams/Diagram";
 import type { Progress } from "../progress/schema";
 import { summarisePatterns } from "./learned";
 import { buildIndex, search } from "./search";
@@ -167,6 +168,7 @@ function PatternPage({ progress, curriculum, patternId, player }: PatternsScreen
           : "Recognised only: you read and hear it, you are not asked to write it."}
       </p>
       <Explanation text={pattern.explanation} />
+      {pattern.diagram && <Diagram name={pattern.diagram} />}
       <h2>
         {plural(sentenceIds.length, "sentence", "sentences")}
         <span class="plink-count"> · {learned} learned</span>

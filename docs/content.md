@@ -34,6 +34,7 @@ its id when sentences around it change; a new sentence takes an unused number.
 | `explanation` | The rule, once, in plain English (Markdown backticks allowed) |
 | `kind`        | `P` produced (can be asked in Recall) or `R` recognised only |
 | `ladder`      | The ladder that introduces it                               |
+| `diagram`     | Optional: `place-cases` or `clock` (`docs/patterns.md`)      |
 
 **`unit.json`**: `id`, `title` (Estonian), `english`, `wordTarget` (new words), `length` (`min`
 and `max` words per sentence), `phrases` (the unit's fixed phrases), `anchors` (`field` and
@@ -80,6 +81,9 @@ and `max` words per sentence), `phrases` (the unit's fixed phrases), `anchors` (
 - A part: `text`, `meaning` in plain English (`in`, `I`, `school`), optionally `label` (the
   grammar it carries, below) and `note` (`irregular`). Joined, the parts spell the word exactly.
   An irregular form is one part with a note: `koju` = `to home`, label `ill`, note `irregular`.
+- `alt` (optional): other real wordings of the same English, which Recall accepts:
+  `["Minu nimi on Mari."]`. Word order and short or long pronouns are accepted without it
+  (`docs/card.md`). No parts and no audio.
 - `patterns`: every pattern the sentence uses (an empty list if none). A sentence that uses any R
   pattern is never asked in Recall.
 - `notes`: a note with `pattern` introduces that pattern; it sits on the pattern's first sentence
@@ -155,6 +159,8 @@ What Vabamorf reads, which writers need to know:
   the speller's suggestion; a base that isn't one of its lemmas; labels that fit none of its
   readings; labelled parts that don't cut the word at Vabamorf's ending (above); a name it
   doesn't read as that name.
+- **Alts**: an `alt` with no words, or with a form Vabamorf doesn't know (the sentence's own
+  names are allowed).
 - **Patterns**: a tag that isn't a pattern; a sentence tagged with a pattern before the pattern's
   ladder; a written ladder that doesn't use a pattern it introduces; the first sentence with a
   pattern without its note, or the note on another sentence; a word whose labels show a pattern

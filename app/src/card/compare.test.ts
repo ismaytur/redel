@@ -198,3 +198,53 @@ describe("compareAnswer: properties", () => {
     );
   });
 });
+
+describe("equal answers", () => {
+  const status = (answer: string, typed: string, alts?: string[]) =>
+    compareAnswer(answer, typed, alts).status;
+
+  it("accepts the same words in another order", () => {
+    expect(status("Täna ma käin koolis.", "ma käin täna koolis")).toBe("also");
+  });
+
+  it.each([
+    ["ma", "mina"],
+    ["sa", "sina"],
+    ["ta", "tema"],
+    ["me", "meie"],
+    ["te", "teie"],
+    ["nad", "nemad"],
+    ["mu", "minu"],
+    ["su", "sinu"],
+  ])("accepts %s and %s for each other", (short, long) => {
+    expect(status(`Kas ${short} tead?`, `kas ${long} tead`)).toBe("also");
+    expect(status(`Kas ${long} tead?`, `kas ${short} tead`)).toBe("also");
+  });
+
+  it("accepts another order and the other pronoun form together", () => {
+    expect(status("Mina olen Mari.", "Mari olen ma")).toBe("also");
+  });
+
+  it("accepts an alt, also in another order or with the other pronoun form", () => {
+    const alts = ["Minu nimi on Mari."];
+    expect(status("Ma olen Mari.", "minu nimi on Mari", alts)).toBe("also");
+    expect(status("Ma olen Mari.", "mu nimi on Mari", alts)).toBe("also");
+    expect(status("Ma olen Mari.", "Mari on mu nimi", alts)).toBe("also");
+  });
+
+  it("prefers an alt typed right over a missing mark in the answer", () => {
+    expect(status("Näen.", "naen", ["Naen."])).toBe("also");
+  });
+
+  it.each([
+    ["a word missing", "olen Mari"],
+    ["a word too many", "ma olen ka Mari"],
+    ["a word twice", "ma ma olen Mari"],
+    ["another pronoun", "sa olen Mari"],
+    ["another case of the pronoun", "mul olen Mari"],
+    ["a misspelt word in another order", "Mari ma olem"],
+    ["a missing mark in an alt", "mina naen Marit"],
+  ])("is still Not quite with %s", (_, typed) => {
+    expect(status("Mina olen Mari.", typed, ["Mina näen Marit."])).toBe("different");
+  });
+});
