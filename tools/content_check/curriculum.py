@@ -12,11 +12,20 @@ from .load import Content, Problem
 
 REDO = "run ./redel content:curriculum"
 
+# Pattern fields written by hand in content/patterns.json, not from the curriculum: kept on rewrite.
+BY_HAND = ("details",)
+
 
 def write(doc: Path, root: Path) -> list[Path]:
     """Writes content/patterns.json and each units/<unit>/unit.json from the curriculum."""
     patterns, units = parse(doc.read_text(encoding="utf-8"))
     written = [root / "patterns.json"]
+    if written[0].exists():
+        kept = {p["id"]: p for p in json.loads(written[0].read_text("utf-8"))["patterns"]}
+        for pattern in patterns["patterns"]:
+            for key in BY_HAND:
+                if key in kept.get(pattern["id"], {}):
+                    pattern[key] = kept[pattern["id"]][key]
     written[0].write_text(json.dumps(patterns, ensure_ascii=False, indent=2) + "\n", "utf-8")
     for uid, unit in units.items():
         path = root / "units" / uid / "unit.json"
@@ -29,7 +38,7 @@ def write(doc: Path, root: Path) -> list[Path]:
 def _diff(
     name: str, what: str, actual: dict[str, Any], expected: dict[str, Any]
 ) -> Iterator[Problem]:
-    for key in expected.keys() | actual.keys():
+    for key in (expected.keys() | actual.keys()) - set(BY_HAND):
         if actual.get(key) != expected.get(key):
             yield Problem(
                 name,

@@ -26,6 +26,390 @@
               "description": "The diagram on the pattern's page.",
               "type": "string",
               "enum": ["place-cases", "clock"]
+            },
+            "details": {
+              "description": "The longer explanation, written by hand: paragraphs, tables, examples.",
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "text": {
+                        "type": "string",
+                        "pattern": "^\\S(?:.*\\S)?$",
+                        "description": "A paragraph; `backticks` for Estonian."
+                      }
+                    },
+                    "required": ["text"],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "table": {
+                        "type": "object",
+                        "properties": {
+                          "caption": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+                          "head": {
+                            "minItems": 2,
+                            "type": "array",
+                            "items": {
+                              "anyOf": [
+                                { "type": "string" },
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "et": {
+                                      "type": "string",
+                                      "pattern": "^[^\\s-]+(-[^\\s-]+)*$",
+                                      "description": "The form; a hyphen before each ending."
+                                    },
+                                    "base": {
+                                      "type": "string",
+                                      "pattern": "^\\S(?:.*\\S)?$",
+                                      "description": "Its Vabamorf lemma."
+                                    },
+                                    "label": {
+                                      "description": "The grammar the form carries.",
+                                      "minItems": 1,
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string",
+                                        "enum": [
+                                          "sg",
+                                          "pl",
+                                          "nom",
+                                          "gen",
+                                          "part",
+                                          "ill",
+                                          "in",
+                                          "el",
+                                          "all",
+                                          "ad",
+                                          "abl",
+                                          "tr",
+                                          "ter",
+                                          "es",
+                                          "ab",
+                                          "kom",
+                                          "1sg",
+                                          "2sg",
+                                          "3sg",
+                                          "1pl",
+                                          "2pl",
+                                          "3pl",
+                                          "pres",
+                                          "past",
+                                          "cond",
+                                          "imp",
+                                          "quot",
+                                          "imps",
+                                          "neg",
+                                          "da",
+                                          "ma",
+                                          "mas",
+                                          "mast",
+                                          "maks",
+                                          "mata",
+                                          "tama",
+                                          "des",
+                                          "nud",
+                                          "tud",
+                                          "v",
+                                          "tav",
+                                          "comp",
+                                          "super",
+                                          "gi"
+                                        ]
+                                      }
+                                    },
+                                    "name": {
+                                      "description": "A proper name.",
+                                      "type": "boolean",
+                                      "const": true
+                                    }
+                                  },
+                                  "required": ["et", "base"],
+                                  "additionalProperties": false
+                                },
+                                {
+                                  "minItems": 2,
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "properties": {
+                                      "et": {
+                                        "type": "string",
+                                        "pattern": "^[^\\s-]+(-[^\\s-]+)*$",
+                                        "description": "The form; a hyphen before each ending."
+                                      },
+                                      "base": {
+                                        "type": "string",
+                                        "pattern": "^\\S(?:.*\\S)?$",
+                                        "description": "Its Vabamorf lemma."
+                                      },
+                                      "label": {
+                                        "description": "The grammar the form carries.",
+                                        "minItems": 1,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string",
+                                          "enum": [
+                                            "sg",
+                                            "pl",
+                                            "nom",
+                                            "gen",
+                                            "part",
+                                            "ill",
+                                            "in",
+                                            "el",
+                                            "all",
+                                            "ad",
+                                            "abl",
+                                            "tr",
+                                            "ter",
+                                            "es",
+                                            "ab",
+                                            "kom",
+                                            "1sg",
+                                            "2sg",
+                                            "3sg",
+                                            "1pl",
+                                            "2pl",
+                                            "3pl",
+                                            "pres",
+                                            "past",
+                                            "cond",
+                                            "imp",
+                                            "quot",
+                                            "imps",
+                                            "neg",
+                                            "da",
+                                            "ma",
+                                            "mas",
+                                            "mast",
+                                            "maks",
+                                            "mata",
+                                            "tama",
+                                            "des",
+                                            "nud",
+                                            "tud",
+                                            "v",
+                                            "tav",
+                                            "comp",
+                                            "super",
+                                            "gi"
+                                          ]
+                                        }
+                                      },
+                                      "name": {
+                                        "description": "A proper name.",
+                                        "type": "boolean",
+                                        "const": true
+                                      }
+                                    },
+                                    "required": ["et", "base"],
+                                    "additionalProperties": false
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          "rows": {
+                            "minItems": 1,
+                            "type": "array",
+                            "items": {
+                              "minItems": 2,
+                              "type": "array",
+                              "items": {
+                                "anyOf": [
+                                  { "type": "string" },
+                                  {
+                                    "type": "object",
+                                    "properties": {
+                                      "et": {
+                                        "type": "string",
+                                        "pattern": "^[^\\s-]+(-[^\\s-]+)*$",
+                                        "description": "The form; a hyphen before each ending."
+                                      },
+                                      "base": {
+                                        "type": "string",
+                                        "pattern": "^\\S(?:.*\\S)?$",
+                                        "description": "Its Vabamorf lemma."
+                                      },
+                                      "label": {
+                                        "description": "The grammar the form carries.",
+                                        "minItems": 1,
+                                        "type": "array",
+                                        "items": {
+                                          "type": "string",
+                                          "enum": [
+                                            "sg",
+                                            "pl",
+                                            "nom",
+                                            "gen",
+                                            "part",
+                                            "ill",
+                                            "in",
+                                            "el",
+                                            "all",
+                                            "ad",
+                                            "abl",
+                                            "tr",
+                                            "ter",
+                                            "es",
+                                            "ab",
+                                            "kom",
+                                            "1sg",
+                                            "2sg",
+                                            "3sg",
+                                            "1pl",
+                                            "2pl",
+                                            "3pl",
+                                            "pres",
+                                            "past",
+                                            "cond",
+                                            "imp",
+                                            "quot",
+                                            "imps",
+                                            "neg",
+                                            "da",
+                                            "ma",
+                                            "mas",
+                                            "mast",
+                                            "maks",
+                                            "mata",
+                                            "tama",
+                                            "des",
+                                            "nud",
+                                            "tud",
+                                            "v",
+                                            "tav",
+                                            "comp",
+                                            "super",
+                                            "gi"
+                                          ]
+                                        }
+                                      },
+                                      "name": {
+                                        "description": "A proper name.",
+                                        "type": "boolean",
+                                        "const": true
+                                      }
+                                    },
+                                    "required": ["et", "base"],
+                                    "additionalProperties": false
+                                  },
+                                  {
+                                    "minItems": 2,
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "et": {
+                                          "type": "string",
+                                          "pattern": "^[^\\s-]+(-[^\\s-]+)*$",
+                                          "description": "The form; a hyphen before each ending."
+                                        },
+                                        "base": {
+                                          "type": "string",
+                                          "pattern": "^\\S(?:.*\\S)?$",
+                                          "description": "Its Vabamorf lemma."
+                                        },
+                                        "label": {
+                                          "description": "The grammar the form carries.",
+                                          "minItems": 1,
+                                          "type": "array",
+                                          "items": {
+                                            "type": "string",
+                                            "enum": [
+                                              "sg",
+                                              "pl",
+                                              "nom",
+                                              "gen",
+                                              "part",
+                                              "ill",
+                                              "in",
+                                              "el",
+                                              "all",
+                                              "ad",
+                                              "abl",
+                                              "tr",
+                                              "ter",
+                                              "es",
+                                              "ab",
+                                              "kom",
+                                              "1sg",
+                                              "2sg",
+                                              "3sg",
+                                              "1pl",
+                                              "2pl",
+                                              "3pl",
+                                              "pres",
+                                              "past",
+                                              "cond",
+                                              "imp",
+                                              "quot",
+                                              "imps",
+                                              "neg",
+                                              "da",
+                                              "ma",
+                                              "mas",
+                                              "mast",
+                                              "maks",
+                                              "mata",
+                                              "tama",
+                                              "des",
+                                              "nud",
+                                              "tud",
+                                              "v",
+                                              "tav",
+                                              "comp",
+                                              "super",
+                                              "gi"
+                                            ]
+                                          }
+                                        },
+                                        "name": {
+                                          "description": "A proper name.",
+                                          "type": "boolean",
+                                          "const": true
+                                        }
+                                      },
+                                      "required": ["et", "base"],
+                                      "additionalProperties": false
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            "description": "Each as long as head."
+                          }
+                        },
+                        "required": ["head", "rows"],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": ["table"],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "examples": {
+                        "minItems": 1,
+                        "type": "array",
+                        "items": { "type": "string", "pattern": "^u\\d{2}-l\\d{2}-s\\d{2}$" },
+                        "description": "Sentences of the course that use the pattern."
+                      }
+                    },
+                    "required": ["examples"],
+                    "additionalProperties": false
+                  }
+                ]
+              }
             }
           },
           "required": ["id", "title", "explanation", "kind", "ladder"],

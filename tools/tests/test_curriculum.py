@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from content_check.curriculum import compare
+from content_check.curriculum import compare, write
 from content_check.curriculum_md import CurriculumError, parse
 from content_check.load import load
 
@@ -62,3 +62,17 @@ def test_a_diagram_for_a_pattern_the_table_lacks_is_refused() -> None:
     text = DOC.read_text(encoding="utf-8")
     with pytest.raises(CurriculumError, match='no pattern "nope"'):
         parse(text.replace("- Diagram `clock`: `clock`.", "- Diagram `clock`: `nope`."))
+
+
+def test_rewriting_from_the_curriculum_keeps_the_hand_written_details(tmp_path: Path) -> None:
+    root = tmp_path / "content"
+    shutil.copytree(CONTENT, root, ignore=shutil.ignore_patterns("audio", "u*-l*.json"))
+    path = root / "patterns.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    details = [{"text": "More about `olema`."}]
+    data["patterns"][2]["details"] = details
+    path.write_text(json.dumps(data), encoding="utf-8")
+    write(DOC, root)
+    rewritten = json.loads(path.read_text(encoding="utf-8"))["patterns"]
+    assert rewritten[2]["details"] == details
+    assert compare(load(root), DOC) == []
