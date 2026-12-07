@@ -43,6 +43,14 @@ export function laddersOf(outline: Outline): Map<string, LadderInfo> {
   );
 }
 
+/** The unit's Estonian title, from any of its ladders. */
+export function unitTitleOf(
+  ladders: ReadonlyMap<string, LadderInfo>,
+  unit: number,
+): string | undefined {
+  return [...ladders.values()].find((l) => l.unit === unit)?.unitTitle;
+}
+
 /** `u06-l05-s03` is in ladder `u06-l05`. */
 export const ladderIdOf = (sentenceId: string): string => sentenceId.slice(0, 7);
 

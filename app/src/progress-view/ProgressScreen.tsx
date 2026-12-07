@@ -1,8 +1,11 @@
 import type { Curriculum } from "../content/load";
+import { UnitName } from "../content/UnitName";
 import type { Progress } from "../progress/schema";
-import { localDate } from "../srs/days";
+import { localDate, type LocalDate } from "../srs/days";
 import type { Clock } from "../useProgress";
-import { progressStats, type ProgressStats } from "./stats";
+import { unitHash } from "../screens";
+import { Bar } from "./Bar";
+import { progressStats, type Finish, type ProgressStats } from "./stats";
 import "./progress-view.css";
 
 export interface ProgressScreenProps {
@@ -13,19 +16,18 @@ export interface ProgressScreenProps {
 
 const plural = (n: number, one: string, many: string) => (n === 1 ? one : many);
 
-function Bar({ value, max, label }: { value: number; max: number; label: string }) {
-  return (
-    <div
-      class="bar"
-      role="meter"
-      aria-label={label}
-      aria-valuemin={0}
-      aria-valuemax={max}
-      aria-valuenow={value}
-    >
-      <div class="bar-fill" style={{ width: `${String(max === 0 ? 0 : (value / max) * 100)}%` }} />
-    </div>
-  );
+const longDate = (date: LocalDate) =>
+  new Date(`${date}T00:00:00Z`).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+
+function finishLine({ unit, newPerDay, remaining, date }: Finish): string {
+  if (remaining === 0) return "You have started every sentence.";
+  if (date === undefined) return "At 0 new a day there is no finish date.";
+  return `At ${String(newPerDay)} a day you reach the end of unit ${String(unit)} around ${longDate(date)}.`;
 }
 
 const weekLabel = (stats: ProgressStats, index: number) =>
@@ -37,6 +39,17 @@ export function ProgressScreen({ progress, curriculum, clock }: ProgressScreenPr
   return (
     <div class="progress-view">
       <h1>Progress</h1>
+      {stats.finish && (
+        <div class="where">
+          {stats.current && (
+            <p class="now">
+              Now: Unit {stats.current.unit}, ladder {stats.current.ladder} of{" "}
+              {stats.current.ladders}
+            </p>
+          )}
+          <p class="finish">{finishLine(stats.finish)}</p>
+        </div>
+      )}
       <ul class="figures" aria-label="Totals">
         <li>
           <strong>{stats.streak}</strong> {plural(stats.streak, "day", "days")} in a row
@@ -45,7 +58,10 @@ export function ProgressScreen({ progress, curriculum, clock }: ProgressScreenPr
           <strong>{stats.patterns.met}</strong> of {stats.patterns.total} patterns met
         </li>
         <li>
-          <strong>{stats.words}</strong> {plural(stats.words, "word", "words")} known
+          <strong>{stats.words.met}</strong> {plural(stats.words.met, "word", "words")} met
+        </li>
+        <li>
+          <strong>{stats.words.known}</strong> {plural(stats.words.known, "word", "words")} known
         </li>
       </ul>
 
@@ -54,41 +70,23 @@ export function ProgressScreen({ progress, curriculum, clock }: ProgressScreenPr
         {stats.units.length === 0 ? (
           <p class="empty">No sentences yet.</p>
         ) : (
-          <ul class="units">
+          <ul class="unit-links">
             {stats.units.map((u) => (
               <li key={u.unit}>
-                <span class="unit-name">Unit {u.unit}</span>
-                <Bar value={u.learned} max={u.total} label={`Unit ${String(u.unit)} learned`} />
-                <span class="unit-count">
-                  {u.learned} of {u.total}
-                </span>
+                <a href={unitHash(u.unit)}>
+                  <span class="unit-title">
+                    <UnitName unit={u.unit} title={u.title} />
+                  </span>
+                  <Bar value={u.learned} max={u.total} label={`Unit ${String(u.unit)} learned`} />
+                  <span class="unit-count">
+                    {u.learned} of {u.total}
+                  </span>
+                </a>
               </li>
             ))}
           </ul>
         )}
       </section>
-
-      {stats.stories.length > 0 && (
-        <section aria-labelledby="stories-h">
-          <h2 id="stories-h">Stories</h2>
-          <ul class="stories">
-            {stats.stories.map((s) => (
-              <li key={s.ladder.id}>
-                <span class="unit-name">Unit {s.ladder.unit}</span>
-                {s.met === s.total ? (
-                  <a href={`#/story/${s.ladder.id}`} lang="et">
-                    {s.ladder.title}
-                  </a>
-                ) : (
-                  <span class="story-locked">
-                    <span lang="et">{s.ladder.title}</span>: {s.met} of {s.total} sentences met
-                  </span>
-                )}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
 
       <section aria-labelledby="weeks-h">
         <h2 id="weeks-h">Minutes per week</h2>
