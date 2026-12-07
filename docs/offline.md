@@ -36,7 +36,7 @@ Patterns and Progress load all of them.
 | `audio/*.mp3` | hash of voice, speed and text | never; a new sound is a new name |
 
 There is no separate version file: **the version is inside `sw.js`**, with the offline manifest
-(the list of the build's files and of every sentence's audio, made from the content at build time).
+(the list of the build's files and of every sentence's and Sounds word's audio, made from the content at build time).
 So `sw.js` must never be served from a cache, and `assets/*` and `audio/*` may be cached for good.
 
 ## The service worker

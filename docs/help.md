@@ -15,7 +15,7 @@ the intro again" opens it; closing it returns to Help.
 |---|---|
 | Add Redel to your Home Screen first | Only on an iPhone or iPad browser outside the Home Screen app: Share, then Add to Home Screen; the Home Screen app keeps its own progress, and progress already made here moves with Export and Import. One button, **Not now**, goes on. |
 | Estonian from zero to B1, a sentence at a time | What Redel is; a ladder, one new thing per sentence, with a drawing of a ladder of four sentences |
-| Tap any word to see its parts | `koolis` = `kooli` (school) + `-s` (in); patterns have a note the first time |
+| Tap any word to see its parts | `koolis` = `kooli` (school) + `-s` (in); patterns have a note the first time; Help has a Sounds page for `õ ä ö ü` and long sounds |
 | Your day: one button | Reviews first, then the day's new sentences (the learner's setting), about a minute per new sentence at first, five at least (`dayMinutes`); what the grades do, and to be honest |
 | Read, then Listen, then Recall | A drawing of the three modes and when each comes (Listen from about day 4, Recall from about week 4, answering Good every time); where Help is |
 
@@ -36,6 +36,7 @@ It opens with its contents, then "Show the intro again", then the sections:
 
 - **The method**: ladders (with the ladder drawing), parts, patterns, the schedule, and the three
   modes (with the modes drawing).
+- **Sounds of Estonian**: a link to the Sounds page.
 - **What the grades mean**, per mode, and what Again, Good and Easy do.
 - **Keyboard shortcuts**: the card's keys (`docs/card.md`) and the intro's. Shown on touch screens
   too, unlike the card's key hints.
@@ -51,6 +52,21 @@ It opens with its contents, then "Show the intro again", then the sections:
 a title and its body. `#/help/<id>` opens Help scrolled to that section, so another screen can
 link to it; tapping a topic in the contents scrolls to it every time, even when the hash already
 names it.
+
+## The Sounds page
+
+`#/help/sounds` (`app/src/help/SoundsPage.tsx`), linked from Help, from the "Reading aloud"
+pattern page, and named on the intro's parts screen (no link there: the intro has no way out but
+through). õ, ä, ö, ü, then length: long vowels, long consonants, the stops (`g b d`, `k p t`,
+`kk pp tt`, where spelling shows all three lengths), and long against overlong where the spelling
+is the same. Each word has its English and a play button.
+
+The words are `content/sounds.json`: groups (title, a plain-English `intro`), pairs (`id`
+`snd-01`, the `voice`) of two or three words (`et`, `en`, `base`, and a `phrase` with its English
+where only the words around show the length; the phrases are examples, without parts). The check
+refuses a word Vabamorf doesn't read with that base, a phrase without its word or with an unknown
+one, a pair that says the same text twice, and a missing sound (`docs/audio.md`). The data is
+bundled with the app and its audio is in the offline download.
 
 ## The drawings
 

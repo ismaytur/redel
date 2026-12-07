@@ -13,6 +13,7 @@ content/
   patterns.json            every grammar pattern (written from the curriculum)
   units/u01/unit.json      the unit's plan (written from the curriculum)
   units/u01/u01-l01.json   one ladder: its sentences
+  sounds.json              the Sounds page's words (docs/help.md)
   audio/                   one file per sentence (written by the audio generator, docs/audio.md)
 ```
 
@@ -170,6 +171,8 @@ What Vabamorf reads, which writers need to know:
   lemma, like `palun`, stands for its lemmas); an anchor Vabamorf doesn't know; a sentence outside
   its unit's length band; a ladder more than 2 sentences off its target; a unit whose last ladder
   isn't its one story ladder; `patterns.json` or a unit file that differs from the curriculum.
+- **Sounds**: a word on the Sounds page that isn't a form of its base, or breaks another rule
+  there (`docs/help.md`).
 - **Audio**: a sentence with no audio file, or one not in `content/audio/`.
 
 Labels that show a pattern: `imp` imperative; `cond` a conditional pattern; `past` a past pattern;

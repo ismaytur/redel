@@ -1,6 +1,6 @@
 # Audio: how it is generated and pruned
 
-Every Estonian sentence has an audio file in `content/audio/`, generated once from TartuNLP's
+Every Estonian sentence, and every word on the Sounds page, has an audio file in `content/audio/`, generated once from TartuNLP's
 speech service and kept in the repository. The app only plays files; nothing is synthesised at
 run time.
 
@@ -27,6 +27,12 @@ through the same loader as the check and refuse content that doesn't fit the for
   the voices or the speed in `tools/audio/clips.py` (every file is then new). A dialogue line
   (exam tasks) is a `Clip(text, voice)` with the voice its speaker is given; it needs only a
   collector that yields clips, as `sentence_clip` does for sentences.
+- **The Sounds page** (`content/sounds.json`, `docs/help.md`): a pair's words share the voice the
+  pair names, so only the sound differs; where an entry has a `phrase`, the phrase is what is
+  spoken. The generator writes each entry's `audio` field and `audio:prune` keeps the files. The
+  speech service does not make every length contrast equally clear in every voice (and isolated
+  words give it no context), so a pair's voice is chosen by comparing the clips' lengths and
+  closures; after changing a word or voice, listen to the pair.
 - **File name**: the first 16 hex characters of a SHA-256 over voice, speed and text, plus
   `.mp3`. Changed text, voice or speed is a new name, so a new file; the sentence's `audio` field
   is rewritten to it. Two sentences with the same text and voice share a file. The encoder's
