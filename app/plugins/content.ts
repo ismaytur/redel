@@ -2,7 +2,7 @@ import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import type { Plugin } from "vite";
 import { buildCurriculum } from "../src/content/load.ts";
-import { LadderFile } from "../src/content/schema.ts";
+import { LadderFile, UnitFile } from "../src/content/schema.ts";
 
 const INDEX = "virtual:redel-index";
 const UNIT = "virtual:redel-unit/unit-";
@@ -21,6 +21,17 @@ function readUnits(contentDir: string): Map<number, { files: string[]; ladders: 
     if (files.length > 0) units.set(Number(name.slice(1)), { files, ladders: files.map(readJson) });
   }
   return units;
+}
+
+/** Every unit's number and titles, in order: [1, "Mina ja minu pere", "me and my family"]. */
+function readUnitTitles(contentDir: string): [number, string, string][] {
+  return readdirSync(join(contentDir, "units"))
+    .filter((name) => existsSync(join(contentDir, "units", name, "unit.json")))
+    .sort()
+    .map((name) => {
+      const unit = UnitFile.parse(readJson(join(contentDir, "units", name, "unit.json")));
+      return [Number(name.slice(1)), unit.title, unit.english];
+    });
 }
 
 /** The audio file of every sentence, each once: what the app downloads for offline use. */
@@ -48,6 +59,10 @@ export function contentModules(contentDir: string): Plugin {
         const patterns = existsSync(patternsFile) ? readJson(patternsFile) : undefined;
         if (patterns !== undefined) this.addWatchFile(patternsFile);
         for (const unit of units.values()) for (const f of unit.files) this.addWatchFile(f);
+        for (const [n] of readUnitTitles(contentDir))
+          this.addWatchFile(
+            join(contentDir, "units", `u${String(n).padStart(2, "0")}`, "unit.json"),
+          );
         const { order } = buildCurriculum(
           patterns,
           [...units.values()].flatMap((u) => u.ladders),
@@ -60,6 +75,7 @@ export function contentModules(contentDir: string): Plugin {
           `export const patterns = ${patterns === undefined ? "undefined" : JSON.stringify(patterns)};`,
           `export const sentences = ${JSON.stringify(sentences)};`,
           `export const loaders = {${loaders}};`,
+          `export const units = ${JSON.stringify(readUnitTitles(contentDir))};`,
         ].join("\n");
       }
       const unit = units.get(Number(id.slice(`\0${UNIT}`.length)));

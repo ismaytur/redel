@@ -1,0 +1,51 @@
+import { useMemo } from "preact/hooks";
+import type { Pattern } from "../content/schema";
+import type { UnitTitle } from "../content/units";
+import { glanceUnits } from "./glance";
+import { Rich } from "./Rich";
+import "./patterns.css";
+
+export interface GrammarScreenProps {
+  /** The patterns are in the content index, so no unit needs loading. */
+  patterns: ReadonlyMap<string, Pattern>;
+  units: readonly UnitTitle[];
+}
+
+/** Grammar at a glance: every pattern in teaching order, unit by unit, each with its rule. */
+export function GrammarScreen({ patterns, units }: GrammarScreenProps) {
+  const glance = useMemo(() => glanceUnits(patterns.values(), units), [patterns, units]);
+  return (
+    <>
+      <a class="back" href="#/patterns">
+        ← All patterns
+      </a>
+      <h1>Grammar at a glance</h1>
+      <p class="pattern-kind">
+        Every pattern in the order the course teaches it. Tap one for its explanation and sentences.
+      </p>
+      {glance.map((unit) => (
+        <section key={unit.unit} aria-labelledby={`glance-u${String(unit.unit)}`}>
+          <h2 id={`glance-u${String(unit.unit)}`}>
+            Unit {unit.unit} · <span lang="et">{unit.title}</span>
+            {unit.english && <span class="plink-count"> · {unit.english}</span>}
+          </h2>
+          <ol class="plist">
+            {unit.patterns.map((pattern) => (
+              <li key={pattern.id}>
+                <a class="plink" href={`#/patterns/${pattern.id}`}>
+                  <span class="plink-title">
+                    {pattern.title}
+                    {pattern.kind === "R" && <span class="plink-count"> · recognise only</span>}
+                  </span>
+                  <span class="plink-count glance-rule">
+                    <Rich text={pattern.explanation} />
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+    </>
+  );
+}

@@ -3,7 +3,9 @@ import type { AudioPlayer } from "../card/audio";
 import type { Curriculum } from "../content/load";
 import { Diagram } from "../diagrams/Diagram";
 import type { Progress } from "../progress/schema";
+import { Details } from "./Details";
 import { summarisePatterns } from "./learned";
+import { Rich } from "./Rich";
 import { buildIndex, search } from "./search";
 import { SentenceRow } from "./SentenceRow";
 import "./patterns.css";
@@ -17,8 +19,15 @@ export interface PatternsScreenProps {
 }
 
 export function PatternsScreen(props: PatternsScreenProps) {
-  return props.patternId === undefined ? <PatternList {...props} /> : <PatternPage {...props} />;
+  return props.patternId === undefined ? (
+    <PatternList {...props} />
+  ) : (
+    <PatternPage key={props.patternId} {...props} />
+  );
 }
+
+/** A pattern's page shows this many sentences until "Show all". */
+export const FIRST_SENTENCES = 20;
 
 const plural = (n: number, one: string, many: string) => `${String(n)} ${n === 1 ? one : many}`;
 
@@ -52,6 +61,9 @@ function PatternList({ progress, curriculum, player }: PatternsScreenProps) {
   return (
     <>
       <h1>Patterns</h1>
+      <a class="glance-link" href="#/grammar">
+        Grammar at a glance →
+      </a>
       <form
         class="search"
         role="search"
@@ -140,6 +152,7 @@ function PatternList({ progress, curriculum, player }: PatternsScreenProps) {
 }
 
 function PatternPage({ progress, curriculum, patternId, player }: PatternsScreenProps) {
+  const [all, setAll] = useState(false);
   const summary = useMemo(
     () => summarisePatterns(curriculum, progress).find((s) => s.pattern.id === patternId),
     [curriculum, progress, patternId],
@@ -167,8 +180,13 @@ function PatternPage({ progress, curriculum, patternId, player }: PatternsScreen
           ? "You will be asked to produce this."
           : "Recognised only: you read and hear it, you are not asked to write it."}
       </p>
-      <Explanation text={pattern.explanation} />
+      <p class="explanation">
+        <Rich text={pattern.explanation} />
+      </p>
       {pattern.diagram && <Diagram name={pattern.diagram} />}
+      {pattern.details && (
+        <Details blocks={pattern.details} curriculum={curriculum} player={player} />
+      )}
       <h2>
         {plural(sentenceIds.length, "sentence", "sentences")}
         <span class="plink-count"> · {learned} learned</span>
@@ -177,7 +195,7 @@ function PatternPage({ progress, curriculum, patternId, player }: PatternsScreen
         <p class="empty">No sentence uses it yet.</p>
       ) : (
         <ul class="slist">
-          {sentenceIds.map((id) => {
+          {(all ? sentenceIds : sentenceIds.slice(0, FIRST_SENTENCES)).map((id) => {
             const sentence = curriculum.sentences.get(id);
             return sentence ? (
               <SentenceRow
@@ -190,23 +208,17 @@ function PatternPage({ progress, curriculum, patternId, player }: PatternsScreen
           })}
         </ul>
       )}
-    </>
-  );
-}
-
-/** The explanation, with `backticks` shown as code. */
-function Explanation({ text }: { text: string }) {
-  return (
-    <p class="explanation">
-      {text.split("`").map((piece, i) =>
-        i % 2 === 1 ? (
-          <code key={i} lang="et">
-            {piece}
-          </code>
-        ) : (
-          piece
-        ),
+      {!all && sentenceIds.length > FIRST_SENTENCES && (
+        <button
+          type="button"
+          class="btn show-all"
+          onClick={() => {
+            setAll(true);
+          }}
+        >
+          Show all {plural(sentenceIds.length, "sentence", "sentences")}
+        </button>
       )}
-    </p>
+    </>
   );
 }

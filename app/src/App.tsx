@@ -15,6 +15,8 @@ import { OfflineStatus } from "./pwa/OfflineStatus";
 import { useDownload } from "./pwa/useDownload";
 import { useUpdate } from "./pwa/useUpdate";
 import type { DownloadWatch, InstallOffer, UpdateWatch } from "./pwa/offers";
+import { bundledUnitTitles, type UnitTitle } from "./content/units";
+import { GrammarScreen } from "./patterns/GrammarScreen";
 import { PatternsScreen } from "./patterns/PatternsScreen";
 import { ProgressScreen } from "./progress-view/ProgressScreen";
 import { SCREENS, patternIdFromHash, screenFromHash, type ScreenId } from "./screens";
@@ -33,6 +35,8 @@ export interface AppProps {
   download?: DownloadWatch | undefined;
   /** Hands the learner a file; the browser's download or share by default. */
   save?: SaveFile;
+  /** The units' titles; the bundled content's by default. */
+  units?: readonly UnitTitle[];
 }
 
 const systemClock: Clock = () => new Date();
@@ -45,6 +49,7 @@ export function App({
   update,
   download,
   save = saveFile,
+  units = bundledUnitTitles,
 }: AppProps) {
   const [hash, setHash] = useState(location.hash);
   const screen: ScreenId = screenFromHash(hash);
@@ -156,6 +161,9 @@ export function App({
             />
           </AllContent>
         )}
+        {screen === "grammar" && (
+          <GrammarScreen patterns={loaded.curriculum.patterns} units={units} />
+        )}
       </main>
       <nav class="tabs" aria-label="Main">
         {SCREENS.map((s) => (
@@ -163,7 +171,9 @@ export function App({
             key={s.id}
             href={`#/${s.id}`}
             aria-current={
-              s.id === screen || (s.id === "today" && (screen === "settings" || screen === "help"))
+              s.id === screen ||
+              (s.id === "today" && (screen === "settings" || screen === "help")) ||
+              (s.id === "patterns" && screen === "grammar")
                 ? "page"
                 : undefined
             }
