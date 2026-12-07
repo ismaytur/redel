@@ -6,7 +6,8 @@ document, its merge and the store).
 
 ## Scheduling
 
-Each sentence has one schedule: **box**, **due** date, **last reviewed** instant, **lapses**. A
+Each sentence has one schedule: **box**, **due** date, **last reviewed** instant, **lapses**, and the day it was
+**introduced** (first answered; progress saved before this was kept has none). A
 sentence with no schedule is new. The scheduler is a Leitner box system, written by hand: the
 agreed model is boxes and three grades, and a library such as ts-fsrs schedules by stability and
 difficulty instead, which would bring more than the app uses.
@@ -57,7 +58,7 @@ the sync endpoint):
 ```text
 format     "redel-progress"
 version    1
-schedules  { sentence id: { box, due, lastReviewed, lapses } }
+schedules  { sentence id: { box, due, lastReviewed, lapses, introduced? } }
 log        { local date: { device id: { reviews, new, seconds } } }
 settings   { newPerDay, examDate, audioSpeed }, each { value, at }
 flags      [ { sentenceId, at, note } ]

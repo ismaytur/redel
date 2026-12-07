@@ -58,4 +58,4 @@ total), each a `SentenceRow`.
 ## Navigation
 
 `screens.ts` reads `#/patterns/<id>` with `patternIdFromHash`; `App` keeps the hash and scrolls to
-the top when it changes. The card's "New pattern" note already links to `#/patterns/<id>`.
+the top when it changes. The card's pattern note already links to `#/patterns/<id>`.

@@ -14,18 +14,22 @@ export interface Schedule {
   lastReviewed: string;
   /** How many times it fell from a learned box back to box 0. */
   lapses: number;
+  /** The local date it was first answered; absent in progress saved before it was kept. */
+  introduced?: LocalDate | undefined;
 }
 
 /** The schedule after answering a sentence; `previous` is undefined for a new sentence. */
 export function grade(previous: Schedule | undefined, answer: Grade, now: Date): Schedule {
   const from = previous?.box ?? 0;
   const lapses = previous?.lapses ?? 0;
+  const introduced = previous ? previous.introduced : localDate(now);
   const box = answer === "again" ? 0 : Math.min(from + STEP[answer], MAX_BOX);
   return {
     box,
     due: addDays(localDate(now), INTERVAL_DAYS[box] ?? 0),
     lastReviewed: now.toISOString(),
     lapses: answer === "again" && from > 0 ? lapses + 1 : lapses,
+    ...(introduced !== undefined && { introduced }),
   };
 }
 
@@ -34,6 +38,11 @@ export function modeFor(box: number, recognitionOnly: boolean): Mode {
   if (box >= RECALL_FROM_BOX && !recognitionOnly) return "recall";
   if (box >= LISTEN_FROM_BOX) return "listen";
   return "read";
+}
+
+/** Whether today is the sentence's first day: not yet answered, or first answered today. */
+export function isFirstDay(schedule: Schedule | undefined, today: LocalDate): boolean {
+  return schedule === undefined || schedule.introduced === today;
 }
 
 /** Whether a schedule is due on a local date (overdue counts). */

@@ -23,6 +23,8 @@ export interface SentenceCardProps {
   mode: Mode;
   /** The sentence's schedule, for the intervals on the grade buttons; undefined when it is new. */
   schedule?: Schedule | undefined;
+  /** On the sentence's first day its pattern is called new; defaults to "it has no schedule". */
+  firstDay?: boolean | undefined;
   /** Pattern titles for the note that introduces a pattern. */
   patterns?: ReadonlyMap<string, Pick<Pattern, "title">> | undefined;
   /** Where a pattern's page is; defaults to #/patterns/<id>. */
@@ -324,7 +326,12 @@ function Card(props: SentenceCardProps) {
           {comparison && <Differences comparison={comparison} answer={sentence.et} />}
           {sound}
           {word ? <WordParts word={word} /> : <p class="card-hint">Tap a word to see its parts.</p>}
-          <Notes sentence={sentence} patterns={props.patterns} href={props.patternHref} />
+          <Notes
+            sentence={sentence}
+            firstDay={props.firstDay ?? schedule === undefined}
+            patterns={props.patterns}
+            href={props.patternHref}
+          />
 
           <div
             class="grades"
@@ -450,6 +457,7 @@ export function WordParts({ word }: { word: Word }) {
 
 function Notes(props: {
   sentence: Sentence;
+  firstDay: boolean;
   patterns: SentenceCardProps["patterns"];
   href: SentenceCardProps["patternHref"];
 }) {
@@ -461,7 +469,8 @@ function Notes(props: {
         <div key={index} class="note">
           {note.pattern !== undefined && (
             <a href={(props.href ?? ((id) => `#/patterns/${id}`))(note.pattern)}>
-              New pattern: {props.patterns?.get(note.pattern)?.title ?? note.pattern}
+              {props.firstDay ? "New pattern" : "Pattern"}:{" "}
+              {props.patterns?.get(note.pattern)?.title ?? note.pattern}
             </a>
           )}
           <p>{note.text}</p>

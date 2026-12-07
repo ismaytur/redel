@@ -42,7 +42,8 @@ is given a sentence and a mode, and reports an answer.
   meaning (`kooli = school`, `-s = in`), a part's note (irregular), and whether the word is a name
   or sits in a fixed phrase. Tapping again closes it. Words are real buttons (44px).
 - **A pattern's first sentence** carries its note under the sentence, with a link to the pattern.
-  Other notes show as they are.
+  The link says "New pattern" on the sentence's first day and "Pattern" after. Other notes show
+  as they are.
 - **Read's sound** plays once when the card opens, unless "Play sound by itself" is off. The
   choice is kept on the device (`redel.autoplay` in localStorage, checked with Zod), because the
   phone may be on silent while the desk is not. Listen always plays; Recall plays after the answer
