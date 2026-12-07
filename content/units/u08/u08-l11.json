@@ -596,78 +596,95 @@
     },
     {
       "id": "u08-l11-s09",
-      "et": "Järgmine tankla on siit kümme kilomeetrit.",
-      "en": "The next petrol station is ten kilometres from here.",
+      "et": "Kui tõkkepuu tõuseb, saab parklasse sõita.",
+      "en": "When the barrier goes up, you can drive into the car park.",
       "words": [
         {
-          "text": "Järgmine",
-          "base": "järgmine",
+          "text": "Kui",
+          "base": "kui",
           "parts": [
             {
-              "text": "Järgmine",
-              "meaning": "next"
+              "text": "Kui",
+              "meaning": "when, if"
             }
           ]
         },
         {
-          "text": "tankla",
-          "base": "tankla",
+          "text": "tõkkepuu",
+          "base": "tõkkepuu",
           "parts": [
             {
-              "text": "tankla",
-              "meaning": "petrol station"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "siit",
-          "base": "siit",
-          "parts": [
-            {
-              "text": "siit",
-              "meaning": "from here"
-            }
-          ]
-        },
-        {
-          "text": "kümme",
-          "base": "kümme",
-          "parts": [
-            {
-              "text": "kümme",
-              "meaning": "ten"
-            }
-          ]
-        },
-        {
-          "text": "kilomeetrit",
-          "base": "kilomeeter",
-          "parts": [
-            {
-              "text": "kilomeetri",
-              "meaning": "kilometre"
+              "text": "tõkke",
+              "meaning": "barrier"
             },
             {
-              "text": "t",
-              "meaning": "(after a number)",
-              "label": ["part"]
+              "text": "puu",
+              "meaning": "pole"
+            }
+          ]
+        },
+        {
+          "text": "tõuseb",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõuse",
+              "meaning": "rise"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "parklasse",
+          "base": "parkla",
+          "parts": [
+            {
+              "text": "parkla",
+              "meaning": "car park"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "sõita",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "travel, go"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "numbers", "part-number", "place-adverbs"]
+      "patterns": ["present", "case-motion", "conj-kui", "saab-da"]
     },
     {
       "id": "u08-l11-s10",

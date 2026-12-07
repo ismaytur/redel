@@ -1157,8 +1157,8 @@
     },
     {
       "id": "u08-l14-s13",
-      "et": "Rannas on kohvik, kiosk ja palju rannatoole.",
-      "en": "On the beach there's a café, a kiosk and lots of beach chairs.",
+      "et": "Rannas on kohvik, kiosk ja rannatoolid turistide jaoks.",
+      "en": "On the beach there's a café, a kiosk and beach chairs for tourists.",
       "words": [
         {
           "text": "Rannas",
@@ -1218,17 +1218,7 @@
           ]
         },
         {
-          "text": "palju",
-          "base": "palju",
-          "parts": [
-            {
-              "text": "palju",
-              "meaning": "much, a lot"
-            }
-          ]
-        },
-        {
-          "text": "rannatoole",
+          "text": "rannatoolid",
           "base": "rannatool",
           "parts": [
             {
@@ -1236,18 +1226,43 @@
               "meaning": "beach"
             },
             {
-              "text": "tool",
+              "text": "tooli",
               "meaning": "chair"
             },
             {
-              "text": "e",
-              "meaning": "(plural, after an amount)",
-              "label": ["pl", "part"]
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "turistide",
+          "base": "turist",
+          "parts": [
+            {
+              "text": "turisti",
+              "meaning": "tourist"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "jaoks",
+          "base": "jaoks",
+          "parts": [
+            {
+              "text": "jaoks",
+              "meaning": "for"
             }
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "case-where", "plural", "part-plural"]
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "plural-cases"]
     },
     {
       "id": "u08-l14-s14",

@@ -1273,73 +1273,101 @@
     },
     {
       "id": "u08-l07-s16",
-      "et": "Kas toast on vaade merele?",
-      "en": "Does the room have a view of the sea?",
+      "et": "Toa broneerimine võttis internetis ainult viis minutit.",
+      "en": "Booking the room on the internet took only five minutes.",
       "words": [
         {
-          "text": "Kas",
-          "base": "kas",
-          "parts": [
-            {
-              "text": "Kas",
-              "meaning": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "text": "toast",
+          "text": "Toa",
           "base": "tuba",
           "parts": [
             {
-              "text": "toa",
-              "meaning": "room"
+              "text": "Toa",
+              "meaning": "room",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "broneerimine",
+          "base": "broneerimine",
+          "parts": [
+            {
+              "text": "broneeri",
+              "meaning": "book"
             },
             {
-              "text": "st",
-              "meaning": "from",
-              "label": ["el"]
+              "text": "mine",
+              "meaning": "-ing (the activity)"
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "võttis",
+          "base": "võtma",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "vaade",
-          "base": "vaade",
-          "parts": [
-            {
-              "text": "vaade",
-              "meaning": "view"
-            }
-          ]
-        },
-        {
-          "text": "merele",
-          "base": "meri",
-          "parts": [
-            {
-              "text": "mere",
-              "meaning": "sea"
+              "text": "võtt",
+              "meaning": "take"
             },
             {
-              "text": "le",
-              "meaning": "onto, to",
-              "label": ["all"]
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "internetis",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "interneti",
+              "meaning": "internet"
+            },
+            {
+              "text": "s",
+              "meaning": "on, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "minutit",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "questions", "case-motion"]
+      "patterns": ["case-where", "numbers", "part-number", "mine-noun", "past"]
     },
     {
       "id": "u08-l07-s17",

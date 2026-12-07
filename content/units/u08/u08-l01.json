@@ -779,8 +779,8 @@
     },
     {
       "id": "u08-l01-s12",
-      "et": "Minge mööda seda tänavat otse.",
-      "en": "Go straight along this street.",
+      "et": "Minge ülekäigurajal üle tänava ja pöörake siis paremale.",
+      "en": "Cross the street at the pedestrian crossing and then turn right.",
       "words": [
         {
           "text": "Minge",
@@ -798,54 +798,88 @@
           ]
         },
         {
-          "text": "mööda",
-          "base": "mööda",
+          "text": "ülekäigurajal",
+          "base": "ülekäigurada",
           "parts": [
             {
-              "text": "mööda",
-              "meaning": "along"
+              "text": "ülekäiguraja",
+              "meaning": "pedestrian crossing"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
             }
           ]
         },
         {
-          "text": "seda",
-          "base": "see",
+          "text": "üle",
+          "base": "üle",
           "parts": [
             {
-              "text": "seda",
-              "meaning": "this, that",
-              "label": ["part"],
-              "note": "partitive of see"
+              "text": "üle",
+              "meaning": "over, across"
             }
           ]
         },
         {
-          "text": "tänavat",
+          "text": "tänava",
           "base": "tänav",
           "parts": [
             {
               "text": "tänava",
-              "meaning": "street"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
+              "meaning": "street",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "otse",
-          "base": "otse",
+          "text": "ja",
+          "base": "ja",
           "parts": [
             {
-              "text": "otse",
-              "meaning": "straight"
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pöörake",
+          "base": "pöörama",
+          "parts": [
+            {
+              "text": "pööra",
+              "meaning": "turn"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "paremale",
+          "base": "paremale",
+          "parts": [
+            {
+              "text": "paremale",
+              "meaning": "to the right"
             }
           ]
         }
       ],
-      "patterns": ["part-object", "imperative"]
+      "patterns": ["conj-basic", "case-where", "imperative"]
     },
     {
       "id": "u08-l01-s13",

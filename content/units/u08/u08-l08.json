@@ -1809,8 +1809,8 @@
     },
     {
       "id": "u08-l08-s23",
-      "et": "Reisibüroo pakub ka odavaid lende.",
-      "en": "The travel agency also offers cheap flights.",
+      "et": "Reisibüroo pakub ka odavaid puhkusereise perede jaoks.",
+      "en": "The travel agency also offers cheap holiday trips for families.",
       "words": [
         {
           "text": "Reisibüroo",
@@ -1867,12 +1867,16 @@
           ]
         },
         {
-          "text": "lende",
-          "base": "lend",
+          "text": "puhkusereise",
+          "base": "puhkusereis",
           "parts": [
             {
-              "text": "lend",
-              "meaning": "flight"
+              "text": "puhkuse",
+              "meaning": "holiday"
+            },
+            {
+              "text": "reis",
+              "meaning": "trip"
             },
             {
               "text": "e",
@@ -1880,9 +1884,34 @@
               "label": ["pl", "part"]
             }
           ]
+        },
+        {
+          "text": "perede",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "jaoks",
+          "base": "jaoks",
+          "parts": [
+            {
+              "text": "jaoks",
+              "meaning": "for"
+            }
+          ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+      "patterns": ["conj-basic", "present", "plural", "part-plural", "plural-cases"]
     },
     {
       "id": "u08-l08-s24",

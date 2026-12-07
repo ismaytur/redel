@@ -776,63 +776,88 @@
     },
     {
       "id": "u08-l03-s11",
-      "et": "Ma sõidan lennujaama alati taksoga.",
-      "en": "I always take a taxi to the airport.",
+      "et": "Millega te lähete nädalavahetusel matkama? Bussiga.",
+      "en": "How are you going hiking at the weekend? By bus.",
       "words": [
         {
-          "text": "Ma",
-          "base": "mina",
+          "text": "Millega",
+          "base": "mis",
           "parts": [
             {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "sõidan",
-          "base": "sõitma",
-          "parts": [
-            {
-              "text": "sõida",
-              "meaning": "ride, drive, travel"
+              "text": "Mille",
+              "meaning": "what"
             },
             {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         },
         {
-          "text": "lennujaama",
-          "base": "lennujaam",
+          "text": "te",
+          "base": "sina",
           "parts": [
             {
-              "text": "lennujaama",
-              "meaning": "to the airport",
-              "label": ["ill"],
-              "note": "short form of into"
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
             }
           ]
         },
         {
-          "text": "alati",
-          "base": "alati",
+          "text": "lähete",
+          "base": "minema",
           "parts": [
             {
-              "text": "alati",
-              "meaning": "always"
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
             }
           ]
         },
         {
-          "text": "taksoga",
-          "base": "takso",
+          "text": "nädalavahetusel",
+          "base": "nädalavahetus",
           "parts": [
             {
-              "text": "takso",
-              "meaning": "taxi"
+              "text": "nädalavahetuse",
+              "meaning": "weekend"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "matkama",
+          "base": "matkama",
+          "parts": [
+            {
+              "text": "matka",
+              "meaning": "hike"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "Bussiga",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "Bussi",
+              "meaning": "bus"
             },
             {
               "text": "ga",
@@ -842,7 +867,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "short-illative", "ga"]
+      "patterns": ["pronouns", "compounds", "present", "time-l", "q-cases", "ga", "ma-inf"]
     },
     {
       "id": "u08-l03-s12",

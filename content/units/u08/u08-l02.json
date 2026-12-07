@@ -1576,66 +1576,80 @@
     },
     {
       "id": "u08-l02-s22",
-      "et": "Sõit oli pikk, aga huvitav.",
-      "en": "The journey was long but interesting.",
+      "et": "Bussi väljumine on kümne minuti jooksul.",
+      "en": "The bus departs within ten minutes.",
       "words": [
         {
-          "text": "Sõit",
-          "base": "sõit",
+          "text": "Bussi",
+          "base": "buss",
           "parts": [
             {
-              "text": "Sõit",
-              "meaning": "ride, journey"
+              "text": "Bussi",
+              "meaning": "bus",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "oli",
+          "text": "väljumine",
+          "base": "väljumine",
+          "parts": [
+            {
+              "text": "välju",
+              "meaning": "depart"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the act)"
+            }
+          ]
+        },
+        {
+          "text": "on",
           "base": "olema",
           "parts": [
             {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
         {
-          "text": "pikk",
-          "base": "pikk",
+          "text": "kümne",
+          "base": "kümme",
           "parts": [
             {
-              "text": "pikk",
-              "meaning": "long"
+              "text": "kümne",
+              "meaning": "ten",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "aga",
-          "base": "aga",
+          "text": "minuti",
+          "base": "minut",
           "parts": [
             {
-              "text": "aga",
-              "meaning": "but"
+              "text": "minuti",
+              "meaning": "minute",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "huvitav",
-          "base": "huvitav",
+          "text": "jooksul",
+          "base": "jooksul",
           "parts": [
             {
-              "text": "huvitav",
-              "meaning": "interesting"
+              "text": "jooksul",
+              "meaning": "within"
             }
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "past"]
+      "patterns": ["olema", "numbers", "mine-noun", "time-phrases"]
     },
     {
       "id": "u08-l02-s23",
@@ -1797,7 +1811,7 @@
           "parts": [
             {
               "text": "20",
-              "meaning": "20 (kahekümne)"
+              "meaning": "20 (kakskümmend)"
             }
           ]
         },
