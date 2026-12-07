@@ -308,7 +308,7 @@
           "parts": [
             {
               "text": "mitu",
-              "meaning": "how many"
+              "meaning": "several"
             }
           ]
         },
@@ -322,7 +322,7 @@
             },
             {
               "text": "t",
-              "meaning": "(after enne)",
+              "meaning": "(after mitu)",
               "label": ["part"]
             }
           ]
@@ -356,7 +356,7 @@
             },
             {
               "text": "id",
-              "meaning": "(plural, after palju)",
+              "meaning": "(plural, after pärast)",
               "label": ["part", "pl"]
             }
           ]
@@ -468,11 +468,11 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "get, make"
+              "meaning": "get"
             },
             {
               "text": "b",
-              "meaning": "it",
+              "meaning": "he, she",
               "label": ["3sg"]
             }
           ]
@@ -562,8 +562,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -826,15 +826,93 @@
     },
     {
       "id": "u10-l09-s09",
-      "et": "Kolme aastaga saab tudeng bakalaureuse kraadi.",
-      "en": "In three years a student gets a bachelor's degree.",
+      "et": "Bakalaureus on esimene kraad, mille tudeng saab kolme aastaga.",
+      "en": "The bachelor's is the first degree, which a student gets in three years.",
       "words": [
         {
-          "text": "Kolme",
+          "text": "Bakalaureus",
+          "base": "bakalaureus",
+          "parts": [
+            {
+              "text": "Bakalaureus",
+              "meaning": "bachelor's degree"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "esimene",
+          "base": "esimene",
+          "parts": [
+            {
+              "text": "esimene",
+              "meaning": "first"
+            }
+          ]
+        },
+        {
+          "text": "kraad",
+          "base": "kraad",
+          "parts": [
+            {
+              "text": "kraad",
+              "meaning": "degree"
+            }
+          ]
+        },
+        {
+          "text": "mille",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mille",
+              "meaning": "which (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tudeng",
+          "base": "tudeng",
+          "parts": [
+            {
+              "text": "tudeng",
+              "meaning": "student"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kolme",
           "base": "kolm",
           "parts": [
             {
-              "text": "Kolme",
+              "text": "kolme",
               "meaning": "three",
               "label": ["gen"],
               "note": "before -ga the word takes this form"
@@ -855,67 +933,24 @@
               "label": ["kom"]
             }
           ]
-        },
-        {
-          "text": "saab",
-          "base": "saama",
-          "parts": [
-            {
-              "text": "saa",
-              "meaning": "get, make"
-            },
-            {
-              "text": "b",
-              "meaning": "it",
-              "label": ["3sg"]
-            }
-          ]
-        },
-        {
-          "text": "tudeng",
-          "base": "tudeng",
-          "parts": [
-            {
-              "text": "tudeng",
-              "meaning": "student"
-            }
-          ]
-        },
-        {
-          "text": "bakalaureuse",
-          "base": "bakalaureus",
-          "parts": [
-            {
-              "text": "bakalaureuse",
-              "meaning": "bachelor's",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "kraadi",
-          "base": "kraad",
-          "parts": [
-            {
-              "text": "kraadi",
-              "meaning": "degree (whole object)",
-              "label": ["gen"]
-            }
-          ]
         }
       ],
-      "patterns": ["present", "numbers", "ga", "total-object"],
-      "notes": [
-        {
-          "text": "kraad = degree (of temperature), also a university degree"
-        }
+      "patterns": [
+        "olema",
+        "present",
+        "numbers",
+        "ordinals",
+        "ga",
+        "total-object",
+        "relative",
+        "relative-cases"
       ],
       "audio": "3fa6b4a0f2a64754.mp3"
     },
     {
       "id": "u10-l09-s10",
-      "et": "Pärast bakalaureust saab veel kahe aastaga magistri kraadi.",
-      "en": "After the bachelor's you can get a master's degree in two more years.",
+      "et": "Pärast bakalaureust saab veel kahe aastaga magistri teha.",
+      "en": "After the bachelor's you can do a master's in two more years.",
       "words": [
         {
           "text": "Pärast",
@@ -948,11 +983,11 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "get, make"
+              "meaning": "can (it is possible)"
             },
             {
               "text": "b",
-              "meaning": "it",
+              "meaning": "(no person)",
               "label": ["3sg"]
             }
           ]
@@ -999,81 +1034,64 @@
           "parts": [
             {
               "text": "magistri",
-              "meaning": "master's",
+              "meaning": "master's degree (whole object)",
               "label": ["gen"]
             }
           ]
         },
         {
-          "text": "kraadi",
-          "base": "kraad",
+          "text": "teha",
+          "base": "tegema",
           "parts": [
             {
-              "text": "kraadi",
-              "meaning": "degree (whole object)",
-              "label": ["gen"]
+              "text": "teha",
+              "meaning": "do",
+              "label": ["da"],
+              "note": "irregular: the da-form of tegema"
             }
           ]
         }
       ],
-      "patterns": ["present", "numbers", "ga", "enne-parast", "total-object"],
+      "patterns": ["present", "numbers", "ga", "da-inf", "enne-parast", "total-object"],
       "audio": "8e7e87646f4bfc42.mp3"
     },
     {
       "id": "u10-l09-s11",
-      "et": "Magistri kraadiga on lihtsam head tööd leida.",
-      "en": "With a master's degree it is easier to find a good job.",
+      "et": "Kraad aitab hiljem head tööd leida.",
+      "en": "A degree helps you find a good job later.",
       "words": [
         {
-          "text": "Magistri",
-          "base": "magister",
-          "parts": [
-            {
-              "text": "Magistri",
-              "meaning": "master's",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "kraadiga",
+          "text": "Kraad",
           "base": "kraad",
           "parts": [
             {
-              "text": "kraadi",
+              "text": "Kraad",
               "meaning": "degree"
-            },
-            {
-              "text": "ga",
-              "meaning": "with",
-              "label": ["kom"]
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "aitab",
+          "base": "aitama",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "aita",
+              "meaning": "help"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
             }
           ]
         },
         {
-          "text": "lihtsam",
-          "base": "lihtsam",
+          "text": "hiljem",
+          "base": "hiljem",
           "parts": [
             {
-              "text": "lihtsa",
-              "meaning": "easy"
-            },
-            {
-              "text": "m",
-              "meaning": "-er",
-              "label": ["comp"]
+              "text": "hiljem",
+              "meaning": "later"
             }
           ]
         },
@@ -1087,7 +1105,7 @@
             },
             {
               "text": "d",
-              "meaning": "(a wish)",
+              "meaning": "(object)",
               "label": ["part"]
             }
           ]
@@ -1123,7 +1141,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "part-object", "ga", "comparison", "da-subject"],
+      "patterns": ["present", "part-object", "da-inf"],
       "audio": "45b5a8824485982c.mp3"
     },
     {
@@ -1138,8 +1156,7 @@
             {
               "text": "Ülikooli",
               "meaning": "university",
-              "label": ["ill"],
-              "note": "short form of into"
+              "label": ["gen"]
             }
           ]
         },
@@ -1209,7 +1226,7 @@
           "note": "lõputöö = thesis"
         }
       ],
-      "patterns": ["present", "case-where", "short-illative"],
+      "patterns": ["present", "case-where"],
       "audio": "118f826f18612934.mp3"
     },
     {
@@ -1760,9 +1777,8 @@
           "parts": [
             {
               "text": "riiki",
-              "meaning": "country",
-              "label": ["ill"],
-              "note": "short form of into"
+              "meaning": "country (object)",
+              "label": ["part"]
             }
           ]
         },
@@ -1782,32 +1798,63 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "short-illative", "da-inf"],
+      "patterns": ["conj-basic", "present", "part-object", "da-inf"],
       "audio": "f902f61d2cc9473a.mp3"
     },
     {
       "id": "u10-l09-s18",
-      "et": "Doktori kraadi jaoks peab tudeng uurima veel neli aastat.",
-      "en": "For a doctor's degree a student has to do research for four more years.",
+      "et": "Kolmas kraad on doktor, selle jaoks peab tudeng uurima veel neli aastat.",
+      "en": "The third degree is the doctorate; for it a student has to do research for four more years.",
       "words": [
         {
-          "text": "Doktori",
-          "base": "doktor",
+          "text": "Kolmas",
+          "base": "kolmas",
           "parts": [
             {
-              "text": "Doktori",
-              "meaning": "doctor's",
-              "label": ["gen"]
+              "text": "Kolmas",
+              "meaning": "third"
             }
           ]
         },
         {
-          "text": "kraadi",
+          "text": "kraad",
           "base": "kraad",
           "parts": [
             {
-              "text": "kraadi",
-              "meaning": "degree's",
+              "text": "kraad",
+              "meaning": "degree"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "doktor",
+          "base": "doktor",
+          "parts": [
+            {
+              "text": "doktor",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
               "label": ["gen"]
             }
           ]
@@ -1898,13 +1945,21 @@
           ]
         }
       ],
-      "patterns": ["present", "numbers", "part-number", "ma-inf"],
+      "patterns": [
+        "olema",
+        "present",
+        "numbers",
+        "part-number",
+        "demonstratives",
+        "ordinals",
+        "ma-inf"
+      ],
       "audio": "6cc06b8257eb5491.mp3"
     },
     {
       "id": "u10-l09-s19",
-      "et": "Perearst Kask on ka meditsiini doktor.",
-      "en": "The family doctor Kask is also a doctor of medicine.",
+      "et": "Perearst Kask on ka doktor, ta uurib ülikoolis haigusi.",
+      "en": "The family doctor Kask also has a doctorate, he researches illnesses at the university.",
       "words": [
         {
           "text": "Perearst",
@@ -1954,17 +2009,6 @@
           ]
         },
         {
-          "text": "meditsiini",
-          "base": "meditsiin",
-          "parts": [
-            {
-              "text": "meditsiini",
-              "meaning": "medicine's",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
           "text": "doktor",
           "base": "doktor",
           "parts": [
@@ -1973,9 +2017,73 @@
               "meaning": "doctor"
             }
           ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "uurib",
+          "base": "uurima",
+          "parts": [
+            {
+              "text": "uuri",
+              "meaning": "study, research"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ülikoolis",
+          "base": "ülikool",
+          "parts": [
+            {
+              "text": "ülikooli",
+              "meaning": "university"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "haigusi",
+          "base": "haigus",
+          "parts": [
+            {
+              "text": "haigus",
+              "meaning": "illness"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "conj-basic"],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural"
+      ],
       "audio": "ab15805315b9945d.mp3"
     },
     {
@@ -2028,7 +2136,7 @@
           "parts": [
             {
               "text": "mitu",
-              "meaning": "how many"
+              "meaning": "several"
             }
           ]
         },
@@ -2184,8 +2292,8 @@
     },
     {
       "id": "u10-l09-s22",
-      "et": "Kolmandal aastal teevad bakalaureuse tudengid firmas praktikat.",
-      "en": "In the third year the bachelor's students do a work placement in a company.",
+      "et": "Kolmandal aastal teevad tudengid firmas praktikat.",
+      "en": "In the third year the students do a work placement in a company.",
       "words": [
         {
           "text": "Kolmandal",
@@ -2229,17 +2337,6 @@
               "text": "vad",
               "meaning": "they",
               "label": ["3pl"]
-            }
-          ]
-        },
-        {
-          "text": "bakalaureuse",
-          "base": "bakalaureus",
-          "parts": [
-            {
-              "text": "bakalaureuse",
-              "meaning": "bachelor's",
-              "label": ["gen"]
             }
           ]
         },
@@ -2413,8 +2510,7 @@
             {
               "text": "Ülikooli",
               "meaning": "university",
-              "label": ["ill"],
-              "note": "short form of into"
+              "label": ["gen"]
             }
           ]
         },
@@ -2456,9 +2552,8 @@
           "parts": [
             {
               "text": "kooli",
-              "meaning": "school",
-              "label": ["ill"],
-              "note": "short form of into"
+              "meaning": "school's",
+              "label": ["gen"]
             }
           ]
         },
@@ -2495,7 +2590,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "short-illative"],
+      "patterns": ["olema"],
       "audio": "1524de8ad649a66f.mp3"
     },
     {

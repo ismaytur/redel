@@ -187,8 +187,7 @@
             {
               "text": "kolme",
               "meaning": "three",
-              "label": ["gen"],
-              "note": "before -ga the word takes this form"
+              "label": ["part"]
             }
           ]
         },
@@ -208,7 +207,15 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "mul-on", "numbers", "part-number", "relative"],
+      "patterns": [
+        "olema",
+        "present",
+        "part-object",
+        "mul-on",
+        "numbers",
+        "part-number",
+        "relative"
+      ],
       "audio": "cc40aaf21893e53c.mp3"
     },
     {
@@ -285,8 +292,7 @@
             {
               "text": "kolme",
               "meaning": "three",
-              "label": ["gen"],
-              "note": "before -ga the word takes this form"
+              "label": ["part"]
             }
           ]
         },
@@ -306,7 +312,15 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "mul-on", "numbers", "part-number", "relative"],
+      "patterns": [
+        "olema",
+        "present",
+        "part-object",
+        "mul-on",
+        "numbers",
+        "part-number",
+        "relative"
+      ],
       "audio": "fa21080770446072.mp3"
     },
     {
@@ -861,8 +875,7 @@
           "parts": [
             {
               "text": "Eesti",
-              "meaning": "Estonia's",
-              "label": ["gen"]
+              "meaning": "Estonia"
             }
           ]
         },
@@ -2479,11 +2492,11 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "can (it is possible)"
+              "meaning": "get"
             },
             {
               "text": "b",
-              "meaning": "(no person)",
+              "meaning": "he, she",
               "label": ["3sg"]
             }
           ]

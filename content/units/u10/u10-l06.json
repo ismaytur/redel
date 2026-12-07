@@ -407,7 +407,7 @@
     },
     {
       "id": "u10-l06-s05",
-      "et": "Meil on kursused algajatele ja neile, kes juba räägivad natuke.",
+      "et": "Meil on kursused algajatele ja neile, kes juba natuke räägivad.",
       "en": "We have courses for beginners and for those who already speak a little.",
       "words": [
         {
@@ -513,6 +513,16 @@
           ]
         },
         {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
           "text": "räägivad",
           "base": "rääkima",
           "parts": [
@@ -524,16 +534,6 @@
               "text": "vad",
               "meaning": "they",
               "label": ["3pl"]
-            }
-          ]
-        },
-        {
-          "text": "natuke",
-          "base": "natuke",
-          "parts": [
-            {
-              "text": "natuke",
-              "meaning": "a little"
             }
           ]
         }
@@ -655,7 +655,7 @@
           "parts": [
             {
               "text": "Kui",
-              "meaning": "when, if"
+              "meaning": "how"
             }
           ]
         },
@@ -747,7 +747,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "questions", "conj-basic", "present", "numbers", "conj-kui"],
+      "patterns": ["olema", "questions", "conj-basic", "present", "numbers"],
       "audio": "6519989347f97620.mp3"
     },
     {
@@ -1146,7 +1146,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after palju)",
               "label": ["part"]
             }
           ]
@@ -1611,7 +1611,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "can"
+              "meaning": "get"
             },
             {
               "text": "vad",
@@ -1691,7 +1691,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "can"
+              "meaning": "get"
             },
             {
               "text": "n",
@@ -1912,7 +1912,7 @@
           "parts": [
             {
               "text": "registreeri",
-              "meaning": "register, make an appointment"
+              "meaning": "register, sign up"
             },
             {
               "text": "da",
@@ -2243,13 +2243,14 @@
           "parts": [
             {
               "text": "tundi",
-              "meaning": "hour",
-              "label": ["part"]
+              "meaning": "class, lesson",
+              "label": ["ill"],
+              "note": "short form of into"
             }
           ]
         }
       ],
-      "patterns": ["present", "case-where", "part-object", "pron-cases", "dates"],
+      "patterns": ["present", "case-where", "part-object", "short-illative", "pron-cases", "dates"],
       "audio": "b3be89d019000283.mp3"
     },
     {

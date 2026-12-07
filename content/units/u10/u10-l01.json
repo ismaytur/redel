@@ -49,8 +49,7 @@
             {
               "text": "kooli",
               "meaning": "school",
-              "label": ["ill"],
-              "note": "short form of into"
+              "label": ["part"]
             }
           ]
         },
@@ -95,7 +94,7 @@
           ]
         }
       ],
-      "patterns": ["case-where", "numbers", "part-number", "short-illative", "enne-parast", "past"],
+      "patterns": ["case-where", "numbers", "part-number", "enne-parast", "past"],
       "audio": "c6b4a3b4eba89a42.mp3"
     },
     {
@@ -901,10 +900,9 @@
             {
               "text": "keskkooli",
               "meaning": "secondary school",
-              "label": ["gen"]
+              "label": ["part"]
             }
-          ],
-          "note": "keskkooli lõpetama = finish secondary school"
+          ]
         },
         {
           "text": "astus",
@@ -1413,9 +1411,8 @@
           "parts": [
             {
               "text": "Gümnaasiumi",
-              "meaning": "upper secondary school",
-              "label": ["ill"],
-              "note": "short form of into"
+              "meaning": "upper secondary school's",
+              "label": ["gen"]
             }
           ]
         },
@@ -1494,7 +1491,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "short-illative", "plural", "indefinite"],
+      "patterns": ["present", "case-where", "plural", "indefinite"],
       "audio": "cf858ce61881f807.mp3"
     },
     {
@@ -1805,7 +1802,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "can"
+              "meaning": "get"
             },
             {
               "text": "vad",
@@ -1890,9 +1887,8 @@
           "parts": [
             {
               "text": "ülikooli",
-              "meaning": "university",
-              "label": ["ill"],
-              "note": "short form of into"
+              "meaning": "university (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1949,20 +1945,13 @@
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "conj-basic",
-        "case-where",
-        "short-illative",
-        "past",
-        "total-object"
-      ],
+      "patterns": ["pronouns", "conj-basic", "case-where", "past", "total-object"],
       "audio": "8a3c2fd62bd981a1.mp3"
     },
     {
       "id": "u10-l01-s21",
-      "et": "Haridus on Eestis tasuta, ka ülikoolis.",
-      "en": "Education is free in Estonia, also at university.",
+      "et": "Haridus on Eestis tasuta, ka ülikoolis, kui õpid eesti keeles.",
+      "en": "Education is free in Estonia, at university too if you study in Estonian.",
       "words": [
         {
           "text": "Haridus",
@@ -2041,9 +2030,59 @@
               "label": ["in"]
             }
           ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "õpid",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õpi",
+              "meaning": "learn, study"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keeles",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "case-where", "ta"],
+      "patterns": ["olema", "conj-basic", "present", "case-where", "conj-kui", "ta"],
       "audio": "584cd51242fec88a.mp3"
     },
     {
@@ -2123,9 +2162,8 @@
           "parts": [
             {
               "text": "ülikooli",
-              "meaning": "university",
-              "label": ["ill"],
-              "note": "short form of into"
+              "meaning": "university (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -2160,7 +2198,7 @@
           "parts": [
             {
               "text": "tagasi",
-              "meaning": "back"
+              "meaning": "ago"
             }
           ]
         }
@@ -2171,9 +2209,9 @@
         "mul-on",
         "numbers",
         "part-number",
-        "short-illative",
         "particle-verbs",
-        "past"
+        "past",
+        "total-object"
       ],
       "audio": "a03686d1cc73c675.mp3"
     },
@@ -2449,8 +2487,8 @@
     },
     {
       "id": "u10-l01-s25",
-      "et": "Eestis kestab kooliaasta septembrist juuni lõpuni.",
-      "en": "In Estonia the school year lasts from September to the end of June.",
+      "et": "Eestis kestab kooliaasta septembri algusest juunini.",
+      "en": "In Estonia the school year lasts from the start of September to June.",
       "words": [
         {
           "text": "Eestis",
@@ -2498,12 +2536,23 @@
           ]
         },
         {
-          "text": "septembrist",
+          "text": "septembri",
           "base": "september",
           "parts": [
             {
               "text": "septembri",
-              "meaning": "September"
+              "meaning": "September's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "algusest",
+          "base": "algus",
+          "parts": [
+            {
+              "text": "alguse",
+              "meaning": "beginning, start"
             },
             {
               "text": "st",
@@ -2513,23 +2562,12 @@
           ]
         },
         {
-          "text": "juuni",
+          "text": "juunini",
           "base": "juuni",
           "parts": [
             {
               "text": "juuni",
-              "meaning": "June's, of June",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "lõpuni",
-          "base": "lõpp",
-          "parts": [
-            {
-              "text": "lõpu",
-              "meaning": "end"
+              "meaning": "June"
             },
             {
               "text": "ni",

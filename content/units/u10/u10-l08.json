@@ -80,7 +80,7 @@
     },
     {
       "id": "u10-l08-s02",
-      "et": "Vanas klassis kirjutab õpetaja musta tahvlile kriidiga.",
+      "et": "Vanas klassis kirjutab õpetaja mustale tahvlile kriidiga.",
       "en": "In the old classroom the teacher writes on the blackboard with chalk.",
       "words": [
         {
@@ -139,13 +139,17 @@
           ]
         },
         {
-          "text": "musta",
+          "text": "mustale",
           "base": "must",
           "parts": [
             {
               "text": "musta",
-              "meaning": "black",
-              "label": ["part"]
+              "meaning": "black"
+            },
+            {
+              "text": "le",
+              "meaning": "onto",
+              "label": ["all"]
             }
           ]
         },
@@ -180,7 +184,7 @@
           ]
         }
       ],
-      "patterns": ["present", "case-where", "case-motion", "part-object", "ga", "person-words"],
+      "patterns": ["present", "case-where", "case-motion", "ga", "person-words"],
       "audio": "1dd33fb6977e2453.mp3"
     },
     {
@@ -1184,7 +1188,7 @@
           "parts": [
             {
               "text": "tundi",
-              "meaning": "hour",
+              "meaning": "lesson",
               "label": ["part"]
             }
           ]
@@ -1657,7 +1661,8 @@
           "parts": [
             {
               "text": "terve",
-              "meaning": "healthy, well"
+              "meaning": "whole",
+              "label": ["gen"]
             }
           ]
         },
@@ -1668,9 +1673,10 @@
             {
               "text": "koolipäeva",
               "meaning": "school day",
-              "label": ["part"]
+              "label": ["gen"]
             }
-          ]
+          ],
+          "note": "terve koolipäeva = the whole school day (how long)"
         },
         {
           "text": "koolivormi",
@@ -2296,11 +2302,11 @@
           "parts": [
             {
               "text": "ühe",
-              "meaning": "one, a"
+              "meaning": "one"
             },
             {
               "text": "st",
-              "meaning": "about",
+              "meaning": "from",
               "label": ["el"]
             }
           ]
@@ -2371,7 +2377,6 @@
         "numbers",
         "ni",
         "plural",
-        "st-about",
         "comparison",
         "plural-cases"
       ],

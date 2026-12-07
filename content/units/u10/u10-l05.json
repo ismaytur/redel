@@ -803,7 +803,7 @@
           "parts": [
             {
               "text": "kabinet",
-              "meaning": "study"
+              "meaning": "office"
             }
           ]
         }
@@ -844,7 +844,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "can",
+              "meaning": "get",
               "label": ["neg"]
             }
           ],
@@ -1122,7 +1122,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "can",
+              "meaning": "get",
               "label": ["neg"]
             }
           ],
@@ -1566,15 +1566,14 @@
           "parts": [
             {
               "text": "tule",
-              "meaning": "one has to"
+              "meaning": "come"
             },
             {
               "text": "b",
-              "meaning": "it",
+              "meaning": "he, she, it",
               "label": ["3sg"]
             }
-          ],
-          "note": "tulema = come; tuleb + the da-form = one has to"
+          ]
         },
         {
           "text": "kursusele",
@@ -1672,11 +1671,11 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "can (it is possible)"
+              "meaning": "can"
             },
             {
               "text": "b",
-              "meaning": "(no person)",
+              "meaning": "he, she",
               "label": ["3sg"]
             }
           ]
@@ -1702,8 +1701,8 @@
     },
     {
       "id": "u10-l05-s20",
-      "et": "Kirjeldage, milline on teie tuttava välimus.",
-      "en": "Describe what your acquaintance looks like.",
+      "et": "Kirjeldage, milline inimene on teie tuttav.",
+      "en": "Describe what kind of person your acquaintance is.",
       "words": [
         {
           "text": "Kirjeldage",
@@ -1731,6 +1730,16 @@
           ]
         },
         {
+          "text": "inimene",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimene",
+              "meaning": "person"
+            }
+          ]
+        },
+        {
           "text": "on",
           "base": "olema",
           "parts": [
@@ -1754,23 +1763,12 @@
           ]
         },
         {
-          "text": "tuttava",
+          "text": "tuttav",
           "base": "tuttav",
           "parts": [
             {
-              "text": "tuttava",
-              "meaning": "acquaintance's",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "välimus",
-          "base": "välimus",
-          "parts": [
-            {
-              "text": "välimus",
-              "meaning": "appearance"
+              "text": "tuttav",
+              "meaning": "acquaintance"
             }
           ]
         }
@@ -1982,7 +1980,7 @@
           "parts": [
             {
               "text": "teinud",
-              "meaning": "done (after ei)",
+              "meaning": "done (after olema)",
               "label": ["nud"],
               "note": "irregular: the -nud form of tegema"
             }

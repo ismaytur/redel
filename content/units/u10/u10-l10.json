@@ -170,11 +170,11 @@
           "parts": [
             {
               "text": "selle",
-              "meaning": "this, that"
+              "meaning": "this"
             },
             {
               "text": "st",
-              "meaning": "about",
+              "meaning": "of",
               "label": ["el"]
             }
           ]
@@ -226,26 +226,22 @@
           ]
         }
       ],
-      "patterns": ["case-motion", "demonstratives", "st-about", "past", "total-object"],
+      "patterns": ["case-motion", "demonstratives", "past", "total-object"],
       "audio": "fb95a717feea02c0.mp3"
     },
     {
       "id": "u10-l10-s03",
-      "et": "Selles raamatu tõlkes on palju vigu.",
+      "et": "Selle raamatu tõlkes on palju vigu.",
       "en": "There are many mistakes in this translation of the book.",
       "words": [
         {
-          "text": "Selles",
+          "text": "Selle",
           "base": "see",
           "parts": [
             {
               "text": "Selle",
-              "meaning": "this"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
+              "meaning": "this, that",
+              "label": ["gen"]
             }
           ]
         },
@@ -318,8 +314,8 @@
     },
     {
       "id": "u10-l10-s04",
-      "et": "Kakskeelne tõlk tõlgib kohe, kui inimesed räägivad.",
-      "en": "A bilingual interpreter translates right away while people are speaking.",
+      "et": "Kakskeelne tõlk tõlgib samal ajal, kui inimene räägib.",
+      "en": "A bilingual interpreter translates at the same time as the person speaks.",
       "words": [
         {
           "text": "Kakskeelne",
@@ -362,12 +358,32 @@
           ]
         },
         {
-          "text": "kohe",
-          "base": "kohe",
+          "text": "samal",
+          "base": "sama",
           "parts": [
             {
-              "text": "kohe",
-              "meaning": "straight away"
+              "text": "sama",
+              "meaning": "same"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
             }
           ]
         },
@@ -382,22 +398,17 @@
           ]
         },
         {
-          "text": "inimesed",
+          "text": "inimene",
           "base": "inimene",
           "parts": [
             {
-              "text": "inimese",
+              "text": "inimene",
               "meaning": "person"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
             }
           ]
         },
         {
-          "text": "räägivad",
+          "text": "räägib",
           "base": "rääkima",
           "parts": [
             {
@@ -405,14 +416,14 @@
               "meaning": "speak"
             },
             {
-              "text": "vad",
-              "meaning": "they",
-              "label": ["3pl"]
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
             }
           ]
         }
       ],
-      "patterns": ["present", "plural", "conj-kui"],
+      "patterns": ["present", "case-where", "conj-kui", "comparison-equal"],
       "audio": "46f2acc4d1ca552d.mp3"
     },
     {
@@ -1982,7 +1993,7 @@
           "parts": [
             {
               "text": "nee",
-              "meaning": "this"
+              "meaning": "these, them (whole object)"
             },
             {
               "text": "d",
@@ -1992,7 +2003,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "case-where", "part-object", "past"],
+      "patterns": ["conj-basic", "case-where", "part-object", "past", "total-object"],
       "audio": "4fd25eaf698be4b3.mp3"
     },
     {
@@ -2550,7 +2561,7 @@
           "parts": [
             {
               "text": "aasta",
-              "meaning": "year's, of the year",
+              "meaning": "(for) a year",
               "label": ["gen"]
             }
           ]
@@ -2628,7 +2639,7 @@
             },
             {
               "text": "d",
-              "meaning": "(a wish)",
+              "meaning": "(object)",
               "label": ["part"]
             }
           ]

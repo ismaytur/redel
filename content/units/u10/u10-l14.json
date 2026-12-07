@@ -382,8 +382,7 @@
           "parts": [
             {
               "text": "tema",
-              "meaning": "his, her",
-              "label": ["gen"]
+              "meaning": "she, he"
             }
           ]
         },
@@ -459,6 +458,7 @@
         }
       ],
       "patterns": [
+        "pronouns",
         "olema",
         "genitive-pron",
         "compounds",
@@ -880,7 +880,7 @@
             },
             {
               "text": "id",
-              "meaning": "(object, plural)",
+              "meaning": "(plural, after pärast)",
               "label": ["part", "pl"]
             }
           ]
@@ -1117,8 +1117,8 @@
     },
     {
       "id": "u10-l14-s10",
-      "et": "Pärast bakalaureust tulin ma Tartusse magistrit õppima.",
-      "en": "After my bachelor's I came to Tartu to study for a master's.",
+      "et": "Pärast bakalaureust tulin ma Tartusse magistrit tegema.",
+      "en": "After my bachelor's I came to Tartu to do a master's.",
       "words": [
         {
           "text": "Pärast",
@@ -1202,12 +1202,12 @@
           ]
         },
         {
-          "text": "õppima",
-          "base": "õppima",
+          "text": "tegema",
+          "base": "tegema",
           "parts": [
             {
-              "text": "õppi",
-              "meaning": "learn"
+              "text": "tege",
+              "meaning": "do, make"
             },
             {
               "text": "ma",
@@ -2647,8 +2647,8 @@
     },
     {
       "id": "u10-l14-s22",
-      "et": "Kevadel kaitsesin ma lõputöö ja rektor andis mulle magistri diplomi.",
-      "en": "In spring I defended my thesis and the rector gave me a master's diploma.",
+      "et": "Kevadel kaitsesin ma lõputöö ja rektor andis mulle diplomi, nüüd olen ma magister.",
+      "en": "In spring I defended my thesis and the rector gave me a diploma, now I have a master's.",
       "words": [
         {
           "text": "Kevadel",
@@ -2756,17 +2756,6 @@
           ]
         },
         {
-          "text": "magistri",
-          "base": "magister",
-          "parts": [
-            {
-              "text": "magistri",
-              "meaning": "master's",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
           "text": "diplomi",
           "base": "diplom",
           "parts": [
@@ -2776,10 +2765,56 @@
               "label": ["gen"]
             }
           ]
+        },
+        {
+          "text": "nüüd",
+          "base": "nüüd",
+          "parts": [
+            {
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "magister",
+          "base": "magister",
+          "parts": [
+            {
+              "text": "magister",
+              "meaning": "master's degree, master"
+            }
+          ]
         }
       ],
       "patterns": [
         "pronouns",
+        "olema",
         "conj-basic",
         "case-where",
         "case-motion",

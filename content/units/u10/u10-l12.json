@@ -143,7 +143,7 @@
           "parts": [
             {
               "text": "pikk",
-              "meaning": "long"
+              "meaning": "tall"
             }
           ]
         },
@@ -800,18 +800,18 @@
     },
     {
       "id": "u10-l12-s09",
-      "et": "Marti sõber on paks ja lokkis juustega poiss.",
+      "et": "Mardi sõber on paks ja lokkis juustega poiss.",
       "en": "Mart's friend is a fat boy with curly hair.",
       "words": [
         {
-          "text": "Marti",
+          "text": "Mardi",
           "base": "Mart",
           "name": true,
           "parts": [
             {
-              "text": "Marti",
-              "meaning": "Mart",
-              "label": ["part"]
+              "text": "Mardi",
+              "meaning": "Mart's",
+              "label": ["gen"]
             }
           ]
         },
@@ -893,7 +893,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "part-object", "ga", "plural-cases"],
+      "patterns": ["olema", "conj-basic", "ga", "plural-cases"],
       "audio": "41fcc5640c4f77a7.mp3"
     },
     {
@@ -951,7 +951,7 @@
           "parts": [
             {
               "text": "pikk",
-              "meaning": "long"
+              "meaning": "tall"
             }
           ]
         },
@@ -1277,34 +1277,85 @@
     },
     {
       "id": "u10-l12-s14",
-      "et": "Meie klassijuhataja on range, aga aus.",
-      "en": "Our class teacher is strict, but fair.",
+      "et": "Inimese välimus ei ütle meile, kas ta on aus.",
+      "en": "A person's appearance doesn't tell us whether they are honest.",
       "words": [
         {
-          "text": "Meie",
-          "base": "mina",
+          "text": "Inimese",
+          "base": "inimene",
           "parts": [
             {
-              "text": "Meie",
-              "meaning": "our",
-              "label": ["pl", "gen"]
+              "text": "Inimese",
+              "meaning": "person's",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "klassijuhataja",
-          "base": "klassijuhataja",
+          "text": "välimus",
+          "base": "välimus",
           "parts": [
             {
-              "text": "klassi",
-              "meaning": "class"
+              "text": "välimus",
+              "meaning": "appearance"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ütle",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say, tell",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "meile",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
             },
             {
-              "text": "juhataja",
-              "meaning": "leader"
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
             }
-          ],
-          "note": "klassijuhataja = class teacher"
+          ]
+        },
+        {
+          "text": "kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
         },
         {
           "text": "on",
@@ -1319,26 +1370,6 @@
           ]
         },
         {
-          "text": "range",
-          "base": "range",
-          "parts": [
-            {
-              "text": "range",
-              "meaning": "strict"
-            }
-          ]
-        },
-        {
-          "text": "aga",
-          "base": "aga",
-          "parts": [
-            {
-              "text": "aga",
-              "meaning": "but"
-            }
-          ]
-        },
-        {
           "text": "aus",
           "base": "aus",
           "parts": [
@@ -1349,7 +1380,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "genitive-pron", "conj-basic"],
+      "patterns": ["pronouns", "olema", "case-motion", "neg-verb", "pron-cases", "indirect-q"],
       "audio": "e26a585851521835.mp3"
     },
     {
@@ -1598,7 +1629,7 @@
             },
             {
               "text": "l",
-              "meaning": "at, on (has)",
+              "meaning": "for (at)",
               "label": ["ad"]
             }
           ]

@@ -1050,7 +1050,7 @@
     },
     {
       "id": "u10-l04-s11",
-      "et": "Ma ei leia vihikut, kuhu ma kirjutasin uued sõnad.",
+      "et": "Ma ei leia vihikut, kuhu ma uued sõnad kirjutasin.",
       "en": "I can't find the notebook where I wrote the new words.",
       "words": [
         {
@@ -1120,21 +1120,6 @@
           ]
         },
         {
-          "text": "kirjutasin",
-          "base": "kirjutama",
-          "parts": [
-            {
-              "text": "kirjuta",
-              "meaning": "write"
-            },
-            {
-              "text": "sin",
-              "meaning": "I (past)",
-              "label": ["past", "1sg"]
-            }
-          ]
-        },
-        {
           "text": "uued",
           "base": "uus",
           "parts": [
@@ -1161,6 +1146,21 @@
               "text": "d",
               "meaning": "(plural, whole object)",
               "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kirjutasin",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
             }
           ]
         }
@@ -1622,8 +1622,8 @@
     },
     {
       "id": "u10-l04-s16",
-      "et": "Kirjuta vihikusse uued sõnad ja nende tähendus.",
-      "en": "Write the new words and their meaning in your notebook.",
+      "et": "Kirjuta vihikusse uued sõnad ja nende tähendused.",
+      "en": "Write the new words and their meanings in your notebook.",
       "words": [
         {
           "text": "Kirjuta",
@@ -1704,12 +1704,17 @@
           ]
         },
         {
-          "text": "tähendus",
+          "text": "tähendused",
           "base": "tähendus",
           "parts": [
             {
-              "text": "tähendus",
+              "text": "tähenduse",
               "meaning": "meaning"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural, whole object)",
+              "label": ["pl"]
             }
           ]
         }
@@ -2041,7 +2046,7 @@
     },
     {
       "id": "u10-l04-s20",
-      "et": "Märkmed, mille ma loengus tegin, on minu vihikus.",
+      "et": "Märkmed, mis ma loengus tegin, on minu vihikus.",
       "en": "The notes that I took in the lecture are in my exercise book.",
       "words": [
         {
@@ -2060,13 +2065,12 @@
           ]
         },
         {
-          "text": "mille",
+          "text": "mis",
           "base": "mis",
           "parts": [
             {
-              "text": "mille",
-              "meaning": "which (whole object)",
-              "label": ["gen"]
+              "text": "mis",
+              "meaning": "which, that"
             }
           ]
         },
@@ -2156,9 +2160,7 @@
         "case-where",
         "plural",
         "past",
-        "total-object",
-        "relative",
-        "relative-cases"
+        "relative"
       ],
       "audio": "5628411d11b17808.mp3"
     },
@@ -2741,7 +2743,15 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion", "neg-verb", "part-neg", "q-cases"],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-motion",
+        "neg-verb",
+        "part-neg",
+        "q-cases",
+        "relative-cases"
+      ],
       "audio": "3c9d7d231ff1bfd6.mp3"
     }
   ]
