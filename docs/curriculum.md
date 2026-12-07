@@ -504,7 +504,7 @@ introduction.
 | u07-l11 | Apteegis | Step ladder: at the pharmacy (`apteeker, valuvaigisti, siirup, annus, pakend, kõrvaltoime, infoleht, koduapteek, antibiootikum, allergiline`; `retsept` as prescription), from the *Koduapteek* text | | 24 |
 | u07-l12 | Terviserajal | Step ladder: exercise, from the *Uued terviserajad* and *tervisejooks* texts (`terviserada, tervisejooks, jooksja, jooksmine, kepikõnd, venitama, soojendus, vorm, treener, pulss, kalor, rasv, dieet, higistama, treening`) | | 24 |
 | u07-l13 | Tuju ja meeleolu | Step ladder: mood, sleep and rest (`tuju, meeleolu, närviline, vihane, üksildane, nutma, unetus, unerohi, väsimus, pinge, rahustama, lõdvestuma`) | | 24 |
-| u07-l14 | Hambaarsti juures | Step ladder: at the dentist (`hambavalu, auk, plomm, tuimestus, puurima, kontroll, ige, hambakivi, hambahari, hambaniit, tõmbama`) | | 24 |
+| u07-l14 | Hambaarsti juures | Step ladder: at the dentist (`hambavalu, auk, plomm, tuimestus, puurima, kontroll, ige, hambakivi, hambaniit, tõmbama`) | | 24 |
 | u07-l15 | Tervislik elu (story) | A model answer to the *Tervislik elu* task | | 20 |
 
 ### Unit 8. Reisimine: travel and transport
