@@ -1,0 +1,1931 @@
+{
+  "id": "u09-l05",
+  "sentences": [
+    {
+      "id": "u09-l05-s01",
+      "et": "Eestis on palju metsi ja järvi.",
+      "en": "There are many forests and lakes in Estonia.",
+      "words": [
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "metsi",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "mets",
+              "meaning": "forest"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "järvi",
+          "base": "järv",
+          "parts": [
+            {
+              "text": "järv",
+              "meaning": "lake"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l05-s02",
+      "et": "Metsas on palju vanu puid.",
+      "en": "There are many old trees in the forest.",
+      "words": [
+        {
+          "text": "Metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "Metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vanu",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "van",
+              "meaning": "old"
+            },
+            {
+              "text": "u",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "puid",
+          "base": "puu",
+          "parts": [
+            {
+              "text": "pu",
+              "meaning": "tree"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l05-s03",
+      "et": "Puud kasvavad metsas väga aeglaselt.",
+      "en": "Trees grow very slowly in the forest.",
+      "words": [
+        {
+          "text": "Puud",
+          "base": "puu",
+          "parts": [
+            {
+              "text": "Puu",
+              "meaning": "tree"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kasvavad",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "aeglaselt",
+          "base": "aeglaselt",
+          "parts": [
+            {
+              "text": "aeglaselt",
+              "meaning": "slowly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "plural", "adverbs"]
+    },
+    {
+      "id": "u09-l05-s04",
+      "et": "Eesti metsades kasvavad männid, kuused ja kased.",
+      "en": "Pines, spruces and birches grow in Estonia's forests.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "metsades",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kasvavad",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "männid",
+          "base": "mänd",
+          "parts": [
+            {
+              "text": "männi",
+              "meaning": "pine"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kuused",
+          "base": "kuusk",
+          "parts": [
+            {
+              "text": "kuuse",
+              "meaning": "spruce"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kased",
+          "base": "kask",
+          "parts": [
+            {
+              "text": "kase",
+              "meaning": "birch"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural", "plural-cases"]
+    },
+    {
+      "id": "u09-l05-s05",
+      "et": "Pargis kasvab suur vana tamm.",
+      "en": "A big old oak grows in the park.",
+      "words": [
+        {
+          "text": "Pargis",
+          "base": "park",
+          "parts": [
+            {
+              "text": "Pargi",
+              "meaning": "park"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kasvab",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "tamm",
+          "base": "tamm",
+          "parts": [
+            {
+              "text": "tamm",
+              "meaning": "oak"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where"]
+    },
+    {
+      "id": "u09-l05-s06",
+      "et": "Sügisel langevad puudelt kollased lehed.",
+      "en": "In autumn yellow leaves fall from the trees.",
+      "words": [
+        {
+          "text": "Sügisel",
+          "base": "sügis",
+          "parts": [
+            {
+              "text": "Sügise",
+              "meaning": "autumn"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "langevad",
+          "base": "langema",
+          "parts": [
+            {
+              "text": "lange",
+              "meaning": "fall"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "puudelt",
+          "base": "puu",
+          "parts": [
+            {
+              "text": "puu",
+              "meaning": "tree"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "lt",
+              "meaning": "off, from",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "kollased",
+          "base": "kollane",
+          "parts": [
+            {
+              "text": "kollase",
+              "meaning": "yellow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lehed",
+          "base": "leht",
+          "parts": [
+            {
+              "text": "lehe",
+              "meaning": "leaf"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "case-motion", "time-l", "plural", "plural-cases"]
+    },
+    {
+      "id": "u09-l05-s07",
+      "et": "Torm murdis puult suure oksa.",
+      "en": "The storm broke a big branch off the tree.",
+      "words": [
+        {
+          "text": "Torm",
+          "base": "torm",
+          "parts": [
+            {
+              "text": "Torm",
+              "meaning": "storm"
+            }
+          ]
+        },
+        {
+          "text": "murdis",
+          "base": "murdma",
+          "parts": [
+            {
+              "text": "murd",
+              "meaning": "break"
+            },
+            {
+              "text": "is",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "puult",
+          "base": "puu",
+          "parts": [
+            {
+              "text": "puu",
+              "meaning": "tree"
+            },
+            {
+              "text": "lt",
+              "meaning": "off, from",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "suure",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "oksa",
+          "base": "oks",
+          "parts": [
+            {
+              "text": "oksa",
+              "meaning": "branch (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u09-l05-s08",
+      "et": "Metsas kasvavad seened ja marjad.",
+      "en": "Mushrooms and berries grow in the forest.",
+      "words": [
+        {
+          "text": "Metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "Metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kasvavad",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "seened",
+          "base": "seen",
+          "parts": [
+            {
+              "text": "seene",
+              "meaning": "mushroom"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "marjad",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "marja",
+              "meaning": "berry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l05-s09",
+      "et": "Sügisel käime me perega seenel.",
+      "en": "In autumn we go mushroom picking with the family.",
+      "words": [
+        {
+          "text": "Sügisel",
+          "base": "sügis",
+          "parts": [
+            {
+              "text": "Sügise",
+              "meaning": "autumn"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käime",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "perega",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "seenel",
+          "base": "seen",
+          "parts": [
+            {
+              "text": "seene",
+              "meaning": "mushroom"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "time-l", "ga"],
+      "notes": [
+        {
+          "text": "käima seenel = go mushroom picking; marjul = berry picking."
+        }
+      ]
+    },
+    {
+      "id": "u09-l05-s10",
+      "et": "Suvel käin ma metsas marjul.",
+      "en": "In summer I go berry picking in the forest.",
+      "words": [
+        {
+          "text": "Suvel",
+          "base": "suvi",
+          "parts": [
+            {
+              "text": "Suve",
+              "meaning": "summer"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "marjul",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "marj",
+              "meaning": "berry"
+            },
+            {
+              "text": "ul",
+              "meaning": "at, on (plural)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "time-l", "plural-cases"]
+    },
+    {
+      "id": "u09-l05-s11",
+      "et": "Juulis on metsas palju mustikaid.",
+      "en": "In July there are a lot of blueberries in the forest.",
+      "words": [
+        {
+          "text": "Juulis",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "Juuli",
+              "meaning": "July"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "mustikaid",
+          "base": "mustikas",
+          "parts": [
+            {
+              "text": "mustika",
+              "meaning": "blueberry"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural", "dates"]
+    },
+    {
+      "id": "u09-l05-s12",
+      "et": "Me korjame mustikaid ja teeme moosi.",
+      "en": "We pick blueberries and make jam.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "korjame",
+          "base": "korjama",
+          "parts": [
+            {
+              "text": "korja",
+              "meaning": "pick, gather"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "mustikaid",
+          "base": "mustikas",
+          "parts": [
+            {
+              "text": "mustika",
+              "meaning": "blueberry"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "teeme",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "me",
+              "meaning": "we, let's",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "moosi",
+          "base": "moos",
+          "parts": [
+            {
+              "text": "moosi",
+              "meaning": "jam",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l05-s13",
+      "et": "Sügisel minnakse metsa marju korjama.",
+      "en": "In autumn people go to the forest to pick berries.",
+      "words": [
+        {
+          "text": "Sügisel",
+          "base": "sügis",
+          "parts": [
+            {
+              "text": "Sügise",
+              "meaning": "autumn"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "minnakse",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minn",
+              "meaning": "go"
+            },
+            {
+              "text": "akse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "metsa",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "into the forest",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "marju",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "marj",
+              "meaning": "berry"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "korjama",
+          "base": "korjama",
+          "parts": [
+            {
+              "text": "korja",
+              "meaning": "pick, gather"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "part-object",
+        "time-l",
+        "short-illative",
+        "plural",
+        "ma-inf",
+        "part-plural",
+        "imp-present"
+      ]
+    },
+    {
+      "id": "u09-l05-s14",
+      "et": "Jõhvikas on punane ja hapu mari.",
+      "en": "The cranberry is a red and sour berry.",
+      "words": [
+        {
+          "text": "Jõhvikas",
+          "base": "jõhvikas",
+          "parts": [
+            {
+              "text": "Jõhvikas",
+              "meaning": "cranberry"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "punane",
+          "base": "punane",
+          "parts": [
+            {
+              "text": "punane",
+              "meaning": "red"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hapu",
+          "base": "hapu",
+          "parts": [
+            {
+              "text": "hapu",
+              "meaning": "sour"
+            }
+          ]
+        },
+        {
+          "text": "mari",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "mari",
+              "meaning": "berry"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u09-l05-s15",
+      "et": "See mari kasvab soos, mitte metsas.",
+      "en": "This berry grows in the bog, not in the forest.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "mari",
+          "base": "mari",
+          "parts": [
+            {
+              "text": "mari",
+              "meaning": "berry"
+            }
+          ]
+        },
+        {
+          "text": "kasvab",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "soos",
+          "base": "soo",
+          "parts": [
+            {
+              "text": "soo",
+              "meaning": "bog, marsh"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where"]
+    },
+    {
+      "id": "u09-l05-s16",
+      "et": "Metsas elab palju loomi ja linde.",
+      "en": "Many animals and birds live in the forest.",
+      "words": [
+        {
+          "text": "Metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "Metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "loomi",
+          "base": "loom",
+          "parts": [
+            {
+              "text": "loom",
+              "meaning": "animal"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "linde",
+          "base": "lind",
+          "parts": [
+            {
+              "text": "lind",
+              "meaning": "bird"
+            },
+            {
+              "text": "e",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l05-s17",
+      "et": "Metsas elavad karud, hundid ja rebased.",
+      "en": "Bears, wolves and foxes live in the forest.",
+      "words": [
+        {
+          "text": "Metsas",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "Metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "karud",
+          "base": "karu",
+          "parts": [
+            {
+              "text": "karu",
+              "meaning": "bear"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "hundid",
+          "base": "hunt",
+          "parts": [
+            {
+              "text": "hundi",
+              "meaning": "wolf"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rebased",
+          "base": "rebane",
+          "parts": [
+            {
+              "text": "rebase",
+              "meaning": "fox"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l05-s18",
+      "et": "Põder on Eesti metsade suurim loom.",
+      "en": "The elk is the biggest animal of Estonia's forests.",
+      "words": [
+        {
+          "text": "Põder",
+          "base": "põder",
+          "parts": [
+            {
+              "text": "Põder",
+              "meaning": "elk, moose"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "metsade",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "forest"
+            },
+            {
+              "text": "de",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "suurim",
+          "base": "suurim",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "im",
+              "meaning": "-est",
+              "label": ["super"]
+            }
+          ]
+        },
+        {
+          "text": "loom",
+          "base": "loom",
+          "parts": [
+            {
+              "text": "loom",
+              "meaning": "animal"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural-cases", "superlative-im"]
+    },
+    {
+      "id": "u09-l05-s19",
+      "et": "Meie pargis elab palju oravaid.",
+      "en": "Many squirrels live in our park.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "pargis",
+          "base": "park",
+          "parts": [
+            {
+              "text": "pargi",
+              "meaning": "park"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "oravaid",
+          "base": "orav",
+          "parts": [
+            {
+              "text": "orava",
+              "meaning": "squirrel"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l05-s20",
+      "et": "Õhtul nägin aias jänest ja siili.",
+      "en": "In the evening I saw a hare and a hedgehog in the garden.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "nägin",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näg",
+              "meaning": "see"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "aias",
+          "base": "aed",
+          "parts": [
+            {
+              "text": "aia",
+              "meaning": "garden"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jänest",
+          "base": "jänes",
+          "parts": [
+            {
+              "text": "jänes",
+              "meaning": "hare"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "siili",
+          "base": "siil",
+          "parts": [
+            {
+              "text": "siili",
+              "meaning": "hedgehog",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "case-where", "part-object", "time-l", "past"]
+    },
+    {
+      "id": "u09-l05-s21",
+      "et": "Kellest sai teie pere lemmik?",
+      "en": "Who became your family's favourite?",
+      "words": [
+        {
+          "text": "Kellest",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kelle",
+              "meaning": "who"
+            },
+            {
+              "text": "st",
+              "meaning": "from, out of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "sai",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sai",
+              "meaning": "became, got",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of saama"
+            }
+          ]
+        },
+        {
+          "text": "teie",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "teie",
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "pere",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            }
+          ]
+        },
+        {
+          "text": "lemmik",
+          "base": "lemmik",
+          "parts": [
+            {
+              "text": "lemmik",
+              "meaning": "favourite"
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "genitive-pron", "case-motion", "q-cases", "past", "ks-become"]
+    },
+    {
+      "id": "u09-l05-s22",
+      "et": "Väikesest kassipojast sai pere lemmik.",
+      "en": "A little kitten became the family's favourite.",
+      "words": [
+        {
+          "text": "Väikesest",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "Väikese",
+              "meaning": "little"
+            },
+            {
+              "text": "st",
+              "meaning": "from, out of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "kassipojast",
+          "base": "kassipoeg",
+          "parts": [
+            {
+              "text": "kassipoja",
+              "meaning": "kitten"
+            },
+            {
+              "text": "st",
+              "meaning": "from, out of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "sai",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sai",
+              "meaning": "became, got",
+              "label": ["past", "3sg"],
+              "note": "irregular: the past of saama"
+            }
+          ]
+        },
+        {
+          "text": "pere",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            }
+          ]
+        },
+        {
+          "text": "lemmik",
+          "base": "lemmik",
+          "parts": [
+            {
+              "text": "lemmik",
+              "meaning": "favourite"
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "past", "ks-become"]
+    },
+    {
+      "id": "u09-l05-s23",
+      "et": "Talus elavad hobused ja lehmad.",
+      "en": "Horses and cows live on the farm.",
+      "words": [
+        {
+          "text": "Talus",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "Talu",
+              "meaning": "farm"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "talus = on a farm (literally: in a farm)"
+        },
+        {
+          "text": "elavad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "hobused",
+          "base": "hobune",
+          "parts": [
+            {
+              "text": "hobuse",
+              "meaning": "horse"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lehmad",
+          "base": "lehm",
+          "parts": [
+            {
+              "text": "lehma",
+              "meaning": "cow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u09-l05-s24",
+      "et": "Lehm sööb muru ja hobune ka.",
+      "en": "The cow eats grass and so does the horse.",
+      "words": [
+        {
+          "text": "Lehm",
+          "base": "lehm",
+          "parts": [
+            {
+              "text": "Lehm",
+              "meaning": "cow"
+            }
+          ]
+        },
+        {
+          "text": "sööb",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "muru",
+          "base": "muru",
+          "parts": [
+            {
+              "text": "muru",
+              "meaning": "grass, lawn",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hobune",
+          "base": "hobune",
+          "parts": [
+            {
+              "text": "hobune",
+              "meaning": "horse"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object"]
+    }
+  ]
+}
