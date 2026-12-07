@@ -3,8 +3,12 @@ import type { Sentence, Word } from "./schema.ts";
 /** Labels that carry no grammar worth marking: the plain singular, nominative and present. */
 const UNMARKED = new Set(["sg", "nom", "pres"]);
 
-/** A pattern's sign must be in at least this share of its sentences, and they of the sign's. */
-export const SIGN_SHARE = 0.5;
+/** A label stands for a pattern when it is in at least this share of the pattern's own ladder… */
+export const LABEL_SUPPORT = 0.6;
+/** …and a sentence with it is at least this many times likelier than any to be tagged with it. */
+export const LABEL_LIFT = 2.5;
+/** A base stands for a pattern when it is in this share of the pattern's sentences, and they of its. */
+export const BASE_SHARE = 0.5;
 
 /** The grammar a word shows, as one key (`el+pl`); none for a plain form or a fixed phrase. */
 function grammarOf(word: Word): string | undefined {
@@ -27,9 +31,10 @@ function signsOf(word: Word): string[] {
 /**
  * The words to mark as new in each sentence, by index into its `words`; sentences with none are
  * left out. `sentences` is the whole course in curriculum order. A word is new when its base
- * appears for the first time (names aside), or, in the sentence that brings in a pattern (its
- * note), when it carries that pattern: its grammar is a combination the course has not shown
- * yet, or failing that, it has the pattern's sign (`patternSign`).
+ * appears for the first time (names aside; a base twice in the sentence is marked once), or, in
+ * the sentence that brings in a pattern (its note), when it carries that pattern: its grammar is
+ * a combination the course has not shown yet, or failing that, it has the pattern's sign
+ * (`patternSigns`).
  */
 export function newWords(sentences: readonly Sentence[]): Map<string, number[]> {
   const marks = new Map<string, number[]>();
@@ -39,8 +44,11 @@ export function newWords(sentences: readonly Sentence[]): Map<string, number[]> 
   for (const [at, sentence] of sentences.entries()) {
     const introduces = (sentence.notes ?? []).flatMap((n) => n.pattern ?? []);
     const fresh = new Set<number>();
+    const metHere = new Set<string>();
     for (const [index, word] of sentence.words.entries()) {
-      if (!word.name && !bases.has(baseOf(word))) fresh.add(index);
+      const base = baseOf(word);
+      if (!word.name && !bases.has(base) && !metHere.has(base)) fresh.add(index);
+      metHere.add(base);
     }
     if (introduces.length > 0) {
       const carriers = sentence.words.flatMap((word, index) => {
@@ -52,9 +60,9 @@ export function newWords(sentences: readonly Sentence[]): Map<string, number[]> 
           ? carriers
           : introduces.flatMap((pattern) => {
               signs ??= sentences.map((s) => new Set(s.words.flatMap(signsOf)));
-              const sign = patternSign(sentences, signs, at, pattern);
+              const wanted = patternSigns(sentences, signs, at, pattern);
               return sentence.words.flatMap((word, index) =>
-                sign !== undefined && signsOf(word).includes(sign) ? [index] : [],
+                signsOf(word).some((sign) => wanted.includes(sign)) ? [index] : [],
               );
             });
       for (const index of found) fresh.add(index);
@@ -73,39 +81,72 @@ export function newWords(sentences: readonly Sentence[]): Map<string, number[]> 
   return marks;
 }
 
-/**
- * The label or base of sentence `at` (where `pattern` comes in) that goes with the pattern from
- * there on: found in at least SIGN_SHARE of the sentences tagged with it, and at least SIGN_SHARE
- * of the sentences that have it are tagged with it. The best fit wins; none when nothing fits.
- */
-export function patternSign(
+/** How often each of `wanted` turns up from sentence `at` on, and in which sentences. */
+function tally(
   sentences: readonly Sentence[],
   signs: readonly ReadonlySet<string>[],
   at: number,
   pattern: string,
-): string | undefined {
-  const candidates = signs[at];
-  if (!candidates) return undefined;
-  const having = new Map<string, number>();
-  const tagged = new Map<string, number>();
-  let taggedSentences = 0;
+  wanted: readonly string[],
+) {
+  const ladder = sentences[at]?.id.slice(0, 7) ?? "";
+  const counts = new Map(wanted.map((sign) => [sign, { all: 0, tagged: 0, ladder: 0 }]));
+  let all = 0;
+  let tagged = 0;
+  let ladderTagged = 0;
   for (let k = at; k < sentences.length; k++) {
     const isTagged = sentences[k]?.patterns.includes(pattern) ?? false;
-    if (isTagged) taggedSentences += 1;
-    for (const sign of candidates) {
+    const inLadder = sentences[k]?.id.startsWith(ladder) ?? false;
+    all += 1;
+    if (isTagged) tagged += 1;
+    if (isTagged && inLadder) ladderTagged += 1;
+    for (const [sign, count] of counts) {
       if (!signs[k]?.has(sign)) continue;
-      having.set(sign, (having.get(sign) ?? 0) + 1);
-      if (isTagged) tagged.set(sign, (tagged.get(sign) ?? 0) + 1);
+      count.all += 1;
+      if (isTagged) count.tagged += 1;
+      if (isTagged && inLadder) count.ladder += 1;
     }
   }
+  return { counts, all, tagged, ladderTagged };
+}
+
+/**
+ * What stands for `pattern` in sentence `at`, where it comes in. First the labels of that
+ * sentence found in at least LABEL_SUPPORT of the pattern's sentences in its own ladder, whose
+ * sentences are at least LABEL_LIFT times likelier than any to be tagged with it, from there on
+ * (`gen` for the genitive, though it is common later). Failing a label, the base that fits best
+ * of those found, from there on, in at least BASE_SHARE of the pattern's sentences, at least
+ * BASE_SHARE of whose sentences are tagged with it (`sest`). None when nothing fits.
+ */
+export function patternSigns(
+  sentences: readonly Sentence[],
+  signs: readonly ReadonlySet<string>[],
+  at: number,
+  pattern: string,
+): string[] {
+  const candidates = [...(signs[at] ?? [])];
+  const labels = candidates.filter((sign) => sign.startsWith("label:"));
+  const bases = candidates.filter((sign) => sign.startsWith("base:"));
+  const { counts, all, tagged, ladderTagged } = tally(sentences, signs, at, pattern, candidates);
+  if (tagged === 0) return [];
+  const count = (sign: string) => counts.get(sign) ?? { all: 0, tagged: 0, ladder: 0 };
+
+  const byLabel = labels.filter((sign) => {
+    const { all: having, tagged: both, ladder } = count(sign);
+    const support = ladderTagged === 0 ? 0 : ladder / ladderTagged;
+    const lift = having === 0 ? 0 : both / having / (tagged / all);
+    return support >= LABEL_SUPPORT && lift >= LABEL_LIFT;
+  });
+  if (byLabel.length > 0) return byLabel;
+
   let best: { sign: string; fit: number } | undefined;
-  for (const sign of candidates) {
-    const both = tagged.get(sign) ?? 0;
-    const precision = both / (having.get(sign) ?? 1);
-    const recall = taggedSentences === 0 ? 0 : both / taggedSentences;
-    if (precision < SIGN_SHARE || recall < SIGN_SHARE) continue;
+  for (const sign of bases) {
+    const { all: having, tagged: both } = count(sign);
+    const precision = having === 0 ? 0 : both / having;
+    const recall = both / tagged;
+    if (precision < BASE_SHARE || recall < BASE_SHARE) continue;
     const fit = (2 * precision * recall) / (precision + recall);
     if (!best || fit > best.fit) best = { sign, fit };
   }
-  return best?.sign;
+  return best ? [best.sign] : [];
 }

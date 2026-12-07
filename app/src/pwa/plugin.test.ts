@@ -102,4 +102,16 @@ describe("the content modules", () => {
     const newThere = (later.marks[first?.id ?? ""] ?? []).map((i) => first?.words[i]?.text);
     expect(newThere).not.toContain("Ma");
   });
+
+  it("marks the word carrying a pattern even where its ending is common later on", () => {
+    const markedIn = (unit: number, id: string) => {
+      const code = load(`virtual:redel-unit/unit-${String(unit)}`);
+      const chunk = UnitChunk.parse(JSON.parse(code.slice("export default ".length, -1)));
+      const sentence = chunk.ladders.flatMap((l) => l.sentences).find((s) => s.id === id);
+      return (chunk.marks[id] ?? []).map((i) => sentence?.words[i]?.text);
+    };
+    expect(markedIn(1, "u01-l02-s02")).toContain("ema"); // the genitive
+    expect(markedIn(4, "u04-l04-s20")).toEqual(expect.arrayContaining(["spordist", "muuseumist"]));
+    expect(markedIn(7, "u07-l07-s02")).toContain("haigeks"); // -ks, become
+  });
 });

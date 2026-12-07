@@ -10,10 +10,11 @@ const w = (text: string, base: string, extra: Partial<Word> = {}, label?: Label[
 });
 
 let n = 0;
+let ladder = "u01-l01";
 const s = (words: Word[], patterns: string[] = [], introduces?: string): Sentence => {
   n += 1;
   return {
-    id: `u01-l01-s${String(n).padStart(2, "0")}`,
+    id: `${ladder}-s${String(n).padStart(2, "0")}`,
     et: words.map((x) => x.text).join(" "),
     en: "-",
     words,
@@ -32,6 +33,12 @@ describe("the new words of a sentence, from the course order", () => {
     expect(
       marked([s([w("Ma", "mina"), w("elan", "elama")]), s([w("Ma", "mina"), w("elad", "elama")])]),
     ).toEqual([["Ma", "elan"], []]);
+  });
+
+  it("marks a new base once when the sentence has it twice", () => {
+    expect(marked([s([w("vana", "vana"), w("ja", "ja"), w("vana", "vana")])])).toEqual([
+      ["vana", "ja"],
+    ]);
   });
 
   it("compares bases without case, and leaves names out", () => {
@@ -71,6 +78,28 @@ describe("the new words of a sentence, from the course order", () => {
       s([w("sest", "sest")], ["sest"]),
     ];
     expect(marked([...before, brings, ...after])[3]).toEqual(["sest"]);
+  });
+
+  it("finds a label common later in the course by the pattern's own ladder", () => {
+    const at = (id: string, make: () => Sentence) => {
+      ladder = id;
+      return make();
+    };
+    const before = at("u01-l01", () =>
+      s([w("ema", "ema"), w("nimi", "nimi"), w("minu", "mina", {}, ["gen"])]),
+    );
+    const own = at("u01-l02", () => [
+      s([w("ema", "ema", {}, ["gen"]), w("nimi", "nimi")], ["genitive"], "genitive"),
+      s([w("ema", "ema", {}, ["gen"]), w("nimi", "nimi")], ["genitive"]),
+      s([w("minu", "mina", {}, ["gen"]), w("nimi", "nimi")], ["genitive"]),
+    ]);
+    // Later the genitive is everywhere, mostly untagged: course-wide it is no sign of the pattern.
+    const later = at("u01-l03", () => [
+      ...Array.from({ length: 6 }, () => s([w("minu", "mina", {}, ["gen"]), w("ema", "ema")])),
+      ...Array.from({ length: 20 }, () => s([w("ja", "ja")])),
+    ]);
+    ladder = "u01-l01";
+    expect(marked([before, ...own, ...later])[1]).toEqual(["ema"]);
   });
 
   it("marks nothing for a pattern with no sign: a word as common outside it as in it", () => {
