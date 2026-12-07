@@ -59,6 +59,17 @@ export const HELP_SECTIONS: readonly HelpSection[] = [
     ),
   },
   {
+    id: "pronunciation",
+    title: "Sounds of Estonian",
+    body: (
+      <p>
+        <a class="help-link" href="#/help/sounds">
+          Hear õ, ä, ö, ü and short, long and overlong sounds
+        </a>
+      </p>
+    ),
+  },
+  {
     id: "grades",
     title: "What the grades mean",
     body: (

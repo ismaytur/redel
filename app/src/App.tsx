@@ -9,6 +9,7 @@ import { BackupReminder } from "./backup/BackupReminder";
 import { saveFile, type SaveFile } from "./backup/saveFile";
 import { HelpScreen, helpTopicFromHash } from "./help/HelpScreen";
 import { Intro } from "./help/Intro";
+import { SoundsPage } from "./help/SoundsPage";
 import { hasSeenIntro, markIntroSeen, needsHomeScreen } from "./help/first-run";
 import { InstallHint } from "./pwa/InstallHint";
 import { OfflineStatus } from "./pwa/OfflineStatus";
@@ -129,7 +130,8 @@ export function App({
             save={save}
           />
         )}
-        {screen === "help" && (
+        {screen === "help" && helpTopicFromHash(hash) === "sounds" && <SoundsPage />}
+        {screen === "help" && helpTopicFromHash(hash) !== "sounds" && (
           <HelpScreen
             topic={helpTopicFromHash(hash)}
             onIntro={() => {

@@ -169,6 +169,11 @@ function PatternPage({ progress, curriculum, patternId, player }: PatternsScreen
       </p>
       <Explanation text={pattern.explanation} />
       {pattern.diagram && <Diagram name={pattern.diagram} />}
+      {pattern.id === "sounds" && (
+        <a class="back" href="#/help/sounds">
+          Hear the sounds of Estonian →
+        </a>
+      )}
       <h2>
         {plural(sentenceIds.length, "sentence", "sentences")}
         <span class="plink-count"> · {learned} learned</span>

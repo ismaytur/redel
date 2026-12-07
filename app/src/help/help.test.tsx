@@ -200,6 +200,7 @@ describe("Help", () => {
       .map((a) => a.textContent);
     expect(topics).toEqual([
       "The method",
+      "Sounds of Estonian",
       "What the grades mean",
       "Keyboard shortcuts",
       "Backup and moving devices",
