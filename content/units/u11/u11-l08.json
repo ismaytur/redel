@@ -1,0 +1,2449 @@
+{
+  "id": "u11-l08",
+  "sentences": [
+    {
+      "id": "u11-l08-s01",
+      "et": "Eesti parlamendi nimi on Riigikogu ja see asub Toompeal.",
+      "en": "The Estonian parliament is called the Riigikogu, and it is on Toompea.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "parlamendi",
+          "base": "parlament",
+          "parts": [
+            {
+              "text": "parlamendi",
+              "meaning": "parliament's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nimi",
+          "base": "nimi",
+          "parts": [
+            {
+              "text": "nimi",
+              "meaning": "name"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Riigikogu",
+          "base": "riigikogu",
+          "parts": [
+            {
+              "text": "Riigikogu",
+              "meaning": "Riigikogu (parliament)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "asub",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Toompeal",
+          "base": "Toompea",
+          "name": true,
+          "parts": [
+            {
+              "text": "Toompea",
+              "meaning": "Toompea (hill in Tallinn)"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "case-where", "place-names"]
+    },
+    {
+      "id": "u11-l08-s02",
+      "et": "Eesti parlamendis on kokku 101 liiget.",
+      "en": "The Estonian parliament has 101 members in all.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "parlamendis",
+          "base": "parlament",
+          "parts": [
+            {
+              "text": "parlamendi",
+              "meaning": "parliament"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kokku",
+          "base": "kokku",
+          "parts": [
+            {
+              "text": "kokku",
+              "meaning": "in total, in all"
+            }
+          ]
+        },
+        {
+          "text": "101",
+          "base": "101",
+          "parts": [
+            {
+              "text": "101",
+              "meaning": "101 (sada üks)"
+            }
+          ]
+        },
+        {
+          "text": "liiget",
+          "base": "liige",
+          "parts": [
+            {
+              "text": "liige",
+              "meaning": "member"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object"]
+    },
+    {
+      "id": "u11-l08-s03",
+      "et": "Linnavalitsuse juht on linnapea, keda valib volikogu.",
+      "en": "The head of the town government is the mayor, who is chosen by the council.",
+      "words": [
+        {
+          "text": "Linnavalitsuse",
+          "base": "linnavalitsus",
+          "parts": [
+            {
+              "text": "Linnavalitsuse",
+              "meaning": "town government",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juht",
+          "base": "juht",
+          "parts": [
+            {
+              "text": "juht",
+              "meaning": "head, leader"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "linnapea",
+          "base": "linnapea",
+          "parts": [
+            {
+              "text": "linnapea",
+              "meaning": "mayor"
+            }
+          ]
+        },
+        {
+          "text": "keda",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "ke",
+              "meaning": "who"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "valib",
+          "base": "valima",
+          "parts": [
+            {
+              "text": "vali",
+              "meaning": "choose"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "volikogu",
+          "base": "volikogu",
+          "parts": [
+            {
+              "text": "volikogu",
+              "meaning": "council"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "q-cases"]
+    },
+    {
+      "id": "u11-l08-s04",
+      "et": "Igal valijal on valimistel üks hääl.",
+      "en": "Every voter has one vote in the elections.",
+      "words": [
+        {
+          "text": "Igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "valijal",
+          "base": "valija",
+          "parts": [
+            {
+              "text": "valija",
+              "meaning": "voter"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "valimistel",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "valimis",
+              "meaning": "election"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "hääl",
+          "base": "hääl",
+          "parts": [
+            {
+              "text": "hääl",
+              "meaning": "vote"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "numbers", "mine-noun", "plural-cases"]
+    },
+    {
+      "id": "u11-l08-s05",
+      "et": "Valijad saavad hääletada ka kodus internetis.",
+      "en": "Voters can also vote at home on the internet.",
+      "words": [
+        {
+          "text": "Valijad",
+          "base": "valija",
+          "parts": [
+            {
+              "text": "Valija",
+              "meaning": "voter"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "saavad",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "hääletada",
+          "base": "hääletama",
+          "parts": [
+            {
+              "text": "hääleta",
+              "meaning": "vote"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "internetis",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "interneti",
+              "meaning": "internet"
+            },
+            {
+              "text": "s",
+              "meaning": "on, in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural", "saab-da"]
+    },
+    {
+      "id": "u11-l08-s06",
+      "et": "Valimistel on mitu erakonda ja palju kandidaate.",
+      "en": "In the elections there are several parties and many candidates.",
+      "words": [
+        {
+          "text": "Valimistel",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "Valimis",
+              "meaning": "election"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mitu",
+          "base": "mitu",
+          "parts": [
+            {
+              "text": "mitu",
+              "meaning": "several"
+            }
+          ]
+        },
+        {
+          "text": "erakonda",
+          "base": "erakond",
+          "parts": [
+            {
+              "text": "erakonda",
+              "meaning": "party",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "kandidaate",
+          "base": "kandidaat",
+          "parts": [
+            {
+              "text": "kandidaat",
+              "meaning": "candidate"
+            },
+            {
+              "text": "e",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "numbers",
+        "part-number",
+        "plural",
+        "mine-noun",
+        "part-plural",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u11-l08-s07",
+      "et": "Kandidaadid räägivad saadetes, mida nad tahavad teha.",
+      "en": "The candidates say on programmes what they want to do.",
+      "words": [
+        {
+          "text": "Kandidaadid",
+          "base": "kandidaat",
+          "parts": [
+            {
+              "text": "Kandidaadi",
+              "meaning": "candidate"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "räägivad",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "saadetes",
+          "base": "saade",
+          "parts": [
+            {
+              "text": "saade",
+              "meaning": "programme"
+            },
+            {
+              "text": "tes",
+              "meaning": "in (plural)",
+              "label": ["in", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mi",
+              "meaning": "what"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "nad",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nad",
+              "meaning": "they",
+              "label": ["pl"],
+              "note": "plural of ta"
+            }
+          ]
+        },
+        {
+          "text": "tahavad",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "teha",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teha",
+              "meaning": "do",
+              "label": ["da"],
+              "note": "irregular: the da-form of tegema"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-where",
+        "plural",
+        "q-cases",
+        "da-inf",
+        "plural-cases",
+        "indirect-q"
+      ]
+    },
+    {
+      "id": "u11-l08-s08",
+      "et": "Kui erakond saab palju hääli, võib ta moodustada valitsuse.",
+      "en": "If a party gets a lot of votes, it can form the government.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "erakond",
+          "base": "erakond",
+          "parts": [
+            {
+              "text": "erakond",
+              "meaning": "(political) party"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get, make"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "hääli",
+          "base": "hääl",
+          "parts": [
+            {
+              "text": "hääl",
+              "meaning": "vote"
+            },
+            {
+              "text": "i",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "võib",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "can, may"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "moodustada",
+          "base": "moodustama",
+          "parts": [
+            {
+              "text": "moodusta",
+              "meaning": "form"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "valitsuse",
+          "base": "valitsus",
+          "parts": [
+            {
+              "text": "valitsuse",
+              "meaning": "government",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "part-object",
+        "plural",
+        "da-inf",
+        "part-plural",
+        "conj-kui"
+      ]
+    },
+    {
+      "id": "u11-l08-s09",
+      "et": "Kõige suurem erakond moodustab tavaliselt valitsuse.",
+      "en": "The biggest party usually forms the government.",
+      "words": [
+        {
+          "text": "Kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "Kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "suurem",
+          "base": "suurem",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "erakond",
+          "base": "erakond",
+          "parts": [
+            {
+              "text": "erakond",
+              "meaning": "(political) party"
+            }
+          ]
+        },
+        {
+          "text": "moodustab",
+          "base": "moodustama",
+          "parts": [
+            {
+              "text": "moodusta",
+              "meaning": "form"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tavaliselt",
+          "base": "tavaliselt",
+          "parts": [
+            {
+              "text": "tavaliselt",
+              "meaning": "usually"
+            }
+          ]
+        },
+        {
+          "text": "valitsuse",
+          "base": "valitsus",
+          "parts": [
+            {
+              "text": "valitsuse",
+              "meaning": "government",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "adverbs", "comparison"]
+    },
+    {
+      "id": "u11-l08-s10",
+      "et": "Pärast valimisi moodustavad erakonnad uue valitsuse.",
+      "en": "After the elections the parties form a new government.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "valimisi",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "valimis",
+              "meaning": "election"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "moodustavad",
+          "base": "moodustama",
+          "parts": [
+            {
+              "text": "moodusta",
+              "meaning": "form"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "erakonnad",
+          "base": "erakond",
+          "parts": [
+            {
+              "text": "erakonna",
+              "meaning": "(political) party"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "valitsuse",
+          "base": "valitsus",
+          "parts": [
+            {
+              "text": "valitsuse",
+              "meaning": "government",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "postpositions", "plural", "enne-parast", "mine-noun", "part-plural"]
+    },
+    {
+      "id": "u11-l08-s11",
+      "et": "Eesti kodakondsusega inimestel on õigus valimistel osaleda.",
+      "en": "People with Estonian citizenship have the right to take part in elections.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kodakondsusega",
+          "base": "kodakondsus",
+          "parts": [
+            {
+              "text": "kodakondsuse",
+              "meaning": "citizenship"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "inimestel",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "õigus",
+          "base": "õigus",
+          "parts": [
+            {
+              "text": "õigus",
+              "meaning": "right"
+            }
+          ]
+        },
+        {
+          "text": "valimistel",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "valimis",
+              "meaning": "election"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "osaleda",
+          "base": "osalema",
+          "parts": [
+            {
+              "text": "osale",
+              "meaning": "take part"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "ga", "da-inf", "mine-noun", "plural-cases"]
+    },
+    {
+      "id": "u11-l08-s12",
+      "et": "Valitsuses on peaminister ja mitu ministrit.",
+      "en": "The government has the prime minister and several ministers.",
+      "words": [
+        {
+          "text": "Valitsuses",
+          "base": "valitsus",
+          "parts": [
+            {
+              "text": "Valitsuse",
+              "meaning": "government"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "peaminister",
+          "base": "peaminister",
+          "parts": [
+            {
+              "text": "peaminister",
+              "meaning": "prime minister"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mitu",
+          "base": "mitu",
+          "parts": [
+            {
+              "text": "mitu",
+              "meaning": "several"
+            }
+          ]
+        },
+        {
+          "text": "ministrit",
+          "base": "minister",
+          "parts": [
+            {
+              "text": "ministri",
+              "meaning": "minister"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u11-l08-s13",
+      "et": "Iga minister töötab oma ministeeriumis koos ametnikega.",
+      "en": "Every minister works in his or her own ministry with officials.",
+      "words": [
+        {
+          "text": "Iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "minister",
+          "base": "minister",
+          "parts": [
+            {
+              "text": "minister",
+              "meaning": "minister"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "ministeeriumis",
+          "base": "ministeerium",
+          "parts": [
+            {
+              "text": "ministeeriumi",
+              "meaning": "ministry"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "koos",
+          "base": "koos",
+          "parts": [
+            {
+              "text": "koos",
+              "meaning": "together"
+            }
+          ]
+        },
+        {
+          "text": "ametnikega",
+          "base": "ametnik",
+          "parts": [
+            {
+              "text": "ametnik",
+              "meaning": "official"
+            },
+            {
+              "text": "ega",
+              "meaning": "with (plural)",
+              "label": ["kom", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "oma", "ga", "plural-cases"]
+    },
+    {
+      "id": "u11-l08-s14",
+      "et": "Üks ministeerium asub Tartus, teised ministeeriumid on Tallinnas.",
+      "en": "One ministry is in Tartu; the other ministries are in Tallinn.",
+      "words": [
+        {
+          "text": "Üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "Üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "ministeerium",
+          "base": "ministeerium",
+          "parts": [
+            {
+              "text": "ministeerium",
+              "meaning": "ministry"
+            }
+          ]
+        },
+        {
+          "text": "asub",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "teised",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teise",
+              "meaning": "other"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ministeeriumid",
+          "base": "ministeerium",
+          "parts": [
+            {
+              "text": "ministeeriumi",
+              "meaning": "ministry"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "numbers", "plural", "ordinals"]
+    },
+    {
+      "id": "u11-l08-s15",
+      "et": "Minister vastab parlamendis Riigikogu liikmete küsimustele.",
+      "en": "The minister answers the Riigikogu members' questions in parliament.",
+      "words": [
+        {
+          "text": "Minister",
+          "base": "minister",
+          "parts": [
+            {
+              "text": "Minister",
+              "meaning": "minister"
+            }
+          ]
+        },
+        {
+          "text": "vastab",
+          "base": "vastama",
+          "parts": [
+            {
+              "text": "vasta",
+              "meaning": "answer"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "parlamendis",
+          "base": "parlament",
+          "parts": [
+            {
+              "text": "parlamendi",
+              "meaning": "parliament"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Riigikogu",
+          "base": "riigikogu",
+          "parts": [
+            {
+              "text": "Riigikogu",
+              "meaning": "Riigikogu (parliament)"
+            }
+          ]
+        },
+        {
+          "text": "liikmete",
+          "base": "liige",
+          "parts": [
+            {
+              "text": "liikme",
+              "meaning": "member"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "küsimustele",
+          "base": "küsimus",
+          "parts": [
+            {
+              "text": "küsimus",
+              "meaning": "question"
+            },
+            {
+              "text": "tele",
+              "meaning": "to (plural)",
+              "label": ["all", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "case-motion", "plural-cases"]
+    },
+    {
+      "id": "u11-l08-s16",
+      "et": "Eesti põhiseadus on riigi kõige tähtsam seadus.",
+      "en": "The Estonian constitution is the country's most important law.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "põhiseadus",
+          "base": "põhiseadus",
+          "parts": [
+            {
+              "text": "põhiseadus",
+              "meaning": "constitution"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "riigi",
+          "base": "riik",
+          "parts": [
+            {
+              "text": "riigi",
+              "meaning": "state's, country's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "tähtsam",
+          "base": "tähtsam",
+          "parts": [
+            {
+              "text": "tähtsa",
+              "meaning": "important"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "seadus",
+          "base": "seadus",
+          "parts": [
+            {
+              "text": "seadus",
+              "meaning": "law"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u11-l08-s17",
+      "et": "Põhiseadus kaitseb Eestis kõigi inimeste õigusi.",
+      "en": "The constitution protects the rights of all people in Estonia.",
+      "words": [
+        {
+          "text": "Põhiseadus",
+          "base": "põhiseadus",
+          "parts": [
+            {
+              "text": "Põhiseadus",
+              "meaning": "constitution"
+            }
+          ]
+        },
+        {
+          "text": "kaitseb",
+          "base": "kaitsma",
+          "parts": [
+            {
+              "text": "kaitse",
+              "meaning": "protect"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kõigi",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõigi",
+              "meaning": "all, everyone",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimeste",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "õigusi",
+          "base": "õigus",
+          "parts": [
+            {
+              "text": "õigus",
+              "meaning": "right"
+            },
+            {
+              "text": "i",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "indefinite",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u11-l08-s18",
+      "et": "Eesti on demokraatia ja siin on valimised vabad.",
+      "en": "Estonia is a democracy, and elections here are free.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "demokraatia",
+          "base": "demokraatia",
+          "parts": [
+            {
+              "text": "demokraatia",
+              "meaning": "democracy"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "siin",
+          "base": "siin",
+          "parts": [
+            {
+              "text": "siin",
+              "meaning": "here"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "valimised",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "valimise",
+              "meaning": "election"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "vabad",
+          "base": "vaba",
+          "parts": [
+            {
+              "text": "vaba",
+              "meaning": "free"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "place-adverbs", "plural", "mine-noun"]
+    },
+    {
+      "id": "u11-l08-s19",
+      "et": "Valimiste õhtul on kõigis telekanalites otseülekanne.",
+      "en": "On election night there is a live broadcast on all TV channels.",
+      "words": [
+        {
+          "text": "Valimiste",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "Valimis",
+              "meaning": "election"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõigis",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõigi",
+              "meaning": "all, everyone"
+            },
+            {
+              "text": "s",
+              "meaning": "in (plural)",
+              "label": ["in", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "telekanalites",
+          "base": "telekanal",
+          "parts": [
+            {
+              "text": "telekanali",
+              "meaning": "TV channel"
+            },
+            {
+              "text": "tes",
+              "meaning": "in (plural)",
+              "label": ["in", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "otseülekanne",
+          "base": "otseülekanne",
+          "parts": [
+            {
+              "text": "otseülekanne",
+              "meaning": "live broadcast"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "time-l", "mine-noun", "indefinite", "plural-cases"]
+    },
+    {
+      "id": "u11-l08-s20",
+      "et": "Kohalikel valimistel valitakse linnale uus volikogu.",
+      "en": "In local elections a new council is elected for the town.",
+      "words": [
+        {
+          "text": "Kohalikel",
+          "base": "kohalik",
+          "parts": [
+            {
+              "text": "Kohalik",
+              "meaning": "local"
+            },
+            {
+              "text": "el",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "valimistel",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "valimis",
+              "meaning": "election"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "valitakse",
+          "base": "valima",
+          "parts": [
+            {
+              "text": "vali",
+              "meaning": "choose, elect"
+            },
+            {
+              "text": "takse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "linnale",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town, city"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "volikogu",
+          "base": "volikogu",
+          "parts": [
+            {
+              "text": "volikogu",
+              "meaning": "council"
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "case-motion", "mine-noun", "plural-cases", "imp-present"]
+    },
+    {
+      "id": "u11-l08-s21",
+      "et": "Minu naaber oli kohalikel valimistel kandidaat.",
+      "en": "My neighbour was a candidate in the local elections.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "naaber",
+          "base": "naaber",
+          "parts": [
+            {
+              "text": "naaber",
+              "meaning": "neighbour"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohalikel",
+          "base": "kohalik",
+          "parts": [
+            {
+              "text": "kohalik",
+              "meaning": "local"
+            },
+            {
+              "text": "el",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "valimistel",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "valimis",
+              "meaning": "election"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "kandidaat",
+          "base": "kandidaat",
+          "parts": [
+            {
+              "text": "kandidaat",
+              "meaning": "candidate"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "mine-noun", "past", "plural-cases"]
+    },
+    {
+      "id": "u11-l08-s22",
+      "et": "Viimastel valimistel osales umbes kuuskümmend protsenti valijatest.",
+      "en": "About 60 percent of voters took part in the last elections.",
+      "words": [
+        {
+          "text": "Viimastel",
+          "base": "viimane",
+          "parts": [
+            {
+              "text": "Viimas",
+              "meaning": "last"
+            },
+            {
+              "text": "tel",
+              "meaning": "in (plural)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "valimistel",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "valimis",
+              "meaning": "election"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "osales",
+          "base": "osalema",
+          "parts": [
+            {
+              "text": "osale",
+              "meaning": "take part"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "kuuskümmend",
+          "base": "kuuskümmend",
+          "parts": [
+            {
+              "text": "kuuskümmend",
+              "meaning": "sixty"
+            }
+          ]
+        },
+        {
+          "text": "protsenti",
+          "base": "protsent",
+          "parts": [
+            {
+              "text": "protsenti",
+              "meaning": "percent",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "valijatest",
+          "base": "valija",
+          "parts": [
+            {
+              "text": "valija",
+              "meaning": "voter"
+            },
+            {
+              "text": "test",
+              "meaning": "of (plural)",
+              "label": ["el", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "case-where",
+        "case-motion",
+        "numbers",
+        "part-number",
+        "mine-noun",
+        "past",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u11-l08-s23",
+      "et": "Linna volikogu valib linnale uue linnapea.",
+      "en": "The town council chooses a new mayor for the town.",
+      "words": [
+        {
+          "text": "Linna",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "Linna",
+              "meaning": "town's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "volikogu",
+          "base": "volikogu",
+          "parts": [
+            {
+              "text": "volikogu",
+              "meaning": "council"
+            }
+          ]
+        },
+        {
+          "text": "valib",
+          "base": "valima",
+          "parts": [
+            {
+              "text": "vali",
+              "meaning": "choose"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "linnale",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town, city"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "linnapea",
+          "base": "linnapea",
+          "parts": [
+            {
+              "text": "linnapea",
+              "meaning": "mayor (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "total-object"]
+    },
+    {
+      "id": "u11-l08-s24",
+      "et": "Tallinna linnapea töötab linnavalitsuses koos teiste ametnikega.",
+      "en": "The mayor of Tallinn works in the town government with other officials.",
+      "words": [
+        {
+          "text": "Tallinna",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "linnapea",
+          "base": "linnapea",
+          "parts": [
+            {
+              "text": "linnapea",
+              "meaning": "mayor"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "linnavalitsuses",
+          "base": "linnavalitsus",
+          "parts": [
+            {
+              "text": "linnavalitsuse",
+              "meaning": "town government"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "koos",
+          "base": "koos",
+          "parts": [
+            {
+              "text": "koos",
+              "meaning": "together"
+            }
+          ]
+        },
+        {
+          "text": "teiste",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teis",
+              "meaning": "other"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ametnikega",
+          "base": "ametnik",
+          "parts": [
+            {
+              "text": "ametnik",
+              "meaning": "official"
+            },
+            {
+              "text": "ega",
+              "meaning": "with (plural)",
+              "label": ["kom", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ordinals", "ga", "plural-cases"]
+    },
+    {
+      "id": "u11-l08-s25",
+      "et": "Ma ei ole Eesti kodanik, seetõttu ma ei saa Riigikogu valimistel hääletada.",
+      "en": "I'm not an Estonian citizen, so I can't vote in Riigikogu elections.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kodanik",
+          "base": "kodanik",
+          "parts": [
+            {
+              "text": "kodanik",
+              "meaning": "citizen"
+            }
+          ]
+        },
+        {
+          "text": "seetõttu",
+          "base": "seetõttu",
+          "parts": [
+            {
+              "text": "seetõttu",
+              "meaning": "so, because of that"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "Riigikogu",
+          "base": "riigikogu",
+          "parts": [
+            {
+              "text": "Riigikogu",
+              "meaning": "Riigikogu (parliament)"
+            }
+          ]
+        },
+        {
+          "text": "valimistel",
+          "base": "valimine",
+          "parts": [
+            {
+              "text": "valimis",
+              "meaning": "election"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "hääletada",
+          "base": "hääletama",
+          "parts": [
+            {
+              "text": "hääleta",
+              "meaning": "vote"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "ei-ole",
+        "case-where",
+        "neg-verb",
+        "da-inf",
+        "mine-noun",
+        "plural-cases",
+        "conj-text"
+      ]
+    }
+  ]
+}

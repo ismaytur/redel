@@ -1,0 +1,2340 @@
+{
+  "id": "u11-l12",
+  "sentences": [
+    {
+      "id": "u11-l12-s01",
+      "et": "Igal hommikul loen ma uudiseid uudisteportaalist.",
+      "en": "Every morning I read the news on a news portal.",
+      "words": [
+        {
+          "text": "Igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "loen",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "loe",
+              "meaning": "read"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "uudiseid",
+          "base": "uudis",
+          "parts": [
+            {
+              "text": "uudise",
+              "meaning": "news"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "uudisteportaalist",
+          "base": "uudisteportaal",
+          "parts": [
+            {
+              "text": "uudisteportaali",
+              "meaning": "news portal"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-where",
+        "case-motion",
+        "part-object",
+        "time-l",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u11-l12-s02",
+      "et": "Uudisteportaalis on palju uudiseid ja artikleid.",
+      "en": "The news portal has a lot of news and articles.",
+      "words": [
+        {
+          "text": "Uudisteportaalis",
+          "base": "uudisteportaal",
+          "parts": [
+            {
+              "text": "Uudisteportaali",
+              "meaning": "news portal"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "uudiseid",
+          "base": "uudis",
+          "parts": [
+            {
+              "text": "uudise",
+              "meaning": "news"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "artikleid",
+          "base": "artikkel",
+          "parts": [
+            {
+              "text": "artikle",
+              "meaning": "article"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u11-l12-s03",
+      "et": "Selle artikli pealkiri oli väga huvitav.",
+      "en": "The headline of this article was very interesting.",
+      "words": [
+        {
+          "text": "Selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "artikli",
+          "base": "artikkel",
+          "parts": [
+            {
+              "text": "artikli",
+              "meaning": "article",
+              "label": ["gen"]
+            }
+          ],
+          "note": "the whole object"
+        },
+        {
+          "text": "pealkiri",
+          "base": "pealkiri",
+          "parts": [
+            {
+              "text": "pealkiri",
+              "meaning": "headline"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "huvitav",
+          "base": "huvitav",
+          "parts": [
+            {
+              "text": "huvitav",
+              "meaning": "interesting"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "demonstratives", "past"]
+    },
+    {
+      "id": "u11-l12-s04",
+      "et": "Mõnikord on pealkiri huvitavam kui artikkel ise.",
+      "en": "Sometimes the headline is more interesting than the article itself.",
+      "words": [
+        {
+          "text": "Mõnikord",
+          "base": "mõnikord",
+          "parts": [
+            {
+              "text": "Mõnikord",
+              "meaning": "sometimes"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pealkiri",
+          "base": "pealkiri",
+          "parts": [
+            {
+              "text": "pealkiri",
+              "meaning": "headline"
+            }
+          ]
+        },
+        {
+          "text": "huvitavam",
+          "base": "huvitavam",
+          "parts": [
+            {
+              "text": "huvitava",
+              "meaning": "interesting"
+            },
+            {
+              "text": "m",
+              "meaning": "more (-er)",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "than"
+            }
+          ]
+        },
+        {
+          "text": "artikkel",
+          "base": "artikkel",
+          "parts": [
+            {
+              "text": "artikkel",
+              "meaning": "article"
+            }
+          ]
+        },
+        {
+          "text": "ise",
+          "base": "ise",
+          "parts": [
+            {
+              "text": "ise",
+              "meaning": "self, oneself"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison", "reflexive"]
+    },
+    {
+      "id": "u11-l12-s05",
+      "et": "Ajalehe pealkirjad on tavaliselt lühikesed ja selged.",
+      "en": "Newspaper headlines are usually short and clear.",
+      "words": [
+        {
+          "text": "Ajalehe",
+          "base": "ajaleht",
+          "parts": [
+            {
+              "text": "Ajalehe",
+              "meaning": "newspaper",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pealkirjad",
+          "base": "pealkiri",
+          "parts": [
+            {
+              "text": "pealkirja",
+              "meaning": "headline"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tavaliselt",
+          "base": "tavaliselt",
+          "parts": [
+            {
+              "text": "tavaliselt",
+              "meaning": "usually"
+            }
+          ]
+        },
+        {
+          "text": "lühikesed",
+          "base": "lühike",
+          "parts": [
+            {
+              "text": "lühikese",
+              "meaning": "short"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "selged",
+          "base": "selge",
+          "parts": [
+            {
+              "text": "selge",
+              "meaning": "clear"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "plural", "adverbs"]
+    },
+    {
+      "id": "u11-l12-s06",
+      "et": "Sellel ajalehel on palju lugejaid üle Eesti.",
+      "en": "This newspaper has a lot of readers all over Estonia.",
+      "words": [
+        {
+          "text": "Sellel",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ajalehel",
+          "base": "ajaleht",
+          "parts": [
+            {
+              "text": "ajalehe",
+              "meaning": "newspaper"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "lugejaid",
+          "base": "lugeja",
+          "parts": [
+            {
+              "text": "lugeja",
+              "meaning": "reader"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "üle",
+          "base": "üle",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over, across"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "compounds",
+        "case-where",
+        "part-object",
+        "demonstratives",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u11-l12-s07",
+      "et": "Lugejad saavad artikli all kirjutada kommentaare.",
+      "en": "Readers can write comments under the article.",
+      "words": [
+        {
+          "text": "Lugejad",
+          "base": "lugeja",
+          "parts": [
+            {
+              "text": "Lugeja",
+              "meaning": "reader"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "saavad",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "artikli",
+          "base": "artikkel",
+          "parts": [
+            {
+              "text": "artikli",
+              "meaning": "article",
+              "label": ["gen"]
+            }
+          ],
+          "note": "the whole object"
+        },
+        {
+          "text": "all",
+          "base": "all",
+          "parts": [
+            {
+              "text": "all",
+              "meaning": "under"
+            }
+          ]
+        },
+        {
+          "text": "kirjutada",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "kommentaare",
+          "base": "kommentaar",
+          "parts": [
+            {
+              "text": "kommentaar",
+              "meaning": "comment"
+            },
+            {
+              "text": "e",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "postpositions", "plural", "da-inf", "part-plural"]
+    },
+    {
+      "id": "u11-l12-s08",
+      "et": "Mõned kommentaarid on viisakad, mõned mitte.",
+      "en": "Some comments are polite, some aren't.",
+      "words": [
+        {
+          "text": "Mõned",
+          "base": "mõni",
+          "parts": [
+            {
+              "text": "Mõne",
+              "meaning": "some"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kommentaarid",
+          "base": "kommentaar",
+          "parts": [
+            {
+              "text": "kommentaari",
+              "meaning": "comment"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "viisakad",
+          "base": "viisakas",
+          "parts": [
+            {
+              "text": "viisaka",
+              "meaning": "polite"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "mõned",
+          "base": "mõni",
+          "parts": [
+            {
+              "text": "mõne",
+              "meaning": "some"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "plural"]
+    },
+    {
+      "id": "u11-l12-s09",
+      "et": "Ma ei loe kunagi uudisteportaalide kommentaare.",
+      "en": "I never read the comments on news portals.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "loe",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "loe",
+              "meaning": "read",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "uudisteportaalide",
+          "base": "uudisteportaal",
+          "parts": [
+            {
+              "text": "uudisteportaali",
+              "meaning": "news portal"
+            },
+            {
+              "text": "de",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "kommentaare",
+          "base": "kommentaar",
+          "parts": [
+            {
+              "text": "kommentaar",
+              "meaning": "comment"
+            },
+            {
+              "text": "e",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "part-neg", "plural", "part-plural", "plural-cases"]
+    },
+    {
+      "id": "u11-l12-s10",
+      "et": "Sellel raadiol on hommikuti palju kuulajaid.",
+      "en": "This radio station has a lot of listeners in the mornings.",
+      "words": [
+        {
+          "text": "Sellel",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "raadiol",
+          "base": "raadio",
+          "parts": [
+            {
+              "text": "raadio",
+              "meaning": "radio"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hommikuti",
+          "base": "hommikuti",
+          "parts": [
+            {
+              "text": "hommikuti",
+              "meaning": "in the mornings"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "kuulajaid",
+          "base": "kuulaja",
+          "parts": [
+            {
+              "text": "kuulaja",
+              "meaning": "listener"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "demonstratives", "plural", "part-plural"]
+    },
+    {
+      "id": "u11-l12-s11",
+      "et": "Kuulajad saavad saatesse helistada ja küsimusi küsida.",
+      "en": "Listeners can call into the programme and ask questions.",
+      "words": [
+        {
+          "text": "Kuulajad",
+          "base": "kuulaja",
+          "parts": [
+            {
+              "text": "Kuulaja",
+              "meaning": "listener"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "saavad",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "saatesse",
+          "base": "saade",
+          "parts": [
+            {
+              "text": "saate",
+              "meaning": "programme"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "helistada",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "helista",
+              "meaning": "call, phone"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "küsimusi",
+          "base": "küsimus",
+          "parts": [
+            {
+              "text": "küsimus",
+              "meaning": "question"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "küsida",
+          "base": "küsima",
+          "parts": [
+            {
+              "text": "küsi",
+              "meaning": "ask"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "da-inf",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u11-l12-s12",
+      "et": "Sellel telekanalil on uus saade lastele.",
+      "en": "This TV channel has a new programme for children.",
+      "words": [
+        {
+          "text": "Sellel",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "telekanalil",
+          "base": "telekanal",
+          "parts": [
+            {
+              "text": "telekanali",
+              "meaning": "TV channel"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "saade",
+          "base": "saade",
+          "parts": [
+            {
+              "text": "saade",
+              "meaning": "programme"
+            }
+          ]
+        },
+        {
+          "text": "lastele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "case-motion", "demonstratives", "plural-cases"]
+    },
+    {
+      "id": "u11-l12-s13",
+      "et": "Ajalehe toimetaja vastas kõigi lugejate sõnumitele.",
+      "en": "The newspaper's editor replied to all the readers' messages.",
+      "words": [
+        {
+          "text": "Ajalehe",
+          "base": "ajaleht",
+          "parts": [
+            {
+              "text": "Ajalehe",
+              "meaning": "newspaper",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "toimetaja",
+          "base": "toimetaja",
+          "parts": [
+            {
+              "text": "toimetaja",
+              "meaning": "editor"
+            }
+          ]
+        },
+        {
+          "text": "vastas",
+          "base": "vastama",
+          "parts": [
+            {
+              "text": "vasta",
+              "meaning": "answer, reply"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "kõigi",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõigi",
+              "meaning": "all, everyone",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "lugejate",
+          "base": "lugeja",
+          "parts": [
+            {
+              "text": "lugeja",
+              "meaning": "reader"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "sõnumitele",
+          "base": "sõnum",
+          "parts": [
+            {
+              "text": "sõnumi",
+              "meaning": "message"
+            },
+            {
+              "text": "tele",
+              "meaning": "to (plural)",
+              "label": ["all", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "case-motion", "past", "indefinite", "plural-cases"]
+    },
+    {
+      "id": "u11-l12-s14",
+      "et": "Laulupeost on otseülekanne peaaegu kõigis telekanalites.",
+      "en": "There is a live broadcast of the song festival on almost all TV channels.",
+      "words": [
+        {
+          "text": "Laulupeost",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "Laulupeo",
+              "meaning": "song festival"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "otseülekanne",
+          "base": "otseülekanne",
+          "parts": [
+            {
+              "text": "otseülekanne",
+              "meaning": "live broadcast"
+            }
+          ]
+        },
+        {
+          "text": "peaaegu",
+          "base": "peaaegu",
+          "parts": [
+            {
+              "text": "peaaegu",
+              "meaning": "almost"
+            }
+          ]
+        },
+        {
+          "text": "kõigis",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõigi",
+              "meaning": "all, everyone"
+            },
+            {
+              "text": "s",
+              "meaning": "in (plural)",
+              "label": ["in", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "telekanalites",
+          "base": "telekanal",
+          "parts": [
+            {
+              "text": "telekanali",
+              "meaning": "TV channel"
+            },
+            {
+              "text": "tes",
+              "meaning": "in (plural)",
+              "label": ["in", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "case-motion", "indefinite", "plural-cases"]
+    },
+    {
+      "id": "u11-l12-s15",
+      "et": "Otseülekannet vaatas umbes pool miljonit inimest.",
+      "en": "About half a million people watched the live broadcast.",
+      "words": [
+        {
+          "text": "Otseülekannet",
+          "base": "otseülekanne",
+          "parts": [
+            {
+              "text": "Otseülekanne",
+              "meaning": "live broadcast"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vaatas",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "pool",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "pool",
+              "meaning": "half"
+            }
+          ]
+        },
+        {
+          "text": "miljonit",
+          "base": "miljon",
+          "parts": [
+            {
+              "text": "miljoni",
+              "meaning": "million"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "inimest",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["part-object", "past"]
+    },
+    {
+      "id": "u11-l12-s16",
+      "et": "Uuel saatel on juba palju vaatajaid.",
+      "en": "The new programme already has a lot of viewers.",
+      "words": [
+        {
+          "text": "Uuel",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "Uue",
+              "meaning": "new"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "saatel",
+          "base": "saade",
+          "parts": [
+            {
+              "text": "saate",
+              "meaning": "programme, show"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (have)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vaatajaid",
+          "base": "vaataja",
+          "parts": [
+            {
+              "text": "vaataja",
+              "meaning": "viewer"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u11-l12-s17",
+      "et": "Vaatajad saavad hääletada, kes on kõige parem laulja.",
+      "en": "Viewers can vote for who is the best singer.",
+      "words": [
+        {
+          "text": "Vaatajad",
+          "base": "vaataja",
+          "parts": [
+            {
+              "text": "Vaataja",
+              "meaning": "viewer"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "saavad",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "hääletada",
+          "base": "hääletama",
+          "parts": [
+            {
+              "text": "hääleta",
+              "meaning": "vote"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "parem",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parem",
+              "meaning": "better",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "laulja",
+          "base": "laulja",
+          "parts": [
+            {
+              "text": "laulja",
+              "meaning": "singer"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "plural", "da-inf", "comparison", "indirect-q"]
+    },
+    {
+      "id": "u11-l12-s18",
+      "et": "Noored inimesed loevad uudiseid tihti sotsiaalmeediast.",
+      "en": "Young people often read the news on social media.",
+      "words": [
+        {
+          "text": "Noored",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "Noore",
+              "meaning": "young"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "loevad",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "loe",
+              "meaning": "read"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "uudiseid",
+          "base": "uudis",
+          "parts": [
+            {
+              "text": "uudise",
+              "meaning": "news"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "tihti",
+          "base": "tihti",
+          "parts": [
+            {
+              "text": "tihti",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "sotsiaalmeediast",
+          "base": "sotsiaalmeedia",
+          "parts": [
+            {
+              "text": "sotsiaalmeedia",
+              "meaning": "social media"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u11-l12-s19",
+      "et": "Tänapäeval jagatakse sotsiaalmeedias palju pilte ja videoid.",
+      "en": "Nowadays a lot of pictures and videos are shared on social media.",
+      "words": [
+        {
+          "text": "Tänapäeval",
+          "base": "tänapäev",
+          "parts": [
+            {
+              "text": "Tänapäeva",
+              "meaning": "today, the present day"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "jagatakse",
+          "base": "jagama",
+          "parts": [
+            {
+              "text": "jaga",
+              "meaning": "share"
+            },
+            {
+              "text": "takse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "sotsiaalmeedias",
+          "base": "sotsiaalmeedia",
+          "parts": [
+            {
+              "text": "sotsiaalmeedia",
+              "meaning": "social media"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "pilte",
+          "base": "pilt",
+          "parts": [
+            {
+              "text": "pilt",
+              "meaning": "picture"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "videoid",
+          "base": "video",
+          "parts": [
+            {
+              "text": "video",
+              "meaning": "video"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "imp-present"
+      ]
+    },
+    {
+      "id": "u11-l12-s20",
+      "et": "Anna tegi eile sotsiaalmeediasse uue postituse.",
+      "en": "Yesterday Anna made a new post on social media.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "tegi",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tegi",
+              "meaning": "did, made",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of tegema"
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "sotsiaalmeediasse",
+          "base": "sotsiaalmeedia",
+          "parts": [
+            {
+              "text": "sotsiaalmeedia",
+              "meaning": "social media"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "postituse",
+          "base": "postitus",
+          "parts": [
+            {
+              "text": "postituse",
+              "meaning": "post (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u11-l12-s21",
+      "et": "Postituses kirjutas ta, et ta on uue töö leidnud.",
+      "en": "In the post she wrote that she has found a new job.",
+      "words": [
+        {
+          "text": "Postituses",
+          "base": "postitus",
+          "parts": [
+            {
+              "text": "Postituse",
+              "meaning": "post"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kirjutas",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "töö",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "job (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "leidnud",
+          "base": "leidma",
+          "parts": [
+            {
+              "text": "leid",
+              "meaning": "find"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "past", "conj-et", "total-object", "perfect"]
+    },
+    {
+      "id": "u11-l12-s22",
+      "et": "Anna postitust luges juba esimesel päeval tuhat inimest.",
+      "en": "A thousand people read Anna's post on the very first day.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "postitust",
+          "base": "postitus",
+          "parts": [
+            {
+              "text": "postitus",
+              "meaning": "post"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "luges",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "luge",
+              "meaning": "read"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "esimesel",
+          "base": "esimene",
+          "parts": [
+            {
+              "text": "esimese",
+              "meaning": "first"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "päeval",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuhat",
+          "base": "tuhat",
+          "parts": [
+            {
+              "text": "tuhat",
+              "meaning": "thousand"
+            }
+          ]
+        },
+        {
+          "text": "inimest",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "case-where",
+        "part-object",
+        "numbers",
+        "part-number",
+        "time-l",
+        "ordinals",
+        "past"
+      ]
+    },
+    {
+      "id": "u11-l12-s23",
+      "et": "Tuntud ajakirjanik tegi laulupeost pika reportaaži.",
+      "en": "A well-known journalist made a long report about the song festival.",
+      "words": [
+        {
+          "text": "Tuntud",
+          "base": "tuntud",
+          "parts": [
+            {
+              "text": "Tuntud",
+              "meaning": "well-known"
+            }
+          ]
+        },
+        {
+          "text": "ajakirjanik",
+          "base": "ajakirjanik",
+          "parts": [
+            {
+              "text": "ajakirjanik",
+              "meaning": "journalist"
+            }
+          ]
+        },
+        {
+          "text": "tegi",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tegi",
+              "meaning": "did, made",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of tegema"
+            }
+          ]
+        },
+        {
+          "text": "laulupeost",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "laulupeo",
+              "meaning": "song festival"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "pika",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pika",
+              "meaning": "long (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "reportaaži",
+          "base": "reportaaž",
+          "parts": [
+            {
+              "text": "reportaaži",
+              "meaning": "report (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u11-l12-s24",
+      "et": "Reportaažis rääkisid lauljad ja dirigendid oma tööst.",
+      "en": "In the report singers and conductors talked about their work.",
+      "words": [
+        {
+          "text": "Reportaažis",
+          "base": "reportaaž",
+          "parts": [
+            {
+              "text": "Reportaaži",
+              "meaning": "report"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "rääkisid",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "rääki",
+              "meaning": "talk"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "lauljad",
+          "base": "laulja",
+          "parts": [
+            {
+              "text": "laulja",
+              "meaning": "singer"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "dirigendid",
+          "base": "dirigent",
+          "parts": [
+            {
+              "text": "dirigendi",
+              "meaning": "conductor"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "tööst",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "case-where", "case-motion", "plural", "oma", "st-about", "past"]
+    },
+    {
+      "id": "u11-l12-s25",
+      "et": "Seda reportaaži näidati eile õhtul uudistes.",
+      "en": "This report was shown in the news last night.",
+      "words": [
+        {
+          "text": "Seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "reportaaži",
+          "base": "reportaaž",
+          "parts": [
+            {
+              "text": "reportaaži",
+              "meaning": "report",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "näidati",
+          "base": "näitama",
+          "parts": [
+            {
+              "text": "näida",
+              "meaning": "show"
+            },
+            {
+              "text": "ti",
+              "meaning": "(was done, no one named)",
+              "label": ["imps", "past"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "uudistes",
+          "base": "uudis",
+          "parts": [
+            {
+              "text": "uudis",
+              "meaning": "news"
+            },
+            {
+              "text": "tes",
+              "meaning": "in (plural)",
+              "label": ["in", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "part-object", "time-l", "plural-cases", "imp-past"]
+    }
+  ]
+}
