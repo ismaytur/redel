@@ -1,0 +1,2083 @@
+{
+  "id": "u08-l10",
+  "sentences": [
+    {
+      "id": "u08-l10-s01",
+      "et": "Ma ostsin lennupileti Londonisse internetist.",
+      "en": "I bought a plane ticket to London on the internet.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "lennupileti",
+          "base": "lennupilet",
+          "parts": [
+            {
+              "text": "lennupileti",
+              "meaning": "plane ticket (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "Londonisse",
+          "base": "London",
+          "name": true,
+          "parts": [
+            {
+              "text": "Londoni",
+              "meaning": "London"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "internetist",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "interneti",
+              "meaning": "internet"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u08-l10-s02",
+      "et": "Lennupilet Londonisse maksab ainult viiskümmend eurot.",
+      "en": "A plane ticket to London costs only fifty euros.",
+      "words": [
+        {
+          "text": "Lennupilet",
+          "base": "lennupilet",
+          "parts": [
+            {
+              "text": "Lennu",
+              "meaning": "flight"
+            },
+            {
+              "text": "pilet",
+              "meaning": "ticket"
+            }
+          ]
+        },
+        {
+          "text": "Londonisse",
+          "base": "London",
+          "name": true,
+          "parts": [
+            {
+              "text": "Londoni",
+              "meaning": "London"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "maksab",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "viiskümmend",
+          "base": "viiskümmend",
+          "parts": [
+            {
+              "text": "viiskümmend",
+              "meaning": "fifty"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "numbers", "part-number"]
+    },
+    {
+      "id": "u08-l10-s03",
+      "et": "Odavad lennupiletid on tavaliselt internetis.",
+      "en": "Cheap plane tickets are usually on the internet.",
+      "words": [
+        {
+          "text": "Odavad",
+          "base": "odav",
+          "parts": [
+            {
+              "text": "Odava",
+              "meaning": "cheap"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lennupiletid",
+          "base": "lennupilet",
+          "parts": [
+            {
+              "text": "lennu",
+              "meaning": "flight"
+            },
+            {
+              "text": "pileti",
+              "meaning": "ticket"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tavaliselt",
+          "base": "tavaliselt",
+          "parts": [
+            {
+              "text": "tavaliselt",
+              "meaning": "usually"
+            }
+          ]
+        },
+        {
+          "text": "internetis",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "interneti",
+              "meaning": "internet"
+            },
+            {
+              "text": "s",
+              "meaning": "on, in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "adverbs"]
+    },
+    {
+      "id": "u08-l10-s04",
+      "et": "Lennufirma pakub odavaid lende Londonisse.",
+      "en": "The airline offers cheap flights to London.",
+      "words": [
+        {
+          "text": "Lennufirma",
+          "base": "lennufirma",
+          "parts": [
+            {
+              "text": "Lennu",
+              "meaning": "flight"
+            },
+            {
+              "text": "firma",
+              "meaning": "company"
+            }
+          ]
+        },
+        {
+          "text": "pakub",
+          "base": "pakkuma",
+          "parts": [
+            {
+              "text": "paku",
+              "meaning": "offer"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "odavaid",
+          "base": "odav",
+          "parts": [
+            {
+              "text": "odava",
+              "meaning": "cheap"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "lende",
+          "base": "lend",
+          "parts": [
+            {
+              "text": "lend",
+              "meaning": "flight"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "Londonisse",
+          "base": "London",
+          "name": true,
+          "parts": [
+            {
+              "text": "Londoni",
+              "meaning": "London"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l10-s05",
+      "et": "Millise lennufirmaga sa Pariisi lendad?",
+      "en": "Which airline are you flying to Paris with?",
+      "words": [
+        {
+          "text": "Millise",
+          "base": "milline",
+          "parts": [
+            {
+              "text": "Millise",
+              "meaning": "which",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lennufirmaga",
+          "base": "lennufirma",
+          "parts": [
+            {
+              "text": "lennu",
+              "meaning": "flight"
+            },
+            {
+              "text": "firma",
+              "meaning": "company"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "Pariisi",
+          "base": "Pariis",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pariisi",
+              "meaning": "to Paris",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "lendad",
+          "base": "lendama",
+          "parts": [
+            {
+              "text": "lenda",
+              "meaning": "fly"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "short-illative", "q-cases", "ga"]
+    },
+    {
+      "id": "u08-l10-s06",
+      "et": "Lennujaamas peab kõigepealt minema turvakontrolli.",
+      "en": "At the airport you first have to go through the security check.",
+      "words": [
+        {
+          "text": "Lennujaamas",
+          "base": "lennujaam",
+          "parts": [
+            {
+              "text": "Lennujaama",
+              "meaning": "airport"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "peab",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõigepealt",
+          "base": "kõigepealt",
+          "parts": [
+            {
+              "text": "kõigepealt",
+              "meaning": "first"
+            }
+          ]
+        },
+        {
+          "text": "minema",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "turvakontrolli",
+          "base": "turvakontroll",
+          "parts": [
+            {
+              "text": "turvakontrolli",
+              "meaning": "to the security check",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "short-illative", "ma-inf"]
+    },
+    {
+      "id": "u08-l10-s07",
+      "et": "Turvakontrollis kontrollitakse kõikide reisijate käsipagasit.",
+      "en": "At the security check all passengers' hand luggage is checked.",
+      "words": [
+        {
+          "text": "Turvakontrollis",
+          "base": "turvakontroll",
+          "parts": [
+            {
+              "text": "Turva",
+              "meaning": "security"
+            },
+            {
+              "text": "kontrolli",
+              "meaning": "check"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kontrollitakse",
+          "base": "kontrollima",
+          "parts": [
+            {
+              "text": "kontrolli",
+              "meaning": "check"
+            },
+            {
+              "text": "takse",
+              "meaning": "(no person: is done)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "kõikide",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõiki",
+              "meaning": "all"
+            },
+            {
+              "text": "de",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "reisijate",
+          "base": "reisija",
+          "parts": [
+            {
+              "text": "reisija",
+              "meaning": "passenger"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "käsipagasit",
+          "base": "käsipagas",
+          "parts": [
+            {
+              "text": "käsi",
+              "meaning": "hand"
+            },
+            {
+              "text": "pagasi",
+              "meaning": "luggage"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "part-object", "indefinite", "plural-cases", "imp-present"]
+    },
+    {
+      "id": "u08-l10-s08",
+      "et": "Käsipagasis ei tohi olla vett.",
+      "en": "There must be no water in your hand luggage.",
+      "words": [
+        {
+          "text": "Käsipagasis",
+          "base": "käsipagas",
+          "parts": [
+            {
+              "text": "Käsi",
+              "meaning": "hand"
+            },
+            {
+              "text": "pagasi",
+              "meaning": "luggage"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "olla",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "olla",
+              "meaning": "to be",
+              "label": ["da"],
+              "note": "irregular: the da-form of olema"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "neg-verb", "part-neg", "modals"]
+    },
+    {
+      "id": "u08-l10-s09",
+      "et": "Suur kohver läheb pagasisse, väike kott on käsipagas.",
+      "en": "The big suitcase goes in the hold, the small bag is hand luggage.",
+      "words": [
+        {
+          "text": "Suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "Suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "kohver",
+          "base": "kohver",
+          "parts": [
+            {
+              "text": "kohver",
+              "meaning": "suitcase"
+            }
+          ]
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pagasisse",
+          "base": "pagas",
+          "parts": [
+            {
+              "text": "pagasi",
+              "meaning": "luggage, hold"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "kott",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "kott",
+              "meaning": "bag"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "käsipagas",
+          "base": "käsipagas",
+          "parts": [
+            {
+              "text": "käsi",
+              "meaning": "hand"
+            },
+            {
+              "text": "pagas",
+              "meaning": "luggage"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-motion"]
+    },
+    {
+      "id": "u08-l10-s10",
+      "et": "Turvakontrolli järjekord on täna pikk.",
+      "en": "The queue for the security check is long today.",
+      "words": [
+        {
+          "text": "Turvakontrolli",
+          "base": "turvakontroll",
+          "parts": [
+            {
+              "text": "Turvakontrolli",
+              "meaning": "security check",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "järjekord",
+          "base": "järjekord",
+          "parts": [
+            {
+              "text": "järjekord",
+              "meaning": "queue"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema"]
+    },
+    {
+      "id": "u08-l10-s11",
+      "et": "Minu pardakaart on telefonis, seal on ka istekoht.",
+      "en": "My boarding pass is on my phone, the seat is there too.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pardakaart",
+          "base": "pardakaart",
+          "parts": [
+            {
+              "text": "parda",
+              "meaning": "board (of a plane)"
+            },
+            {
+              "text": "kaart",
+              "meaning": "card"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "telefonis",
+          "base": "telefon",
+          "parts": [
+            {
+              "text": "telefoni",
+              "meaning": "phone"
+            },
+            {
+              "text": "s",
+              "meaning": "on, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "istekoht",
+          "base": "istekoht",
+          "parts": [
+            {
+              "text": "iste",
+              "meaning": "seat"
+            },
+            {
+              "text": "koht",
+              "meaning": "place"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "case-where", "place-adverbs"]
+    },
+    {
+      "id": "u08-l10-s12",
+      "et": "Palun näidake oma passi ja pardakaarti.",
+      "en": "Please show your passport and boarding pass.",
+      "words": [
+        {
+          "text": "Palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "Palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        },
+        {
+          "text": "näidake",
+          "base": "näitama",
+          "parts": [
+            {
+              "text": "näida",
+              "meaning": "show"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "passi",
+          "base": "pass",
+          "parts": [
+            {
+              "text": "passi",
+              "meaning": "passport (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pardakaarti",
+          "base": "pardakaart",
+          "parts": [
+            {
+              "text": "pardakaarti",
+              "meaning": "boarding pass (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "oma", "imperative"]
+    },
+    {
+      "id": "u08-l10-s13",
+      "et": "Väljalend on kell kuus hommikul.",
+      "en": "The departure is at six in the morning.",
+      "words": [
+        {
+          "text": "Väljalend",
+          "base": "väljalend",
+          "parts": [
+            {
+              "text": "Välja",
+              "meaning": "out"
+            },
+            {
+              "text": "lend",
+              "meaning": "flight"
+            }
+          ],
+          "note": "väljalend = departure (of a flight)"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kuus",
+          "base": "kuus",
+          "parts": [
+            {
+              "text": "kuus",
+              "meaning": "six"
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "clock", "time-l"]
+    },
+    {
+      "id": "u08-l10-s14",
+      "et": "Väljalennud ja saabumised on infotahvlil.",
+      "en": "Departures and arrivals are on the information board.",
+      "words": [
+        {
+          "text": "Väljalennud",
+          "base": "väljalend",
+          "parts": [
+            {
+              "text": "Välja",
+              "meaning": "out"
+            },
+            {
+              "text": "lennu",
+              "meaning": "flight"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "saabumised",
+          "base": "saabumine",
+          "parts": [
+            {
+              "text": "saabumise",
+              "meaning": "arrival"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "infotahvlil",
+          "base": "infotahvel",
+          "parts": [
+            {
+              "text": "info",
+              "meaning": "information"
+            },
+            {
+              "text": "tahvli",
+              "meaning": "board"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "mine-noun"]
+    },
+    {
+      "id": "u08-l10-s15",
+      "et": "Meie väljalend hilineb, hilinemine on umbes tund.",
+      "en": "Our departure is late, the delay is about an hour.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "väljalend",
+          "base": "väljalend",
+          "parts": [
+            {
+              "text": "välja",
+              "meaning": "out"
+            },
+            {
+              "text": "lend",
+              "meaning": "flight"
+            }
+          ],
+          "note": "väljalend = departure (of a flight)"
+        },
+        {
+          "text": "hilineb",
+          "base": "hilinema",
+          "parts": [
+            {
+              "text": "hiline",
+              "meaning": "be late"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hilinemine",
+          "base": "hilinemine",
+          "parts": [
+            {
+              "text": "hiline",
+              "meaning": "be late"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the act)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "tund",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tund",
+              "meaning": "hour"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "present", "mine-noun"]
+    },
+    {
+      "id": "u08-l10-s16",
+      "et": "Lennu hilinemine oli kaks tundi.",
+      "en": "The flight's delay was two hours.",
+      "words": [
+        {
+          "text": "Lennu",
+          "base": "lend",
+          "parts": [
+            {
+              "text": "Lennu",
+              "meaning": "flight's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hilinemine",
+          "base": "hilinemine",
+          "parts": [
+            {
+              "text": "hiline",
+              "meaning": "be late"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the act)"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "part-number", "mine-noun", "past"]
+    },
+    {
+      "id": "u08-l10-s17",
+      "et": "Pärast pikka hilinemist lendas lennuk Riiga.",
+      "en": "After a long delay the plane flew to Riga.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "pikka",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikka",
+              "meaning": "long",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "hilinemist",
+          "base": "hilinemine",
+          "parts": [
+            {
+              "text": "hilinemis",
+              "meaning": "delay"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "lendas",
+          "base": "lendama",
+          "parts": [
+            {
+              "text": "lenda",
+              "meaning": "fly"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lennuk",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "lennuk",
+              "meaning": "plane"
+            }
+          ]
+        },
+        {
+          "text": "Riiga",
+          "base": "Riia",
+          "name": true,
+          "parts": [
+            {
+              "text": "Riiga",
+              "meaning": "to Riga",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["short-illative", "enne-parast", "mine-noun", "past"]
+    },
+    {
+      "id": "u08-l10-s18",
+      "et": "Piloot ütleb, et lennuk maandub kümne minuti pärast.",
+      "en": "The pilot says the plane lands in ten minutes.",
+      "words": [
+        {
+          "text": "Piloot",
+          "base": "piloot",
+          "parts": [
+            {
+              "text": "Piloot",
+              "meaning": "pilot"
+            }
+          ]
+        },
+        {
+          "text": "ütleb",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "lennuk",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "lennuk",
+              "meaning": "plane"
+            }
+          ]
+        },
+        {
+          "text": "maandub",
+          "base": "maanduma",
+          "parts": [
+            {
+              "text": "maandu",
+              "meaning": "land"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kümne",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümne",
+              "meaning": "ten",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "minuti",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "pärast",
+              "meaning": "in (from now)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "conj-et", "time-phrases"]
+    },
+    {
+      "id": "u08-l10-s19",
+      "et": "Lennuk maandus Tallinnas kell üksteist õhtul.",
+      "en": "The plane landed in Tallinn at eleven in the evening.",
+      "words": [
+        {
+          "text": "Lennuk",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "Lennuk",
+              "meaning": "plane"
+            }
+          ]
+        },
+        {
+          "text": "maandus",
+          "base": "maanduma",
+          "parts": [
+            {
+              "text": "maandu",
+              "meaning": "land"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "üksteist",
+          "base": "üksteist",
+          "parts": [
+            {
+              "text": "üksteist",
+              "meaning": "eleven"
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "numbers", "clock", "time-l", "past"]
+    },
+    {
+      "id": "u08-l10-s20",
+      "et": "Stjuardess toob reisijatele kohvi ja vett.",
+      "en": "The flight attendant brings the passengers coffee and water.",
+      "words": [
+        {
+          "text": "Stjuardess",
+          "base": "stjuardess",
+          "parts": [
+            {
+              "text": "Stjuardess",
+              "meaning": "flight attendant"
+            }
+          ]
+        },
+        {
+          "text": "toob",
+          "base": "tooma",
+          "parts": [
+            {
+              "text": "too",
+              "meaning": "bring"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "reisijatele",
+          "base": "reisija",
+          "parts": [
+            {
+              "text": "reisija",
+              "meaning": "passenger"
+            },
+            {
+              "text": "tele",
+              "meaning": "to (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "part-object", "plural-cases"]
+    },
+    {
+      "id": "u08-l10-s21",
+      "et": "Lennuk maandub, stjuardess palub kõigil istuda.",
+      "en": "The plane is landing, the flight attendant asks everyone to sit down.",
+      "words": [
+        {
+          "text": "Lennuk",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "Lennuk",
+              "meaning": "plane"
+            }
+          ]
+        },
+        {
+          "text": "maandub",
+          "base": "maanduma",
+          "parts": [
+            {
+              "text": "maandu",
+              "meaning": "land"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "stjuardess",
+          "base": "stjuardess",
+          "parts": [
+            {
+              "text": "stjuardess",
+              "meaning": "flight attendant"
+            }
+          ]
+        },
+        {
+          "text": "palub",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõigil",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõigi",
+              "meaning": "all, everyone"
+            },
+            {
+              "text": "l",
+              "meaning": "on, (have)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "istuda",
+          "base": "istuma",
+          "parts": [
+            {
+              "text": "istu",
+              "meaning": "sit"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "da-inf", "indefinite", "plural-cases"]
+    },
+    {
+      "id": "u08-l10-s22",
+      "et": "Toll kontrollib pagasit piiril ja lennujaamas.",
+      "en": "Customs check luggage at the border and at the airport.",
+      "words": [
+        {
+          "text": "Toll",
+          "base": "toll",
+          "parts": [
+            {
+              "text": "Toll",
+              "meaning": "customs"
+            }
+          ]
+        },
+        {
+          "text": "kontrollib",
+          "base": "kontrollima",
+          "parts": [
+            {
+              "text": "kontrolli",
+              "meaning": "check"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pagasit",
+          "base": "pagas",
+          "parts": [
+            {
+              "text": "pagasi",
+              "meaning": "luggage"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "piiril",
+          "base": "piir",
+          "parts": [
+            {
+              "text": "piiri",
+              "meaning": "border"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lennujaamas",
+          "base": "lennujaam",
+          "parts": [
+            {
+              "text": "lennujaama",
+              "meaning": "airport"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u08-l10-s23",
+      "et": "Piloot ja stjuardessid lähevad tollist kiiresti läbi.",
+      "en": "The pilot and the flight attendants go through customs quickly.",
+      "words": [
+        {
+          "text": "Piloot",
+          "base": "piloot",
+          "parts": [
+            {
+              "text": "Piloot",
+              "meaning": "pilot"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "stjuardessid",
+          "base": "stjuardess",
+          "parts": [
+            {
+              "text": "stjuardessi",
+              "meaning": "flight attendant"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lähevad",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "tollist",
+          "base": "toll",
+          "parts": [
+            {
+              "text": "tolli",
+              "meaning": "customs"
+            },
+            {
+              "text": "st",
+              "meaning": "through, out of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        },
+        {
+          "text": "läbi",
+          "base": "läbi",
+          "parts": [
+            {
+              "text": "läbi",
+              "meaning": "done, cooked through"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "plural", "adverbs"]
+    },
+    {
+      "id": "u08-l10-s24",
+      "et": "Otselend Londonisse kestab kolm tundi.",
+      "en": "A direct flight to London takes three hours.",
+      "words": [
+        {
+          "text": "Otselend",
+          "base": "otselend",
+          "parts": [
+            {
+              "text": "Otse",
+              "meaning": "direct"
+            },
+            {
+              "text": "lend",
+              "meaning": "flight"
+            }
+          ]
+        },
+        {
+          "text": "Londonisse",
+          "base": "London",
+          "name": true,
+          "parts": [
+            {
+              "text": "Londoni",
+              "meaning": "London"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "kestab",
+          "base": "kestma",
+          "parts": [
+            {
+              "text": "kesta",
+              "meaning": "last"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "numbers", "part-number"]
+    },
+    {
+      "id": "u08-l10-s25",
+      "et": "Kas Tallinnast on otselend Pariisi?",
+      "en": "Is there a direct flight from Tallinn to Paris?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "Tallinnast",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "otselend",
+          "base": "otselend",
+          "parts": [
+            {
+              "text": "otse",
+              "meaning": "direct"
+            },
+            {
+              "text": "lend",
+              "meaning": "flight"
+            }
+          ]
+        },
+        {
+          "text": "Pariisi",
+          "base": "Pariis",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pariisi",
+              "meaning": "to Paris",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "case-motion", "short-illative"]
+    }
+  ]
+}
