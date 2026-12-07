@@ -348,5 +348,57 @@
     },
     "required": ["groups"],
     "additionalProperties": false
+  },
+  "forms": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "overrides": {
+        "type": "object",
+        "propertyNames": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "forms": {
+              "description": "The forms to show; none for a word with no others.",
+              "type": "array",
+              "prefixItems": [
+                { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+                { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+                { "type": "string", "pattern": "^\\S(?:.*\\S)?$" }
+              ],
+              "items": false,
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "note": {
+              "description": "Why the synthesiser's answer is not used.",
+              "type": "string",
+              "pattern": "^\\S(?:.*\\S)?$"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Written by hand, for bases the synthesiser gets wrong or can't decide."
+      },
+      "forms": {
+        "type": "object",
+        "propertyNames": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+        "additionalProperties": {
+          "type": "array",
+          "prefixItems": [
+            { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            { "type": "string", "pattern": "^\\S(?:.*\\S)?$" }
+          ],
+          "items": false,
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "description": "Written by ./redel content:forms, overrides included; don't edit by hand."
+      }
+    },
+    "required": ["overrides", "forms"],
+    "additionalProperties": false
   }
 }

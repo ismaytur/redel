@@ -1,5 +1,6 @@
 """The label vocabulary and how each Vabamorf form code reads in it."""
 
+import re
 from collections.abc import Iterable
 
 Features = frozenset[str]
@@ -188,3 +189,62 @@ PATTERN_SIGNS: list[tuple[Features, tuple[str, ...]]] = [
     (_f("ter"), ("ni",)),
     (_f("kom"), ("ga",)),
 ]
+
+# The names a part's meaning gives its case and number (docs/content.md, "How a meaning reads").
+CASE_NAMES = {
+    "nom": "nominative",
+    "gen": "genitive",
+    "part": "partitive",
+    "ill": "illative",
+    "in": "inessive",
+    "el": "elative",
+    "all": "allative",
+    "ad": "adessive",
+    "abl": "ablative",
+    "tr": "translative",
+    "ter": "terminative",
+    "es": "essive",
+    "ab": "abessive",
+    "kom": "comitative",
+}
+
+
+def grammar_name(labels: Iterable[str]) -> str | None:
+    """What a part's meaning must call it: `partitive`, `plural`, `partitive plural`; None for a
+    part with no case and no plural."""
+    names = [CASE_NAMES[label] for label in ORDER if label in CASE_NAMES and label in labels]
+    if "pl" in labels:
+        names.append("plural")
+    return " ".join(names) or None
+
+
+def meaning_problem(meaning: str, labels: Iterable[str]) -> str | None:
+    """Why a part's meaning is not in the one style, or None if it is. With a case or the plural
+    it reads `in (inessive)`, `jacket (genitive, whole object)`, `partitive (object)` or `plural`;
+    without, it names no case."""
+    name = grammar_name(set(labels))
+    if name is None:
+        named = _CASE_WORD.search(meaning)
+        if named:
+            return f'names the case "{named[0]}", but the part has no case label'
+        return None
+    if meaning == name:
+        return None  # plural
+    shape = _SHAPE.fullmatch(meaning)
+    if shape:
+        head, inside = shape["head"], shape["inside"]
+        if head == name and not inside.startswith(name):
+            return None  # partitive (object)
+        use = inside.removeprefix(name)
+        if head != name and (use == "" or _USE.fullmatch(use)):
+            return None  # in (inessive), jacket (genitive, whole object)
+    return (
+        f'means "{meaning}"; with its labels it reads "<English> ({name})", '
+        f'"<English> ({name}, <use>)", "{name} (<use>)" or "{name}"'
+    )
+
+
+_PLAIN = r"[^\s()](?:[^()]*[^\s()])?"  # text with no parentheses and no space at either end
+_SHAPE = re.compile(rf"(?P<head>{_PLAIN}) \((?P<inside>{_PLAIN})\)")
+_USE = re.compile(rf", {_PLAIN}")
+_CASE_WORD = re.compile(r"\b(?:" + "|".join(CASE_NAMES.values()) + r")\b")

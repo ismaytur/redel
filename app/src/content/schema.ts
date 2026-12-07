@@ -187,10 +187,32 @@ export const SoundsFile = z.strictObject({
 });
 export type SoundsFile = z.infer<typeof SoundsFile>;
 
+/** A word's key forms: nominative, genitive, partitive; or ma-infinitive, da-infinitive, I-form. */
+export const KeyForms = z.tuple([text, text, text]);
+export type KeyForms = z.infer<typeof KeyForms>;
+
+/** Key forms by base: generated with Vabamorf's synthesiser, overridden where it can't decide. */
+export const FormsFile = z.strictObject({
+  overrides: z
+    .record(
+      text,
+      z.strictObject({
+        forms: KeyForms.optional().describe("The forms to show; none for a word with no others."),
+        note: text.optional().describe("Why the synthesiser's answer is not used."),
+      }),
+    )
+    .describe("Written by hand, for bases the synthesiser gets wrong or can't decide."),
+  forms: z
+    .record(text, KeyForms)
+    .describe("Written by ./redel content:forms, overrides included; don't edit by hand."),
+});
+export type FormsFile = z.infer<typeof FormsFile>;
+
 /** The file kinds, by the key the generated JSON Schema file uses. */
 export const CONTENT_FILES = {
   patterns: PatternsFile,
   unit: UnitFile,
   ladder: LadderFile,
   sounds: SoundsFile,
+  forms: FormsFile,
 } as const;

@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from functools import cache
 
 from estnltk.taggers import VabamorfAnalyzer
-from estnltk.vabamorf.morf import spellcheck
+from estnltk.vabamorf.morf import spellcheck, synthesize
 
 from .labels import Features, form_features
 
@@ -49,6 +49,12 @@ class Morph:
     def suggestions(self, word: str) -> tuple[str, ...]:
         result = spellcheck([word], suggestions=True)
         return tuple(result[0]["suggestions"]) if result else ()
+
+    @cache  # noqa: B019
+    def synthesise(self, lemma: str, form: str, partofspeech: str) -> tuple[str, ...]:
+        """Every form Vabamorf's synthesiser makes of a lemma, with no guessing."""
+        found = synthesize(lemma, form, partofspeech=partofspeech, guess=False)
+        return tuple(dict.fromkeys(found))
 
     @staticmethod
     def _read(analyzer: VabamorfAnalyzer, word: str) -> tuple[Reading, ...]:

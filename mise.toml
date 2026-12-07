@@ -111,6 +111,14 @@ run = [
   "pnpm exec prettier --log-level warn --write content/patterns.json content/units/*/unit.json",
 ]
 
+[tasks."content:forms"]
+description = "Writes content/forms.json: each base's key forms, from Vabamorf's synthesiser and the overrides"
+env = { PYTHONPATH = "tools" }
+run = [
+  "uv run --project tools --locked python -m content_check.forms content",
+  "pnpm exec prettier --log-level warn --write content/forms.json",
+]
+
 [tasks."content:schema"]
 description = "Writes the content format's JSON Schema (from app/src/content/schema.ts) for the check"
 run = "node app/src/content/write-schema.ts"

@@ -49,6 +49,12 @@ class SoundsData:
 
 
 @dataclass
+class FormsData:
+    path: Path
+    data: dict[str, Any]
+
+
+@dataclass
 class Content:
     root: Path
     patterns_path: Path
@@ -56,6 +62,7 @@ class Content:
     units: list[Unit]
     problems: list[Problem]
     sounds: SoundsData | None = None
+    forms: FormsData | None = None
 
     def name(self, path: Path) -> str:
         """A path as errors show it: relative to the folder above the content folder."""
@@ -121,6 +128,17 @@ def load(root: Path) -> Content:
     if sounds_path.exists():
         data = _read(sounds_path, "sounds", validators, content)
         content.sounds = SoundsData(sounds_path, data) if data else None
+
+    forms_path = root / "forms.json"
+    if forms_path.exists():
+        data = _read(forms_path, "forms", validators, content)
+        content.forms = FormsData(forms_path, data) if data else None
+    else:
+        content.problems.append(
+            Problem(
+                content.name(forms_path), "", "", "is missing: run ./redel content:forms", "forms"
+            )
+        )
 
     for unit_dir in sorted(p for p in (root / "units").glob("*") if p.is_dir()):
         unit_path = unit_dir / "unit.json"

@@ -11,5 +11,6 @@ export function contentJsonSchemas(): Record<keyof typeof CONTENT_FILES, unknown
     unit: z.toJSONSchema(CONTENT_FILES.unit),
     ladder: z.toJSONSchema(CONTENT_FILES.ladder),
     sounds: z.toJSONSchema(CONTENT_FILES.sounds),
+    forms: z.toJSONSchema(CONTENT_FILES.forms),
   };
 }

@@ -6,7 +6,8 @@ from collections.abc import Iterator
 from dataclasses import dataclass
 from typing import Any
 
-from .labels import PATTERN_SIGNS, Features, describe, matches
+from .forms import check_forms
+from .labels import PATTERN_SIGNS, Features, describe, matches, meaning_problem
 from .load import Content, Ladder, Problem, Unit
 from .morph import Morph, Reading
 
@@ -230,6 +231,15 @@ def parts_spell(s: Placed) -> Iterator[Problem]:
             yield s.problem(
                 f'its parts {shown} spell "{joined}", not "{word["text"]}"', "parts", word["text"]
             )
+
+
+def meanings(s: Placed) -> Iterator[Problem]:
+    """Each part's meaning is in the one style: a part with a case or the plural names it."""
+    for word in s.data["words"]:
+        for part in word["parts"]:
+            problem = meaning_problem(part["meaning"], part.get("label", []))
+            if problem:
+                yield s.problem(f'its part "{part["text"]}" {problem}', "meaning", word["text"])
 
 
 def words_cover(s: Placed) -> Iterator[Problem]:
@@ -606,6 +616,7 @@ def check(content: Content, morph: Morph) -> list[Problem]:
     anchors = anchor_units(course, morph)
     for s in course.sentences:
         problems.extend(parts_spell(s))
+        problems.extend(meanings(s))
         problems.extend(words_cover(s))
         problems.extend(pattern_refs(s, course))
         problems.extend(audio(s, course))
@@ -616,4 +627,5 @@ def check(content: Content, morph: Morph) -> list[Problem]:
         problems.extend(later_anchors(s, course, anchors))
         problems.extend(untagged_patterns(s, course))
     problems.extend(sounds(content, morph))
+    problems.extend(check_forms(content, morph))
     return problems
