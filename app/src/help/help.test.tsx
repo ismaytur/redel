@@ -4,6 +4,7 @@ import { App } from "../App";
 import { installOffer, type Device } from "../pwa/offers";
 import { appStorage, fixtureCurriculum, memoryStorage } from "../testing";
 import { HELP_SECTIONS, helpTopicFromHash } from "./HelpScreen";
+import { newSentences } from "./Intro";
 import { INTRO_SEEN_KEY, dayMinutes, introSteps } from "./first-run";
 
 const desktop: Device = { userAgent: "Mozilla/5.0 (X11)", maxTouchPoints: 0, standalone: false };
@@ -19,6 +20,15 @@ function open(storage = memoryStorage(), device: Device = desktop) {
     />,
   );
   return storage;
+}
+
+/** Records the id of each element scrolled into view (jsdom has no scrolling of its own). */
+function spyOnScroll(): string[] {
+  const ids: string[] = [];
+  Element.prototype.scrollIntoView = function (this: Element) {
+    ids.push(this.id);
+  };
+  return ids;
 }
 
 const intro = () => screen.queryByRole("region", { name: "Introduction" });
@@ -116,6 +126,12 @@ describe("the first-run intro", () => {
     );
   });
 
+  it("says the day's new sentences in correct English for 0, 1 and more", () => {
+    expect(newSentences(0)).toBe("no new ones");
+    expect(newSentences(1)).toBe("1 new one");
+    expect(newSentences(15)).toBe("15 new ones");
+  });
+
   it("estimates a day at a minute per new sentence, five at least", () => {
     expect(dayMinutes(15)).toBe(15);
     expect(dayMinutes(0)).toBe(5);
@@ -205,6 +221,24 @@ describe("Help", () => {
     click("Skip");
     expect(heading()).toBe("Help");
     expect(storage.getItem(INTRO_SEEN_KEY)).not.toBeNull();
+  });
+
+  it("opens at the section its hash names", () => {
+    const scrolled = spyOnScroll();
+    location.hash = "#/help/keys";
+    open(appStorage());
+    expect(scrolled).toEqual(["help-keys"]);
+  });
+
+  it("scrolls to a topic each time its link is tapped, even when the hash already names it", () => {
+    const scrolled = spyOnScroll();
+    location.hash = "#/help/keys";
+    open(appStorage());
+    scrolled.length = 0;
+    const link = screen.getByRole("link", { name: "Keyboard shortcuts" });
+    fireEvent.click(link);
+    fireEvent.click(link);
+    expect(scrolled).toEqual(["help-keys", "help-keys"]);
   });
 
   it("names a section by its hash, so a link can open Help at it", () => {

@@ -183,10 +183,14 @@ export interface HelpScreenProps {
   sections?: readonly HelpSection[];
 }
 
+const scrollToSection = (id: string) => {
+  document.getElementById(`help-${id}`)?.scrollIntoView();
+};
+
 /** How Redel works, in one page: contents first, then each section. */
 export function HelpScreen({ onIntro, topic, sections = HELP_SECTIONS }: HelpScreenProps) {
   useEffect(() => {
-    if (topic) document.getElementById(`help-${topic}`)?.scrollIntoView();
+    if (topic) scrollToSection(topic);
   }, [topic]);
   return (
     <div class="help">
@@ -198,7 +202,15 @@ export function HelpScreen({ onIntro, topic, sections = HELP_SECTIONS }: HelpScr
         <ul class="help-contents">
           {sections.map((section) => (
             <li key={section.id}>
-              <a href={`#/help/${section.id}`}>{section.title}</a>
+              <a
+                href={`#/help/${section.id}`}
+                onClick={() => {
+                  // The hash may already name it, so a second tap would not change it.
+                  scrollToSection(section.id);
+                }}
+              >
+                {section.title}
+              </a>
             </li>
           ))}
         </ul>

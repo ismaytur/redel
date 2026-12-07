@@ -13,7 +13,7 @@ the intro again" opens it; closing it returns to Help.
 
 | Screen | Says |
 |---|---|
-| Add Redel to your Home Screen first | Only on an iPhone or iPad browser outside the Home Screen app: Share, then Add to Home Screen; the Home Screen app keeps its own progress. One button, **Not now**, goes on. |
+| Add Redel to your Home Screen first | Only on an iPhone or iPad browser outside the Home Screen app: Share, then Add to Home Screen; the Home Screen app keeps its own progress, and progress already made here moves with Export and Import. One button, **Not now**, goes on. |
 | Estonian from zero to B1, a sentence at a time | What Redel is; a ladder, one new thing per sentence, with a drawing of a ladder of four sentences |
 | Tap any word to see its parts | `koolis` = `kooli` (school) + `-s` (in); patterns have a note the first time |
 | Your day: one button | Reviews first, then the day's new sentences (the learner's setting), about a minute per new sentence at first, five at least (`dayMinutes`); what the grades do, and to be honest |
@@ -49,7 +49,8 @@ It opens with its contents, then "Show the intro again", then the sections:
 
 **Adding a topic** is one more entry in `HELP_SECTIONS` (`app/src/help/HelpScreen.tsx`): an id,
 a title and its body. `#/help/<id>` opens Help scrolled to that section, so another screen can
-link to it.
+link to it; tapping a topic in the contents scrolls to it every time, even when the hash already
+names it.
 
 ## The drawings
 
