@@ -24,11 +24,18 @@ afterEach(() => {
 });
 
 describe("Settings", () => {
-  it("starts at 15 new sentences a day, normal speed", () => {
+  it("starts at 10 new sentences a day, normal speed", () => {
     open();
-    expect(screen.getByLabelText<HTMLInputElement>("New sentences per day").value).toBe("15");
+    expect(screen.getByLabelText<HTMLInputElement>("New sentences per day").value).toBe("10");
     expect(screen.queryByLabelText("Exam date")).toBeNull();
     expect(screen.getByLabelText<HTMLInputElement>("Normal").checked).toBe(true);
+  });
+
+  it("says reviews are capped, not unlimited", () => {
+    open();
+    const help = document.getElementById("new-per-day-help")?.textContent ?? "";
+    expect(help).toContain("at most 100 reviews");
+    expect(help).not.toContain("never limited");
   });
 
   it("saves new sentences per day through the progress store", () => {
@@ -41,7 +48,7 @@ describe("Settings", () => {
     open();
     fireEvent.input(screen.getByLabelText("New sentences per day"), { target: { value: "99" } });
     expect(screen.getByText(/whole number from 0 to 50/)).toBeTruthy();
-    expect(stored().settings.newPerDay.value).toBe(15);
+    expect(stored().settings.newPerDay.value).toBe(10);
   });
 
   it("saves the default audio speed", () => {
@@ -54,7 +61,7 @@ describe("Settings", () => {
     open();
     fireEvent.input(screen.getByLabelText("New sentences per day"), { target: { value: "3" } });
     fireEvent.click(screen.getByRole("link", { name: "← Today" }));
-    expect(await screen.findByText("3 new")).toBeTruthy();
+    expect(await screen.findByText("3 new · about 2 min")).toBeTruthy();
   });
 });
 

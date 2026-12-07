@@ -259,7 +259,14 @@ function StoryText(props: StoryScreenProps & { sentences: readonly Sentence[] })
                   {sentences[at]?.en}
                 </p>
               ))}
-            {openWord && group.includes(open.sentence) && <WordParts word={openWord} />}
+            {openWord && group.includes(open.sentence) && (
+              <WordParts
+                word={openWord}
+                forms={props.curriculum.forms.get(openWord.base)}
+                tags={sentences[open.sentence]?.patterns}
+                patterns={props.curriculum.patterns}
+              />
+            )}
           </div>
         ))}
       </div>

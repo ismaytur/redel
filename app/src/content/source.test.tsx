@@ -50,7 +50,7 @@ describe("content loaded a unit at a time", () => {
     const { loaders, source } = twoUnits();
     const storage = appStorage();
     render(<App storage={storage} content={source} />);
-    expect(screen.getByText("2 new")).toBeTruthy();
+    expect(screen.getByText("2 new · about 1 min")).toBeTruthy();
     expect(loaders[1]).not.toHaveBeenCalled();
     await source.load([]);
     fireEvent.click(screen.getByRole("button", { name: "Start" }));

@@ -36,7 +36,8 @@ export const HELP_SECTIONS: readonly HelpSection[] = [
           Tap any word to see its parts: <strong lang="et">koolis</strong> ={" "}
           <span lang="et">kooli</span> (school) + <span lang="et">-s</span> (in). A new grammar
           pattern has a note on the first sentence that uses it; Patterns lists every pattern with
-          its sentences.
+          its explanation and sentences, and <a href="#/grammar">Grammar at a glance</a> lists them
+          unit by unit, in the order you meet them.
         </p>
         <p>
           Each sentence has its own schedule. As it gets stronger it comes back less often, and in a

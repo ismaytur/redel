@@ -614,6 +614,9 @@ def check(content: Content, morph: Morph) -> list[Problem]:
         problems.extend(rule(course))
     problems.extend(anchors_known(course, morph))
     anchors = anchor_units(course, morph)
+    from .details import pattern_details
+
+    problems.extend(pattern_details(course, morph, anchors))
     for s in course.sentences:
         problems.extend(parts_spell(s))
         problems.extend(meanings(s))

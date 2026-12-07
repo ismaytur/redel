@@ -4,7 +4,7 @@ import type { SaveFile } from "../backup/saveFile";
 import { changeSetting } from "../progress/record";
 import type { Progress } from "../progress/schema";
 import type { KeyValueStorage } from "../progress/store";
-import { MAX_NEW_PER_DAY } from "../srs/rules";
+import { MAX_NEW_PER_DAY, REVIEW_CAP } from "../srs/rules";
 import type { Clock, ProgressHandle } from "../useProgress";
 import "./settings.css";
 import { parseNewPerDay } from "./validate";
@@ -62,7 +62,7 @@ export function SettingsScreen(props: SettingsScreenProps) {
         <p id="new-per-day-help" class={perDayError ? "field-help field-help--bad" : "field-help"}>
           {perDayError
             ? `A whole number from 0 to ${String(MAX_NEW_PER_DAY)}.`
-            : `0 to ${String(MAX_NEW_PER_DAY)}. Reviews are never limited.`}
+            : `0 to ${String(MAX_NEW_PER_DAY)}. A session takes at most ${String(REVIEW_CAP)} reviews; while more are due, new sentences wait.`}
         </p>
       </div>
 

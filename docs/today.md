@@ -8,7 +8,8 @@ progress as component state) and `app/src/content/` (the bundled content). The c
 ## Today
 
 Before a session it shows the **streak**, **Done today** (cards and minutes; all
-devices added up), what the session holds ("12 to review, 15 new") and **Start**.
+devices added up), what the session holds with about how long it takes ("29 to review, 15 new ·
+about 20 min") and **Start**.
 Links to Help and Settings sit at the top; neither is in the bottom navigation. Help, and the
 first-run intro shown before Today on a device's first visit, are `docs/help.md`.
 Under the plan, when they apply: the backup reminder (`docs/progress.md`), the offline download's
@@ -21,8 +22,14 @@ count and the install offer (`docs/offline.md`). While a new version installs, S
 - **Start** builds the session once (`buildSession`, a pure function of the progress, the
   curriculum and the clock's reading) and the session works through that list, so answering does
   not change what is left:
-  1. due reviews, oldest due date first (curriculum order among equals);
-  2. new sentences in curriculum order, up to the day's limit minus those already started today;
+  1. due reviews, oldest due date first (curriculum order among equals), at most
+     `REVIEW_CAP` = 100;
+  2. new sentences in curriculum order, up to the day's limit minus those already started today,
+     unless more than 100 reviews are due: then none come, and Today says "New sentences wait
+     until the reviews are under 100."
+- **Time estimate** (`srs/load.ts`): the session's cards times the learner's median seconds per
+  card, over their 14 most recent days studied (each day's seconds over its cards, all devices
+  added up); 30 seconds a card before there is any history. Rounded to whole minutes, 1 at least.
 - **In the session** each card is a `SentenceCard` in the mode the scheduler gives, headed with
   its unit and ladder ("Unit 6 · Toit · Restoranis"). On the first sentence of a ladder, shown
   as a new sentence, the ladder's title stands under the header as a small heading ("New
@@ -34,14 +41,23 @@ count and the install offer (`docs/offline.md`). While a new version installs, S
   saved with `flagSentence`. "End session" stops early. The card's sound plays at the stored `audioSpeed`.
 - **Summary** after the last card: reviews, new, minutes, how many answers
   were Again, the streak, and "Tomorrow: about N cards" (what is due by tomorrow plus the next new
-  sentences; left out when there are none). "Back to Today" returns. The story offer (below) shows
-  here too.
+  sentences; left out when there are none). When reviews are still due (past the cap, or the
+  session ended early) it says "N more waiting", adding ": start again for the next 100" when
+  more than 100 wait. "Back to Today" returns. The story offer (below) shows here too.
 - **Story offer**: once every sentence of a story ladder has been met (has a schedule), Today
   offers "Read and listen to the whole story", with the unit and the story's title, under the
   plan and on the summary. It is the latest such story in curriculum order, so it stays until the
   next story is met in full.
 - **Empty states**, with no Start: *no sentences yet* (no content), *every sentence introduced*
-  and none due, *today's new sentences are done* (the limit is used up or 0, nothing due).
+  and none due, *today's new sentences are done* (the limit is used up or 0, nothing due). The
+  last offers **Learn 5 more**: a session of the next 5 new sentences in curriculum order, past
+  the limit; the daily setting is unchanged, so it can be pressed again.
+- **Unit 4 suggestion**: once the learner has met a sentence of unit 4 or later, has never
+  changed New sentences per day (it still carries its default's epoch) and is below 15, Today asks
+  "You're in unit 4: go to 15 new a day?" with **Yes** (sets 15) and **Not now** (keeps the value,
+  saved as a change stamped one millisecond after the epoch, so any real choice made on another
+  device still wins the merge). Either answer changes the setting, so it is asked once and, after
+  an import, on no other device.
 
 A card whose sentence has gone from the content is skipped. The clock is injected (`Clock`), so
 tests set the day.
@@ -73,7 +89,8 @@ About half the sentences have a mark; a chain sentence that only changes a known
 
 `#/story/<ladder>` (`app/src/story/`), reached from Today's offer and from Progress, unit by
 unit. It shows the story's unit and title and all its sentences as one text: every word is a
-button that opens its parts right after its sentence, and a word keeps the punctuation after it on
+button that opens its parts (the card's `WordParts`: key forms, each part linked to its pattern)
+right after its sentence, and a word keeps the punctuation after it on
 its line. In the running text a word is as wide as its letters, with an invisible 44px box around
 it as its target. **Show English** puts each sentence's English under it; it is hidden until asked.
 
@@ -94,10 +111,12 @@ devices by its own change time.
 
 | Setting | Values | Default |
 |---|---|---|
-| New sentences per day | whole number 0-50 | 15 |
+| New sentences per day | whole number 0-50 | 10 |
 | Audio speed | normal, or slow (0.75×) | normal |
 
-An invalid entry says so under the field and saves nothing. The audio speed is the speed of sound
+Under New sentences per day: "A session takes at most 100 reviews; while more are due, new
+sentences wait." Progress saved with the earlier default, 15, keeps it. An invalid entry says so
+under the field and saves nothing. The audio speed is the speed of sound
 that plays by itself; Replay is always normal. (The "play sound by itself" switch is on the card
 and stays on the device, `docs/card.md`.)
 

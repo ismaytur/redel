@@ -8,7 +8,7 @@ import {
   recordMock,
   recordTime,
   resetProgress,
-  todayCards,
+  todayPlan,
 } from "./record";
 import { emptyProgress } from "./schema";
 
@@ -59,7 +59,7 @@ describe("recording study", () => {
     let p = changeSetting(emptyProgress(), "newPerDay", 5, nine);
     p = recordAnswer(p, sentences[0]?.id ?? "", "good", nine, "phone");
     p = recordAnswer(p, sentences[1]?.id ?? "", "good", nine, "desk");
-    expect(todayCards(p, sentences, nine).map((c) => c.sentenceId)).toEqual(
+    expect(todayPlan(p, sentences, nine).cards.map((c) => c.sentenceId)).toEqual(
       sentences.slice(2, 5).map((s) => s.id),
     );
   });
@@ -67,7 +67,7 @@ describe("recording study", () => {
   it("a sentence answered today comes back on the day it is due", () => {
     const p = recordAnswer(emptyProgress(), sentences[0]?.id ?? "", "good", nine, "phone");
     const tomorrow = new Date(2027, 2, 2, 9, 0);
-    expect(todayCards(p, sentences, tomorrow)[0]).toMatchObject({
+    expect(todayPlan(p, sentences, tomorrow).cards[0]).toMatchObject({
       sentenceId: sentences[0]?.id,
       isNew: false,
     });
@@ -106,7 +106,7 @@ describe("resetting progress", () => {
 });
 
 describe("defaults", () => {
-  it("a new learner gets 15 new sentences a day", () => {
-    expect(emptyProgress().settings.newPerDay.value).toBe(15);
+  it("a new learner gets 10 new sentences a day", () => {
+    expect(emptyProgress().settings.newPerDay.value).toBe(10);
   });
 });

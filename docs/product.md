@@ -11,7 +11,8 @@ content to B1 ships inside it.
   that introduces a grammar pattern is a chain: every sentence changes one thing from the one
   before. A topic ladder may be a themed set (room by room, person by person). The last ladder of each unit is a story ladder: its sentences make one
   connected text, each still bringing at most one new word or form.
-- **Every word shown in its parts.** Tapping a word shows its base and parts with their meanings:
+- **Every word shown in its parts.** Tapping a word shows its key forms (`keel, keele, keelt`; `rääkima,
+  rääkida, räägin`) and its parts with their meanings, each linked to its pattern:
   `kooli-s` = school + **in**, `lähe-n` = go + **I**. The first sentence where a pattern appears
   carries a short note saying the rule.
 - **Patterns, grouped.** Every grammar pattern (the -s ending, the partitive after numbers, the
@@ -25,7 +26,9 @@ content to B1 ships inside it.
 ## What is in
 
 **Learning (daily)**
-- Today: one button (`docs/today.md`). Due reviews first, then the day's new sentences (a set number).
+- Today: one button (`docs/today.md`). Due reviews first, at most 100 a session, then the day's
+  new sentences (10 a day to start, held back while more than 100 reviews are due), with about how
+  long it takes.
 - A first-run intro and a Help page explain the method, the grades and the keys (`docs/help.md`).
 - Sentence card in three modes: Read (text + audio + parts), Listen (audio first, then text),
   Recall (English shown; say or type the Estonian; typed answers are compared letter by letter,

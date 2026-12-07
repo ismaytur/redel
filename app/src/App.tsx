@@ -16,6 +16,7 @@ import { OfflineStatus } from "./pwa/OfflineStatus";
 import { useDownload } from "./pwa/useDownload";
 import { useUpdate } from "./pwa/useUpdate";
 import type { DownloadWatch, InstallOffer, UpdateWatch } from "./pwa/offers";
+import { GrammarScreen } from "./patterns/GrammarScreen";
 import { PatternsScreen } from "./patterns/PatternsScreen";
 import { ProgressScreen } from "./progress-view/ProgressScreen";
 import { UnitScreen } from "./progress-view/UnitScreen";
@@ -188,6 +189,12 @@ export function App({
             />
           </AllContent>
         )}
+        {screen === "grammar" && (
+          <GrammarScreen
+            patterns={loaded.curriculum.patterns}
+            ladders={loaded.curriculum.ladders}
+          />
+        )}
       </main>
       <nav class="tabs" aria-label="Main">
         {SCREENS.map((s) => (
@@ -197,6 +204,7 @@ export function App({
             aria-current={
               s.id === screen ||
               (s.id === "today" && (screen === "settings" || screen === "help")) ||
+              (s.id === "patterns" && screen === "grammar") ||
               (s.id === from && screen === "story")
                 ? "page"
                 : undefined

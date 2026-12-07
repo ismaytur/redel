@@ -16,7 +16,7 @@ the intro again" opens it; closing it returns to Help.
 | Add Redel to your Home Screen first | Only on an iPhone or iPad browser outside the Home Screen app: Share, then Add to Home Screen; the Home Screen app keeps its own progress, and progress already made here moves with Export and Import. One button, **Not now**, goes on. |
 | Estonian from zero to B1, a sentence at a time | What Redel is; a ladder, one new thing per sentence, with a drawing of a ladder of four sentences |
 | Tap any word to see its parts | `koolis` = `kooli` (school) + `-s` (in); patterns have a note the first time; Help has a Sounds page for `õ ä ö ü` and long sounds |
-| Your day: one button | Reviews first, then the day's new sentences (the learner's setting), about a minute per new sentence at first, five at least (`dayMinutes`); what the grades do, and to be honest |
+| Your day: one button | Reviews first, then the day's new sentences (the learner's setting), about how long that takes at first, the same estimate Today shows with no history, one minute at least (`dayMinutes`); what the grades do, and to be honest |
 | Read, then Listen, then Recall | A drawing of the three modes and when each comes (Listen from about day 4, Recall from about week 4, answering Good every time); where Help is |
 
 Each screen counts "2 of 4", with **Next** (the last says **Start learning**), **Back** and
@@ -34,8 +34,8 @@ Redel works"). Like Settings, it is not in the bottom navigation, and Today stay
 
 It opens with its contents, then "Show the intro again", then the sections:
 
-- **The method**: ladders (with the ladder drawing), parts, patterns, the schedule, and the three
-  modes (with the modes drawing).
+- **The method**: ladders (with the ladder drawing), parts, patterns (with a link to Grammar at a
+  glance), the schedule, and the three modes (with the modes drawing).
 - **Sounds of Estonian**: a link to the Sounds page.
 - **What the grades mean**, per mode, and what Again, Good and Easy do.
 - **Keyboard shortcuts**: the card's keys (`docs/card.md`) and the intro's. Shown on touch screens

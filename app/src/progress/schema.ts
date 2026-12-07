@@ -71,6 +71,9 @@ export type MockResult = z.infer<typeof mockResultSchema>;
 /** Settings nobody has changed carry the epoch, so any real change wins a merge. */
 const NEVER = new Date(0).toISOString();
 
+/** True once the learner has changed a setting on any device: defaults carry the epoch. */
+export const isChanged = (setting: { at: string }): boolean => setting.at !== NEVER;
+
 export function emptyProgress(): Progress {
   return {
     format: PROGRESS_FORMAT,

@@ -3,7 +3,9 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { App } from "../App";
 import { loadProgress, saveProgress } from "../progress/store";
 import { changeSetting, recordAnswer } from "../progress/record";
+import { mergeProgress } from "../progress/merge";
 import { emptyProgress } from "../progress/schema";
+import { REVIEW_CAP } from "../srs/rules";
 import { appStorage, fixtureCurriculum, ladderCurriculum } from "../testing";
 
 let storage = appStorage();
@@ -31,7 +33,7 @@ describe("Today, before a session", () => {
     expect(screen.getByRole("list", { name: "Done today" }).textContent).toBe("0 cards0 min");
     expect(screen.getByRole("heading", { name: "Done today" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Start" })).toBeTruthy();
-    expect(screen.getByText("15 new")).toBeTruthy();
+    expect(screen.getByText("10 new · about 5 min")).toBeTruthy();
   });
 
   it("counts what was done earlier today, on any device", () => {
@@ -113,7 +115,7 @@ describe("a session", () => {
     p = recordAnswer(p, "u01-l01-s02", "good", new Date(2027, 1, 25, 9, 0), "phone");
     saveProgress(storage, p, earlier);
     open(5);
-    expect(screen.getByText("2 to review, 1 new")).toBeTruthy();
+    expect(screen.getByText("2 to review, 1 new · about 2 min")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Start" }));
     const answered: string[] = [];
     for (let i = 0; i < 3; i++) {
@@ -183,7 +185,7 @@ describe("the exam task", () => {
   it("is not offered, whatever the exam date", () => {
     saveProgress(storage, changeSetting(emptyProgress(), "examDate", "2027-07-20", now), now);
     open(1);
-    expect(screen.getByText("1 new")).toBeTruthy();
+    expect(screen.getByText("1 new · about 1 min")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Start" }));
     fireEvent.click(screen.getByRole("button", { name: /Good/ }));
     expect(screen.getByRole("heading", { name: "Done for now" })).toBeTruthy();
@@ -282,5 +284,114 @@ describe("the story offer", () => {
     fireEvent.click(screen.getByRole("button", { name: /Good/ }));
     expect(screen.getByRole("heading", { name: "Done for now" })).toBeTruthy();
     expect(offer()).toBeTruthy();
+  });
+});
+
+describe("the daily load", () => {
+  const yesterday = () => new Date(2027, 1, 28, 9, 0);
+  const openWith = (content: ReturnType<typeof fixtureCurriculum>) =>
+    render(<App storage={storage} clock={clock} content={content} />);
+  /** Progress where the first `count` sentences were answered Good yesterday, so are due today. */
+  const dueToday = (content: ReturnType<typeof fixtureCurriculum>, count: number) =>
+    content.order
+      .slice(0, count)
+      .reduce((p, s) => recordAnswer(p, s.id, "good", yesterday(), "phone"), emptyProgress());
+
+  it("shows about how long the session takes, from the learner's own pace", () => {
+    const p = {
+      ...emptyProgress(),
+      log: { "2027-02-27": { desk: { reviews: 5, new: 5, seconds: 600 } } },
+    };
+    saveProgress(storage, p, now);
+    open(30);
+    expect(screen.getByText("10 new · about 10 min")).toBeTruthy();
+  });
+
+  it(`takes at most ${String(REVIEW_CAP)} reviews and holds new sentences back, saying so`, () => {
+    const content = fixtureCurriculum(REVIEW_CAP + 5);
+    saveProgress(storage, dueToday(content, REVIEW_CAP + 1), now);
+    openWith(content);
+    expect(screen.getByText(/^100 to review · about/)).toBeTruthy();
+    expect(screen.getByText("New sentences wait until the reviews are under 100.")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    expect(screen.getByText("100 cards left")).toBeTruthy();
+  });
+
+  it("says at the end how many reviews are still waiting", () => {
+    const content = fixtureCurriculum(REVIEW_CAP + 5);
+    saveProgress(storage, dueToday(content, REVIEW_CAP + 1), now);
+    openWith(content);
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    fireEvent.click(screen.getByRole("button", { name: "End session" }));
+    expect(screen.getByText("101 more waiting: start again for the next 100")).toBeTruthy();
+  });
+
+  it("says only how many wait when they fit in one more session", () => {
+    const content = fixtureCurriculum(5);
+    saveProgress(storage, dueToday(content, 3), now);
+    openWith(content);
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    fireEvent.click(screen.getByRole("button", { name: "End session" }));
+    expect(screen.getByText("3 more waiting").textContent).toBe("3 more waiting");
+  });
+
+  it("offers Learn 5 more once the day's new sentences are done, without changing the setting", () => {
+    const p = changeSetting(emptyProgress(), "newPerDay", 1, yesterday());
+    saveProgress(storage, recordAnswer(p, "u01-l01-s01", "good", now, "phone"), now);
+    open(10);
+    expect(screen.getByRole("status").textContent).toContain("today's new sentences are done");
+    fireEvent.click(screen.getByRole("button", { name: "Learn 5 more" }));
+    expect(screen.getByText("5 cards left")).toBeTruthy();
+    expect(stored().settings.newPerDay.value).toBe(1);
+  });
+
+  it("does not offer Learn 5 more when every sentence is met", () => {
+    saveProgress(storage, recordAnswer(emptyProgress(), "u01-l01-s01", "good", now, "phone"), now);
+    open(1);
+    expect(screen.queryByRole("button", { name: "Learn 5 more" })).toBeNull();
+  });
+});
+
+describe("the unit 4 suggestion", () => {
+  const unit4 = () => fixtureCurriculum(5, 4);
+  const reachUnit4 = () => {
+    saveProgress(storage, recordAnswer(emptyProgress(), "u04-l01-s01", "good", now, "phone"), now);
+  };
+  const openUnit4 = () => render(<App storage={storage} clock={clock} content={unit4()} />);
+  const offer = () => screen.queryByText("You're in unit 4: go to 15 new a day?");
+
+  it("is not made before the learner reaches unit 4", () => {
+    open(5);
+    expect(offer()).toBeNull();
+  });
+
+  it("asks once on reaching unit 4; Yes sets 15 new a day", () => {
+    reachUnit4();
+    openUnit4();
+    expect(offer()).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Yes" }));
+    expect(stored().settings.newPerDay.value).toBe(15);
+    expect(offer()).toBeNull();
+  });
+
+  it("Not now keeps the setting and is never asked again", () => {
+    reachUnit4();
+    openUnit4();
+    fireEvent.click(screen.getByRole("button", { name: "Not now" }));
+    expect(stored().settings.newPerDay.value).toBe(10);
+    // A real choice made earlier on another device still wins the merge.
+    const desk = changeSetting(emptyProgress(), "newPerDay", 20, new Date(2027, 1, 1));
+    expect(mergeProgress(stored(), desk).settings.newPerDay.value).toBe(20);
+    expect(offer()).toBeNull();
+    cleanup();
+    openUnit4();
+    expect(offer()).toBeNull();
+  });
+
+  it("is never made to a learner who already changed the setting", () => {
+    const p = changeSetting(emptyProgress(), "newPerDay", 8, now);
+    saveProgress(storage, recordAnswer(p, "u04-l01-s01", "good", now, "phone"), now);
+    openUnit4();
+    expect(offer()).toBeNull();
   });
 });

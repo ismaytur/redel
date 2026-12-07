@@ -135,6 +135,40 @@ export const DIAGRAMS = ["place-cases", "clock"] as const;
 export const DiagramName = z.enum(DIAGRAMS);
 export type DiagramName = z.infer<typeof DiagramName>;
 
+/** An Estonian word form in a table: hyphens mark where its ending starts (`linna-s`). */
+export const TableForm = z.strictObject({
+  et: z
+    .string()
+    .regex(/^[^\s-]+(-[^\s-]+)*$/)
+    .describe("The form; a hyphen before each ending."),
+  base: text.describe("Its Vabamorf lemma."),
+  label: z.array(Label).min(1).optional().describe("The grammar the form carries."),
+  name: z.literal(true).optional().describe("A proper name."),
+});
+export type TableForm = z.infer<typeof TableForm>;
+
+/** A table cell: plain English (backticks for Estonian), one form, or forms read together. */
+export const TableCell = z.union([z.string(), TableForm, z.array(TableForm).min(2)]);
+export type TableCell = z.infer<typeof TableCell>;
+
+export const DetailBlock = z.union([
+  z.strictObject({ text: text.describe("A paragraph; `backticks` for Estonian.") }),
+  z.strictObject({
+    table: z.strictObject({
+      caption: text.optional(),
+      head: z.array(TableCell).min(2),
+      rows: z.array(z.array(TableCell).min(2)).min(1).describe("Each as long as head."),
+    }),
+  }),
+  z.strictObject({
+    examples: z
+      .array(z.string().regex(SENTENCE_ID))
+      .min(1)
+      .describe("Sentences of the course that use the pattern."),
+  }),
+]);
+export type DetailBlock = z.infer<typeof DetailBlock>;
+
 export const Pattern = z.strictObject({
   id: patternId,
   title: text,
@@ -142,6 +176,11 @@ export const Pattern = z.strictObject({
   kind: z.enum(["P", "R"]).describe("P: produced (Recall); R: recognised only."),
   ladder: ladderId.describe("The ladder that introduces it."),
   diagram: DiagramName.optional().describe("The diagram on the pattern's page."),
+  details: z
+    .array(DetailBlock)
+    .min(1)
+    .optional()
+    .describe("The longer explanation, written by hand: paragraphs, tables, examples."),
 });
 export type Pattern = z.infer<typeof Pattern>;
 
