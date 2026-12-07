@@ -1,5 +1,5 @@
-import { addDays, localDate, type LocalDate } from "./days";
-import { INTERVAL_DAYS, LISTEN_FROM_BOX, MAX_BOX, RECALL_FROM_BOX, STEP } from "./rules";
+import { addDays, localDate, type LocalDate } from "./days.ts";
+import { INTERVAL_DAYS, LISTEN_FROM_BOX, MAX_BOX, RECALL_FROM_BOX, STEP } from "./rules.ts";
 
 export type Grade = "again" | "good" | "easy";
 export type Mode = "read" | "listen" | "recall";

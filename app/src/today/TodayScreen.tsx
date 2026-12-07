@@ -1,6 +1,9 @@
+import type { ComponentChildren } from "preact";
 import { useState } from "preact/hooks";
 import { SentenceCard } from "../card/SentenceCard";
 import type { Curriculum } from "../content/load";
+import { unitOf } from "../content/source";
+import { LOAD_FAILED, type ContentHandle } from "../content/useContent";
 import { dayTotals, flagSentence, recordAnswer, recordTime } from "../progress/record";
 import type { Progress } from "../progress/schema";
 import { streak } from "../progress/streak";
@@ -17,6 +20,10 @@ export const MAX_CARD_SECONDS = 120;
 export interface TodayScreenProps {
   progress: Progress;
   curriculum: Curriculum;
+  need: ContentHandle["need"];
+  loadFailed: boolean;
+  /** Shown under the day's plan, never during a session. */
+  aside?: ComponentChildren;
   clock: Clock;
   device: string;
   change: (change: (progress: Progress) => Progress) => void;
@@ -44,20 +51,22 @@ const minutes = (seconds: number) => Math.round(seconds / 60);
 
 /** Today: the streak and counts, Start, then the session's cards, the summary. */
 export function TodayScreen(props: TodayScreenProps) {
-  const { progress, curriculum, clock, device, change } = props;
+  const { progress, curriculum, need, clock, device, change } = props;
   const [run, setRun] = useState<Run>({ step: "home" });
 
   const start = () => {
-    const session = buildSession(progress, curriculum.order, clock());
-    // A card whose sentence has left the content is skipped.
-    const queue = session.cards.filter((c) => curriculum.sentences.has(c.sentenceId));
-    if (queue.length > 0)
-      setRun({
-        step: "cards",
-        queue,
-        shownAt: clock().getTime(),
-        tally: { fresh: 0, reviews: 0, again: 0, seconds: 0 },
-      });
+    const { cards } = buildSession(progress, curriculum.order, clock());
+    need([...new Set(cards.map((c) => unitOf(c.sentenceId)))], (loaded) => {
+      // A card whose sentence has left the content is skipped.
+      const queue = cards.filter((c) => loaded.sentences.has(c.sentenceId));
+      if (queue.length > 0)
+        setRun({
+          step: "cards",
+          queue,
+          shownAt: clock().getTime(),
+          tally: { fresh: 0, reviews: 0, again: 0, seconds: 0 },
+        });
+    });
   };
 
   if (run.step === "home") {
@@ -169,8 +178,14 @@ function Home(props: TodayScreenProps & { onStart: () => void; session: Session 
           <button type="button" class="button button--primary button--big" onClick={onStart}>
             Start
           </button>
+          {props.loadFailed && (
+            <p class="notice" role="alert">
+              {LOAD_FAILED}
+            </p>
+          )}
         </>
       )}
+      {props.aside}
     </div>
   );
 }

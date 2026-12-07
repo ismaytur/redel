@@ -1,6 +1,6 @@
-import type { LocalDate } from "./days";
-import { AGAIN_GAP } from "./rules";
-import { isDue, modeFor, type Grade, type Mode, type Schedule } from "./schedule";
+import type { LocalDate } from "./days.ts";
+import { AGAIN_GAP } from "./rules.ts";
+import { isDue, modeFor, type Grade, type Mode, type Schedule } from "./schedule.ts";
 
 export type PatternKind = "P" | "R";
 

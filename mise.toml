@@ -34,6 +34,10 @@ run = "pnpm --filter @redel/app build"
 description = "Serves the built app (run build first)"
 run = "pnpm --filter @redel/app preview"
 
+[tasks.icons]
+description = "Draws the app's icons into app/public/icons from the design in app/plugins/icon.ts"
+run = "node app/plugins/write-icons.ts"
+
 [tasks.lint]
 description = "ESLint (strict, type-aware, no warnings), Prettier's check, Ruff over tools/"
 run = [

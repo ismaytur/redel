@@ -21,6 +21,7 @@ is given a sentence and a mode, and reports an answer.
   sentence or mode always starts fresh (nothing open, nothing typed).
 - **The card never changes the mode.** The scheduler holds that a sentence with a recognise-only
   (R) pattern never reaches Recall (`docs/progress.md`); the card shows what it is given.
+- `recorder` (default: the browser's microphone) is the same kind of interface for Speak.
 - `onGrade` and `onFlag` are the only outputs. Saving progress (`recordAnswer`, `flagSentence`)
   and moving to the next card are the host's.
 - `audioUrl` (default: `/audio/<file>`, from the sentence's `audio`) and `player` (default: the
@@ -47,6 +48,7 @@ is given a sentence and a mode, and reports an answer.
   phone may be on silent while the desk is not. Listen always plays; Recall plays after the answer
   shows, unless off. A browser that holds the sound back, or a file that won't play, is said so on
   the card, and Replay tries again.
+- **Speak** (see below) sits with the sound buttons.
 - **With no audio file** for the sentence the card says "There is no sound for this sentence
   yet." and works without it: Replay is off, and Listen shows the text at once, since there is
   nothing to listen to.
@@ -55,6 +57,28 @@ is given a sentence and a mode, and reports an answer.
   is outlined: Good for an exact match or one that only lacks ä, õ, ö, ü marks (the slip is named; a phone keyboard may not have them), Again otherwise. The learner may choose any.
 - **Flag**: "Flag this sentence" opens a note field; "Send flag" calls `onFlag`. It is always
   available, in every mode and before the answer.
+
+## Speak: record and compare
+
+Hold **Hold to speak** (touch or mouse) or the `s` key, say the sentence, and let go: the card
+plays your recording, then the voice (at the `audioSpeed` setting). **Hear again** repeats both.
+It is on every card wherever the sound is, so in Recall only after the answer shows (the voice
+would give it away). With no audio file you hear only yourself.
+
+- **Nothing is saved or uploaded.** The recording is a Blob in memory behind one object URL, which
+  is revoked on the next take and when the card closes. The microphone is opened on press and
+  released on every stop, cancel and card change.
+- **Format:** the browser picks it (iOS Safari records MP4/AAC, newer ones can do WebM) and plays
+  its own. Recording needs https or localhost.
+- **Messages:** a blocked microphone, a missing one, a browser that can't record, and a press let
+  go before the microphone opened (also what happens while the browser asks for permission the
+  first time) each say so on the card.
+- Pressing stops any sound playing, so it is not recorded. Letting go anywhere, or leaving the
+  window, ends the take. On a phone that holds back the playback, Hear again plays it.
+
+The code: `speak.ts` (the take's states, pure), `useSpeak.ts` (microphone and playback),
+`recorder.ts` (the browser's `MediaRecorder`; the card takes a `recorder` prop so tests use a
+fake), `SpeakControls.tsx`.
 
 ## Comparing a typed answer (`compare.ts`)
 
@@ -81,6 +105,7 @@ gap and an extra; with a doubled letter the edit lands on the later one). The re
 | Enter | In Recall, on the field: checks the typed answer, or shows the answer when the field is empty |
 | 1, 2, 3 | Again, Good, Easy (once the card is open to grade) |
 | r | Replay (in Recall, after the answer shows) |
+| s (hold) | Record; let go to hear yourself, then the voice (in Recall, after the answer shows) |
 
 Keys belong to a text field while the learner types in it (the Recall answer, the flag note); a
 checkbox is not a text field, so 1/2/3 and r work with it focused. Space belongs to a focused

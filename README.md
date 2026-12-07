@@ -10,6 +10,7 @@ with every word shown in its parts, spaced repetition and audio.
 - The sentence card (Read, Listen, Recall): `docs/card.md`
 - Today, sessions and Settings: `docs/today.md`
 - Audio generation and pruning: `docs/audio.md`
+- Install and offline use: `docs/offline.md`
 - How work is done: `CLAUDE.md`
 
 ## Setup
