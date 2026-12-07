@@ -1,7 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { AGAIN_GAP, MAX_BOX, RECALL_FROM_BOX } from "./rules";
+import { AGAIN_GAP, MAX_BOX, RECALL_FROM_BOX, REVIEW_CAP } from "./rules";
 import type { Schedule } from "./schedule";
-import { afterAnswer, planToday, type Card, type CurriculumSentence } from "./today";
+import {
+  afterAnswer,
+  moreNew,
+  planDay,
+  planToday,
+  type Card,
+  type CurriculumSentence,
+} from "./today";
 
 const TODAY = "2027-03-10";
 
@@ -133,5 +140,74 @@ describe("the session queue", () => {
 
   it("an answer on an empty queue leaves it empty", () => {
     expect(afterAnswer([], "again")).toEqual([]);
+  });
+});
+
+describe("the review cap", () => {
+  const many = (count: number) => Array.from({ length: count }, (_, i) => sentence(1, 1, i + 1));
+  // Sentence i is due i days before TODAY's month start, so later positions are more overdue.
+  const overdue = (sentences: CurriculumSentence[]) =>
+    Object.fromEntries(
+      sentences.map((s, i) => [s.id, due(`2027-0${i < 50 ? "3" : "2"}-0${String((i % 9) + 1)}`)]),
+    );
+
+  it("a session takes at most REVIEW_CAP due reviews, the most overdue first", () => {
+    const sentences = many(REVIEW_CAP + 30);
+    const schedules = overdue(sentences);
+    const result = planDay({
+      sentences,
+      schedules,
+      today: TODAY,
+      newPerDay: 10,
+      newStartedToday: 0,
+    });
+    expect(result.cards).toHaveLength(REVIEW_CAP);
+    expect(result.dueTotal).toBe(REVIEW_CAP + 30);
+    const dues = result.cards.map((c) => schedules[c.sentenceId]?.due ?? "");
+    expect(dues).toEqual([...dues].sort());
+    // Every review left out is due no earlier than the last one taken.
+    const taken = new Set(ids(result.cards));
+    const lastTaken = dues[dues.length - 1] ?? "";
+    for (const s of sentences)
+      if (!taken.has(s.id)) expect((schedules[s.id]?.due ?? "") >= lastTaken).toBe(true);
+  });
+
+  it("while more than REVIEW_CAP reviews are due, no new sentences come", () => {
+    const reviews = many(REVIEW_CAP + 1);
+    const fresh = sentence(2, 1, 1);
+    const schedules = Object.fromEntries(reviews.map((s) => [s.id, due(TODAY)]));
+    const result = planDay({
+      sentences: [...reviews, fresh],
+      schedules,
+      today: TODAY,
+      newPerDay: 10,
+      newStartedToday: 0,
+    });
+    expect(result.newHeld).toBe(true);
+    expect(result.cards.some((c) => c.isNew)).toBe(false);
+  });
+
+  it("with exactly REVIEW_CAP reviews due, the day's new sentences still come", () => {
+    const reviews = many(REVIEW_CAP);
+    const fresh = sentence(2, 1, 1);
+    const schedules = Object.fromEntries(reviews.map((s) => [s.id, due(TODAY)]));
+    const result = planDay({
+      sentences: [...reviews, fresh],
+      schedules,
+      today: TODAY,
+      newPerDay: 10,
+      newStartedToday: 0,
+    });
+    expect(result.newHeld).toBe(false);
+    expect(ids(result.cards.filter((c) => c.isNew))).toEqual([fresh.id]);
+  });
+});
+
+describe("learning more past the limit", () => {
+  it("moreNew gives the next unmet sentences in curriculum order, in Read", () => {
+    const sentences = [sentence(1, 1, 3), sentence(1, 1, 1), sentence(1, 1, 2), sentence(2, 1, 1)];
+    const cards = moreNew(sentences, { [sentence(1, 1, 1).id]: due("2027-03-12") }, 2);
+    expect(ids(cards)).toEqual([sentence(1, 1, 2).id, sentence(1, 1, 3).id]);
+    expect(cards.every((c) => c.isNew && c.mode === "read")).toBe(true);
   });
 });

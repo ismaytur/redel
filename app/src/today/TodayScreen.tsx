@@ -5,14 +5,28 @@ import type { Curriculum } from "../content/load";
 import { cardPlace, storyToOffer, type LadderInfo, type Place } from "../content/outline";
 import { unitOf } from "../content/source";
 import { LOAD_FAILED, type ContentHandle } from "../content/useContent";
-import { dayTotals, flagSentence, recordAnswer, recordTime } from "../progress/record";
+import {
+  changeSetting,
+  dayTotals,
+  flagSentence,
+  recordAnswer,
+  recordTime,
+} from "../progress/record";
 import type { Progress } from "../progress/schema";
 import { streak } from "../progress/streak";
 import { localDate } from "../srs/days";
 import { isFirstDay, type Grade } from "../srs/schedule";
+import { LEARN_MORE, REVIEW_CAP, SUGGESTED_NEW_PER_DAY, SUGGEST_FROM_UNIT } from "../srs/rules";
 import { afterAnswer, type Card } from "../srs/today";
 import type { Clock } from "../useProgress";
-import { buildSession, tomorrowCards, type EmptyReason, type Session } from "./session";
+import {
+  buildSession,
+  learnMoreSession,
+  offerMoreNew,
+  tomorrowCards,
+  type EmptyReason,
+  type Session,
+} from "./session";
 import "./today.css";
 
 /** A card left open for long (a phone put down) counts as at most this much study time. */
@@ -52,6 +66,9 @@ const EMPTY_TEXT: Record<EmptyReason, string> = {
   "limit-reached": "Nothing is due, and today's new sentences are done. Come back tomorrow.",
 };
 
+/** When "Not now" is saved: counts as a change, but loses to any real one. */
+const NOT_NOW_AT = new Date(1);
+
 const minutes = (seconds: number) => Math.round(seconds / 60);
 const plural = (count: number, word: string) => (count === 1 ? word : `${word}s`);
 
@@ -68,8 +85,7 @@ export function TodayScreen(props: TodayScreenProps) {
     };
   }, [onSession, inSession]);
 
-  const start = () => {
-    const { cards } = buildSession(progress, curriculum.order, clock());
+  const start = (cards: readonly Card[]) => {
     need([...new Set(cards.map((c) => unitOf(c.sentenceId)))], (loaded) => {
       // A card whose sentence has left the content is skipped.
       const queue = cards.filter((c) => loaded.sentences.has(c.sentenceId));
@@ -87,7 +103,12 @@ export function TodayScreen(props: TodayScreenProps) {
     return (
       <Home
         {...props}
-        onStart={start}
+        onStart={() => {
+          start(buildSession(progress, curriculum.order, clock()).cards);
+        }}
+        onLearnMore={() => {
+          start(learnMoreSession(progress, curriculum.order).cards);
+        }}
         session={buildSession(progress, curriculum.order, clock())}
       />
     );
@@ -100,6 +121,7 @@ export function TodayScreen(props: TodayScreenProps) {
         story={offerFor(progress, curriculum)}
         streakDays={streak(progress, localDate(clock()))}
         tomorrow={tomorrowCards(progress, curriculum.order, clock())}
+        waiting={buildSession(progress, curriculum.order, clock()).dueTotal}
         onDone={() => {
           setRun({ step: "home" });
         }}
@@ -205,8 +227,10 @@ function StoryOffer({ story }: { story: LadderInfo | undefined }) {
 const offerFor = (progress: Progress, curriculum: Curriculum) =>
   storyToOffer(curriculum.order, curriculum.ladders, (id) => progress.schedules[id] !== undefined);
 
-function Home(props: TodayScreenProps & { onStart: () => void; session: Session }) {
-  const { progress, curriculum, clock, session, onStart } = props;
+function Home(
+  props: TodayScreenProps & { onStart: () => void; onLearnMore: () => void; session: Session },
+) {
+  const { progress, curriculum, clock, change, session, onStart, onLearnMore } = props;
   const today = localDate(clock());
   const totals = dayTotals(progress, today);
   const days = streak(progress, today);
@@ -238,13 +262,31 @@ function Home(props: TodayScreenProps & { onStart: () => void; session: Session 
           </li>
         </ul>
       </section>
+      {offerMoreNew(progress, curriculum.order) && (
+        <MoreNewOffer
+          onAnswer={(value, at) => {
+            change((p) => changeSetting(p, "newPerDay", value, at ?? clock()));
+          }}
+          current={progress.settings.newPerDay.value}
+        />
+      )}
       {session.empty ? (
-        <p class="empty" role="status">
-          {EMPTY_TEXT[session.empty]}
-        </p>
+        <>
+          <p class="empty" role="status">
+            {EMPTY_TEXT[session.empty]}
+          </p>
+          {session.empty === "limit-reached" && (
+            <button type="button" class="button" disabled={props.updating} onClick={onLearnMore}>
+              Learn {LEARN_MORE} more
+            </button>
+          )}
+        </>
       ) : (
         <>
           <p class="today-plan">{planText(session)}</p>
+          {session.newHeld && (
+            <p class="today-held">New sentences wait until the reviews are under {REVIEW_CAP}.</p>
+          )}
           <button
             type="button"
             class="button button--primary button--big"
@@ -270,7 +312,40 @@ function planText(session: Session): string {
   const parts: string[] = [];
   if (session.due > 0) parts.push(`${String(session.due)} to review`);
   if (session.fresh > 0) parts.push(`${String(session.fresh)} new`);
-  return parts.join(", ");
+  return `${parts.join(", ")} · about ${String(session.minutes)} min`;
+}
+
+/** Asked once, on reaching a later unit, by a learner who never changed the daily setting. */
+function MoreNewOffer(props: { current: number; onAnswer: (value: number, at?: Date) => void }) {
+  return (
+    <section class="today-offer" aria-label="New sentences per day">
+      <p>
+        You&apos;re in unit {SUGGEST_FROM_UNIT}: go to {SUGGESTED_NEW_PER_DAY} new a day?
+      </p>
+      <div class="today-offer-buttons">
+        <button
+          type="button"
+          class="button"
+          onClick={() => {
+            props.onAnswer(SUGGESTED_NEW_PER_DAY);
+          }}
+        >
+          Yes
+        </button>
+        <button
+          type="button"
+          class="button button--quiet"
+          onClick={() => {
+            // Kept as a change stamped just after the epoch: never asked again, yet any real
+            // choice made on another device wins the merge.
+            props.onAnswer(props.current, NOT_NOW_AT);
+          }}
+        >
+          Not now
+        </button>
+      </div>
+    </section>
+  );
 }
 
 function Summary(props: {
@@ -278,9 +353,10 @@ function Summary(props: {
   story: LadderInfo | undefined;
   streakDays: number;
   tomorrow: number;
+  waiting: number;
   onDone: () => void;
 }) {
-  const { tally, story, streakDays, tomorrow, onDone } = props;
+  const { tally, story, streakDays, tomorrow, waiting, onDone } = props;
   return (
     <div class="today">
       <h1>Done for now</h1>
@@ -304,6 +380,12 @@ function Summary(props: {
       <p class="today-streak">
         <strong>{streakDays}</strong> {plural(streakDays, "day")} in a row
       </p>
+      {waiting > 0 && (
+        <p class="today-waiting">
+          {waiting} more waiting
+          {waiting > REVIEW_CAP && `: start again for the next ${String(REVIEW_CAP)}`}
+        </p>
+      )}
       {tomorrow > 0 && (
         <p>
           Tomorrow: about {tomorrow} {plural(tomorrow, "card")}
