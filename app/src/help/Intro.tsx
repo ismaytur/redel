@@ -165,7 +165,8 @@ const SCREENS: Record<IntroStep, (newPerDay: number) => Screen> = {
         <p>
           After each sentence, say how it went. <strong>Again</strong> brings it back soon,{" "}
           <strong>Good</strong> moves it further off, <strong>Easy</strong> further still. Be
-          honest: the grades decide when you see a sentence again.
+          honest: the grades decide when you see a sentence again. Help explains how sentences come
+          back.
         </p>
       </>
     ),

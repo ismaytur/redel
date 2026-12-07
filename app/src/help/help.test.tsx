@@ -122,6 +122,7 @@ describe("the first-run intro", () => {
     click("Next");
     click("Next");
     expect(intro()?.textContent).toContain("then 10 new ones. At first that takes about 5 minutes");
+    expect(intro()?.textContent).toContain("Help explains how sentences come back");
   });
 
   it("says the day's new sentences in correct English for 0, 1 and more", () => {
@@ -201,6 +202,7 @@ describe("Help", () => {
       "The method",
       "Sounds of Estonian",
       "What the grades mean",
+      "How sentences come back",
       "Keyboard shortcuts",
       "Backup and moving devices",
       "Offline",
@@ -211,6 +213,20 @@ describe("Help", () => {
       expect(screen.getByRole("region", { name: section.title })).toBeTruthy();
     expect(screen.getByRole("region", { name: "Exam practice" }).textContent).toContain("Harno");
     expect(screen.getByRole("region", { name: "Exam practice" }).textContent).toContain("Claude");
+  });
+
+  it("explains how sentences come back, reachable from the contents and its address", () => {
+    const scrolled = spyOnScroll();
+    location.hash = "#/help/schedule";
+    open(appStorage());
+    expect(scrolled).toEqual(["help-schedule"]);
+    expect(screen.getByRole("link", { name: "How sentences come back" }).getAttribute("href")).toBe(
+      "#/help/schedule",
+    );
+    const text = screen.getByRole("region", { name: "How sentences come back" }).textContent;
+    expect(text).toContain("1, 3, 7, 16, 35, 75, 150 days");
+    expect(text).toContain("never stops coming");
+    expect(text).toMatch(/Listen \(about day 4\).*Recall \(about day\s+27\)/);
   });
 
   it("names the Learn tab, and tells of Undo, its keys and Continue", () => {

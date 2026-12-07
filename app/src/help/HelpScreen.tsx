@@ -3,7 +3,7 @@ import { useEffect } from "preact/hooks";
 import type { Back } from "../back";
 import { BackLink } from "../BackLink";
 import { LadderPicture, ModesPicture } from "./pictures";
-import { RECALL_MAX_WORDS } from "../srs/rules";
+import { INTERVAL_DAYS, RECALL_MAX_WORDS } from "../srs/rules";
 import "./help.css";
 
 export interface HelpSection {
@@ -94,13 +94,36 @@ export const HELP_SECTIONS: readonly HelpSection[] = [
         </dl>
         <p>
           Again brings the sentence back three cards later, in Read (in Listen after a missed
-          Recall). Good moves it on; Easy moves it further. Each button shows when the sentence
-          would come back.
+          Recall). Good moves it on; Easy moves it further.
         </p>
         <p>
           Tapped the wrong one? <strong>Undo</strong> shows for a few seconds after each grade and
           puts the card back as it was. Leave a session for another screen and{" "}
           <strong>Continue</strong> on Learn picks it up at the same card, the same day.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: "schedule",
+    title: "How sentences come back",
+    body: (
+      <>
+        <p>
+          <strong>Again</strong> brings a sentence back in this session. <strong>Good</strong> means
+          later, <strong>Easy</strong> much later.
+        </p>
+        <p>
+          The gaps grow from a day to a few months. With Good each time they are{" "}
+          {INTERVAL_DAYS.slice(1).join(", ")} days.
+        </p>
+        <p>
+          A sentence never stops coming, it just gets rarer. If you forget it, answer Again and it
+          comes back sooner.
+        </p>
+        <p>
+          As it gets stronger it moves from Read to Listen (about day 4), then to Recall (about day
+          27). Long sentences, and those with a pattern you only need to recognise, stay in Listen.
         </p>
       </>
     ),
