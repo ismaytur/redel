@@ -59,6 +59,35 @@ describe("content loaded a unit at a time", () => {
     expect([...sentences.keys()]).toEqual(["u01-l01-s01", "u02-l01-s01"]);
   });
 
+  it("holds every unit that counts as loaded, even when another of the batch fails", async () => {
+    const source = contentSource(
+      undefined,
+      [
+        ["u01-l01-s01", 0],
+        ["u02-l01-s01", 0],
+      ],
+      {
+        1: () => Promise.resolve({ default: [ladder(1)] }),
+        2: () => Promise.reject(new Error("offline")),
+      },
+    );
+    await expect(source.load([1, 2])).rejects.toThrow("offline");
+    expect(source.isLoaded([1])).toBe(true);
+    expect([...source.current().sentences.keys()]).toEqual(["u01-l01-s01"]);
+  });
+
+  it("stops saying it could not load once a later load works", async () => {
+    const { loaders, source } = twoUnits();
+    loaders[2].mockImplementationOnce(() => Promise.reject(new Error("offline")));
+    location.hash = "#/progress";
+    render(<App storage={memoryStorage()} content={source} />);
+    expect(await screen.findByText(/could not be loaded/)).toBeTruthy();
+    location.hash = "#/today";
+    fireEvent.click(await screen.findByRole("button", { name: "Start" }));
+    expect(await screen.findByText("2 cards left")).toBeTruthy();
+    expect(screen.queryByText(/could not be loaded/)).toBeNull();
+  });
+
   it("shows Progress once every unit is there", async () => {
     location.hash = "#/progress";
     render(<App storage={memoryStorage()} content={twoUnits().source} />);

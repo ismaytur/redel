@@ -45,6 +45,10 @@ export function contentSource(
     if (!loader || loaded.has(unit)) return;
     const ladders = Unit.parse((await loader()).default);
     loaded.set(unit, buildCurriculum(patternsFile, ladders).sentences);
+    // Rebuilt as each unit arrives, so a loaded unit is always in current(); in unit order,
+    // so the order does not depend on which arrived first.
+    const sentences = new Map(units.flatMap((u) => [...(loaded.get(u) ?? [])]));
+    curriculum = { order, patterns, sentences };
   };
 
   return {
@@ -53,9 +57,6 @@ export function contentSource(
     isLoaded: (wanted) => wanted.every((u) => loaded.has(u) || !loaders[u]),
     async load(wanted) {
       await Promise.all(wanted.map(loadUnit));
-      // Rebuilt in unit order, so the order does not depend on which unit arrived first.
-      const sentences = new Map(units.flatMap((u) => [...(loaded.get(u) ?? [])]));
-      curriculum = { order, patterns, sentences };
       return curriculum;
     },
   };

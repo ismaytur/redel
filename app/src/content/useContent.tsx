@@ -23,6 +23,7 @@ export function useContent(source: ContentSource): ContentHandle {
       }
       source.load(units).then(
         (next) => {
+          setFailed(false);
           setCurriculum(next);
           then?.(next);
         },
