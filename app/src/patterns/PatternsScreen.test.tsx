@@ -166,7 +166,7 @@ describe("Pattern page", () => {
   it("an unknown pattern says so and links back", () => {
     open("#/patterns/nope");
     expect(screen.getByText("There is no such pattern.")).toBeTruthy();
-    expect(screen.getByRole("link", { name: "← All patterns" }).getAttribute("href")).toBe(
+    expect(screen.getByRole("link", { name: "Back to Patterns" }).getAttribute("href")).toBe(
       "#/patterns",
     );
   });

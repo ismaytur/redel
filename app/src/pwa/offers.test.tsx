@@ -141,7 +141,7 @@ describe("updating", () => {
     fireEvent.click(screen.getByRole("button", { name: "End session" }));
     expect(fake.reload).not.toHaveBeenCalled();
     await act(() => {
-      fireEvent.click(screen.getByRole("button", { name: "Back to Today" }));
+      fireEvent.click(screen.getByRole("button", { name: "Back to Learn" }));
     });
     expect(fake.reload).toHaveBeenCalled();
   });

@@ -3,10 +3,21 @@ import { contentAudioUrl, type AudioPlayer } from "../card/audio";
 import { defaultPlayer } from "../card/SentenceCard";
 import type { SoundItem } from "../content/schema";
 import { sounds } from "../content/sounds";
+import type { Back } from "../back";
+import { BackLink } from "../BackLink";
 import "./help.css";
 
+const TO_HELP: Back = { href: "#/help", label: "Help" };
+
 /** õ, ä, ö, ü and length: words that differ in one sound, each to be heard. */
-export function SoundsPage({ player }: { player?: AudioPlayer | undefined }) {
+export function SoundsPage({
+  player,
+  back = TO_HELP,
+}: {
+  player?: AudioPlayer | undefined;
+  /** Where Back goes: where the learner came from. */
+  back?: Back | undefined;
+}) {
   const [failed, setFailed] = useState(false);
   const play = (url: string) => {
     setFailed(false);
@@ -45,9 +56,7 @@ export function SoundsPage({ player }: { player?: AudioPlayer | undefined }) {
   };
   return (
     <div class="help">
-      <a class="help-back" href="#/help">
-        ← Help
-      </a>
+      <BackLink back={back} />
       <h1>Sounds of Estonian</h1>
       <p>
         Each box holds words that differ in one sound. Play them one after another and say them

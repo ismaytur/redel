@@ -67,6 +67,16 @@ body {
   outline-offset: -2px;
 }
 
+/* Back, at the top of every screen outside the tabs. */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: var(--touch);
+  min-width: var(--touch);
+  color: var(--accent);
+}
+
 /* Buttons shared by the screens: 44px tall, a visible focus ring. */
 .button {
   display: inline-flex;
@@ -85,7 +95,7 @@ body {
 
 .button:focus-visible,
 .today-settings:focus-visible,
-.help-back:focus-visible,
+.back-link:focus-visible,
 .settings-back:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;

@@ -185,10 +185,10 @@ describe("Help", () => {
     expect(screen.getByRole("link", { name: /Help/ }).getAttribute("href")).toBe("#/help");
   });
 
-  it("keeps Today as the current tab, like Settings", () => {
+  it("keeps Learn as the current tab, like Settings", () => {
     location.hash = "#/help";
     open(appStorage());
-    expect(screen.getByRole("link", { name: "Today" }).getAttribute("aria-current")).toBe("page");
+    expect(screen.getByRole("link", { name: "Learn" }).getAttribute("aria-current")).toBe("page");
   });
 
   it("covers the method, grades, keys, backup, offline, flags and exam practice", () => {

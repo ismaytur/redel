@@ -1,5 +1,7 @@
 import type { ComponentChildren } from "preact";
 import { useEffect } from "preact/hooks";
+import type { Back } from "../back";
+import { BackLink } from "../BackLink";
 import { LadderPicture, ModesPicture } from "./pictures";
 import { RECALL_MAX_WORDS } from "../srs/rules";
 import "./help.css";
@@ -196,22 +198,29 @@ export interface HelpScreenProps {
   /** A section to scroll to, from the hash. */
   topic?: string | undefined;
   sections?: readonly HelpSection[];
+  /** Where Back goes: where the learner came from. */
+  back?: Back | undefined;
 }
+
+const TO_LEARN: Back = { href: "#/today", label: "Learn" };
 
 const scrollToSection = (id: string) => {
   document.getElementById(`help-${id}`)?.scrollIntoView();
 };
 
 /** How Redel works, in one page: contents first, then each section. */
-export function HelpScreen({ onIntro, topic, sections = HELP_SECTIONS }: HelpScreenProps) {
+export function HelpScreen({
+  onIntro,
+  topic,
+  sections = HELP_SECTIONS,
+  back = TO_LEARN,
+}: HelpScreenProps) {
   useEffect(() => {
     if (topic) scrollToSection(topic);
   }, [topic]);
   return (
     <div class="help">
-      <a class="help-back" href="#/today">
-        ← Today
-      </a>
+      <BackLink back={back} />
       <h1>Help</h1>
       <nav aria-label="Help topics">
         <ul class="help-contents">

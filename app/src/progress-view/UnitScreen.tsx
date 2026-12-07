@@ -1,3 +1,5 @@
+import type { Back } from "../back";
+import { BackLink } from "../BackLink";
 import type { Curriculum } from "../content/load";
 import { unitTitleOf } from "../content/outline";
 import { UnitName } from "../content/UnitName";
@@ -10,16 +12,18 @@ export interface UnitScreenProps {
   unit: number;
   progress: Progress;
   curriculum: Curriculum;
+  /** Where Back goes: where the learner came from. */
+  back?: Back | undefined;
 }
 
+const TO_PROGRESS: Back = { href: "#/progress", label: "Progress" };
+
 /** A unit's ladders, how far each is learned, and its story. */
-export function UnitScreen({ unit, progress, curriculum }: UnitScreenProps) {
+export function UnitScreen({ unit, progress, curriculum, back = TO_PROGRESS }: UnitScreenProps) {
   const ladders = ladderProgress(progress, curriculum, unit);
   return (
     <div class="progress-view">
-      <a class="back" href="#/progress">
-        ← Progress
-      </a>
+      <BackLink back={back} />
       <h1>
         <UnitName unit={unit} title={unitTitleOf(curriculum.ladders, unit)} />
       </h1>

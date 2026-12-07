@@ -60,7 +60,7 @@ describe("Settings", () => {
   it("the new limit is what the next session uses", async () => {
     open();
     fireEvent.input(screen.getByLabelText("New sentences per day"), { target: { value: "3" } });
-    fireEvent.click(screen.getByRole("link", { name: "← Today" }));
+    fireEvent.click(screen.getByRole("link", { name: "Back to Learn" }));
     expect(await screen.findByText("3 new · about 2 min")).toBeTruthy();
   });
 });

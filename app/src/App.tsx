@@ -1,4 +1,5 @@
-import { useEffect, useState } from "preact/hooks";
+import { useEffect, useRef, useState } from "preact/hooks";
+import { backFor, CARD_HASH, nextTrail } from "./back";
 import { content as bundledContent } from "./content/bundled";
 import type { Curriculum } from "./content/load";
 import { wholeContent, type ContentSource } from "./content/source";
@@ -47,7 +48,6 @@ export interface AppProps {
 }
 
 const systemClock: Clock = () => new Date();
-const BACK_TO_TODAY = { href: "#/today", label: "Today" };
 
 export function App({
   storage = localStorage,
@@ -60,13 +60,18 @@ export function App({
 }: AppProps) {
   const [hash, setHash] = useState(location.hash);
   const screen: ScreenId = screenFromHash(hash);
-  // A story goes back to the page it was opened from: Today or a unit on Progress.
-  const [fromHash, setFromHash] = useState(() => (screen === "story" ? "" : location.hash));
-  const from = screenFromHash(fromHash);
+  // The places visited, for Back: it returns to where the learner came from.
+  const [trail, setTrail] = useState(() => nextTrail([], location.hash, false));
+  const back = backFor(trail);
   const unit = progressUnitFromHash(hash);
+  const [inSession, setInSession] = useState(false);
+  const inSessionRef = useRef(inSession);
+  useEffect(() => {
+    inSessionRef.current = inSession;
+  }, [inSession]);
   useEffect(() => {
     const onHash = () => {
-      if (screenFromHash(location.hash) !== "story") setFromHash(location.hash);
+      setTrail((was) => nextTrail(was, location.hash, inSessionRef.current));
       setHash(location.hash);
       scrollTo(0, 0);
     };
@@ -78,7 +83,6 @@ export function App({
   const [source] = useState(() => ("load" in content ? content : wholeContent(content)));
   const loaded = useContent(source);
   const handle = useProgress(storage, clock);
-  const [inSession, setInSession] = useState(false);
   // A story being read holds a new version back, as a session does.
   const updating = useUpdate(update, inSession || screen === "story");
   const downloaded = useDownload(download);
@@ -120,7 +124,10 @@ export function App({
             loadFailed={loaded.failed}
             clock={clock}
             device={device}
+            storage={storage}
             change={handle.change}
+            restore={handle.restore}
+            resume={hash === CARD_HASH}
             onSession={setInSession}
             updating={updating}
             aside={
@@ -144,7 +151,7 @@ export function App({
             need={loaded.need}
             loadFailed={loaded.failed}
             speed={handle.progress.settings.audioSpeed.value}
-            back={from === "progress" ? { href: fromHash, label: "Progress" } : BACK_TO_TODAY}
+            back={back}
           />
         )}
         {screen === "settings" && (
@@ -155,12 +162,14 @@ export function App({
             reset={handle.reset}
             storage={storage}
             save={save}
+            back={back}
           />
         )}
-        {screen === "help" && helpTopicFromHash(hash) === "sounds" && <SoundsPage />}
+        {screen === "help" && helpTopicFromHash(hash) === "sounds" && <SoundsPage back={back} />}
         {screen === "help" && helpTopicFromHash(hash) !== "sounds" && (
           <HelpScreen
             topic={helpTopicFromHash(hash)}
+            back={back}
             onIntro={() => {
               setIntro(true);
               scrollTo(0, 0);
@@ -176,7 +185,12 @@ export function App({
                 clock={clock}
               />
             ) : (
-              <UnitScreen unit={unit} progress={handle.progress} curriculum={loaded.curriculum} />
+              <UnitScreen
+                unit={unit}
+                progress={handle.progress}
+                curriculum={loaded.curriculum}
+                back={back}
+              />
             )}
           </AllContent>
         )}
@@ -186,6 +200,7 @@ export function App({
               progress={handle.progress}
               curriculum={loaded.curriculum}
               patternId={patternIdFromHash(hash)}
+              back={back}
             />
           </AllContent>
         )}
@@ -193,6 +208,7 @@ export function App({
           <GrammarScreen
             patterns={loaded.curriculum.patterns}
             ladders={loaded.curriculum.ladders}
+            back={back}
           />
         )}
       </main>
@@ -205,7 +221,7 @@ export function App({
               s.id === screen ||
               (s.id === "today" && (screen === "settings" || screen === "help")) ||
               (s.id === "patterns" && screen === "grammar") ||
-              (s.id === from && screen === "story")
+              (s.id === screenFromHash(back.href) && screen === "story")
                 ? "page"
                 : undefined
             }

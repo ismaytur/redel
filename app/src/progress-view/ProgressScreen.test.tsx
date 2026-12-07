@@ -119,7 +119,7 @@ describe("a unit on Progress", () => {
     location.hash = link.getAttribute("href") ?? "";
     dispatchEvent(new HashChangeEvent("hashchange"));
     await screen.findByRole("heading", { level: 1, name: "Hommik" });
-    expect(screen.getByRole("link", { name: /← Progress/ }).getAttribute("href")).toBe(
+    expect(screen.getByRole("link", { name: "Back to Unit 1" }).getAttribute("href")).toBe(
       "#/progress/u01",
     );
     location.hash = "";

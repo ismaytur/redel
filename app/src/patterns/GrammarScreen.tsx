@@ -1,4 +1,6 @@
 import { useMemo } from "preact/hooks";
+import type { Back } from "../back";
+import { BackLink } from "../BackLink";
 import type { LadderInfo } from "../content/outline";
 import type { Pattern } from "../content/schema";
 import { UnitName } from "../content/UnitName";
@@ -11,16 +13,18 @@ export interface GrammarScreenProps {
   patterns: ReadonlyMap<string, Pattern>;
   /** Unit titles, from the outline in the content index. */
   ladders: ReadonlyMap<string, LadderInfo>;
+  /** Where Back goes: where the learner came from. */
+  back?: Back | undefined;
 }
 
+const TO_PATTERNS: Back = { href: "#/patterns", label: "Patterns" };
+
 /** Grammar at a glance: every pattern in teaching order, unit by unit, each with its rule. */
-export function GrammarScreen({ patterns, ladders }: GrammarScreenProps) {
+export function GrammarScreen({ patterns, ladders, back = TO_PATTERNS }: GrammarScreenProps) {
   const glance = useMemo(() => glanceUnits(patterns.values(), ladders), [patterns, ladders]);
   return (
     <>
-      <a class="back" href="#/patterns">
-        ← All patterns
-      </a>
+      <BackLink back={back} />
       <h1>Grammar at a glance</h1>
       <p class="pattern-kind">
         Every pattern in the order the course teaches it. Tap one for its explanation and sentences.

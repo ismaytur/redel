@@ -1,4 +1,6 @@
 import { useState } from "preact/hooks";
+import type { Back } from "../back";
+import { BackLink } from "../BackLink";
 import { BackupSection } from "../backup/BackupSection";
 import type { SaveFile } from "../backup/saveFile";
 import { changeSetting } from "../progress/record";
@@ -16,6 +18,8 @@ export interface SettingsScreenProps {
   reset: () => void;
   storage: KeyValueStorage;
   save: SaveFile;
+  /** Where Back goes: where the learner came from. */
+  back?: Back | undefined;
 }
 
 /** The settings, each saved as soon as it is valid; reset asks for confirmation in the page. */
@@ -31,9 +35,7 @@ export function SettingsScreen(props: SettingsScreenProps) {
 
   return (
     <div class="settings">
-      <a class="settings-back" href="#/today">
-        ← Today
-      </a>
+      <BackLink back={props.back ?? { href: "#/today", label: "Learn" }} />
       <h1>Settings</h1>
       <a class="settings-back" href="#/help">
         Help: how Redel works

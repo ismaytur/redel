@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from "preact/hooks";
+import type { Back } from "../back";
+import { BackLink } from "../BackLink";
 import { contentAudioUrl, type AudioPlayer, type AudioUrl } from "../card/audio";
 import { defaultPlayer, keyFormsOf, WordParts } from "../card/SentenceCard";
 import { errorName } from "../card/speak";
@@ -16,8 +18,8 @@ export interface StoryScreenProps {
   curriculum: Curriculum;
   need: ContentHandle["need"];
   loadFailed: boolean;
-  /** Where the back link goes, and what it says. */
-  back: { href: string; label: string };
+  /** Where Back goes: where the learner came from. */
+  back: Back;
   /** Speed of the sound, from the audio speed setting. */
   speed?: 1 | 0.75 | undefined;
   player?: AudioPlayer | undefined;
@@ -42,11 +44,7 @@ export function StoryScreen(props: StoryScreenProps) {
   const sentences = sentencesOf(curriculum.order, ladderId).flatMap(
     (s) => curriculum.sentences.get(s.id) ?? [],
   );
-  const backLink = (
-    <a class="story-back" href={props.back.href}>
-      ← {props.back.label}
-    </a>
-  );
+  const backLink = <BackLink back={props.back} />;
   if (!ready || sentences.length === 0) {
     return (
       <div class="story">

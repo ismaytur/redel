@@ -55,7 +55,7 @@ const show = (
       curriculum={content}
       need={(_units, then) => then?.(content)}
       loadFailed={false}
-      back={{ href: "#/today", label: "Today" }}
+      back={{ href: "#/today", label: "Learn" }}
       player={player}
       audioUrl={options.audioUrl}
     />,
@@ -231,7 +231,7 @@ describe("the story page in the app", () => {
       location.hash = "#/story/u01-l02";
       dispatchEvent(new HashChangeEvent("hashchange"));
     });
-    expect(screen.getByRole("link", { name: "← Progress" }).getAttribute("href")).toBe(
+    expect(screen.getByRole("link", { name: "Back to Progress" }).getAttribute("href")).toBe(
       "#/progress",
     );
     expect(screen.getByRole("link", { name: "Progress" }).getAttribute("aria-current")).toBe(

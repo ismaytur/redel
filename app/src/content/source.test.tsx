@@ -54,7 +54,7 @@ describe("content loaded a unit at a time", () => {
     expect(loaders[1]).not.toHaveBeenCalled();
     await source.load([]);
     fireEvent.click(screen.getByRole("button", { name: "Start" }));
-    expect(await screen.findByText("2 cards left")).toBeTruthy();
+    expect(await screen.findByText("Card 1 of 2")).toBeTruthy();
     expect(loaders[1]).toHaveBeenCalledOnce();
     expect(loaders[2]).toHaveBeenCalledOnce();
   });
@@ -91,7 +91,7 @@ describe("content loaded a unit at a time", () => {
     expect(await screen.findByText(/could not be loaded/)).toBeTruthy();
     location.hash = "#/today";
     fireEvent.click(await screen.findByRole("button", { name: "Start" }));
-    expect(await screen.findByText("2 cards left")).toBeTruthy();
+    expect(await screen.findByText("Card 1 of 2")).toBeTruthy();
     expect(screen.queryByText(/could not be loaded/)).toBeNull();
   });
 

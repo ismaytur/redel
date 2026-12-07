@@ -84,14 +84,6 @@
   text-anchor: middle;
 }
 
-.help-back {
-  display: inline-flex;
-  align-items: center;
-  align-self: flex-start;
-  min-height: var(--touch);
-  color: var(--accent);
-}
-
 .help .help-contents {
   list-style: none;
   padding: 0;
