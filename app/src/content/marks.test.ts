@@ -81,7 +81,7 @@ describe("the new words of a sentence, from the course order", () => {
   });
 
   it("finds a label common later in the course by the pattern's own ladder", () => {
-    const at = (id: string, make: () => Sentence) => {
+    const at = <T>(id: string, make: () => T): T => {
       ladder = id;
       return make();
     };
