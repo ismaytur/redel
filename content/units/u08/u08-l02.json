@@ -1576,31 +1576,22 @@
     },
     {
       "id": "u08-l02-s22",
-      "et": "Bussi väljumine on kümne minuti jooksul.",
-      "en": "The bus departs within ten minutes.",
+      "et": "Tartusse on tunni jooksul kaks väljumist.",
+      "en": "There are two departures to Tartu within an hour.",
       "words": [
         {
-          "text": "Bussi",
-          "base": "buss",
+          "text": "Tartusse",
+          "base": "Tartu",
+          "name": true,
           "parts": [
             {
-              "text": "Bussi",
-              "meaning": "bus",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "väljumine",
-          "base": "väljumine",
-          "parts": [
-            {
-              "text": "välju",
-              "meaning": "depart"
+              "text": "Tartu",
+              "meaning": "Tartu"
             },
             {
-              "text": "mine",
-              "meaning": "-ing (the act)"
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
             }
           ]
         },
@@ -1617,23 +1608,12 @@
           ]
         },
         {
-          "text": "kümne",
-          "base": "kümme",
+          "text": "tunni",
+          "base": "tund",
           "parts": [
             {
-              "text": "kümne",
-              "meaning": "ten",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "minuti",
-          "base": "minut",
-          "parts": [
-            {
-              "text": "minuti",
-              "meaning": "minute",
+              "text": "tunni",
+              "meaning": "hour",
               "label": ["gen"]
             }
           ]
@@ -1647,9 +1627,34 @@
               "meaning": "within"
             }
           ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "väljumist",
+          "base": "väljumine",
+          "parts": [
+            {
+              "text": "väljumis",
+              "meaning": "departure"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "numbers", "mine-noun", "time-phrases"]
+      "patterns": ["olema", "case-motion", "numbers", "part-number", "mine-noun", "time-phrases"]
     },
     {
       "id": "u08-l02-s23",

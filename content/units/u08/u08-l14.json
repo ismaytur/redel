@@ -1863,8 +1863,8 @@
     },
     {
       "id": "u08-l14-s20",
-      "et": "Minu vend sukeldub sügavasse vette, mina suplen kaldal.",
-      "en": "My brother dives into the deep water, I bathe by the shore.",
+      "et": "Minu vend sukeldub sügavasse vette, mina suplen kalda lähedal.",
+      "en": "My brother dives into the deep water, I bathe near the shore.",
       "words": [
         {
           "text": "Minu",
@@ -1958,17 +1958,23 @@
           ]
         },
         {
-          "text": "kaldal",
+          "text": "kalda",
           "base": "kallas",
           "parts": [
             {
               "text": "kalda",
-              "meaning": "shore"
-            },
+              "meaning": "shore",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lähedal",
+          "base": "lähedal",
+          "parts": [
             {
-              "text": "l",
-              "meaning": "on, by",
-              "label": ["ad"]
+              "text": "lähedal",
+              "meaning": "near"
             }
           ]
         }
@@ -1977,8 +1983,8 @@
         "pronouns",
         "genitive-pron",
         "present",
-        "case-where",
         "case-motion",
+        "postpositions",
         "short-illative"
       ]
     },

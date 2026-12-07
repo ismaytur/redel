@@ -1829,15 +1829,35 @@
     },
     {
       "id": "u07-l09-s22",
-      "et": "Silmad on punased ja paistes.",
-      "en": "My eyes are red and swollen.",
+      "et": "Nägu ja silmad on punased ja paistes.",
+      "en": "My face and eyes are red and swollen.",
       "words": [
         {
-          "text": "Silmad",
+          "text": "Nägu",
+          "base": "nägu",
+          "parts": [
+            {
+              "text": "Nägu",
+              "meaning": "face"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "silmad",
           "base": "silm",
           "parts": [
             {
-              "text": "Silma",
+              "text": "silma",
               "meaning": "eye"
             },
             {
