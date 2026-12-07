@@ -17,6 +17,15 @@ describe("app shell", () => {
     expect(links).toEqual(["Today", "Patterns", "Progress"]);
   });
 
+  it("every navigation link opens a screen that shows its own heading", () => {
+    for (const s of SCREENS) {
+      location.hash = `#/${s.id}`;
+      render(<App />);
+      expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(s.label);
+      cleanup();
+    }
+  });
+
   it("opens on Today and marks it as the current tab", () => {
     render(<App />);
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Today");

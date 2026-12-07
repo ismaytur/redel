@@ -59,8 +59,8 @@ content to B1 ships inside it.
 - The citizenship (constitution) exam, and anything past B1.
 - **The exam lab, for now:** exam-format reading and listening tasks, the Harno sample made
   interactive, mock papers, the writing and speaking labs, the full mock exam. Kept on the board
-  (epic "Exam lab") for later, so the bottom navigation has no Exam tab. Until then, exam practice uses the Harno sample in
-  `exam-materials/harno/` and Claude sessions.
+  (epic "Exam lab") for later, so the bottom navigation has no Exam tab. Until then, exam
+  practice uses the Harno sample in `exam-materials/harno/` and Claude sessions.
 
 ## Build order
 1. Foundation: the repository, tools, checks; the content format and its check; the audio pipeline.
