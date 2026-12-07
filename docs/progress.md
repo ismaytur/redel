@@ -112,5 +112,13 @@ local one and pushes the merge; the app then saves it (saving merges it into wha
 remote copy that cannot be read, or a merge that would not load back, is never pushed: sync stops
 with an error.
 
-**Export and import.** Export writes the document as a JSON file. Import reads one (migrating it
-if old) and merges it into the current progress, so an import never loses anything.
+**Export and import.** Export writes the document as a JSON file, `redel-progress-YYYY-MM-DD.json`
+(the local date). On iPhone and iPad it opens the share sheet (Save to Files); elsewhere it
+downloads. Import reads one (migrating it if old) and merges it into the current progress, so an
+import never loses anything; it is a function (`importProgress`) with no button in the app yet.
+
+**Backup reminder** (`app/src/backup/`). When there is something to lose (a schedule or a flag)
+and 14 days have passed since the last export or dismissal, or with neither since the first day
+studied, Today shows "Back up your progress." with Export and Not now. Closing the share sheet
+without saving does not count as an export. The two dates are kept on the device
+(`redel.backup` in localStorage), not in the progress document.

@@ -10,6 +10,9 @@ progress as component state) and `app/src/content/` (the bundled content). The c
 Before a session it shows the **streak**, today's counts (reviews, new sentences, minutes; all
 devices added up), what the session holds ("12 to review, 15 new") and **Start**.
 A link to Settings sits at the top; Settings is not in the bottom navigation.
+Under the plan, when they apply: the backup reminder (`docs/progress.md`), the offline download's
+count and the install offer (`docs/offline.md`). While a new version installs, Start says
+"Updating…" (`docs/offline.md`).
 
 - **Streak** (`progress/streak.ts`): days in a row, up to today, with at least one card answered on
   any device. A day not yet studied does not break it until it is over: it counts from yesterday.

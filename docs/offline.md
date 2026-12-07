@@ -1,7 +1,8 @@
 # Install and offline
 
-Redel installs to the home screen and works without a connection after one visit. The code:
-`app/src/pwa/` (the worker and the two prompts), `app/plugins/` (the build's side).
+Redel installs to the home screen. One visit saves the whole course, so afterwards every sentence
+reads and plays without a connection. The code: `app/src/pwa/` (the worker, the update and the
+download), `app/plugins/` (the build's side).
 
 ## Installing
 
@@ -9,7 +10,7 @@ Redel installs to the home screen and works without a connection after one visit
   own prompt.
 - **iPhone and iPad**: the browser cannot be asked to install, so Today says the steps: Share, then
   Add to Home Screen. The home-screen app may keep its own progress, apart from Safari's: install
-  before starting, or move progress with Export and Import in Settings.
+  before starting.
 - Not now hides the offer for good (`redel.install-dismissed` in localStorage). It is never shown
   in the installed app or during a session.
 
@@ -23,30 +24,47 @@ The build makes a small index (the sentences' order and the patterns) and one ch
 (`app/plugins/content.ts`). Today's screen needs only the index; Start loads the day's units;
 Patterns and Progress load all of them.
 
+## The files of a build
+
+| In `app/dist/` | Name | Changes |
+| --- | --- | --- |
+| `index.html`, `manifest.webmanifest`, `icons/*` | fixed | in place |
+| `sw.js` | fixed | in place, whenever anything in the build or the audio list does |
+| `assets/*` (the app's code, CSS, one chunk per unit) | content hash in the name | never; new content is a new name |
+| `audio/*.mp3` | hash of voice, speed and text | never; a new sound is a new name |
+
+There is no separate version file: **the version is inside `sw.js`**, with the offline manifest
+(the list of the build's files and of every sentence's audio, made from the content at build time).
+So `sw.js` must never be served from a cache, and `assets/*` and `audio/*` may be cached for good.
+
 ## The service worker
 
-Hand-written (`app/src/pwa/worker.ts`), built into `sw.js` after the app with the list of the
-build's files and a version made from their contents. It exists only in a build: `./redel dev` and
-the tests have none.
+Hand-written (`app/src/pwa/worker.ts`), built into `sw.js` after the app. It exists only in a
+build: `./redel dev` and the tests have none.
 
 | Request | Answer |
 | --- | --- |
 | The page and the build's files (every unit, icons, manifest) | The copy stored at install |
-| `audio/*.mp3` | Stored the first time it is played, then the copy |
-| Anything else, the sync endpoint included | Not touched |
+| `audio/*.mp3` | The stored copy; one not downloaded yet is fetched and stored |
+| Anything else | Not touched |
 
-- Only a plain 200 that was not redirected is stored, and for audio only an audio type, so a login
-  page is never kept as a file.
+- Only a plain 200 that was not redirected is stored, and for audio only an audio type.
 - Safari asks for media in byte ranges; the worker cuts the range from the stored file.
-- Audio is kept across versions (a file's name changes when its sound does).
-- A sentence's audio plays offline only if it has been played once before.
 
-**Updates.** A new build installs beside the running one and waits. The app shows "A new version
-is ready" with an Update button, which switches and reloads. It looks for a new build at each
-start and each time the app comes back to the screen.
+**Downloading the course.** The build's files, units included, are stored at install. The audio
+(about 50 MB) follows in the background: the page asks on opening, on coming back to the screen and
+when the connection returns, and the worker fetches what it lacks, four files at once, a hundred a
+request, until none is left. What is stored is the record of how far it got, so closing the app or
+losing the connection only pauses it. Today shows a quiet line with the count meanwhile ("paused"
+when nothing could be saved), and nothing once all is there. It never holds up study.
 
-**Behind a login.** The page itself comes from the stored copy, so an expired host login does not
-show a login screen on opening; whatever talks to the server has to handle that itself.
+**Updates apply by themselves.** The app looks for a new build when it opens and each time it comes
+back to the screen. A new one installs beside the running one (copying the unchanged `assets/*`
+from the old cache), and the app switches to it and reloads as soon as no session or summary is on
+screen. While one is installing, Start says "Updating…", for at most 10 seconds
+(`UPDATE_WAIT_MS`); a learner who starts after that studies on the old version, and the switch
+waits for the session to end. On switching, the old version's files and the audio no sentence uses
+are removed, and only the new audio downloads.
 
 ## What iOS keeps
 
@@ -63,4 +81,6 @@ storage pressure a whole origin can still be evicted; the installed app asks for
 ./redel preview
 ```
 
-Open the address once, stop the server, reload: the app still works.
+Open the address once and wait for the download line to go, stop the server, reload: the app
+still works and every sentence plays. Build again with a change and reopen: the new version shows
+without a tap.
