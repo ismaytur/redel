@@ -1,0 +1,14 @@
+# Cloudflare Pages reads this; copied into the build by plugins/hosting.ts.
+# Ask search engines not to list the site.
+/*
+  X-Robots-Tag: noindex
+
+# The worker holds the version: never stored by a browser or the CDN.
+/sw.js
+  Cache-Control: no-store
+
+# A changed file gets a new name (audio: a hash of voice, speed and text).
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/audio/*
+  Cache-Control: public, max-age=31536000, immutable
