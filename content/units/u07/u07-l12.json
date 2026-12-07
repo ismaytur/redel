@@ -1,0 +1,2208 @@
+{
+  "id": "u07-l12",
+  "sentences": [
+    {
+      "id": "u07-l12-s01",
+      "et": "Meie linnas on uued terviserajad.",
+      "en": "There are new fitness trails in our town.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "uued",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "terviserajad",
+          "base": "terviserada",
+          "parts": [
+            {
+              "text": "tervise",
+              "meaning": "health's"
+            },
+            {
+              "text": "raja",
+              "meaning": "trail"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "existential", "plural"]
+    },
+    {
+      "id": "u07-l12-s02",
+      "et": "Terviserajal jooksevad ja jalutavad inimesed.",
+      "en": "People run and walk on the fitness trail.",
+      "words": [
+        {
+          "text": "Terviserajal",
+          "base": "terviserada",
+          "parts": [
+            {
+              "text": "Tervise",
+              "meaning": "health's"
+            },
+            {
+              "text": "raja",
+              "meaning": "trail"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "jooksevad",
+          "base": "jooksma",
+          "parts": [
+            {
+              "text": "jookse",
+              "meaning": "run"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jalutavad",
+          "base": "jalutama",
+          "parts": [
+            {
+              "text": "jaluta",
+              "meaning": "walk"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural"]
+    },
+    {
+      "id": "u07-l12-s03",
+      "et": "Kuidas alustada tervisejooksu? Alusta aeglaselt!",
+      "en": "How to start jogging? Start slowly!",
+      "words": [
+        {
+          "text": "Kuidas",
+          "base": "kuidas",
+          "parts": [
+            {
+              "text": "Kuidas",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "alustada",
+          "base": "alustama",
+          "parts": [
+            {
+              "text": "alusta",
+              "meaning": "start"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "tervisejooksu",
+          "base": "tervisejooks",
+          "parts": [
+            {
+              "text": "tervisejooksu",
+              "meaning": "jogging (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Alusta",
+          "base": "alustama",
+          "parts": [
+            {
+              "text": "Alusta",
+              "meaning": "start (!)",
+              "label": ["2sg", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "aeglaselt",
+          "base": "aeglaselt",
+          "parts": [
+            {
+              "text": "aeglaselt",
+              "meaning": "slowly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["part-object", "da-inf", "adverbs", "imperative"]
+    },
+    {
+      "id": "u07-l12-s04",
+      "et": "Tervisejooks terviserajal on kasulik südamele ja kopsudele.",
+      "en": "Jogging on a fitness trail is good for the heart and lungs.",
+      "words": [
+        {
+          "text": "Tervisejooks",
+          "base": "tervisejooks",
+          "parts": [
+            {
+              "text": "Tervise",
+              "meaning": "health's"
+            },
+            {
+              "text": "jooks",
+              "meaning": "run"
+            }
+          ],
+          "note": "tervisejooks = jogging"
+        },
+        {
+          "text": "terviserajal",
+          "base": "terviserada",
+          "parts": [
+            {
+              "text": "tervise",
+              "meaning": "health's"
+            },
+            {
+              "text": "raja",
+              "meaning": "trail"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kasulik",
+          "base": "kasulik",
+          "parts": [
+            {
+              "text": "kasulik",
+              "meaning": "useful, good for you"
+            }
+          ]
+        },
+        {
+          "text": "südamele",
+          "base": "süda",
+          "parts": [
+            {
+              "text": "südame",
+              "meaning": "heart"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kopsudele",
+          "base": "kops",
+          "parts": [
+            {
+              "text": "kopsu",
+              "meaning": "lung"
+            },
+            {
+              "text": "dele",
+              "meaning": "to, for (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "case-motion", "plural-cases"]
+    },
+    {
+      "id": "u07-l12-s05",
+      "et": "Hea jooksja teeb enne jooksmist soojenduse.",
+      "en": "A good runner warms up before running.",
+      "words": [
+        {
+          "text": "Hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "Hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "jooksja",
+          "base": "jooksja",
+          "parts": [
+            {
+              "text": "jooks",
+              "meaning": "run"
+            },
+            {
+              "text": "ja",
+              "meaning": "-er (one who does)"
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "enne",
+          "base": "enne",
+          "parts": [
+            {
+              "text": "enne",
+              "meaning": "before"
+            }
+          ]
+        },
+        {
+          "text": "jooksmist",
+          "base": "jooksmine",
+          "parts": [
+            {
+              "text": "jooks",
+              "meaning": "run"
+            },
+            {
+              "text": "mis",
+              "meaning": "-ing"
+            },
+            {
+              "text": "t",
+              "meaning": "(after enne)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "soojenduse",
+          "base": "soojendus",
+          "parts": [
+            {
+              "text": "soojenduse",
+              "meaning": "warm-up (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "enne-parast", "mine-noun", "total-object"]
+    },
+    {
+      "id": "u07-l12-s06",
+      "et": "Liisa on hea jooksja ja alati heas vormis.",
+      "en": "Liisa is a good runner and always in good shape.",
+      "words": [
+        {
+          "text": "Liisa",
+          "base": "Liisa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisa",
+              "meaning": "Liisa"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "jooksja",
+          "base": "jooksja",
+          "parts": [
+            {
+              "text": "jooks",
+              "meaning": "run"
+            },
+            {
+              "text": "ja",
+              "meaning": "-er (one who does)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "heas",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vormis",
+          "base": "vorm",
+          "parts": [
+            {
+              "text": "vormi",
+              "meaning": "shape"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u07-l12-s07",
+      "et": "Soojendus kestab tavaliselt kümme minutit.",
+      "en": "The warm-up usually lasts ten minutes.",
+      "words": [
+        {
+          "text": "Soojendus",
+          "base": "soojendus",
+          "parts": [
+            {
+              "text": "Soojendus",
+              "meaning": "warm-up"
+            }
+          ]
+        },
+        {
+          "text": "kestab",
+          "base": "kestma",
+          "parts": [
+            {
+              "text": "kesta",
+              "meaning": "last"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tavaliselt",
+          "base": "tavaliselt",
+          "parts": [
+            {
+              "text": "tavaliselt",
+              "meaning": "usually"
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "minutit",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number", "adverbs"]
+    },
+    {
+      "id": "u07-l12-s08",
+      "et": "Pärast soojendust venitan ma lihaseid.",
+      "en": "After the warm-up I stretch my muscles.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "soojendust",
+          "base": "soojendus",
+          "parts": [
+            {
+              "text": "soojendus",
+              "meaning": "warm-up"
+            },
+            {
+              "text": "t",
+              "meaning": "(after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "venitan",
+          "base": "venitama",
+          "parts": [
+            {
+              "text": "venita",
+              "meaning": "stretch"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lihaseid",
+          "base": "lihas",
+          "parts": [
+            {
+              "text": "lihase",
+              "meaning": "muscle"
+            },
+            {
+              "text": "id",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "plural", "enne-parast", "part-plural"]
+    },
+    {
+      "id": "u07-l12-s09",
+      "et": "Pärast treeningut tuleb lihaseid venitada.",
+      "en": "After training you should stretch your muscles.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "treeningut",
+          "base": "treening",
+          "parts": [
+            {
+              "text": "treeningu",
+              "meaning": "training"
+            },
+            {
+              "text": "t",
+              "meaning": "(after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "lihaseid",
+          "base": "lihas",
+          "parts": [
+            {
+              "text": "lihase",
+              "meaning": "muscle"
+            },
+            {
+              "text": "id",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "venitada",
+          "base": "venitama",
+          "parts": [
+            {
+              "text": "venita",
+              "meaning": "stretch"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "plural", "enne-parast", "part-plural", "tuleb"]
+    },
+    {
+      "id": "u07-l12-s10",
+      "et": "Treener ütles: venita jalgu ja selga!",
+      "en": "The coach said: stretch your legs and back!",
+      "words": [
+        {
+          "text": "Treener",
+          "base": "treener",
+          "parts": [
+            {
+              "text": "Treener",
+              "meaning": "coach"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "venita",
+          "base": "venitama",
+          "parts": [
+            {
+              "text": "venita",
+              "meaning": "stretch (!)",
+              "label": ["2sg", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "jalgu",
+          "base": "jalg",
+          "parts": [
+            {
+              "text": "jalg",
+              "meaning": "leg"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "selga",
+          "base": "selg",
+          "parts": [
+            {
+              "text": "selga",
+              "meaning": "back (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "part-object", "plural", "part-plural", "past", "imperative"]
+    },
+    {
+      "id": "u07-l12-s11",
+      "et": "Treener mõõdab pärast treeningut mu pulssi.",
+      "en": "After training the coach takes my pulse.",
+      "words": [
+        {
+          "text": "Treener",
+          "base": "treener",
+          "parts": [
+            {
+              "text": "Treener",
+              "meaning": "coach"
+            }
+          ]
+        },
+        {
+          "text": "mõõdab",
+          "base": "mõõtma",
+          "parts": [
+            {
+              "text": "mõõda",
+              "meaning": "measure, try on"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "treeningut",
+          "base": "treening",
+          "parts": [
+            {
+              "text": "treeningu",
+              "meaning": "training"
+            },
+            {
+              "text": "t",
+              "meaning": "(after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pulssi",
+          "base": "pulss",
+          "parts": [
+            {
+              "text": "pulssi",
+              "meaning": "pulse (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "part-object", "enne-parast"]
+    },
+    {
+      "id": "u07-l12-s12",
+      "et": "Jooksmise ajal on pulss kiire ja ma higistan.",
+      "en": "While running my pulse is fast and I sweat.",
+      "words": [
+        {
+          "text": "Jooksmise",
+          "base": "jooksmine",
+          "parts": [
+            {
+              "text": "Jooksmise",
+              "meaning": "running's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pulss",
+          "base": "pulss",
+          "parts": [
+            {
+              "text": "pulss",
+              "meaning": "pulse"
+            }
+          ]
+        },
+        {
+          "text": "kiire",
+          "base": "kiire",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast, busy"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "higistan",
+          "base": "higistama",
+          "parts": [
+            {
+              "text": "higista",
+              "meaning": "sweat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "case-where", "mine-noun"]
+    },
+    {
+      "id": "u07-l12-s13",
+      "et": "Saunas higistan ma alati palju.",
+      "en": "In the sauna I always sweat a lot.",
+      "words": [
+        {
+          "text": "Saunas",
+          "base": "saun",
+          "parts": [
+            {
+              "text": "Sauna",
+              "meaning": "sauna"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "higistan",
+          "base": "higistama",
+          "parts": [
+            {
+              "text": "higista",
+              "meaning": "sweat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where"]
+    },
+    {
+      "id": "u07-l12-s14",
+      "et": "Kui ma higistan, joon ma palju vett.",
+      "en": "When I sweat, I drink a lot of water.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "higistan",
+          "base": "higistama",
+          "parts": [
+            {
+              "text": "higista",
+              "meaning": "sweat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "joon",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-amount"]
+    },
+    {
+      "id": "u07-l12-s15",
+      "et": "Treener teeb meiega kaks treeningut nädalas.",
+      "en": "The coach gives us two training sessions a week.",
+      "words": [
+        {
+          "text": "Treener",
+          "base": "treener",
+          "parts": [
+            {
+              "text": "Treener",
+              "meaning": "coach"
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "meiega",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "us"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["pl", "kom"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "treeningut",
+          "base": "treening",
+          "parts": [
+            {
+              "text": "treeningu",
+              "meaning": "training session"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "nädalas",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "nädalas = a week (literally: in a week)"
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "part-number", "ga", "pron-cases"]
+    },
+    {
+      "id": "u07-l12-s16",
+      "et": "Kepikõnd sobib ka vanadele inimestele.",
+      "en": "Nordic walking suits older people too.",
+      "words": [
+        {
+          "text": "Kepikõnd",
+          "base": "kepikõnd",
+          "parts": [
+            {
+              "text": "Kepi",
+              "meaning": "stick's"
+            },
+            {
+              "text": "kõnd",
+              "meaning": "walk"
+            }
+          ],
+          "note": "kepikõnd = Nordic walking"
+        },
+        {
+          "text": "sobib",
+          "base": "sobima",
+          "parts": [
+            {
+              "text": "sobi",
+              "meaning": "suit, fit"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "vanadele",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            },
+            {
+              "text": "dele",
+              "meaning": "to, for (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "inimestele",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "tele",
+              "meaning": "to, for (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "plural-cases"]
+    },
+    {
+      "id": "u07-l12-s17",
+      "et": "Vanaema käib igal hommikul kepikõnnil.",
+      "en": "Grandmother goes Nordic walking every morning.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "käib",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kepikõnnil",
+          "base": "kepikõnd",
+          "parts": [
+            {
+              "text": "kepi",
+              "meaning": "stick's"
+            },
+            {
+              "text": "kõnni",
+              "meaning": "walk"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where", "time-l"]
+    },
+    {
+      "id": "u07-l12-s18",
+      "et": "Kepikõnd on lihtsam kui jooksmine.",
+      "en": "Nordic walking is easier than running.",
+      "words": [
+        {
+          "text": "Kepikõnd",
+          "base": "kepikõnd",
+          "parts": [
+            {
+              "text": "Kepi",
+              "meaning": "stick's"
+            },
+            {
+              "text": "kõnd",
+              "meaning": "walk"
+            }
+          ],
+          "note": "kepikõnd = Nordic walking"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lihtsam",
+          "base": "lihtsam",
+          "parts": [
+            {
+              "text": "lihtsa",
+              "meaning": "easy"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "than"
+            }
+          ]
+        },
+        {
+          "text": "jooksmine",
+          "base": "jooksmine",
+          "parts": [
+            {
+              "text": "jooks",
+              "meaning": "run"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mine-noun", "comparison"]
+    },
+    {
+      "id": "u07-l12-s19",
+      "et": "Pärast haigust ei ole ma veel heas vormis.",
+      "en": "After the illness I'm not in good shape yet.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "haigust",
+          "base": "haigus",
+          "parts": [
+            {
+              "text": "haigus",
+              "meaning": "illness"
+            },
+            {
+              "text": "t",
+              "meaning": "(after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "heas",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vormis",
+          "base": "vorm",
+          "parts": [
+            {
+              "text": "vormi",
+              "meaning": "shape"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "ei-ole", "case-where", "enne-parast"]
+    },
+    {
+      "id": "u07-l12-s20",
+      "et": "Ma tahan olla heas vormis, ma jälgin oma kaalu.",
+      "en": "I want to be in good shape, I watch my weight.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "olla",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "olla",
+              "meaning": "to be",
+              "label": ["da"],
+              "note": "irregular: the da-form of olema"
+            }
+          ]
+        },
+        {
+          "text": "heas",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vormis",
+          "base": "vorm",
+          "parts": [
+            {
+              "text": "vormi",
+              "meaning": "shape"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "jälgin",
+          "base": "jälgima",
+          "parts": [
+            {
+              "text": "jälgi",
+              "meaning": "watch, follow"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "kaalu",
+          "base": "kaal",
+          "parts": [
+            {
+              "text": "kaalu",
+              "meaning": "weight (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "case-where", "part-object", "oma", "da-inf"]
+    },
+    {
+      "id": "u07-l12-s21",
+      "et": "Šokolaadis on palju kaloreid ja rasva.",
+      "en": "Chocolate has a lot of calories and fat.",
+      "words": [
+        {
+          "text": "Šokolaadis",
+          "base": "šokolaad",
+          "parts": [
+            {
+              "text": "Šokolaadi",
+              "meaning": "chocolate"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "kaloreid",
+          "base": "kalor",
+          "parts": [
+            {
+              "text": "kalore",
+              "meaning": "calorie"
+            },
+            {
+              "text": "id",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rasva",
+          "base": "rasv",
+          "parts": [
+            {
+              "text": "rasva",
+              "meaning": "fat (some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "existential",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u07-l12-s22",
+      "et": "Mu õde on dieedil, ta sööb vähe rasva.",
+      "en": "My sister is on a diet, she eats little fat.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "dieedil",
+          "base": "dieet",
+          "parts": [
+            {
+              "text": "dieedi",
+              "meaning": "diet"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "sööb",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vähe",
+          "base": "vähe",
+          "parts": [
+            {
+              "text": "vähe",
+              "meaning": "little, few"
+            }
+          ]
+        },
+        {
+          "text": "rasva",
+          "base": "rasv",
+          "parts": [
+            {
+              "text": "rasva",
+              "meaning": "fat (some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron", "present", "case-where", "part-amount"]
+    },
+    {
+      "id": "u07-l12-s23",
+      "et": "Dieet ei ole alati tervislik.",
+      "en": "A diet isn't always healthy.",
+      "words": [
+        {
+          "text": "Dieet",
+          "base": "dieet",
+          "parts": [
+            {
+              "text": "Dieet",
+              "meaning": "diet"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "tervislik",
+          "base": "tervislik",
+          "parts": [
+            {
+              "text": "tervis",
+              "meaning": "health"
+            },
+            {
+              "text": "lik",
+              "meaning": "-y, -ful"
+            }
+          ],
+          "note": "tervislik = healthy"
+        }
+      ],
+      "patterns": ["ei-ole"]
+    },
+    {
+      "id": "u07-l12-s24",
+      "et": "Liiga palju rasva ja kaloreid on tervisele kahjulik.",
+      "en": "Too much fat and too many calories are harmful to your health.",
+      "words": [
+        {
+          "text": "Liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "Liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "rasva",
+          "base": "rasv",
+          "parts": [
+            {
+              "text": "rasva",
+              "meaning": "fat (some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kaloreid",
+          "base": "kalor",
+          "parts": [
+            {
+              "text": "kalore",
+              "meaning": "calorie"
+            },
+            {
+              "text": "id",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tervisele",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervise",
+              "meaning": "health"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kahjulik",
+          "base": "kahjulik",
+          "parts": [
+            {
+              "text": "kahju",
+              "meaning": "harm"
+            },
+            {
+              "text": "lik",
+              "meaning": "-ful"
+            }
+          ],
+          "note": "kahjulik = harmful"
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "plural", "part-plural", "part-amount"]
+    },
+    {
+      "id": "u07-l12-s25",
+      "et": "Kui sa tahad kaalust alla võtta, söö vähem kaloreid.",
+      "en": "If you want to lose weight, eat fewer calories.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tahad",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaalust",
+          "base": "kaal",
+          "parts": [
+            {
+              "text": "kaalu",
+              "meaning": "weight"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "alla",
+          "base": "alla",
+          "parts": [
+            {
+              "text": "alla",
+              "meaning": "down"
+            }
+          ]
+        },
+        {
+          "text": "võtta",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võtt",
+              "meaning": "take"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "söö",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "vähem",
+          "base": "vähem",
+          "parts": [
+            {
+              "text": "vähem",
+              "meaning": "less"
+            }
+          ]
+        },
+        {
+          "text": "kaloreid",
+          "base": "kalor",
+          "parts": [
+            {
+              "text": "kalore",
+              "meaning": "calorie"
+            },
+            {
+              "text": "id",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-motion",
+        "plural",
+        "da-inf",
+        "part-plural",
+        "part-amount",
+        "imperative"
+      ]
+    }
+  ]
+}
