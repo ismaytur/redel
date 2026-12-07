@@ -30,3 +30,11 @@ def voice_for(sentence_id: str) -> str:
 
 def sentence_clip(sentence: dict[str, Any]) -> Clip:
     return Clip(text=sentence["et"], voice=voice_for(sentence["id"]))
+
+
+def sound_clips(pair: dict[str, Any]) -> list[tuple[dict[str, Any], Clip]]:
+    """A pair's words in its one voice, so only the sound differs; a phrase is spoken whole."""
+    return [
+        (item, Clip(text=item.get("phrase", item)["et"], voice=pair["voice"]))
+        for item in pair["items"]
+    ]

@@ -43,12 +43,19 @@ class Unit:
 
 
 @dataclass
+class SoundsData:
+    path: Path
+    data: dict[str, Any]
+
+
+@dataclass
 class Content:
     root: Path
     patterns_path: Path
     patterns: list[dict[str, Any]]
     units: list[Unit]
     problems: list[Problem]
+    sounds: SoundsData | None = None
 
     def name(self, path: Path) -> str:
         """A path as errors show it: relative to the folder above the content folder."""
@@ -109,6 +116,11 @@ def load(root: Path) -> Content:
         content.problems.append(
             Problem(content.name(patterns_path), "", "", "is missing", "layout")
         )
+
+    sounds_path = root / "sounds.json"
+    if sounds_path.exists():
+        data = _read(sounds_path, "sounds", validators, content)
+        content.sounds = SoundsData(sounds_path, data) if data else None
 
     for unit_dir in sorted(p for p in (root / "units").glob("*") if p.is_dir()):
         unit_path = unit_dir / "unit.json"

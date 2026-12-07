@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { contentJsonSchemas } from "./json-schema";
-import { LadderFile, PatternsFile, UnitFile } from "./schema";
+import { LadderFile, PatternsFile, SoundsFile, UnitFile } from "./schema";
 
 const glob = (files: Record<string, unknown>) => Object.entries(files);
 
@@ -19,6 +19,7 @@ const content = import.meta.glob("../../../content/**/*.json", { eager: true, im
 function schemaFor(path: string) {
   if (path.endsWith("/patterns.json")) return PatternsFile;
   if (path.endsWith("/unit.json")) return UnitFile;
+  if (path.endsWith("/sounds.json")) return SoundsFile;
   return LadderFile;
 }
 
