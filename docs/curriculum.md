@@ -1,6 +1,6 @@
 # The curriculum map
 
-The plan for every sentence from zero to the B1 exam: 12 units, 142 ladders, 3,058 sentences,
+The plan for every sentence from zero to the B1 exam: 12 units, 144 ladders, 3,106 sentences,
 about 2,500 words and 95 grammar patterns in teaching order. Content is written from this map in
 four batches (units 1-3, 4-6, 7-9, 10-12) that can be written at the same time and still fit
 together, because each batch knows exactly what the units before it taught (sections 4, 5 and 7).
@@ -85,12 +85,12 @@ Topics are the handbook's B1 topic blocks (section 4.2).
 | 5 | Ostud ja teenused: shopping and services | Shopping and prices; services: shops, goods, prices, opening hours; phoning a service | R1, S2, L1 | 16 | 373 | 230 |
 | 6 | Toit: food and drink | Food and drink: places to eat, ordering, asking about a dish, recipes | S1, R3, L1 | 17 | 385 | 230 |
 | 7 | Tervis: health | Feeling and health: say you feel unwell, describe symptoms, see a doctor, healthy living | W2, R4, L4, S2 | 15 | 342 | 210 |
-| 8 | Reisimine: travel and transport | Travel, transport, sights; asking the way: plan trips, use transport, tell a travel story | S1, S2, L1, L2 | 15 | 342 | 220 |
-| 9 | Ilm ja loodus: weather and nature | Environment, places, nature, weather: seasons, forecasts, your region's nature | L1, R3, R4 | 14 | 318 | 210 |
+| 8 | Reisimine: travel and transport | Travel, transport, sights; asking the way: plan trips, use transport, tell a travel story | S1, S2, L1, L2 | 16 | 366 | 220 |
+| 9 | Ilm ja loodus: weather and nature | Environment, places, nature, weather: seasons, forecasts, your region's nature | L1, R3, R4 | 15 | 342 | 210 |
 | 10 | Kool ja keeled: education and languages | Education; culture and languages, learning languages: your schooling, courses, describing people | L3, S2, W2 | 8 | 158 | 200 |
 | 11 | Eesti ja ühiskond: Estonia and society | Culture; people in society: Estonian history, holidays, culture, news, organisations | R2, R3, L2 | 8 | 158 | 200 |
 | 12 | Plaanid ja kogemused: plans and experiences | The B1 general scale: describe experiences, events, dreams and goals, and give reasons for opinions and plans | W2, S1 | 8 | 156 | 160 |
-| | **Total** | | | **142** | **3,058** | **2,500** |
+| | **Total** | | | **144** | **3,106** | **2,500** |
 
 ## 3. How grammar is sequenced
 
@@ -548,7 +548,8 @@ introduction.
 | u08-l12 | Vanalinnas | Step ladder: sights in town (`raekoda, plats, linnus, kindlus, tuletorn, purskkaev, kuju, suveniir, turismiinfo`) | | 24 |
 | u08-l13 | Matkal | Step ladder: hiking and cycling (`matkarada, magamiskott, lõke, telkima, kompass, taskulamp, ratas, rattamatk, laenutama, kanuu, paat`) | | 24 |
 | u08-l14 | Laeval ja rannas | Step ladder: by boat and on the beach (`reisilaev, kajut, kapten, merehaige, laine, suplema, päevitama, sukelduma, sügav, kallas, vetelpäästja, ujumispüksid`) | | 24 |
-| u08-l15 | Minu reis (story) | A trip told in the past and the perfect | | 20 |
+| u08-l15 | Probleemid reisil | Step ladder: when things go wrong on a trip (`kaduma, varas, varastama, aku, mehaanik, saatkond`) | | 24 |
+| u08-l16 | Minu reis (story) | A trip told in the past and the perfect | | 20 |
 
 ### Unit 9. Ilm ja loodus: weather and nature
 
@@ -692,12 +693,12 @@ introduction.
 
 | Unit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 15 | 15 | 14 | 8 | 8 | 8 | 142 |
-| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 342 | 342 | 318 | 158 | 158 | 156 | 3,058 |
+| Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 15 | 16 | 15 | 8 | 8 | 8 | 144 |
+| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 342 | 366 | 342 | 158 | 158 | 156 | 3,106 |
 | New words | 200 | 210 | 210 | 220 | 230 | 230 | 210 | 220 | 210 | 200 | 200 | 160 | 2,500 |
 | Patterns | 22 | 11 | 11 | 11 | 9 | 5 | 4 | 5 | 2 | 5 | 5 | 5 | 95 |
 
-Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 1,002, 640; 10-12: 472, 560.
+Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 1,050, 640; 10-12: 472, 560.
 
 ## 7. Rules for the four content batches
 
