@@ -53,6 +53,16 @@
   overflow-wrap: anywhere;
 }
 
+/* A word and the punctuation after it stay on one line. */
+.story-word {
+  white-space: nowrap;
+}
+
+/* A short word keeps its 44px target; its text sits at the end, against its punctuation. */
+.story-text .word {
+  text-align: end;
+}
+
 /* The sentence playing: tinted, with a bar at its start so it does not rest on colour alone. */
 .story-sentence[aria-current="true"] {
   border-left: 3px solid var(--accent);
