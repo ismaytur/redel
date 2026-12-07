@@ -34,8 +34,8 @@ Redel works"). Like Settings, it is not in the bottom navigation, and Today stay
 
 It opens with its contents, then "Show the intro again", then the sections:
 
-- **The method**: ladders (with the ladder drawing), parts, patterns, the schedule, and the three
-  modes (with the modes drawing).
+- **The method**: ladders (with the ladder drawing), parts, patterns (with a link to Grammar at a
+  glance), the schedule, and the three modes (with the modes drawing).
 - **What the grades mean**, per mode, and what Again, Good and Easy do.
 - **Keyboard shortcuts**: the card's keys (`docs/card.md`) and the intro's. Shown on touch screens
   too, unlike the card's key hints.

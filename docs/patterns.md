@@ -12,14 +12,38 @@ counts under every pattern it is tagged with (`patterns` in the ladder file). **
 the sentence has reached Listen (`LISTEN_FROM_BOX`, `srs/rules.ts`): answered well on more than one
 day. `learned.ts` (`isLearned`, `summarisePatterns`) holds this.
 
+The list starts with a link to Grammar at a glance (below).
+
 ## A pattern's page
 
-`#/patterns/<id>`. The pattern's title, whether it is produced or recognised only, its explanation
-(`backticks` shown as code), its diagram if it names one (below), then every sentence that uses it
-in curriculum order, with how many are learned. Each sentence is a `SentenceRow`: the Estonian with
+`#/patterns/<id>`. The pattern's title, whether it is produced or recognised only, its rule
+(`backticks` shown as code), its diagram if it names one (below), its details (below), then the
+sentences that use it in curriculum order, with how many are learned. The first 20 show
+(`FIRST_SENTENCES`); "Show all *n* sentences" shows the rest, and opening another pattern starts at
+20 again. Each sentence is a `SentenceRow`: the Estonian with
 tappable words (a word opens its parts, the card's `WordParts`, so the display is the card's own),
 the English, a Play button when the sentence has audio, its notes, and a link to each pattern it
 uses. An unknown id says so and links back.
+
+## Details
+
+A pattern's longer explanation, `details` in its entry (`docs/content.md`), drawn by `Details.tsx`
+in order:
+
+- **Paragraphs**, with `backticks` as Estonian code.
+- **Tables**: a header row, then rows whose first cell is the row's label. A cell is English text,
+  one Estonian form, or forms read together (`ei ole`). A form's endings are marked: `linna-s` shows
+  `linna` and a bold `-s`. A wide table scrolls inside its box, never the page.
+- **Examples**: course sentences by id, each a `SentenceRow` (tap a word for its parts, Play).
+
+## Grammar at a glance
+
+`#/grammar`, linked from the Patterns list and from Help ("The method"). Every pattern in teaching
+order, unit by unit: each unit's heading ("Unit 1 · Mina ja minu pere · me and my family"), then
+its patterns, each a link with its title (and "recognise only" for R) and its one-line rule. It
+needs no unit loaded: the patterns and the unit titles are in the content index (`units`, from
+each `unit.json`). The grouping is `glanceUnits` (`glance.ts`): by the unit of the ladder that
+introduces a pattern, in the order of `summarisePatterns`. Patterns stays lit in the navigation.
 
 ## Diagrams
 
@@ -57,5 +81,5 @@ total), each a `SentenceRow`.
 
 ## Navigation
 
-`screens.ts` reads `#/patterns/<id>` with `patternIdFromHash`; `App` keeps the hash and scrolls to
-the top when it changes. The card's "New pattern" note already links to `#/patterns/<id>`.
+`screens.ts` reads `#/patterns/<id>` with `patternIdFromHash`, and `#/grammar` as its own screen;
+`App` keeps the hash and scrolls to the top when it changes. The card's "New pattern" note already links to `#/patterns/<id>`.

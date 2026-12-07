@@ -18,7 +18,8 @@ content/
 
 `patterns.json` and the `unit.json` files are the curriculum's checkable parts. They are written
 from `docs/curriculum.md` by `./redel content:curriculum` and the check refuses them if they drift
-from it: change the curriculum, then run that task. Don't edit them by hand.
+from it: change the curriculum, then run that task. Don't edit them by hand, except a pattern's
+`details`, which is written by hand in `patterns.json` and kept when the task rewrites the file.
 
 Ids are fixed once written: unit `u01`, ladder `u01-l01`, sentence `u01-l01-s01`. A sentence keeps
 its id when sentences around it change; a new sentence takes an unused number.
@@ -35,6 +36,38 @@ its id when sentences around it change; a new sentence takes an unused number.
 | `kind`        | `P` produced (can be asked in Recall) or `R` recognised only |
 | `ladder`      | The ladder that introduces it                               |
 | `diagram`     | Optional: `place-cases` or `clock` (`docs/patterns.md`)      |
+| `details`     | Optional, by hand: the longer explanation (below)            |
+
+**A pattern's `details`** is a list of blocks, shown in order under the rule on its page:
+
+```json
+[
+  { "text": "Put `-s` (in) or `-l` (on, at) on the genitive stem: `linna-s`." },
+  {
+    "table": {
+      "caption": "Where?",
+      "head": ["", "where?"],
+      "rows": [
+        ["in town", { "et": "linna-s", "base": "linn", "label": ["in"] }],
+        ["not", [{ "et": "ei", "base": "ei", "label": ["neg"] }, { "et": "ole", "base": "olema", "label": ["neg"] }]]
+      ]
+    }
+  },
+  { "examples": ["u01-l03-s02", "u01-l03-s06"] }
+]
+```
+
+- `text`: a paragraph; Estonian in `backticks`.
+- `table`: an optional `caption`, a `head` row and `rows`, each as long as the head; the first cell
+  of a row is its label. A cell is English text (Estonian in backticks), one **form**, or a list of
+  two or more forms read together. A form is `et` (a hyphen before each ending: `linna-s`,
+  `ela-si-n`; shown whole when it has none), `base` (its Vabamorf lemma), `label` (as a part's
+  labels, below; all of the form's grammar on the one form) and `name: true` for a proper name.
+- `examples`: sentence ids of the course, from the pattern's unit or before, tagged with the
+  pattern.
+
+Write details plainly, at the level of the pattern's unit: words from that unit or earlier, the
+course's own sentences as examples, a table where forms line up (endings, key forms, cases).
 
 **`unit.json`**: `id`, `title` (Estonian), `english`, `wordTarget` (new words), `length` (`min`
 and `max` words per sentence), `phrases` (the unit's fixed phrases), `anchors` (`field` and
@@ -171,6 +204,14 @@ What Vabamorf reads, which writers need to know:
   its unit's length band; a ladder more than 2 sentences off its target; a unit whose last ladder
   isn't its one story ladder; `patterns.json` or a unit file that differs from the curriculum.
 - **Audio**: a sentence with no audio file, or one not in `content/audio/`.
+- **Pattern details**: a table form Vabamorf doesn't know, whose base isn't one of its lemmas,
+  whose labels fit none of its readings (every marked label of the reading must be claimed), or
+  whose hyphens don't sit at Vabamorf's ending (a form with no hyphen claims no cut); a table
+  form whose base is an anchor of a later unit than the pattern's; a table row not as long as its
+  head; an example that isn't a sentence, isn't tagged with the pattern, or comes from a later
+  unit. And in every pattern's rule and details text, an Estonian word in backticks that
+  Vabamorf doesn't know (endings like `-s`, numbers and `…` are skipped; `linna-s` is read as
+  `linnas`).
 
 Labels that show a pattern: `imp` imperative; `cond` a conditional pattern; `past` a past pattern;
 `imps` an impersonal; `tud` the -tud passive; `quot` reported; `des`, `mata`, `mas`/`mast`;

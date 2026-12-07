@@ -22,8 +22,8 @@ test fails when they differ.
 
 ## Content a unit at a time
 
-The build makes a small index (the sentences' order and the patterns) and one chunk per unit
-(`app/plugins/content.ts`). Today's screen needs only the index; Start loads the day's units;
+The build makes a small index (the sentences' order, the patterns, the unit titles) and one chunk
+per unit (`app/plugins/content.ts`). Today's screen needs only the index; Start loads the day's units;
 Patterns and Progress load all of them.
 
 ## The files of a build
