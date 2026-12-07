@@ -1,0 +1,2226 @@
+{
+  "id": "u09-l10",
+  "sentences": [
+    {
+      "id": "u09-l10-s01",
+      "et": "Talus on lehmad, lambad ja sead.",
+      "en": "On the farm there are cows, sheep and pigs.",
+      "words": [
+        {
+          "text": "Talus",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "Talu",
+              "meaning": "farm"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "talus = on a farm (literally: in a farm)"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lehmad",
+          "base": "lehm",
+          "parts": [
+            {
+              "text": "lehma",
+              "meaning": "cow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lambad",
+          "base": "lammas",
+          "parts": [
+            {
+              "text": "lamba",
+              "meaning": "sheep"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sead",
+          "base": "siga",
+          "parts": [
+            {
+              "text": "sea",
+              "meaning": "pig"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential", "plural"]
+    },
+    {
+      "id": "u09-l10-s02",
+      "et": "Talus on ka kitsed, kanad ja kukk.",
+      "en": "On the farm there are also goats, hens and a rooster.",
+      "words": [
+        {
+          "text": "Talus",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "Talu",
+              "meaning": "farm"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "talus = on a farm (literally: in a farm)"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "kitsed",
+          "base": "kits",
+          "parts": [
+            {
+              "text": "kitse",
+              "meaning": "goat"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kanad",
+          "base": "kana",
+          "parts": [
+            {
+              "text": "kana",
+              "meaning": "hen"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kukk",
+          "base": "kukk",
+          "parts": [
+            {
+              "text": "kukk",
+              "meaning": "rooster"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential", "plural"]
+    },
+    {
+      "id": "u09-l10-s03",
+      "et": "Kukk laulab igal hommikul kell viis.",
+      "en": "The rooster crows every morning at five.",
+      "words": [
+        {
+          "text": "Kukk",
+          "base": "kukk",
+          "parts": [
+            {
+              "text": "Kukk",
+              "meaning": "rooster"
+            }
+          ]
+        },
+        {
+          "text": "laulab",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laula",
+              "meaning": "sing, crow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "clock", "time-l"]
+    },
+    {
+      "id": "u09-l10-s04",
+      "et": "Järve ääres ujuvad pardid ja haned.",
+      "en": "Ducks and geese swim by the lake.",
+      "words": [
+        {
+          "text": "Järve",
+          "base": "järv",
+          "parts": [
+            {
+              "text": "Järve",
+              "meaning": "lake",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ääres",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "ääre",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ],
+          "note": "mere ääres = by the sea"
+        },
+        {
+          "text": "ujuvad",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "pardid",
+          "base": "part",
+          "parts": [
+            {
+              "text": "pardi",
+              "meaning": "duck"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "haned",
+          "base": "hani",
+          "parts": [
+            {
+              "text": "hane",
+              "meaning": "goose"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "postpositions", "plural"]
+    },
+    {
+      "id": "u09-l10-s05",
+      "et": "Sügisel lendavad haned ja pardid lõunasse.",
+      "en": "In autumn geese and ducks fly south.",
+      "words": [
+        {
+          "text": "Sügisel",
+          "base": "sügis",
+          "parts": [
+            {
+              "text": "Sügise",
+              "meaning": "autumn"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "lendavad",
+          "base": "lendama",
+          "parts": [
+            {
+              "text": "lenda",
+              "meaning": "fly"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "haned",
+          "base": "hani",
+          "parts": [
+            {
+              "text": "hane",
+              "meaning": "goose"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pardid",
+          "base": "part",
+          "parts": [
+            {
+              "text": "pardi",
+              "meaning": "duck"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lõunasse",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "lõuna",
+              "meaning": "south"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ],
+          "note": "lõuna = lunch, also south"
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "time-l", "plural"]
+    },
+    {
+      "id": "u09-l10-s06",
+      "et": "Järvel ujub palju parte ja hanesid.",
+      "en": "Lots of ducks and geese swim on the lake.",
+      "words": [
+        {
+          "text": "Järvel",
+          "base": "järv",
+          "parts": [
+            {
+              "text": "Järve",
+              "meaning": "lake"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ujub",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "parte",
+          "base": "part",
+          "parts": [
+            {
+              "text": "part",
+              "meaning": "duck"
+            },
+            {
+              "text": "e",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hanesid",
+          "base": "hani",
+          "parts": [
+            {
+              "text": "hane",
+              "meaning": "goose"
+            },
+            {
+              "text": "sid",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l10-s07",
+      "et": "Talus tuleb lehmi lüpsta kaks korda päevas.",
+      "en": "On a farm you have to milk the cows twice a day.",
+      "words": [
+        {
+          "text": "Talus",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "Talu",
+              "meaning": "farm"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "talus = on a farm (literally: in a farm)"
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "lehmi",
+          "base": "lehm",
+          "parts": [
+            {
+              "text": "lehm",
+              "meaning": "cow"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "lüpsta",
+          "base": "lüpsma",
+          "parts": [
+            {
+              "text": "lüps",
+              "meaning": "milk"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "päevas",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "päevas = a day (literally: in a day)"
+        }
+      ],
+      "patterns": [
+        "present",
+        "case-where",
+        "part-object",
+        "numbers",
+        "plural",
+        "times-per",
+        "part-plural",
+        "tuleb"
+      ]
+    },
+    {
+      "id": "u09-l10-s08",
+      "et": "Vanaema lüpsab igal hommikul lehma.",
+      "en": "Grandmother milks the cow every morning.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "lüpsab",
+          "base": "lüpsma",
+          "parts": [
+            {
+              "text": "lüpsa",
+              "meaning": "milk"
+            },
+            {
+              "text": "b",
+              "meaning": "she, he",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "lehma",
+          "base": "lehm",
+          "parts": [
+            {
+              "text": "lehma",
+              "meaning": "cow",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-where", "part-object", "time-l"]
+    },
+    {
+      "id": "u09-l10-s09",
+      "et": "Kas sa oskad lehma lüpsta?",
+      "en": "Can you milk a cow?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oskad",
+          "base": "oskama",
+          "parts": [
+            {
+              "text": "oska",
+              "meaning": "know how, can"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "lehma",
+          "base": "lehm",
+          "parts": [
+            {
+              "text": "lehma",
+              "meaning": "cow",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "lüpsta",
+          "base": "lüpsma",
+          "parts": [
+            {
+              "text": "lüps",
+              "meaning": "milk"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "part-object", "da-inf"]
+    },
+    {
+      "id": "u09-l10-s10",
+      "et": "Juulis teeme me talus heina.",
+      "en": "In July we make hay on the farm.",
+      "words": [
+        {
+          "text": "Juulis",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "Juuli",
+              "meaning": "July"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "teeme",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "me",
+              "meaning": "we, let's",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "talus",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "talu",
+              "meaning": "farm"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "talus = on a farm (literally: in a farm)"
+        },
+        {
+          "text": "heina",
+          "base": "hein",
+          "parts": [
+            {
+              "text": "heina",
+              "meaning": "hay",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "part-object", "dates"]
+    },
+    {
+      "id": "u09-l10-s11",
+      "et": "Heina tegemiseks peab ilm olema kuiv.",
+      "en": "For making hay the weather has to be dry.",
+      "words": [
+        {
+          "text": "Heina",
+          "base": "hein",
+          "parts": [
+            {
+              "text": "Heina",
+              "meaning": "hay",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tegemiseks",
+          "base": "tegemine",
+          "parts": [
+            {
+              "text": "tege",
+              "meaning": "do, make"
+            },
+            {
+              "text": "mise",
+              "meaning": "-ing"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "peab",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilm",
+              "meaning": "weather"
+            }
+          ]
+        },
+        {
+          "text": "olema",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "kuiv",
+          "base": "kuiv",
+          "parts": [
+            {
+              "text": "kuiv",
+              "meaning": "dry"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "part-object", "ma-inf", "mine-noun", "ks-for"]
+    },
+    {
+      "id": "u09-l10-s12",
+      "et": "Talu taga on suur heinamaa.",
+      "en": "Behind the farm there is a big hayfield.",
+      "words": [
+        {
+          "text": "Talu",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "Talu",
+              "meaning": "farm",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "taga",
+          "base": "taga",
+          "parts": [
+            {
+              "text": "taga",
+              "meaning": "behind"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "heinamaa",
+          "base": "heinamaa",
+          "parts": [
+            {
+              "text": "heina",
+              "meaning": "hay"
+            },
+            {
+              "text": "maa",
+              "meaning": "land"
+            }
+          ],
+          "note": "hayfield"
+        }
+      ],
+      "patterns": ["olema", "existential", "postpositions"]
+    },
+    {
+      "id": "u09-l10-s13",
+      "et": "Lambad ja kitsed söövad heinamaal rohtu.",
+      "en": "The sheep and goats eat grass in the hayfield.",
+      "words": [
+        {
+          "text": "Lambad",
+          "base": "lammas",
+          "parts": [
+            {
+              "text": "Lamba",
+              "meaning": "sheep"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kitsed",
+          "base": "kits",
+          "parts": [
+            {
+              "text": "kitse",
+              "meaning": "goat"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "söövad",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "heinamaal",
+          "base": "heinamaa",
+          "parts": [
+            {
+              "text": "heina",
+              "meaning": "hay"
+            },
+            {
+              "text": "maa",
+              "meaning": "land"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "rohtu",
+          "base": "rohi",
+          "parts": [
+            {
+              "text": "rohtu",
+              "meaning": "grass",
+              "label": ["part"],
+              "note": "irregular: the partitive of rohi"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural"]
+    },
+    {
+      "id": "u09-l10-s14",
+      "et": "Talvel söövad lehmad, lambad ja sead heina.",
+      "en": "In winter cows, sheep and pigs eat hay.",
+      "words": [
+        {
+          "text": "Talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "Talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "söövad",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "lehmad",
+          "base": "lehm",
+          "parts": [
+            {
+              "text": "lehma",
+              "meaning": "cow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lambad",
+          "base": "lammas",
+          "parts": [
+            {
+              "text": "lamba",
+              "meaning": "sheep"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sead",
+          "base": "siga",
+          "parts": [
+            {
+              "text": "sea",
+              "meaning": "pig"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "heina",
+          "base": "hein",
+          "parts": [
+            {
+              "text": "heina",
+              "meaning": "hay",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "time-l", "plural"]
+    },
+    {
+      "id": "u09-l10-s15",
+      "et": "Põllumees töötab põllul hommikust õhtuni.",
+      "en": "The farmer works in the field from morning till evening.",
+      "words": [
+        {
+          "text": "Põllumees",
+          "base": "põllumees",
+          "parts": [
+            {
+              "text": "Põllu",
+              "meaning": "field"
+            },
+            {
+              "text": "mees",
+              "meaning": "man"
+            }
+          ],
+          "note": "farmer"
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "põllul",
+          "base": "põld",
+          "parts": [
+            {
+              "text": "põllu",
+              "meaning": "field"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hommikust",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "õhtuni",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "ni",
+              "meaning": "until",
+              "label": ["ter"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "case-motion", "ni"]
+    },
+    {
+      "id": "u09-l10-s16",
+      "et": "Põllumees sõidab põllul suure traktoriga.",
+      "en": "The farmer drives a big tractor in the field.",
+      "words": [
+        {
+          "text": "Põllumees",
+          "base": "põllumees",
+          "parts": [
+            {
+              "text": "Põllu",
+              "meaning": "field"
+            },
+            {
+              "text": "mees",
+              "meaning": "man"
+            }
+          ],
+          "note": "farmer"
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "põllul",
+          "base": "põld",
+          "parts": [
+            {
+              "text": "põllu",
+              "meaning": "field"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "suure",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big",
+              "label": ["gen"],
+              "note": "before -ga the adjective takes this form"
+            }
+          ]
+        },
+        {
+          "text": "traktoriga",
+          "base": "traktor",
+          "parts": [
+            {
+              "text": "traktori",
+              "meaning": "tractor"
+            },
+            {
+              "text": "ga",
+              "meaning": "with, by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ga"]
+    },
+    {
+      "id": "u09-l10-s17",
+      "et": "Traktor sõidab aeglaselt mööda teed.",
+      "en": "The tractor drives slowly along the road.",
+      "words": [
+        {
+          "text": "Traktor",
+          "base": "traktor",
+          "parts": [
+            {
+              "text": "Traktor",
+              "meaning": "tractor"
+            }
+          ]
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "aeglaselt",
+          "base": "aeglaselt",
+          "parts": [
+            {
+              "text": "aeglaselt",
+              "meaning": "slowly"
+            }
+          ]
+        },
+        {
+          "text": "mööda",
+          "base": "mööda",
+          "parts": [
+            {
+              "text": "mööda",
+              "meaning": "along"
+            }
+          ]
+        },
+        {
+          "text": "teed",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "road"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "adverbs"]
+    },
+    {
+      "id": "u09-l10-s18",
+      "et": "Põldudel kasvavad rukis ja nisu.",
+      "en": "Rye and wheat grow in the fields.",
+      "words": [
+        {
+          "text": "Põldudel",
+          "base": "põld",
+          "parts": [
+            {
+              "text": "Põldu",
+              "meaning": "field"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kasvavad",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "rukis",
+          "base": "rukis",
+          "parts": [
+            {
+              "text": "rukis",
+              "meaning": "rye"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nisu",
+          "base": "nisu",
+          "parts": [
+            {
+              "text": "nisu",
+              "meaning": "wheat"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural-cases"]
+    },
+    {
+      "id": "u09-l10-s19",
+      "et": "Rukkist tehakse Eestis musta leiba.",
+      "en": "In Estonia black bread is made from rye.",
+      "words": [
+        {
+          "text": "Rukkist",
+          "base": "rukis",
+          "parts": [
+            {
+              "text": "Rukki",
+              "meaning": "rye"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "tehakse",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teh",
+              "meaning": "make"
+            },
+            {
+              "text": "akse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "musta",
+          "base": "must",
+          "parts": [
+            {
+              "text": "musta",
+              "meaning": "black",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "leiba",
+          "base": "leib",
+          "parts": [
+            {
+              "text": "leiba",
+              "meaning": "bread",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "case-motion", "part-object", "imp-present"]
+    },
+    {
+      "id": "u09-l10-s20",
+      "et": "Nisust tehakse saia ja jahu.",
+      "en": "White bread and flour are made from wheat.",
+      "words": [
+        {
+          "text": "Nisust",
+          "base": "nisu",
+          "parts": [
+            {
+              "text": "Nisu",
+              "meaning": "wheat"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "tehakse",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teh",
+              "meaning": "make"
+            },
+            {
+              "text": "akse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "saia",
+          "base": "sai",
+          "parts": [
+            {
+              "text": "saia",
+              "meaning": "white bread",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jahu",
+          "base": "jahu",
+          "parts": [
+            {
+              "text": "jahu",
+              "meaning": "flour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "case-motion", "part-object", "imp-present"]
+    },
+    {
+      "id": "u09-l10-s21",
+      "et": "Põud on põllumehele suur mure.",
+      "en": "A drought is a big worry for a farmer.",
+      "words": [
+        {
+          "text": "Põud",
+          "base": "põud",
+          "parts": [
+            {
+              "text": "Põud",
+              "meaning": "drought"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "põllumehele",
+          "base": "põllumees",
+          "parts": [
+            {
+              "text": "põllu",
+              "meaning": "field"
+            },
+            {
+              "text": "mehe",
+              "meaning": "man"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "mure",
+          "base": "mure",
+          "parts": [
+            {
+              "text": "mure",
+              "meaning": "worry, trouble"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion"]
+    },
+    {
+      "id": "u09-l10-s22",
+      "et": "Kuumuse ajal kasvavad rukis ja nisu halvasti.",
+      "en": "In the heat rye and wheat grow badly.",
+      "words": [
+        {
+          "text": "Kuumuse",
+          "base": "kuumus",
+          "parts": [
+            {
+              "text": "Kuumuse",
+              "meaning": "heat",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kasvavad",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "rukis",
+          "base": "rukis",
+          "parts": [
+            {
+              "text": "rukis",
+              "meaning": "rye"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nisu",
+          "base": "nisu",
+          "parts": [
+            {
+              "text": "nisu",
+              "meaning": "wheat"
+            }
+          ]
+        },
+        {
+          "text": "halvasti",
+          "base": "halvasti",
+          "parts": [
+            {
+              "text": "halvasti",
+              "meaning": "badly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "adverbs"]
+    },
+    {
+      "id": "u09-l10-s23",
+      "et": "Pärast üleujutust oli heinamaa nädal aega vee all.",
+      "en": "After the flood the hayfield was under water for a week.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "üleujutust",
+          "base": "üleujutus",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over"
+            },
+            {
+              "text": "ujutus",
+              "meaning": "flooding"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "heinamaa",
+          "base": "heinamaa",
+          "parts": [
+            {
+              "text": "heina",
+              "meaning": "hay"
+            },
+            {
+              "text": "maa",
+              "meaning": "land"
+            }
+          ],
+          "note": "hayfield"
+        },
+        {
+          "text": "nädal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädal",
+              "meaning": "week"
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vee",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "vee",
+              "meaning": "water",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "all",
+          "base": "all",
+          "parts": [
+            {
+              "text": "all",
+              "meaning": "under"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions", "enne-parast", "past", "time-phrases"]
+    },
+    {
+      "id": "u09-l10-s24",
+      "et": "Lammaste villast teeb vanaema sokke.",
+      "en": "Grandmother makes socks from sheep's wool.",
+      "words": [
+        {
+          "text": "Lammaste",
+          "base": "lammas",
+          "parts": [
+            {
+              "text": "Lammas",
+              "meaning": "sheep"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "villast",
+          "base": "vill",
+          "parts": [
+            {
+              "text": "villa",
+              "meaning": "wool"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "sokke",
+          "base": "sokk",
+          "parts": [
+            {
+              "text": "sokk",
+              "meaning": "sock"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "compounds",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u09-l10-s25",
+      "et": "Meil on talus kümme siga, kolm lehma ja vana traktor.",
+      "en": "On our farm we have ten pigs, three cows and an old tractor.",
+      "words": [
+        {
+          "text": "Meil",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "talus",
+          "base": "talu",
+          "parts": [
+            {
+              "text": "talu",
+              "meaning": "farm"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "talus = on a farm (literally: in a farm)"
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "siga",
+          "base": "siga",
+          "parts": [
+            {
+              "text": "siga",
+              "meaning": "pig",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "lehma",
+          "base": "lehm",
+          "parts": [
+            {
+              "text": "lehma",
+              "meaning": "cow",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "traktor",
+          "base": "traktor",
+          "parts": [
+            {
+              "text": "traktor",
+              "meaning": "tractor"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "mul-on", "numbers", "part-number"]
+    },
+    {
+      "id": "u09-l10-s26",
+      "et": "Kitse piim on väga tervislik.",
+      "en": "Goat's milk is very healthy.",
+      "words": [
+        {
+          "text": "Kitse",
+          "base": "kits",
+          "parts": [
+            {
+              "text": "Kitse",
+              "meaning": "goat's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "piim",
+          "base": "piim",
+          "parts": [
+            {
+              "text": "piim",
+              "meaning": "milk"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "tervislik",
+          "base": "tervislik",
+          "parts": [
+            {
+              "text": "tervis",
+              "meaning": "health"
+            },
+            {
+              "text": "lik",
+              "meaning": "-y, -ful"
+            }
+          ],
+          "note": "tervislik = healthy"
+        }
+      ],
+      "patterns": ["olema"]
+    }
+  ]
+}
