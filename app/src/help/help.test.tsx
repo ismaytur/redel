@@ -121,9 +121,7 @@ describe("the first-run intro", () => {
     open();
     click("Next");
     click("Next");
-    expect(intro()?.textContent).toContain(
-      "then 10 new ones. At first that takes about 10 minutes",
-    );
+    expect(intro()?.textContent).toContain("then 10 new ones. At first that takes about 5 minutes");
   });
 
   it("says the day's new sentences in correct English for 0, 1 and more", () => {
@@ -132,9 +130,10 @@ describe("the first-run intro", () => {
     expect(newSentences(15)).toBe("15 new ones");
   });
 
-  it("estimates a day at a minute per new sentence, five at least", () => {
-    expect(dayMinutes(15)).toBe(15);
-    expect(dayMinutes(0)).toBe(5);
+  it("estimates a first day as Today does, one minute at least", () => {
+    expect(dayMinutes(10)).toBe(5);
+    expect(dayMinutes(15)).toBe(8);
+    expect(dayMinutes(0)).toBe(1);
   });
 });
 

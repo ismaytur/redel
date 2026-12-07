@@ -42,9 +42,8 @@ count and the install offer (`docs/offline.md`). While a new version installs, S
 - **Summary** after the last card: reviews, new, minutes, how many answers
   were Again, the streak, and "Tomorrow: about N cards" (what is due by tomorrow plus the next new
   sentences; left out when there are none). When reviews are still due (past the cap, or the
-session ended early) it says "N more waiting: start again for the next 100" (or the next N, when
-fewer). "Back to Today" returns. The story offer (below) shows
-  here too.
+  session ended early) it says "N more waiting", adding ": start again for the next 100" when
+  more than 100 wait. "Back to Today" returns. The story offer (below) shows here too.
 - **Story offer**: once every sentence of a story ladder has been met (has a schedule), Today
   offers "Read and listen to the whole story", with the unit and the story's title, under the
   plan and on the summary. It is the latest such story in curriculum order, so it stays until the
@@ -56,8 +55,9 @@ fewer). "Back to Today" returns. The story offer (below) shows
 - **Unit 4 suggestion**: once the learner has met a sentence of unit 4 or later, has never
   changed New sentences per day (it still carries its default's epoch) and is below 15, Today asks
   "You're in unit 4: go to 15 new a day?" with **Yes** (sets 15) and **Not now** (keeps the value,
-  saved as a change). Either answer changes the setting, so it is asked once and, after a sync,
-  on no other device.
+  saved as a change stamped one millisecond after the epoch, so any real choice made on another
+  device still wins the merge). Either answer changes the setting, so it is asked once and, after
+  an import, on no other device.
 
 A card whose sentence has gone from the content is skipped. The clock is injected (`Clock`), so
 tests set the day.

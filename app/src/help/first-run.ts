@@ -1,3 +1,5 @@
+import { estimateMinutes } from "../srs/load";
+import { DEFAULT_SECONDS_PER_CARD } from "../srs/rules";
 import type { KeyValueStorage } from "../progress/store";
 import type { InstallOffer, InstallWay } from "../pwa/offers";
 
@@ -27,5 +29,6 @@ export function needsHomeScreen(offer: InstallOffer | undefined): boolean {
   return way?.kind === "ios";
 }
 
-/** About how long a day takes at first: roughly a minute per new sentence, five at least. */
-export const dayMinutes = (newPerDay: number): number => Math.max(5, newPerDay);
+/** About how long a day takes at first: the same estimate Today shows, one minute at least. */
+export const dayMinutes = (newPerDay: number): number =>
+  Math.max(1, estimateMinutes(newPerDay, DEFAULT_SECONDS_PER_CARD));

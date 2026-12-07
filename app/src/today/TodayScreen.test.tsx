@@ -3,6 +3,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { App } from "../App";
 import { loadProgress, saveProgress } from "../progress/store";
 import { changeSetting, recordAnswer } from "../progress/record";
+import { mergeProgress } from "../progress/merge";
 import { emptyProgress } from "../progress/schema";
 import { REVIEW_CAP } from "../srs/rules";
 import { appStorage, fixtureCurriculum, ladderCurriculum } from "../testing";
@@ -321,9 +322,17 @@ describe("the daily load", () => {
     saveProgress(storage, dueToday(content, REVIEW_CAP + 1), now);
     openWith(content);
     fireEvent.click(screen.getByRole("button", { name: "Start" }));
-    fireEvent.click(screen.getByRole("button", { name: /Good/ }));
     fireEvent.click(screen.getByRole("button", { name: "End session" }));
-    expect(screen.getByText("100 more waiting: start again for the next 100")).toBeTruthy();
+    expect(screen.getByText("101 more waiting: start again for the next 100")).toBeTruthy();
+  });
+
+  it("says only how many wait when they fit in one more session", () => {
+    const content = fixtureCurriculum(5);
+    saveProgress(storage, dueToday(content, 3), now);
+    openWith(content);
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    fireEvent.click(screen.getByRole("button", { name: "End session" }));
+    expect(screen.getByText("3 more waiting").textContent).toBe("3 more waiting");
   });
 
   it("offers Learn 5 more once the day's new sentences are done, without changing the setting", () => {
@@ -370,6 +379,9 @@ describe("the unit 4 suggestion", () => {
     openUnit4();
     fireEvent.click(screen.getByRole("button", { name: "Not now" }));
     expect(stored().settings.newPerDay.value).toBe(10);
+    // A real choice made earlier on another device still wins the merge.
+    const desk = changeSetting(emptyProgress(), "newPerDay", 20, new Date(2027, 1, 1));
+    expect(mergeProgress(stored(), desk).settings.newPerDay.value).toBe(20);
     expect(offer()).toBeNull();
     cleanup();
     openUnit4();

@@ -66,6 +66,9 @@ const EMPTY_TEXT: Record<EmptyReason, string> = {
   "limit-reached": "Nothing is due, and today's new sentences are done. Come back tomorrow.",
 };
 
+/** When "Not now" is saved: counts as a change, but loses to any real one. */
+const NOT_NOW_AT = new Date(1);
+
 const minutes = (seconds: number) => Math.round(seconds / 60);
 const plural = (count: number, word: string) => (count === 1 ? word : `${word}s`);
 
@@ -261,8 +264,8 @@ function Home(
       </section>
       {offerMoreNew(progress, curriculum.order) && (
         <MoreNewOffer
-          onAnswer={(value) => {
-            change((p) => changeSetting(p, "newPerDay", value, clock()));
+          onAnswer={(value, at) => {
+            change((p) => changeSetting(p, "newPerDay", value, at ?? clock()));
           }}
           current={progress.settings.newPerDay.value}
         />
@@ -313,7 +316,7 @@ function planText(session: Session): string {
 }
 
 /** Asked once, on reaching a later unit, by a learner who never changed the daily setting. */
-function MoreNewOffer(props: { current: number; onAnswer: (value: number) => void }) {
+function MoreNewOffer(props: { current: number; onAnswer: (value: number, at?: Date) => void }) {
   return (
     <section class="today-offer" aria-label="New sentences per day">
       <p>
@@ -333,8 +336,9 @@ function MoreNewOffer(props: { current: number; onAnswer: (value: number) => voi
           type="button"
           class="button button--quiet"
           onClick={() => {
-            // Keeping the value as a choice marks the setting changed, so it is never asked again.
-            props.onAnswer(props.current);
+            // Kept as a change stamped just after the epoch: never asked again, yet any real
+            // choice made on another device wins the merge.
+            props.onAnswer(props.current, NOT_NOW_AT);
           }}
         >
           Not now
@@ -378,7 +382,8 @@ function Summary(props: {
       </p>
       {waiting > 0 && (
         <p class="today-waiting">
-          {waiting} more waiting: start again for the next {Math.min(waiting, REVIEW_CAP)}
+          {waiting} more waiting
+          {waiting > REVIEW_CAP && `: start again for the next ${String(REVIEW_CAP)}`}
         </p>
       )}
       {tomorrow > 0 && (
