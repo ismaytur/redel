@@ -205,6 +205,14 @@ describe("Speak", () => {
     expect(recorder.stops).toBe(1);
   });
 
+  it("says the microphone is blocked even when refused after the let-go", async () => {
+    recorder.failWith = new DOMException("no", "NotAllowedError");
+    show();
+    down();
+    up();
+    await says(BLOCKED_MIC);
+  });
+
   it.each([
     ["NotAllowedError", BLOCKED_MIC],
     ["NotFoundError", NO_MIC],

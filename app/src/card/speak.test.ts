@@ -43,6 +43,14 @@ describe("a take", () => {
     expect(run(events)).toEqual({ name: "problem", message: TOO_SHORT });
   });
 
+  it("refused after the let-go still says the microphone is blocked", () => {
+    const error = new DOMException("no", "NotAllowedError");
+    expect(run([{ type: "press" }, { type: "release" }, { type: "failed", error }])).toEqual({
+      name: "problem",
+      message: BLOCKED_MIC,
+    });
+  });
+
   it("ignores a second press and a release without a press", () => {
     expect(run([{ type: "press" }, { type: "started" }, { type: "press" }])).toEqual({
       name: "recording",

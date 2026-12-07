@@ -50,9 +50,14 @@ export function speakReducer(phase: SpeakPhase, event: SpeakEvent): SpeakPhase {
     case "recorded":
       if (phase.name !== "saving") return phase;
       return event.size > 0 ? { name: "ready" } : { name: "problem", message: TOO_SHORT };
-    case "failed":
-      return phase.name === "starting" || phase.name === "recording" || phase.name === "saving"
-        ? { name: "problem", message: micMessage(event.error) }
-        : phase;
+    case "failed": {
+      // A refusal often comes after the let-go (the learner released to answer the question).
+      const underWay =
+        phase.name === "starting" ||
+        phase.name === "recording" ||
+        phase.name === "saving" ||
+        (phase.name === "problem" && phase.message === TOO_SHORT);
+      return underWay ? { name: "problem", message: micMessage(event.error) } : phase;
+    }
   }
 }
