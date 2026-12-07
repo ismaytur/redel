@@ -543,8 +543,8 @@
     },
     {
       "id": "u07-l07-s07",
-      "et": "Minu õest sai hea arst.",
-      "en": "My sister became a good doctor.",
+      "et": "Minu õde õppis meditsiini ja temast sai hea arst.",
+      "en": "My sister studied medicine and became a good doctor.",
       "words": [
         {
           "text": "Minu",
@@ -558,17 +558,64 @@
           ]
         },
         {
-          "text": "õest",
+          "text": "õde",
           "base": "õde",
           "parts": [
             {
-              "text": "õe",
+              "text": "õde",
               "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "õppis",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "study"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "meditsiini",
+          "base": "meditsiin",
+          "parts": [
+            {
+              "text": "meditsiini",
+              "meaning": "medicine (the science)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "temast",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "tema",
+              "meaning": "he, she"
             },
             {
               "text": "st",
-              "meaning": "from, out of",
-              "label": ["el"]
+              "meaning": "from, of",
+              "label": ["el"],
+              "note": "temast sai = he became"
             }
           ]
         },
@@ -608,7 +655,15 @@
           ]
         }
       ],
-      "patterns": ["genitive-pron", "case-motion", "past", "ks-become"]
+      "patterns": [
+        "genitive-pron",
+        "conj-basic",
+        "case-motion",
+        "part-object",
+        "pron-cases",
+        "past",
+        "ks-become"
+      ]
     },
     {
       "id": "u07-l07-s08",
@@ -761,8 +816,8 @@
     },
     {
       "id": "u07-l07-s10",
-      "et": "Mu laps jäi koolis haigeks.",
-      "en": "My child fell ill at school.",
+      "et": "Mu laps jäi koolis haigeks ja oksendas.",
+      "en": "My child fell ill at school and was sick.",
       "words": [
         {
           "text": "Mu",
@@ -829,9 +884,34 @@
               "label": ["tr"]
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "oksendas",
+          "base": "oksendama",
+          "parts": [
+            {
+              "text": "oksenda",
+              "meaning": "vomit, be sick"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
         }
       ],
-      "patterns": ["genitive-pron", "case-where", "past", "ks-become"]
+      "patterns": ["genitive-pron", "conj-basic", "case-where", "past", "ks-become"]
     },
     {
       "id": "u07-l07-s11",
@@ -1660,27 +1740,51 @@
     },
     {
       "id": "u07-l07-s21",
-      "et": "Mu naaber helistas kohe kiirabile.",
-      "en": "My neighbour called the ambulance at once.",
+      "et": "Naaber kutsus abi ja helistas kohe kiirabile.",
+      "en": "The neighbour called for help and phoned the ambulance at once.",
       "words": [
         {
-          "text": "Mu",
-          "base": "mina",
+          "text": "Naaber",
+          "base": "naaber",
           "parts": [
             {
-              "text": "Mu",
-              "meaning": "my",
-              "label": ["gen"]
+              "text": "Naaber",
+              "meaning": "neighbour"
             }
           ]
         },
         {
-          "text": "naaber",
-          "base": "naaber",
+          "text": "kutsus",
+          "base": "kutsuma",
           "parts": [
             {
-              "text": "naaber",
-              "meaning": "neighbour"
+              "text": "kutsu",
+              "meaning": "call"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "abi",
+          "base": "abi",
+          "parts": [
+            {
+              "text": "abi",
+              "meaning": "help"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
@@ -1729,7 +1833,7 @@
           ]
         }
       ],
-      "patterns": ["genitive-pron", "case-motion", "past"]
+      "patterns": ["conj-basic", "case-motion", "past"]
     },
     {
       "id": "u07-l07-s22",
@@ -1895,26 +1999,28 @@
     },
     {
       "id": "u07-l07-s24",
-      "et": "Väike haav paraneb tavaliselt kiiresti.",
-      "en": "A small cut usually heals quickly.",
+      "et": "Plaastri all paraneb väike haav kiiresti.",
+      "en": "Under a plaster a small wound heals quickly.",
       "words": [
         {
-          "text": "Väike",
-          "base": "väike",
+          "text": "Plaastri",
+          "base": "plaaster",
           "parts": [
             {
-              "text": "Väike",
-              "meaning": "small, little"
+              "text": "Plaastri",
+              "meaning": "plaster's",
+              "label": ["gen"],
+              "note": "plaastri all = under a plaster"
             }
           ]
         },
         {
-          "text": "haav",
-          "base": "haav",
+          "text": "all",
+          "base": "all",
           "parts": [
             {
-              "text": "haav",
-              "meaning": "wound, cut"
+              "text": "all",
+              "meaning": "under"
             }
           ]
         },
@@ -1934,12 +2040,22 @@
           ]
         },
         {
-          "text": "tavaliselt",
-          "base": "tavaliselt",
+          "text": "väike",
+          "base": "väike",
           "parts": [
             {
-              "text": "tavaliselt",
-              "meaning": "usually"
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "haav",
+          "base": "haav",
+          "parts": [
+            {
+              "text": "haav",
+              "meaning": "wound, cut"
             }
           ]
         },
@@ -1954,7 +2070,7 @@
           ]
         }
       ],
-      "patterns": ["present", "adverbs"]
+      "patterns": ["present", "postpositions", "adverbs"]
     }
   ]
 }

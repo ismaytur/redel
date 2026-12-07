@@ -222,8 +222,8 @@
     },
     {
       "id": "u07-l02-s04",
-      "et": "Mul valutavad jalad, sest ma kõndisin palju.",
-      "en": "My legs hurt because I walked a lot.",
+      "et": "Mul valutavad jalad ja varbad, sest ma kõndisin palju.",
+      "en": "My legs and toes hurt because I walked a lot.",
       "words": [
         {
           "text": "Mul",
@@ -262,6 +262,31 @@
             {
               "text": "jala",
               "meaning": "leg, foot"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "varbad",
+          "base": "varvas",
+          "parts": [
+            {
+              "text": "varba",
+              "meaning": "toe"
             },
             {
               "text": "d",
@@ -316,7 +341,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "plural", "sest", "past", "experiencer"]
+      "patterns": ["pronouns", "conj-basic", "present", "plural", "sest", "past", "experiencer"]
     },
     {
       "id": "u07-l02-s05",
@@ -976,8 +1001,8 @@
     },
     {
       "id": "u07-l02-s13",
-      "et": "Kas sul on palavik? Sa oled nii punane.",
-      "en": "Do you have a fever? You're so red.",
+      "et": "Kas sul on palavik? Sul on nii punased põsed.",
+      "en": "Do you have a fever? Your cheeks are so red.",
       "words": [
         {
           "text": "Kas",
@@ -1027,27 +1052,29 @@
           ]
         },
         {
-          "text": "Sa",
+          "text": "Sul",
           "base": "sina",
           "parts": [
             {
-              "text": "Sa",
+              "text": "Su",
               "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
             }
           ]
         },
         {
-          "text": "oled",
+          "text": "on",
           "base": "olema",
           "parts": [
             {
-              "text": "ole",
-              "meaning": "be"
-            },
-            {
-              "text": "d",
-              "meaning": "you",
-              "label": ["2sg"]
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
@@ -1062,17 +1089,37 @@
           ]
         },
         {
-          "text": "punane",
+          "text": "punased",
           "base": "punane",
           "parts": [
             {
-              "text": "punane",
+              "text": "punase",
               "meaning": "red"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "põsed",
+          "base": "põsk",
+          "parts": [
+            {
+              "text": "põse",
+              "meaning": "cheek"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "mul-on"]
+      "patterns": ["olema", "mul-on", "plural"]
     },
     {
       "id": "u07-l02-s14",
@@ -1401,8 +1448,8 @@
     },
     {
       "id": "u07-l02-s18",
-      "et": "Mul on tugev valu seljas.",
-      "en": "I have a strong pain in my back.",
+      "et": "Mul on tugev valu rinnas ja seljas.",
+      "en": "I have a strong pain in my chest and back.",
       "words": [
         {
           "text": "Mul",
@@ -1452,6 +1499,31 @@
           ]
         },
         {
+          "text": "rinnas",
+          "base": "rind",
+          "parts": [
+            {
+              "text": "rinna",
+              "meaning": "chest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
           "text": "seljas",
           "base": "selg",
           "parts": [
@@ -1467,7 +1539,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "mul-on"]
+      "patterns": ["olema", "conj-basic", "case-where", "mul-on"]
     },
     {
       "id": "u07-l02-s19",
@@ -1637,8 +1709,8 @@
     },
     {
       "id": "u07-l02-s21",
-      "et": "Mu käsi on valus, ma ei saa kirjutada.",
-      "en": "My hand is sore, I can't write.",
+      "et": "Mu küünarnukk on valus, ma ei saa kirjutada.",
+      "en": "My elbow hurts, I can't write.",
       "words": [
         {
           "text": "Mu",
@@ -1652,14 +1724,19 @@
           ]
         },
         {
-          "text": "käsi",
-          "base": "käsi",
+          "text": "küünarnukk",
+          "base": "küünarnukk",
           "parts": [
             {
-              "text": "käsi",
-              "meaning": "hand, arm"
+              "text": "küünar",
+              "meaning": "forearm"
+            },
+            {
+              "text": "nukk",
+              "meaning": "knob"
             }
-          ]
+          ],
+          "note": "küünarnukk = elbow"
         },
         {
           "text": "on",

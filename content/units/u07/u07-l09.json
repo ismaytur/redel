@@ -183,8 +183,8 @@
     },
     {
       "id": "u07-l09-s03",
-      "et": "Mu tütrel on allergia kasside vastu.",
-      "en": "My daughter is allergic to cats.",
+      "et": "Mu tütar aevastab, tal on allergia kasside vastu.",
+      "en": "My daughter sneezes, she's allergic to cats.",
       "words": [
         {
           "text": "Mu",
@@ -198,12 +198,37 @@
           ]
         },
         {
-          "text": "tütrel",
+          "text": "tütar",
           "base": "tütar",
           "parts": [
             {
-              "text": "tütre",
+              "text": "tütar",
               "meaning": "daughter"
+            }
+          ]
+        },
+        {
+          "text": "aevastab",
+          "base": "aevastama",
+          "parts": [
+            {
+              "text": "aevasta",
+              "meaning": "sneeze"
+            },
+            {
+              "text": "b",
+              "meaning": "she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
             },
             {
               "text": "l",
@@ -260,7 +285,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "genitive-pron", "case-where", "plural-cases"]
+      "patterns": ["olema", "genitive-pron", "present", "mul-on", "plural-cases"]
     },
     {
       "id": "u07-l09-s04",
@@ -419,16 +444,66 @@
     },
     {
       "id": "u07-l09-s06",
-      "et": "Laps oksendas öösel kaks korda.",
-      "en": "The child was sick twice in the night.",
+      "et": "Lapsel oli paha ja ta oksendas öösel kaks korda.",
+      "en": "The child felt sick and threw up twice in the night.",
       "words": [
         {
-          "text": "Laps",
+          "text": "Lapsel",
           "base": "laps",
           "parts": [
             {
-              "text": "Laps",
+              "text": "Lapse",
               "meaning": "child"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "paha",
+          "base": "paha",
+          "parts": [
+            {
+              "text": "paha",
+              "meaning": "sick, nauseous"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
             }
           ]
         },
@@ -479,12 +554,12 @@
           ]
         }
       ],
-      "patterns": ["numbers", "past"]
+      "patterns": ["pronouns", "olema", "conj-basic", "case-where", "numbers", "past"]
     },
     {
       "id": "u07-l09-s07",
-      "et": "Mul on iiveldus ja ma ei saa süüa.",
-      "en": "I feel nauseous and I can't eat.",
+      "et": "Mul on iiveldus ja pearinglus, ma ei saa süüa.",
+      "en": "I feel sick and dizzy, I can't eat.",
       "words": [
         {
           "text": "Mul",
@@ -532,6 +607,21 @@
               "meaning": "and"
             }
           ]
+        },
+        {
+          "text": "pearinglus",
+          "base": "pearinglus",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "head"
+            },
+            {
+              "text": "ringlus",
+              "meaning": "going round"
+            }
+          ],
+          "note": "pearinglus = dizziness"
         },
         {
           "text": "ma",
@@ -671,8 +761,8 @@
     },
     {
       "id": "u07-l09-s09",
-      "et": "Mul on peavalu ja pearinglus.",
-      "en": "I have a headache and I feel dizzy.",
+      "et": "Mul on kõhuvalu ja ma oksendasin öösel.",
+      "en": "I have a stomach ache and I was sick in the night.",
       "words": [
         {
           "text": "Mul",
@@ -702,12 +792,12 @@
           ]
         },
         {
-          "text": "peavalu",
-          "base": "peavalu",
+          "text": "kõhuvalu",
+          "base": "kõhuvalu",
           "parts": [
             {
-              "text": "pea",
-              "meaning": "head"
+              "text": "kõhu",
+              "meaning": "stomach"
             },
             {
               "text": "valu",
@@ -726,22 +816,42 @@
           ]
         },
         {
-          "text": "pearinglus",
-          "base": "pearinglus",
+          "text": "ma",
+          "base": "mina",
           "parts": [
             {
-              "text": "pea",
-              "meaning": "head"
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oksendasin",
+          "base": "oksendama",
+          "parts": [
+            {
+              "text": "oksenda",
+              "meaning": "be sick, vomit"
             },
             {
-              "text": "ringlus",
-              "meaning": "going round"
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["1sg", "past"]
             }
-          ],
-          "note": "pearinglus = dizziness"
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "mul-on"]
+      "patterns": ["pronouns", "olema", "conj-basic", "mul-on", "past"]
     },
     {
       "id": "u07-l09-s10",
@@ -839,8 +949,8 @@
     },
     {
       "id": "u07-l09-s11",
-      "et": "Lapsel on kõhuvalu, ta ei taha süüa.",
-      "en": "The child has a stomach ache, he doesn't want to eat.",
+      "et": "Lapsel on kõhuvalu ja iiveldus, ta ei taha süüa.",
+      "en": "The child has a stomach ache and nausea, he doesn't want to eat.",
       "words": [
         {
           "text": "Lapsel",
@@ -880,6 +990,26 @@
             {
               "text": "valu",
               "meaning": "pain"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "iiveldus",
+          "base": "iiveldus",
+          "parts": [
+            {
+              "text": "iiveldus",
+              "meaning": "nausea"
             }
           ]
         },
@@ -927,7 +1057,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "case-where", "neg-verb", "da-inf"]
+      "patterns": ["pronouns", "olema", "conj-basic", "case-where", "neg-verb", "da-inf"]
     },
     {
       "id": "u07-l09-s12",
@@ -1006,8 +1136,8 @@
     },
     {
       "id": "u07-l09-s13",
-      "et": "Põletik on ohtlik, tuleb minna arsti juurde.",
-      "en": "An infection is dangerous, you should go to the doctor.",
+      "et": "Põletik ei parane ise, tuleb minna arsti juurde.",
+      "en": "An inflammation won't heal by itself, you have to go to the doctor.",
       "words": [
         {
           "text": "Põletik",
@@ -1020,24 +1150,33 @@
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "ei",
+          "base": "ei",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "ei",
+              "meaning": "not"
             }
           ]
         },
         {
-          "text": "ohtlik",
-          "base": "ohtlik",
+          "text": "parane",
+          "base": "paranema",
           "parts": [
             {
-              "text": "ohtlik",
-              "meaning": "dangerous"
+              "text": "parane",
+              "meaning": "heal",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "ise",
+          "base": "ise",
+          "parts": [
+            {
+              "text": "ise",
+              "meaning": "self, oneself"
             }
           ]
         },
@@ -1091,7 +1230,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "present", "postpositions", "tuleb"]
+      "patterns": ["present", "neg-verb", "postpositions", "tuleb", "reflexive"]
     },
     {
       "id": "u07-l09-s14",

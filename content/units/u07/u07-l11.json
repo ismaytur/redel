@@ -76,8 +76,8 @@
     },
     {
       "id": "u07-l11-s02",
-      "et": "Apteeker ütles, et see rohi on hea.",
-      "en": "The pharmacist said this medicine is good.",
+      "et": "Apteeker ütles, et lastele on see rohi soodushinnaga.",
+      "en": "The pharmacist said this medicine is cheaper for children.",
       "words": [
         {
           "text": "Apteeker",
@@ -115,6 +115,38 @@
           ]
         },
         {
+          "text": "lastele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
           "text": "see",
           "base": "see",
           "parts": [
@@ -135,29 +167,22 @@
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "soodushinnaga",
+          "base": "soodushind",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "hea",
-          "base": "hea",
-          "parts": [
+              "text": "soodushinna",
+              "meaning": "reduced price"
+            },
             {
-              "text": "hea",
-              "meaning": "good"
+              "text": "ga",
+              "meaning": "at, with",
+              "label": ["kom"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "past", "conj-et"]
+      "patterns": ["olema", "case-motion", "ga", "past", "conj-et", "plural-cases"]
     },
     {
       "id": "u07-l11-s03",
@@ -596,7 +621,7 @@
     },
     {
       "id": "u07-l11-s08",
-      "et": "Mul valutab pea, kas teil on valuvaigistit?",
+      "et": "Mul on peavalu, kas teil on valuvaigistit?",
       "en": "I have a headache, do you have a painkiller?",
       "words": [
         {
@@ -615,27 +640,28 @@
           ]
         },
         {
-          "text": "valutab",
-          "base": "valutama",
+          "text": "on",
+          "base": "olema",
           "parts": [
             {
-              "text": "valuta",
-              "meaning": "ache, hurt"
-            },
-            {
-              "text": "b",
-              "meaning": "it",
-              "label": ["3sg"]
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
         {
-          "text": "pea",
-          "base": "pea",
+          "text": "peavalu",
+          "base": "peavalu",
           "parts": [
             {
               "text": "pea",
               "meaning": "head"
+            },
+            {
+              "text": "valu",
+              "meaning": "pain"
             }
           ]
         },
@@ -696,7 +722,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "questions", "present", "part-object", "mul-on", "experiencer"]
+      "patterns": ["olema", "questions", "part-object", "mul-on", "experiencer"]
     },
     {
       "id": "u07-l11-s09",
@@ -782,11 +808,11 @@
     },
     {
       "id": "u07-l11-s10",
-      "et": "Lapsele on siirup parem kui tabletid.",
-      "en": "For a child, syrup is better than pills.",
+      "et": "Lapsel on siirupit lihtsam võtta kui tablette.",
+      "en": "It's easier for a child to take syrup than pills.",
       "words": [
         {
-          "text": "Lapsele",
+          "text": "Lapsel",
           "base": "laps",
           "parts": [
             {
@@ -794,9 +820,9 @@
               "meaning": "child"
             },
             {
-              "text": "le",
-              "meaning": "to",
-              "label": ["all"]
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
             }
           ]
         },
@@ -813,23 +839,47 @@
           ]
         },
         {
-          "text": "siirup",
+          "text": "siirupit",
           "base": "siirup",
           "parts": [
             {
-              "text": "siirup",
+              "text": "siirupi",
               "meaning": "syrup"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
             }
           ]
         },
         {
-          "text": "parem",
-          "base": "parem",
+          "text": "lihtsam",
+          "base": "lihtsam",
           "parts": [
             {
-              "text": "parem",
-              "meaning": "better",
+              "text": "lihtsa",
+              "meaning": "easy"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
               "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "võtta",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võtt",
+              "meaning": "take"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
             }
           ]
         },
@@ -844,40 +894,98 @@
           ]
         },
         {
-          "text": "tabletid",
+          "text": "tablette",
           "base": "tablett",
           "parts": [
             {
-              "text": "tableti",
+              "text": "tablett",
               "meaning": "pill"
             },
             {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "case-motion", "plural", "comparison"]
+      "patterns": [
+        "olema",
+        "case-where",
+        "part-object",
+        "plural",
+        "da-inf",
+        "part-plural",
+        "comparison"
+      ]
     },
     {
       "id": "u07-l11-s11",
-      "et": "Võtke seda siirupit kaks korda päevas.",
-      "en": "Take this syrup twice a day.",
+      "et": "Kui laps köhib, andke talle seda siirupit.",
+      "en": "If the child coughs, give him this syrup.",
       "words": [
         {
-          "text": "Võtke",
-          "base": "võtma",
+          "text": "Kui",
+          "base": "kui",
           "parts": [
             {
-              "text": "Võt",
-              "meaning": "take"
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "köhib",
+          "base": "köhima",
+          "parts": [
+            {
+              "text": "köhi",
+              "meaning": "cough"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "andke",
+          "base": "andma",
+          "parts": [
+            {
+              "text": "and",
+              "meaning": "give"
             },
             {
               "text": "ke",
-              "meaning": "(you all) do!",
+              "meaning": "(you all, polite)",
               "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "talle",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
             }
           ]
         },
@@ -907,46 +1015,9 @@
               "label": ["part"]
             }
           ]
-        },
-        {
-          "text": "kaks",
-          "base": "kaks",
-          "parts": [
-            {
-              "text": "kaks",
-              "meaning": "two"
-            }
-          ]
-        },
-        {
-          "text": "korda",
-          "base": "kord",
-          "parts": [
-            {
-              "text": "korda",
-              "meaning": "time",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "päevas",
-          "base": "päev",
-          "parts": [
-            {
-              "text": "päeva",
-              "meaning": "day"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ],
-          "note": "päevas = a day (literally: in a day)"
         }
       ],
-      "patterns": ["case-where", "part-object", "numbers", "imperative"]
+      "patterns": ["present", "case-motion", "part-object", "pron-cases", "imperative"]
     },
     {
       "id": "u07-l11-s12",
@@ -1096,8 +1167,8 @@
     },
     {
       "id": "u07-l11-s14",
-      "et": "Ärge võtke kunagi suuremat annust!",
-      "en": "Never take a bigger dose!",
+      "et": "Ärge võtke kunagi liiga suurt annust!",
+      "en": "Never take too big a dose!",
       "words": [
         {
           "text": "Ärge",
@@ -1124,8 +1195,9 @@
             },
             {
               "text": "ke",
-              "meaning": "(you all) do!",
-              "label": ["imp", "2pl"]
+              "meaning": "(you all)",
+              "label": ["imp", "2pl"],
+              "note": "after ärge = don't"
             }
           ]
         },
@@ -1140,17 +1212,27 @@
           ]
         },
         {
-          "text": "suuremat",
-          "base": "suurem",
+          "text": "liiga",
+          "base": "liiga",
           "parts": [
             {
-              "text": "suurema",
-              "meaning": "bigger"
+              "text": "liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "suurt",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
             },
             {
               "text": "t",
               "meaning": "(object)",
-              "label": ["comp", "part"]
+              "label": ["part"]
             }
           ]
         },
@@ -1170,7 +1252,7 @@
           ]
         }
       ],
-      "patterns": ["neg-verb", "part-neg", "comparison", "imperative"]
+      "patterns": ["neg-verb", "part-neg", "imperative"]
     },
     {
       "id": "u07-l11-s15",
@@ -1640,16 +1722,27 @@
     },
     {
       "id": "u07-l11-s21",
-      "et": "Arst kirjutas mulle antibiootikumi retsepti.",
-      "en": "The doctor wrote me a prescription for an antibiotic.",
+      "et": "Põletiku vastu kirjutas arst mulle antibiootikumi.",
+      "en": "For the inflammation the doctor prescribed me an antibiotic.",
       "words": [
         {
-          "text": "Arst",
-          "base": "arst",
+          "text": "Põletiku",
+          "base": "põletik",
           "parts": [
             {
-              "text": "Arst",
-              "meaning": "doctor"
+              "text": "Põletiku",
+              "meaning": "inflammation's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vastu",
+          "base": "vastu",
+          "parts": [
+            {
+              "text": "vastu",
+              "meaning": "against"
             }
           ]
         },
@@ -1665,6 +1758,16 @@
               "text": "s",
               "meaning": "he, she (past)",
               "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "arst",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "arst",
+              "meaning": "doctor"
             }
           ]
         },
@@ -1689,18 +1792,7 @@
           "parts": [
             {
               "text": "antibiootikumi",
-              "meaning": "antibiotic's",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "retsepti",
-          "base": "retsept",
-          "parts": [
-            {
-              "text": "retsepti",
-              "meaning": "prescription (whole object)",
+              "meaning": "antibiotic (whole object)",
               "label": ["gen"]
             }
           ]
@@ -1770,8 +1862,8 @@
     },
     {
       "id": "u07-l11-s23",
-      "et": "Ma olen sellele ravimile allergiline.",
-      "en": "I'm allergic to this medicine.",
+      "et": "Ma olen sellele ravimile allergiline, mu nahk sügeleb.",
+      "en": "I'm allergic to this medicine, my skin itches.",
       "words": [
         {
           "text": "Ma",
@@ -1837,9 +1929,45 @@
               "meaning": "allergic"
             }
           ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nahk",
+          "base": "nahk",
+          "parts": [
+            {
+              "text": "nahk",
+              "meaning": "skin"
+            }
+          ]
+        },
+        {
+          "text": "sügeleb",
+          "base": "sügelema",
+          "parts": [
+            {
+              "text": "sügele",
+              "meaning": "itch"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
         }
       ],
-      "patterns": ["pronouns", "olema", "case-motion", "demonstratives"]
+      "patterns": ["pronouns", "olema", "genitive-pron", "present", "case-motion", "demonstratives"]
     },
     {
       "id": "u07-l11-s24",

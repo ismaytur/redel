@@ -259,8 +259,8 @@
     },
     {
       "id": "u07-l10-s04",
-      "et": "Vanaisa lamab juba kaks päeva haiglas.",
-      "en": "Grandfather has been lying in hospital for two days now.",
+      "et": "Vanaisa lamab juba kaks päeva palatis.",
+      "en": "Grandfather has been lying in the ward for two days.",
       "words": [
         {
           "text": "Vanaisa",
@@ -319,12 +319,12 @@
           ]
         },
         {
-          "text": "haiglas",
-          "base": "haigla",
+          "text": "palatis",
+          "base": "palat",
           "parts": [
             {
-              "text": "haigla",
-              "meaning": "hospital"
+              "text": "palati",
+              "meaning": "ward"
             },
             {
               "text": "s",
@@ -634,8 +634,8 @@
     },
     {
       "id": "u07-l10-s09",
-      "et": "Kirurg opereeris eile mu põlve.",
-      "en": "The surgeon operated on my knee yesterday.",
+      "et": "Kirurg opereeris eile mu küünarnuki.",
+      "en": "The surgeon operated on my elbow yesterday.",
       "words": [
         {
           "text": "Kirurg",
@@ -684,12 +684,12 @@
           ]
         },
         {
-          "text": "põlve",
-          "base": "põlv",
+          "text": "küünarnuki",
+          "base": "küünarnukk",
           "parts": [
             {
-              "text": "põlve",
-              "meaning": "knee (whole object)",
+              "text": "küünarnuki",
+              "meaning": "elbow (whole object)",
               "label": ["gen"]
             }
           ]
@@ -773,16 +773,51 @@
     },
     {
       "id": "u07-l10-s11",
-      "et": "Isa operatsioon läks väga hästi.",
-      "en": "Father's operation went very well.",
+      "et": "Kirurg opereeris isa ja operatsioon läks hästi.",
+      "en": "The surgeon operated on Dad and the operation went well.",
       "words": [
         {
-          "text": "Isa",
+          "text": "Kirurg",
+          "base": "kirurg",
+          "parts": [
+            {
+              "text": "Kirurg",
+              "meaning": "surgeon"
+            }
+          ]
+        },
+        {
+          "text": "opereeris",
+          "base": "opereerima",
+          "parts": [
+            {
+              "text": "opereeri",
+              "meaning": "operate"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "isa",
           "base": "isa",
           "parts": [
             {
-              "text": "Isa",
+              "text": "isa",
               "meaning": "father"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
@@ -809,16 +844,6 @@
           ]
         },
         {
-          "text": "väga",
-          "base": "väga",
-          "parts": [
-            {
-              "text": "väga",
-              "meaning": "very"
-            }
-          ]
-        },
-        {
           "text": "hästi",
           "base": "hästi",
           "parts": [
@@ -829,7 +854,7 @@
           ]
         }
       ],
-      "patterns": ["past"]
+      "patterns": ["conj-basic", "past"]
     },
     {
       "id": "u07-l10-s12",
@@ -1067,8 +1092,8 @@
     },
     {
       "id": "u07-l10-s15",
-      "et": "Röntgen näitas, et jalg on terve.",
-      "en": "The X-ray showed that the leg is fine.",
+      "et": "Röntgen näitas, et ranne on terve.",
+      "en": "The X-ray showed that the wrist is fine.",
       "words": [
         {
           "text": "Röntgen",
@@ -1106,12 +1131,12 @@
           ]
         },
         {
-          "text": "jalg",
-          "base": "jalg",
+          "text": "ranne",
+          "base": "ranne",
           "parts": [
             {
-              "text": "jalg",
-              "meaning": "leg, foot"
+              "text": "ranne",
+              "meaning": "wrist"
             }
           ]
         },
@@ -1142,15 +1167,55 @@
     },
     {
       "id": "u07-l10-s16",
-      "et": "Kas sul on termomeeter? Mõõda palavikku!",
-      "en": "Do you have a thermometer? Take your temperature!",
+      "et": "Mul valutab pea, kas sul on termomeeter?",
+      "en": "I have a headache, do you have a thermometer?",
       "words": [
         {
-          "text": "Kas",
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "valutab",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pea",
+          "base": "pea",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "head"
+            }
+          ]
+        },
+        {
+          "text": "kas",
           "base": "kas",
           "parts": [
             {
-              "text": "Kas",
+              "text": "kas",
               "meaning": "(yes/no question)"
             }
           ]
@@ -1191,31 +1256,9 @@
               "meaning": "thermometer"
             }
           ]
-        },
-        {
-          "text": "Mõõda",
-          "base": "mõõtma",
-          "parts": [
-            {
-              "text": "Mõõda",
-              "meaning": "measure (!)",
-              "label": ["2sg", "imp"]
-            }
-          ]
-        },
-        {
-          "text": "palavikku",
-          "base": "palavik",
-          "parts": [
-            {
-              "text": "palavikku",
-              "meaning": "fever (object)",
-              "label": ["part"]
-            }
-          ]
         }
       ],
-      "patterns": ["olema", "part-object", "mul-on", "imperative"]
+      "patterns": ["olema", "questions", "present", "mul-on"]
     },
     {
       "id": "u07-l10-s17",

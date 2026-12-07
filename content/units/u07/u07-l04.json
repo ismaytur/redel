@@ -948,8 +948,8 @@
     },
     {
       "id": "u07-l04-s12",
-      "et": "Vanaema liigub vähe, see ei ole hea.",
-      "en": "Grandmother moves very little, that's not good.",
+      "et": "Vanaema istub ratastoolis ja liigub vähe.",
+      "en": "Grandmother sits in a wheelchair and moves little.",
       "words": [
         {
           "text": "Vanaema",
@@ -958,6 +958,46 @@
             {
               "text": "Vanaema",
               "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "istub",
+          "base": "istuma",
+          "parts": [
+            {
+              "text": "istu",
+              "meaning": "sit"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ratastoolis",
+          "base": "ratastool",
+          "parts": [
+            {
+              "text": "ratastooli",
+              "meaning": "wheelchair"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
@@ -985,55 +1025,14 @@
               "meaning": "little, few"
             }
           ]
-        },
-        {
-          "text": "see",
-          "base": "see",
-          "parts": [
-            {
-              "text": "see",
-              "meaning": "this, it"
-            }
-          ]
-        },
-        {
-          "text": "ei",
-          "base": "ei",
-          "parts": [
-            {
-              "text": "ei",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "ole",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ole",
-              "meaning": "be",
-              "label": ["neg"]
-            }
-          ]
-        },
-        {
-          "text": "hea",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "hea",
-              "meaning": "good"
-            }
-          ]
         }
       ],
-      "patterns": ["ei-ole", "compounds", "present"]
+      "patterns": ["compounds", "conj-basic", "present", "case-where"]
     },
     {
       "id": "u07-l04-s13",
-      "et": "Liikumine värskes õhus on kasulik.",
-      "en": "Moving in the fresh air is good for you.",
+      "et": "Liikumine värskes õhus on ajule ja südamele kasulik.",
+      "en": "Exercise in the fresh air is good for the brain and the heart.",
       "words": [
         {
           "text": "Liikumine",
@@ -1092,6 +1091,46 @@
           ]
         },
         {
+          "text": "ajule",
+          "base": "aju",
+          "parts": [
+            {
+              "text": "aju",
+              "meaning": "brain"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "südamele",
+          "base": "süda",
+          "parts": [
+            {
+              "text": "südame",
+              "meaning": "heart"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
           "text": "kasulik",
           "base": "kasulik",
           "parts": [
@@ -1102,7 +1141,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "mine-noun"]
+      "patterns": ["olema", "conj-basic", "case-where", "case-motion", "mine-noun"]
     },
     {
       "id": "u07-l04-s14",

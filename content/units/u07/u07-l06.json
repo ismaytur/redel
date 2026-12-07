@@ -263,8 +263,8 @@
     },
     {
       "id": "u07-l06-s04",
-      "et": "Ma tulin vastuvõtule natuke hiljem.",
-      "en": "I came to the appointment a little later.",
+      "et": "Ma tulin vastuvõtule hiljem ja ootasin ooteruumis.",
+      "en": "I came to the appointment late and waited in the waiting room.",
       "words": [
         {
           "text": "Ma",
@@ -311,16 +311,6 @@
           ]
         },
         {
-          "text": "natuke",
-          "base": "natuke",
-          "parts": [
-            {
-              "text": "natuke",
-              "meaning": "a little"
-            }
-          ]
-        },
-        {
           "text": "hiljem",
           "base": "hiljem",
           "parts": [
@@ -329,9 +319,53 @@
               "meaning": "later"
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ootasin",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ooteruumis",
+          "base": "ooteruum",
+          "parts": [
+            {
+              "text": "oote",
+              "meaning": "waiting"
+            },
+            {
+              "text": "ruumi",
+              "meaning": "room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
         }
       ],
-      "patterns": ["pronouns", "case-motion", "past"]
+      "patterns": ["pronouns", "conj-basic", "case-where", "case-motion", "past"]
     },
     {
       "id": "u07-l06-s05",
@@ -405,15 +439,77 @@
     },
     {
       "id": "u07-l06-s06",
-      "et": "Võtke seda rohtu enne sööki.",
-      "en": "Take this medicine before meals.",
+      "et": "See rohi on maole kahjulik, võtke seda pärast sööki.",
+      "en": "This medicine is bad for the stomach, take it after meals.",
       "words": [
         {
-          "text": "Võtke",
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "rohi",
+          "base": "rohi",
+          "parts": [
+            {
+              "text": "rohi",
+              "meaning": "medicine"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "maole",
+          "base": "magu",
+          "parts": [
+            {
+              "text": "mao",
+              "meaning": "stomach"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kahjulik",
+          "base": "kahjulik",
+          "parts": [
+            {
+              "text": "kahju",
+              "meaning": "harm"
+            },
+            {
+              "text": "lik",
+              "meaning": "-ful"
+            }
+          ],
+          "note": "kahjulik = harmful"
+        },
+        {
+          "text": "võtke",
           "base": "võtma",
           "parts": [
             {
-              "text": "Võt",
+              "text": "võt",
               "meaning": "take"
             },
             {
@@ -436,24 +532,12 @@
           ]
         },
         {
-          "text": "rohtu",
-          "base": "rohi",
+          "text": "pärast",
+          "base": "pärast",
           "parts": [
             {
-              "text": "rohtu",
-              "meaning": "medicine (object)",
-              "label": ["part"],
-              "note": "irregular: the partitive of rohi"
-            }
-          ]
-        },
-        {
-          "text": "enne",
-          "base": "enne",
-          "parts": [
-            {
-              "text": "enne",
-              "meaning": "before"
+              "text": "pärast",
+              "meaning": "after"
             }
           ]
         },
@@ -469,7 +553,7 @@
           ]
         }
       ],
-      "patterns": ["part-object", "enne-parast", "imperative"]
+      "patterns": ["olema", "case-motion", "enne-parast", "imperative"]
     },
     {
       "id": "u07-l06-s07",

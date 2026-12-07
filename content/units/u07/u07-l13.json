@@ -226,8 +226,8 @@
     },
     {
       "id": "u07-l13-s04",
-      "et": "Ma olen närviline, sest homme on operatsioon.",
-      "en": "I'm nervous because the operation is tomorrow.",
+      "et": "Ma olen närviline ja mul valutab magu, sest homme on operatsioon.",
+      "en": "I'm nervous and my stomach hurts because the operation is tomorrow.",
       "words": [
         {
           "text": "Ma",
@@ -268,6 +268,56 @@
             }
           ],
           "note": "närviline = nervous"
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "valutab",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "magu",
+          "base": "magu",
+          "parts": [
+            {
+              "text": "magu",
+              "meaning": "stomach"
+            }
+          ]
         },
         {
           "text": "sest",
@@ -312,7 +362,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "sest"]
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "mul-on", "sest"]
     },
     {
       "id": "u07-l13-s05",
@@ -1994,8 +2044,8 @@
     },
     {
       "id": "u07-l13-s23",
-      "et": "Soe vann rahustab ja aitab lõdvestuda.",
-      "en": "A warm bath calms you and helps you relax.",
+      "et": "Soe vann rahustab ja aitab lihastel lõdvestuda.",
+      "en": "A warm bath calms you and helps your muscles relax.",
       "words": [
         {
           "text": "Soe",
@@ -2058,6 +2108,21 @@
           ]
         },
         {
+          "text": "lihastel",
+          "base": "lihas",
+          "parts": [
+            {
+              "text": "lihas",
+              "meaning": "muscle"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
           "text": "lõdvestuda",
           "base": "lõdvestuma",
           "parts": [
@@ -2073,7 +2138,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "da-inf"]
+      "patterns": ["conj-basic", "present", "case-where", "da-inf", "plural-cases"]
     },
     {
       "id": "u07-l13-s24",

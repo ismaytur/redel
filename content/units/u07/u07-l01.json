@@ -231,8 +231,8 @@
     },
     {
       "id": "u07-l01-s04",
-      "et": "Ma sõin liiga palju kooki, nüüd on mul paha.",
-      "en": "I ate too much cake, now I feel sick.",
+      "et": "Ma sõin liiga palju kooki, nüüd on mul kõhuvalu.",
+      "en": "I ate too much cake, now I have a stomach ache.",
       "words": [
         {
           "text": "Ma",
@@ -328,12 +328,16 @@
           ]
         },
         {
-          "text": "paha",
-          "base": "paha",
+          "text": "kõhuvalu",
+          "base": "kõhuvalu",
           "parts": [
             {
-              "text": "paha",
-              "meaning": "sick, nauseous"
+              "text": "kõhu",
+              "meaning": "stomach"
+            },
+            {
+              "text": "valu",
+              "meaning": "pain"
             }
           ]
         }
@@ -1627,8 +1631,8 @@
     },
     {
       "id": "u07-l01-s21",
-      "et": "Minu vend on noor, terve ja tugev.",
-      "en": "My brother is young, healthy and strong.",
+      "et": "Minu vend on noor ja tugev, tal on habe ja tumedad kulmud.",
+      "en": "My brother is young and strong, he has a beard and dark eyebrows.",
       "words": [
         {
           "text": "Minu",
@@ -1674,16 +1678,6 @@
           ]
         },
         {
-          "text": "terve",
-          "base": "terve",
-          "parts": [
-            {
-              "text": "terve",
-              "meaning": "healthy, well"
-            }
-          ]
-        },
-        {
           "text": "ja",
           "base": "ja",
           "parts": [
@@ -1702,9 +1696,86 @@
               "meaning": "strong"
             }
           ]
+        },
+        {
+          "text": "tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "habe",
+          "base": "habe",
+          "parts": [
+            {
+              "text": "habe",
+              "meaning": "beard"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tumedad",
+          "base": "tume",
+          "parts": [
+            {
+              "text": "tumeda",
+              "meaning": "dark"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kulmud",
+          "base": "kulm",
+          "parts": [
+            {
+              "text": "kulmu",
+              "meaning": "eyebrow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "genitive-pron", "conj-basic"]
+      "patterns": ["olema", "genitive-pron", "conj-basic", "mul-on", "plural"]
     },
     {
       "id": "u07-l01-s22",

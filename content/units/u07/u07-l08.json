@@ -738,8 +738,8 @@
     },
     {
       "id": "u07-l08-s09",
-      "et": "Pärast trenni valutavad kõik lihased.",
-      "en": "After training all my muscles ache.",
+      "et": "Pärast trenni valutavad mul kael, õlad ja selg.",
+      "en": "After training my neck, shoulders and back hurt.",
       "words": [
         {
           "text": "Pärast",
@@ -778,22 +778,37 @@
           ]
         },
         {
-          "text": "kõik",
-          "base": "kõik",
+          "text": "mul",
+          "base": "mina",
           "parts": [
             {
-              "text": "kõik",
-              "meaning": "everything, all"
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
             }
           ]
         },
         {
-          "text": "lihased",
-          "base": "lihas",
+          "text": "kael",
+          "base": "kael",
           "parts": [
             {
-              "text": "lihase",
-              "meaning": "muscle"
+              "text": "kael",
+              "meaning": "neck"
+            }
+          ]
+        },
+        {
+          "text": "õlad",
+          "base": "õlg",
+          "parts": [
+            {
+              "text": "õla",
+              "meaning": "shoulder"
             },
             {
               "text": "d",
@@ -801,14 +816,34 @@
               "label": ["pl"]
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "selg",
+          "base": "selg",
+          "parts": [
+            {
+              "text": "selg",
+              "meaning": "back"
+            }
+          ]
         }
       ],
-      "patterns": ["present", "plural", "enne-parast", "indefinite"]
+      "patterns": ["conj-basic", "present", "plural", "enne-parast"]
     },
     {
       "id": "u07-l08-s10",
-      "et": "Liiga palju stressi on närvidele halb.",
-      "en": "Too much stress is bad for the nerves.",
+      "et": "Liiga palju stressi on ajule ja närvidele halb.",
+      "en": "Too much stress is bad for the brain and the nerves.",
       "words": [
         {
           "text": "Liiga",
@@ -854,6 +889,31 @@
           ]
         },
         {
+          "text": "ajule",
+          "base": "aju",
+          "parts": [
+            {
+              "text": "aju",
+              "meaning": "brain"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
           "text": "närvidele",
           "base": "närv",
           "parts": [
@@ -879,7 +939,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-motion", "part-amount", "plural-cases"]
+      "patterns": ["olema", "conj-basic", "case-motion", "part-amount", "plural-cases"]
     },
     {
       "id": "u07-l08-s11",
@@ -978,8 +1038,8 @@
     },
     {
       "id": "u07-l08-s12",
-      "et": "Tal on ilus nägu ja tumedad kulmud.",
-      "en": "She has a beautiful face and dark eyebrows.",
+      "et": "Tal on ilus nägu, tumedad kulmud ja väike habe.",
+      "en": "He has a handsome face, dark eyebrows and a small beard.",
       "words": [
         {
           "text": "Tal",
@@ -1029,16 +1089,6 @@
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
           "text": "tumedad",
           "base": "tume",
           "parts": [
@@ -1065,6 +1115,36 @@
               "text": "d",
               "meaning": "(plural)",
               "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "habe",
+          "base": "habe",
+          "parts": [
+            {
+              "text": "habe",
+              "meaning": "beard"
             }
           ]
         }
@@ -1245,8 +1325,8 @@
     },
     {
       "id": "u07-l08-s15",
-      "et": "Pane kreemi nahale kolm korda päevas.",
-      "en": "Put the cream on your skin three times a day.",
+      "et": "Pane kreemi näole ja huultele kaks korda päevas.",
+      "en": "Put cream on your face and lips twice a day.",
       "words": [
         {
           "text": "Pane",
@@ -1272,12 +1352,12 @@
           ]
         },
         {
-          "text": "nahale",
-          "base": "nahk",
+          "text": "näole",
+          "base": "nägu",
           "parts": [
             {
-              "text": "naha",
-              "meaning": "skin"
+              "text": "näo",
+              "meaning": "face"
             },
             {
               "text": "le",
@@ -1287,12 +1367,37 @@
           ]
         },
         {
-          "text": "kolm",
-          "base": "kolm",
+          "text": "ja",
+          "base": "ja",
           "parts": [
             {
-              "text": "kolm",
-              "meaning": "three"
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "huultele",
+          "base": "huul",
+          "parts": [
+            {
+              "text": "huul",
+              "meaning": "lip"
+            },
+            {
+              "text": "tele",
+              "meaning": "onto (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
             }
           ]
         },
@@ -1324,7 +1429,15 @@
           "note": "päevas = a day (literally: in a day)"
         }
       ],
-      "patterns": ["case-where", "case-motion", "part-object", "numbers", "imperative"]
+      "patterns": [
+        "conj-basic",
+        "case-where",
+        "case-motion",
+        "part-object",
+        "numbers",
+        "imperative",
+        "plural-cases"
+      ]
     },
     {
       "id": "u07-l08-s16",
@@ -1428,8 +1541,8 @@
     },
     {
       "id": "u07-l08-s17",
-      "et": "Inimese käel on viis sõrme.",
-      "en": "A person's hand has five fingers.",
+      "et": "Inimese käel on viis sõrme ja viis küünt.",
+      "en": "A person's hand has five fingers and five nails.",
       "words": [
         {
           "text": "Inimese",
@@ -1489,9 +1602,44 @@
               "label": ["part"]
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "küünt",
+          "base": "küüs",
+          "parts": [
+            {
+              "text": "küün",
+              "meaning": "nail"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "case-where", "numbers", "part-number"]
+      "patterns": ["olema", "conj-basic", "case-where", "numbers", "part-number"]
     },
     {
       "id": "u07-l08-s18",
@@ -1897,8 +2045,8 @@
     },
     {
       "id": "u07-l08-s22",
-      "et": "Ma mängisin palju tennist ja mul valutab küünarnukk.",
-      "en": "I played a lot of tennis and my elbow hurts.",
+      "et": "Ma mängisin palju tennist, nüüd valutavad mul küünarnukk ja ranne.",
+      "en": "I played a lot of tennis, now my elbow and wrist hurt.",
       "words": [
         {
           "text": "Ma",
@@ -1951,12 +2099,27 @@
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
+          "text": "nüüd",
+          "base": "nüüd",
           "parts": [
             {
-              "text": "ja",
-              "meaning": "and"
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "valutavad",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
             }
           ]
         },
@@ -1976,21 +2139,6 @@
           ]
         },
         {
-          "text": "valutab",
-          "base": "valutama",
-          "parts": [
-            {
-              "text": "valuta",
-              "meaning": "ache, hurt"
-            },
-            {
-              "text": "b",
-              "meaning": "it",
-              "label": ["3sg"]
-            }
-          ]
-        },
-        {
           "text": "küünarnukk",
           "base": "küünarnukk",
           "parts": [
@@ -2004,14 +2152,34 @@
             }
           ],
           "note": "küünarnukk = elbow"
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ranne",
+          "base": "ranne",
+          "parts": [
+            {
+              "text": "ranne",
+              "meaning": "wrist"
+            }
+          ]
         }
       ],
       "patterns": ["pronouns", "conj-basic", "present", "past", "part-amount", "experiencer"]
     },
     {
       "id": "u07-l08-s23",
-      "et": "Ta kukkus ja murdis randme.",
-      "en": "She fell and broke her wrist.",
+      "et": "Ta kukkus, murdis randme ja käsi on kipsis.",
+      "en": "She fell, broke her wrist and her arm is in a cast.",
       "words": [
         {
           "text": "Ta",
@@ -2035,16 +2203,6 @@
               "text": "s",
               "meaning": "he, she (past)",
               "label": ["past", "3sg"]
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
             }
           ]
         },
@@ -2073,9 +2231,56 @@
               "label": ["gen"]
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "käsi",
+          "base": "käsi",
+          "parts": [
+            {
+              "text": "käsi",
+              "meaning": "hand, arm"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kipsis",
+          "base": "kips",
+          "parts": [
+            {
+              "text": "kipsi",
+              "meaning": "plaster cast"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "past", "total-object"]
+      "patterns": ["pronouns", "olema", "conj-basic", "case-where", "past", "total-object"]
     },
     {
       "id": "u07-l08-s24",
@@ -2157,16 +2362,16 @@
     },
     {
       "id": "u07-l08-s25",
-      "et": "Isal on pikk hall habe.",
-      "en": "Father has a long grey beard.",
+      "et": "Vanaisal on hall habe ja hallid kulmud.",
+      "en": "Grandfather has a grey beard and grey eyebrows.",
       "words": [
         {
-          "text": "Isal",
-          "base": "isa",
+          "text": "Vanaisal",
+          "base": "vanaisa",
           "parts": [
             {
-              "text": "Isa",
-              "meaning": "father"
+              "text": "Vanaisa",
+              "meaning": "grandfather"
             },
             {
               "text": "l",
@@ -2184,16 +2389,6 @@
               "meaning": "is",
               "label": ["3sg"],
               "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "pikk",
-          "base": "pikk",
-          "parts": [
-            {
-              "text": "pikk",
-              "meaning": "long"
             }
           ]
         },
@@ -2216,9 +2411,49 @@
               "meaning": "beard"
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hallid",
+          "base": "hall",
+          "parts": [
+            {
+              "text": "halli",
+              "meaning": "grey"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kulmud",
+          "base": "kulm",
+          "parts": [
+            {
+              "text": "kulmu",
+              "meaning": "eyebrow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "case-where"]
+      "patterns": ["olema", "compounds", "conj-basic", "case-where", "plural"]
     },
     {
       "id": "u07-l08-s26",
