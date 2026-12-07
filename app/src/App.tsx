@@ -102,6 +102,8 @@ export function App({
             clock={clock}
             change={handle.change}
             reset={handle.reset}
+            storage={storage}
+            save={save}
           />
         )}
         {screen === "progress" && (

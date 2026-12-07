@@ -13,8 +13,11 @@ export type Clock = () => Date;
 
 export interface ProgressHandle {
   progress: Progress;
-  /** Applies a change and saves it; the stored copy merged in is what the app carries on with. */
-  change: (change: (progress: Progress) => Progress) => void;
+  /**
+   * Applies a change and saves it; the stored copy merged in is what the app carries on with, and
+   * is returned. Undefined when the save was refused.
+   */
+  change: (change: (progress: Progress) => Progress) => Progress | undefined;
   /** Wipes what was learned (the settings stay), and stores that. */
   reset: () => void;
   /** Said to the learner: an unreadable stored copy was set aside, or a save was refused. */
@@ -36,9 +39,11 @@ export function useProgress(storage: KeyValueStorage, clock: Clock): ProgressHan
     try {
       latestRef.current = write(next);
       setProgress(latestRef.current);
+      return latestRef.current;
     } catch (error) {
       if (!(error instanceof ProgressError)) throw error;
       setNotice(`That was not saved: ${error.message}`);
+      return undefined;
     }
   };
 
@@ -46,7 +51,7 @@ export function useProgress(storage: KeyValueStorage, clock: Clock): ProgressHan
     progress,
     notice,
     change: (change) => {
-      store((p) => saveProgress(storage, p, clock()), change(latestRef.current));
+      return store((p) => saveProgress(storage, p, clock()), change(latestRef.current));
     },
     reset: () => {
       store((p) => replaceProgress(storage, p), resetProgress(latestRef.current));
