@@ -55,6 +55,21 @@ describe("Progress screen", () => {
     );
   });
 
+  it("says there is no finish date at 0 a day, and when every sentence is started", () => {
+    const off = emptyProgress();
+    off.settings.newPerDay = { value: 0, at: now.toISOString() };
+    const screenFor = (progress: typeof off) =>
+      render(
+        <ProgressScreen progress={progress} curriculum={fixtureCurriculum(1)} clock={() => now} />,
+      );
+    screenFor(off);
+    expect(screen.getByText("At 0 new a day there is no finish date.")).toBeTruthy();
+    cleanup();
+    screenFor(recordAnswer(emptyProgress(), "u01-l01-s01", "good", now, "d"));
+    expect(screen.getByText("You have started every sentence.")).toBeTruthy();
+    expect(screen.queryByText(/^Now:/)).toBeNull();
+  });
+
   it("names each unit with its title and links it to its ladders", () => {
     render(
       <ProgressScreen

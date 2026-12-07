@@ -1,9 +1,10 @@
 # Progress view
 
 The Progress tab: how far along the learner is, at a glance. The code: `app/src/progress-view/`
-(`stats.ts`, pure figures; `ProgressScreen.tsx`, the overview; `UnitScreen.tsx`, one unit). Every figure is a pure function of the
-stored progress, the curriculum and the local day (the clock is injected), so nothing is stored
-for it. The scheduler and the stored document are `docs/progress.md`.
+(`stats.ts`, pure figures; `ProgressScreen.tsx`, the overview; `UnitScreen.tsx`, one unit). Every
+figure is a pure function of the stored progress, the curriculum and the local day (the clock is
+injected), so nothing is stored for it. The scheduler and the stored document are
+`docs/progress.md`.
 
 ## Definitions
 
