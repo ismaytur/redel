@@ -249,81 +249,6 @@
     },
     {
       "id": "u08-l09-s04",
-      "et": "Sellel rongil on kuus vagunit.",
-      "en": "This train has six carriages.",
-      "words": [
-        {
-          "text": "Sellel",
-          "base": "see",
-          "parts": [
-            {
-              "text": "Selle",
-              "meaning": "this"
-            },
-            {
-              "text": "l",
-              "meaning": "at, on",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "rongil",
-          "base": "rong",
-          "parts": [
-            {
-              "text": "rongi",
-              "meaning": "train"
-            },
-            {
-              "text": "l",
-              "meaning": "on, at",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "kuus",
-          "base": "kuus",
-          "parts": [
-            {
-              "text": "kuus",
-              "meaning": "six"
-            }
-          ]
-        },
-        {
-          "text": "vagunit",
-          "base": "vagun",
-          "parts": [
-            {
-              "text": "vaguni",
-              "meaning": "carriage"
-            },
-            {
-              "text": "t",
-              "meaning": "(after a number)",
-              "label": ["part"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "case-where", "numbers", "part-number", "demonstratives"]
-    },
-    {
-      "id": "u08-l09-s05",
       "et": "Minu istekoht on neljandas vagunis akna juures.",
       "en": "My seat is in the fourth carriage, by the window.",
       "words": [
@@ -419,7 +344,7 @@
       "patterns": ["olema", "genitive-pron", "case-where", "postpositions", "ordinals"]
     },
     {
-      "id": "u08-l09-s06",
+      "id": "u08-l09-s05",
       "et": "Pikal sõidul magan ma magamisvagunis.",
       "en": "On a long journey I sleep in the sleeping car.",
       "words": [
@@ -501,7 +426,7 @@
       "patterns": ["pronouns", "present", "case-where"]
     },
     {
-      "id": "u08-l09-s07",
+      "id": "u08-l09-s06",
       "et": "Magamisvagunis on voodid, mitte istekohad.",
       "en": "In the sleeping car there are beds, not seats.",
       "words": [
@@ -584,7 +509,7 @@
       "patterns": ["olema", "case-where", "plural"]
     },
     {
-      "id": "u08-l09-s08",
+      "id": "u08-l09-s07",
       "et": "Pileteid saab osta ka piletiautomaadist.",
       "en": "You can also buy tickets from the ticket machine.",
       "words": [
@@ -674,7 +599,7 @@
       ]
     },
     {
-      "id": "u08-l09-s09",
+      "id": "u08-l09-s08",
       "et": "Piletiautomaat on ootesaalis, ukse kõrval.",
       "en": "The ticket machine is in the waiting room, next to the door.",
       "words": [
@@ -748,7 +673,7 @@
       "patterns": ["olema", "case-where", "postpositions"]
     },
     {
-      "id": "u08-l09-s10",
+      "id": "u08-l09-s09",
       "et": "Ootesaalis on soe, seal saab rongi oodata.",
       "en": "It's warm in the waiting room, you can wait for the train there.",
       "words": [
@@ -848,7 +773,7 @@
       "patterns": ["olema", "present", "case-where", "part-object", "place-adverbs", "saab-da"]
     },
     {
-      "id": "u08-l09-s11",
+      "id": "u08-l09-s10",
       "et": "Vaadake infotahvlit, kiirrong hilineb kümme minutit.",
       "en": "Look at the information board, the express train is ten minutes late.",
       "words": [
@@ -944,7 +869,7 @@
       "patterns": ["present", "part-object", "numbers", "part-number", "imperative"]
     },
     {
-      "id": "u08-l09-s12",
+      "id": "u08-l09-s11",
       "et": "Infotahvlil on rongide väljumine ja saabumine.",
       "en": "The trains' departures and arrivals are on the information board.",
       "words": [
@@ -1036,7 +961,7 @@
       "patterns": ["olema", "conj-basic", "case-where", "mine-noun", "plural-cases"]
     },
     {
-      "id": "u08-l09-s13",
+      "id": "u08-l09-s12",
       "et": "Rongi väljumine on kell kolm, saabumine kell viis.",
       "en": "The train departs at three and arrives at five.",
       "words": [
@@ -1135,7 +1060,7 @@
       "patterns": ["olema", "numbers", "clock", "mine-noun"]
     },
     {
-      "id": "u08-l09-s14",
+      "id": "u08-l09-s13",
       "et": "Väljapääs on vaguni lõpus, vasakul.",
       "en": "The exit is at the end of the carriage, on the left.",
       "words": [
@@ -1205,7 +1130,7 @@
       "patterns": ["olema", "case-where"]
     },
     {
-      "id": "u08-l09-s15",
+      "id": "u08-l09-s14",
       "et": "Jaama sissepääs on panga vastas.",
       "en": "The station entrance is opposite the bank.",
       "words": [
@@ -1271,7 +1196,7 @@
       "patterns": ["olema"]
     },
     {
-      "id": "u08-l09-s16",
+      "id": "u08-l09-s15",
       "et": "Ootesaalist on väljapääs otse perroonile.",
       "en": "From the waiting room there is an exit straight onto the platform.",
       "words": [
@@ -1349,7 +1274,7 @@
       "patterns": ["olema", "case-motion"]
     },
     {
-      "id": "u08-l09-s17",
+      "id": "u08-l09-s16",
       "et": "Rongis kontrollib konduktor reisijate pileteid.",
       "en": "On the train the conductor checks the passengers' tickets.",
       "words": [
@@ -1427,7 +1352,7 @@
       "patterns": ["present", "case-where", "part-object", "plural", "part-plural", "plural-cases"]
     },
     {
-      "id": "u08-l09-s18",
+      "id": "u08-l09-s17",
       "et": "Konduktor küsis minult piletit ja dokumenti.",
       "en": "The conductor asked me for my ticket and an ID.",
       "words": [
@@ -1511,7 +1436,7 @@
       "patterns": ["conj-basic", "case-motion", "part-object", "pron-cases", "past"]
     },
     {
-      "id": "u08-l09-s19",
+      "id": "u08-l09-s18",
       "et": "Kas sa sõidad tööle ühistranspordiga?",
       "en": "Do you go to work by public transport?",
       "words": [
@@ -1588,7 +1513,7 @@
       "patterns": ["pronouns", "questions", "present", "case-motion", "ga"]
     },
     {
-      "id": "u08-l09-s20",
+      "id": "u08-l09-s19",
       "et": "Tallinnas on ühistransport tallinlastele tasuta.",
       "en": "In Tallinn public transport is free for Tallinn residents.",
       "words": [
@@ -1668,7 +1593,7 @@
       "patterns": ["olema", "case-where", "case-motion", "person-words", "ta", "plural-cases"]
     },
     {
-      "id": "u08-l09-s21",
+      "id": "u08-l09-s20",
       "et": "Ühistranspordiga saab sõita bussi, trammi või trollibussiga.",
       "en": "By public transport you can travel by bus, tram or trolleybus.",
       "words": [
@@ -1772,7 +1697,7 @@
       "patterns": ["conj-basic", "present", "ga", "saab-da"]
     },
     {
-      "id": "u08-l09-s22",
+      "id": "u08-l09-s21",
       "et": "Trollibussi peatus on kohe nurga taga.",
       "en": "The trolleybus stop is just round the corner.",
       "words": [
@@ -1844,7 +1769,7 @@
       "patterns": ["olema", "postpositions"]
     },
     {
-      "id": "u08-l09-s23",
+      "id": "u08-l09-s22",
       "et": "Mis liin sõidab siit raudteejaama?",
       "en": "Which line goes from here to the railway station?",
       "words": [
@@ -1909,7 +1834,7 @@
       "patterns": ["questions", "present", "place-adverbs", "short-illative"]
     },
     {
-      "id": "u08-l09-s24",
+      "id": "u08-l09-s23",
       "et": "Liin number kolm on trollibuss, see läheb jaama.",
       "en": "Line number three is a trolleybus, it goes to the station.",
       "words": [
@@ -2007,7 +1932,7 @@
       "patterns": ["olema", "present", "numbers", "short-illative"]
     },
     {
-      "id": "u08-l09-s25",
+      "id": "u08-l09-s24",
       "et": "Piletihind on bussis, trammis ja trollibussis sama.",
       "en": "The fare is the same on the bus, the tram and the trolleybus.",
       "words": [
@@ -2106,7 +2031,7 @@
       "patterns": ["olema", "conj-basic", "case-where", "comparison-equal"]
     },
     {
-      "id": "u08-l09-s26",
+      "id": "u08-l09-s25",
       "et": "Lastele on piletihind palju odavam.",
       "en": "For children the fare is much cheaper.",
       "words": [

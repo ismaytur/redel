@@ -902,107 +902,6 @@
     },
     {
       "id": "u08-l11-s13",
-      "et": "Minu trahv oli sada eurot, see on palju.",
-      "en": "My fine was a hundred euros, that's a lot.",
-      "words": [
-        {
-          "text": "Minu",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "Minu",
-              "meaning": "my",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "trahv",
-          "base": "trahv",
-          "parts": [
-            {
-              "text": "trahv",
-              "meaning": "fine"
-            }
-          ]
-        },
-        {
-          "text": "oli",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
-            }
-          ]
-        },
-        {
-          "text": "sada",
-          "base": "sada",
-          "parts": [
-            {
-              "text": "sada",
-              "meaning": "hundred"
-            }
-          ]
-        },
-        {
-          "text": "eurot",
-          "base": "euro",
-          "parts": [
-            {
-              "text": "euro",
-              "meaning": "euro"
-            },
-            {
-              "text": "t",
-              "meaning": "(after a number)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "see",
-          "base": "see",
-          "parts": [
-            {
-              "text": "see",
-              "meaning": "this, it"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "palju",
-          "base": "palju",
-          "parts": [
-            {
-              "text": "palju",
-              "meaning": "much, a lot"
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "genitive-pron", "numbers", "part-number", "past"]
-    },
-    {
-      "id": "u08-l11-s14",
       "et": "Lapsed, pange palun turvavööd kinni!",
       "en": "Children, please fasten your seat belts!",
       "words": [
@@ -1085,7 +984,7 @@
       "patterns": ["present", "plural", "total-object", "imperative"]
     },
     {
-      "id": "u08-l11-s15",
+      "id": "u08-l11-s14",
       "et": "Ilma turvavööta võid sa saada trahvi.",
       "en": "Without a seat belt you can get a fine.",
       "words": [
@@ -1174,7 +1073,7 @@
       "patterns": ["pronouns", "conj-basic", "part-object", "da-inf", "ta"]
     },
     {
-      "id": "u08-l11-s16",
+      "id": "u08-l11-s15",
       "et": "Juht hoiab rooli kahe käega.",
       "en": "The driver holds the steering wheel with both hands.",
       "words": [
@@ -1244,7 +1143,7 @@
       "patterns": ["present", "part-object", "numbers", "ga"]
     },
     {
-      "id": "u08-l11-s17",
+      "id": "u08-l11-s16",
       "et": "Roolis istub minu naine, mina vaatan kaarti.",
       "en": "My wife is at the wheel, I'm looking at the map.",
       "words": [
@@ -1344,7 +1243,7 @@
       ]
     },
     {
-      "id": "u08-l11-s18",
+      "id": "u08-l11-s17",
       "et": "Hommikul on Tallinnas palju liiklust.",
       "en": "In the morning there's a lot of traffic in Tallinn.",
       "words": [
@@ -1420,7 +1319,7 @@
       "patterns": ["olema", "case-where", "time-l", "part-amount"]
     },
     {
-      "id": "u08-l11-s19",
+      "id": "u08-l11-s18",
       "et": "Kell viis on kesklinnas alati ummik.",
       "en": "At five there's always a traffic jam in the city centre.",
       "words": [
@@ -1495,7 +1394,7 @@
       "patterns": ["olema", "compounds", "case-where", "numbers", "clock"]
     },
     {
-      "id": "u08-l11-s20",
+      "id": "u08-l11-s19",
       "et": "Me seisime ummikus pool tundi.",
       "en": "We sat in a traffic jam for half an hour.",
       "words": [
@@ -1565,7 +1464,7 @@
       "patterns": ["pronouns", "case-where", "past", "part-amount"]
     },
     {
-      "id": "u08-l11-s21",
+      "id": "u08-l11-s20",
       "et": "Sillal on teetööd, liiklus on aeglane.",
       "en": "There are roadworks on the bridge, the traffic is slow.",
       "words": [
@@ -1651,7 +1550,7 @@
       "patterns": ["olema", "case-where", "plural"]
     },
     {
-      "id": "u08-l11-s22",
+      "id": "u08-l11-s21",
       "et": "Teetööde pärast tuleb teha ümbersõit.",
       "en": "Because of the roadworks you have to take a detour.",
       "words": [
@@ -1729,7 +1628,7 @@
       "patterns": ["present", "plural-cases", "tuleb"]
     },
     {
-      "id": "u08-l11-s23",
+      "id": "u08-l11-s22",
       "et": "See ümbersõit läheb ümber vanalinna.",
       "en": "This detour goes around the old town.",
       "words": [
@@ -1798,7 +1697,7 @@
       "patterns": ["present"]
     },
     {
-      "id": "u08-l11-s24",
+      "id": "u08-l11-s23",
       "et": "Parkla sissepääsu juures on tõkkepuu.",
       "en": "There's a barrier at the car park entrance.",
       "words": [
@@ -1864,7 +1763,7 @@
       "patterns": ["olema", "postpositions"]
     },
     {
-      "id": "u08-l11-s25",
+      "id": "u08-l11-s24",
       "et": "Kesklinnas ei saa tasuta parkida.",
       "en": "You can't park for free in the city centre.",
       "words": [
@@ -1938,7 +1837,7 @@
       "patterns": ["compounds", "case-where", "neg-verb", "da-inf", "ta"]
     },
     {
-      "id": "u08-l11-s26",
+      "id": "u08-l11-s25",
       "et": "Kus ma saan autot parkida?",
       "en": "Where can I park the car?",
       "words": [

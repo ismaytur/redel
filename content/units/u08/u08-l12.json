@@ -1,0 +1,2072 @@
+{
+  "id": "u08-l12",
+  "sentences": [
+    {
+      "id": "u08-l12-s01",
+      "et": "Raekoda asub vanalinna keskel, suurel platsil.",
+      "en": "The town hall is in the middle of the old town, on a big square.",
+      "words": [
+        {
+          "text": "Raekoda",
+          "base": "raekoda",
+          "parts": [
+            {
+              "text": "Rae",
+              "meaning": "council"
+            },
+            {
+              "text": "koda",
+              "meaning": "house"
+            }
+          ],
+          "note": "raekoda = town hall"
+        },
+        {
+          "text": "asub",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vanalinna",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "vanalinna",
+              "meaning": "old town",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "keskel",
+          "base": "keskel",
+          "parts": [
+            {
+              "text": "keskel",
+              "meaning": "in the middle of"
+            }
+          ]
+        },
+        {
+          "text": "suurel",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "platsil",
+          "base": "plats",
+          "parts": [
+            {
+              "text": "platsi",
+              "meaning": "square"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "postpositions"]
+    },
+    {
+      "id": "u08-l12-s02",
+      "et": "Platsil on palju turiste ja kohvikuid.",
+      "en": "There are lots of tourists and cafés on the square.",
+      "words": [
+        {
+          "text": "Platsil",
+          "base": "plats",
+          "parts": [
+            {
+              "text": "Platsi",
+              "meaning": "square"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "turiste",
+          "base": "turist",
+          "parts": [
+            {
+              "text": "turist",
+              "meaning": "tourist"
+            },
+            {
+              "text": "e",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kohvikuid",
+          "base": "kohvik",
+          "parts": [
+            {
+              "text": "kohviku",
+              "meaning": "café"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l12-s03",
+      "et": "Platsi keskel on vana purskkaev.",
+      "en": "In the middle of the square there's an old fountain.",
+      "words": [
+        {
+          "text": "Platsi",
+          "base": "plats",
+          "parts": [
+            {
+              "text": "Platsi",
+              "meaning": "square",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "keskel",
+          "base": "keskel",
+          "parts": [
+            {
+              "text": "keskel",
+              "meaning": "in the middle of"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "purskkaev",
+          "base": "purskkaev",
+          "parts": [
+            {
+              "text": "purskkaev",
+              "meaning": "fountain"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions"]
+    },
+    {
+      "id": "u08-l12-s04",
+      "et": "Väikesed lapsed mängivad purskkaevu juures.",
+      "en": "Small children play by the fountain.",
+      "words": [
+        {
+          "text": "Väikesed",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "Väikese",
+              "meaning": "small"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "mängivad",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "purskkaevu",
+          "base": "purskkaev",
+          "parts": [
+            {
+              "text": "purskkaevu",
+              "meaning": "fountain",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "postpositions", "plural"]
+    },
+    {
+      "id": "u08-l12-s05",
+      "et": "Purskkaevu vastas on kohvik ja turismiinfo.",
+      "en": "Opposite the fountain there's a café and the tourist information.",
+      "words": [
+        {
+          "text": "Purskkaevu",
+          "base": "purskkaev",
+          "parts": [
+            {
+              "text": "Purskkaevu",
+              "meaning": "fountain",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vastas",
+          "base": "vastas",
+          "parts": [
+            {
+              "text": "vastas",
+              "meaning": "opposite"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kohvik",
+          "base": "kohvik",
+          "parts": [
+            {
+              "text": "kohvik",
+              "meaning": "café"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "turismiinfo",
+          "base": "turismiinfo",
+          "parts": [
+            {
+              "text": "turismi",
+              "meaning": "tourist"
+            },
+            {
+              "text": "info",
+              "meaning": "information"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "postpositions"]
+    },
+    {
+      "id": "u08-l12-s06",
+      "et": "Turismiinfos saab tasuta linna kaardi.",
+      "en": "At the tourist information you get a free map of the town.",
+      "words": [
+        {
+          "text": "Turismiinfos",
+          "base": "turismiinfo",
+          "parts": [
+            {
+              "text": "Turismi",
+              "meaning": "tourist"
+            },
+            {
+              "text": "info",
+              "meaning": "information"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get, make"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tasuta",
+          "base": "tasu",
+          "parts": [
+            {
+              "text": "tasu",
+              "meaning": "payment, fee"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        },
+        {
+          "text": "linna",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kaardi",
+          "base": "kaart",
+          "parts": [
+            {
+              "text": "kaardi",
+              "meaning": "map (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "total-object", "ta"]
+    },
+    {
+      "id": "u08-l12-s07",
+      "et": "Minge raekoja poole, turismiinfo on seal.",
+      "en": "Go towards the town hall, the tourist information is there.",
+      "words": [
+        {
+          "text": "Minge",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "Min",
+              "meaning": "go"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "raekoja",
+          "base": "raekoda",
+          "parts": [
+            {
+              "text": "raekoja",
+              "meaning": "town hall",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "poole",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "poole",
+              "meaning": "half",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "turismiinfo",
+          "base": "turismiinfo",
+          "parts": [
+            {
+              "text": "turismi",
+              "meaning": "tourist"
+            },
+            {
+              "text": "info",
+              "meaning": "information"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions", "place-adverbs", "imperative"]
+    },
+    {
+      "id": "u08-l12-s08",
+      "et": "Pöörake nurgal paremale, seal on suur kuju.",
+      "en": "Turn right at the corner, there's a big statue there.",
+      "words": [
+        {
+          "text": "Pöörake",
+          "base": "pöörama",
+          "parts": [
+            {
+              "text": "Pööra",
+              "meaning": "turn"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "nurgal",
+          "base": "nurk",
+          "parts": [
+            {
+              "text": "nurga",
+              "meaning": "corner"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "paremale",
+          "base": "paremale",
+          "parts": [
+            {
+              "text": "paremale",
+              "meaning": "to the right"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "kuju",
+          "base": "kuju",
+          "parts": [
+            {
+              "text": "kuju",
+              "meaning": "statue"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "place-adverbs", "imperative"]
+    },
+    {
+      "id": "u08-l12-s09",
+      "et": "Turistid pildistavad kuju ja purskkaevu.",
+      "en": "Tourists take photos of the statue and the fountain.",
+      "words": [
+        {
+          "text": "Turistid",
+          "base": "turist",
+          "parts": [
+            {
+              "text": "Turisti",
+              "meaning": "tourist"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "pildistavad",
+          "base": "pildistama",
+          "parts": [
+            {
+              "text": "pildista",
+              "meaning": "take photos"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kuju",
+          "base": "kuju",
+          "parts": [
+            {
+              "text": "kuju",
+              "meaning": "statue (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "purskkaevu",
+          "base": "purskkaev",
+          "parts": [
+            {
+              "text": "purskkaevu",
+              "meaning": "fountain (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural"]
+    },
+    {
+      "id": "u08-l12-s10",
+      "et": "Saaremaa ja Hiiumaa on Eesti läänes.",
+      "en": "Saaremaa and Hiiumaa are in the west of Estonia.",
+      "words": [
+        {
+          "text": "Saaremaa",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "Hiiumaa",
+          "base": "Hiiumaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Hiiumaa",
+              "meaning": "Hiiumaa"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonian",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "läänes",
+          "base": "lääs",
+          "parts": [
+            {
+              "text": "lääne",
+              "meaning": "west"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u08-l12-s11",
+      "et": "Narva on Eesti idas, Venemaa piiril.",
+      "en": "Narva is in the east of Estonia, on the Russian border.",
+      "words": [
+        {
+          "text": "Narva",
+          "base": "Narva",
+          "name": true,
+          "parts": [
+            {
+              "text": "Narva",
+              "meaning": "Narva"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonian",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "idas",
+          "base": "ida",
+          "parts": [
+            {
+              "text": "ida",
+              "meaning": "east"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Venemaa",
+          "base": "Venemaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Venemaa",
+              "meaning": "Russia",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "piiril",
+          "base": "piir",
+          "parts": [
+            {
+              "text": "piiri",
+              "meaning": "border"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u08-l12-s12",
+      "et": "Soome on Eestist põhjas, Läti lõunas.",
+      "en": "Finland is to the north of Estonia, Latvia to the south.",
+      "words": [
+        {
+          "text": "Soome",
+          "base": "Soome",
+          "name": true,
+          "parts": [
+            {
+              "text": "Soome",
+              "meaning": "Finland"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eestist",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "põhjas",
+          "base": "põhi",
+          "parts": [
+            {
+              "text": "põhja",
+              "meaning": "north"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Läti",
+          "base": "läti",
+          "parts": [
+            {
+              "text": "Läti",
+              "meaning": "Latvian"
+            }
+          ]
+        },
+        {
+          "text": "lõunas",
+          "base": "lõuna",
+          "parts": [
+            {
+              "text": "lõuna",
+              "meaning": "south"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "case-motion"],
+      "notes": [
+        {
+          "text": "lõuna = south: a second meaning of lõuna."
+        }
+      ]
+    },
+    {
+      "id": "u08-l12-s13",
+      "et": "Minge mööda tänavat otse linnuseni.",
+      "en": "Go straight along the street to the castle.",
+      "words": [
+        {
+          "text": "Minge",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "Min",
+              "meaning": "go"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "mööda",
+          "base": "mööda",
+          "parts": [
+            {
+              "text": "mööda",
+              "meaning": "along"
+            }
+          ]
+        },
+        {
+          "text": "tänavat",
+          "base": "tänav",
+          "parts": [
+            {
+              "text": "tänava",
+              "meaning": "street"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "otse",
+          "base": "otse",
+          "parts": [
+            {
+              "text": "otse",
+              "meaning": "straight"
+            }
+          ]
+        },
+        {
+          "text": "linnuseni",
+          "base": "linnus",
+          "parts": [
+            {
+              "text": "linnuse",
+              "meaning": "castle"
+            },
+            {
+              "text": "ni",
+              "meaning": "as far as",
+              "label": ["ter"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["part-object", "ni", "imperative"]
+    },
+    {
+      "id": "u08-l12-s14",
+      "et": "Linnus on linna põhjas, sealt on ilus vaade merele.",
+      "en": "The castle is in the north of the town, from there you have a beautiful view of the sea.",
+      "words": [
+        {
+          "text": "Linnus",
+          "base": "linnus",
+          "parts": [
+            {
+              "text": "Linnus",
+              "meaning": "castle"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "linna",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "põhjas",
+          "base": "põhi",
+          "parts": [
+            {
+              "text": "põhja",
+              "meaning": "north"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "sealt",
+          "base": "sealt",
+          "parts": [
+            {
+              "text": "sealt",
+              "meaning": "from there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "vaade",
+          "base": "vaade",
+          "parts": [
+            {
+              "text": "vaade",
+              "meaning": "view"
+            }
+          ]
+        },
+        {
+          "text": "merele",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea"
+            },
+            {
+              "text": "le",
+              "meaning": "onto, to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "case-motion", "place-adverbs"]
+    },
+    {
+      "id": "u08-l12-s15",
+      "et": "Narva kindlus asub otse Venemaa piiril.",
+      "en": "Narva fortress is right on the Russian border.",
+      "words": [
+        {
+          "text": "Narva",
+          "base": "Narva",
+          "name": true,
+          "parts": [
+            {
+              "text": "Narva",
+              "meaning": "Narva"
+            }
+          ]
+        },
+        {
+          "text": "kindlus",
+          "base": "kindlus",
+          "parts": [
+            {
+              "text": "kindlus",
+              "meaning": "fortress"
+            }
+          ]
+        },
+        {
+          "text": "asub",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "otse",
+          "base": "otse",
+          "parts": [
+            {
+              "text": "otse",
+              "meaning": "straight"
+            }
+          ]
+        },
+        {
+          "text": "Venemaa",
+          "base": "Venemaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Venemaa",
+              "meaning": "Russia",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "piiril",
+          "base": "piir",
+          "parts": [
+            {
+              "text": "piiri",
+              "meaning": "border"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where"]
+    },
+    {
+      "id": "u08-l12-s16",
+      "et": "Narva kindlusest idas on kohe Venemaa.",
+      "en": "Just east of Narva fortress is Russia.",
+      "words": [
+        {
+          "text": "Narva",
+          "base": "Narva",
+          "name": true,
+          "parts": [
+            {
+              "text": "Narva",
+              "meaning": "Narva"
+            }
+          ]
+        },
+        {
+          "text": "kindlusest",
+          "base": "kindlus",
+          "parts": [
+            {
+              "text": "kindluse",
+              "meaning": "fortress"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "idas",
+          "base": "ida",
+          "parts": [
+            {
+              "text": "ida",
+              "meaning": "east"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        },
+        {
+          "text": "Venemaa",
+          "base": "Venemaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Venemaa",
+              "meaning": "Russia",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "case-motion"]
+    },
+    {
+      "id": "u08-l12-s17",
+      "et": "Saare läänes on vana ja kõrge tuletorn.",
+      "en": "In the west of the island there's an old, tall lighthouse.",
+      "words": [
+        {
+          "text": "Saare",
+          "base": "saar",
+          "parts": [
+            {
+              "text": "Saare",
+              "meaning": "island",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "läänes",
+          "base": "lääs",
+          "parts": [
+            {
+              "text": "lääne",
+              "meaning": "west"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kõrge",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "kõrge",
+              "meaning": "high"
+            }
+          ]
+        },
+        {
+          "text": "tuletorn",
+          "base": "tuletorn",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "light"
+            },
+            {
+              "text": "torn",
+              "meaning": "tower"
+            }
+          ],
+          "note": "tuletorn = lighthouse"
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u08-l12-s18",
+      "et": "Hiiumaa on väike ja vaikne saar.",
+      "en": "Hiiumaa is a small and quiet island.",
+      "words": [
+        {
+          "text": "Hiiumaa",
+          "base": "Hiiumaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Hiiumaa",
+              "meaning": "Hiiumaa"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vaikne",
+          "base": "vaikne",
+          "parts": [
+            {
+              "text": "vaikne",
+              "meaning": "quiet"
+            }
+          ]
+        },
+        {
+          "text": "saar",
+          "base": "saar",
+          "parts": [
+            {
+              "text": "saar",
+              "meaning": "island"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u08-l12-s19",
+      "et": "Saaremaa on suur saar, seal on palju külasid.",
+      "en": "Saaremaa is a big island, there are lots of villages there.",
+      "words": [
+        {
+          "text": "Saaremaa",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "saar",
+          "base": "saar",
+          "parts": [
+            {
+              "text": "saar",
+              "meaning": "island"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "külasid",
+          "base": "küla",
+          "parts": [
+            {
+              "text": "küla",
+              "meaning": "village"
+            },
+            {
+              "text": "sid",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "place-adverbs", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l12-s20",
+      "et": "Saarel on palju tuletorne ja vaatamisväärsusi.",
+      "en": "On the island there are lots of lighthouses and sights.",
+      "words": [
+        {
+          "text": "Saarel",
+          "base": "saar",
+          "parts": [
+            {
+              "text": "Saare",
+              "meaning": "island"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "tuletorne",
+          "base": "tuletorn",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "light"
+            },
+            {
+              "text": "torn",
+              "meaning": "tower"
+            },
+            {
+              "text": "e",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vaatamisväärsusi",
+          "base": "vaatamisväärsus",
+          "parts": [
+            {
+              "text": "vaatamisväärsus",
+              "meaning": "sight"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l12-s21",
+      "et": "Tuletorni juurde saab minna ekskursiooniga.",
+      "en": "You can go to the lighthouse on a tour.",
+      "words": [
+        {
+          "text": "Tuletorni",
+          "base": "tuletorn",
+          "parts": [
+            {
+              "text": "Tuletorni",
+              "meaning": "lighthouse",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        },
+        {
+          "text": "ekskursiooniga",
+          "base": "ekskursioon",
+          "parts": [
+            {
+              "text": "ekskursiooni",
+              "meaning": "guided tour"
+            },
+            {
+              "text": "ga",
+              "meaning": "with, on",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "postpositions", "ga", "saab-da"]
+    },
+    {
+      "id": "u08-l12-s22",
+      "et": "Ma ostsin turismiinfost emale väikese suveniiri.",
+      "en": "I bought my mother a small souvenir at the tourist information.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "turismiinfost",
+          "base": "turismiinfo",
+          "parts": [
+            {
+              "text": "turismi",
+              "meaning": "tourist"
+            },
+            {
+              "text": "info",
+              "meaning": "information"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "emale",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "väikese",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väikese",
+              "meaning": "small (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "suveniiri",
+          "base": "suveniir",
+          "parts": [
+            {
+              "text": "suveniiri",
+              "meaning": "souvenir (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-motion", "past", "total-object"]
+    },
+    {
+      "id": "u08-l12-s23",
+      "et": "Suveniirid on vanalinnas üsna kallid.",
+      "en": "Souvenirs are quite expensive in the old town.",
+      "words": [
+        {
+          "text": "Suveniirid",
+          "base": "suveniir",
+          "parts": [
+            {
+              "text": "Suveniiri",
+              "meaning": "souvenir"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vanalinnas",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "vanalinna",
+              "meaning": "old town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "üsna",
+          "base": "üsna",
+          "parts": [
+            {
+              "text": "üsna",
+              "meaning": "quite"
+            }
+          ]
+        },
+        {
+          "text": "kallid",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "kalli",
+              "meaning": "expensive"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural"]
+    },
+    {
+      "id": "u08-l12-s24",
+      "et": "Millise suveniiri sa sõbrale ostsid?",
+      "en": "Which souvenir did you buy for your friend?",
+      "words": [
+        {
+          "text": "Millise",
+          "base": "milline",
+          "parts": [
+            {
+              "text": "Millise",
+              "meaning": "which",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "suveniiri",
+          "base": "suveniir",
+          "parts": [
+            {
+              "text": "suveniiri",
+              "meaning": "souvenir (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "sõbrale",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõbra",
+              "meaning": "friend"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ostsid",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sid",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "case-motion", "q-cases", "past", "total-object"]
+    },
+    {
+      "id": "u08-l12-s25",
+      "et": "Giid näitab turistidele raekoda ja teisi vaatamisväärsusi.",
+      "en": "The guide shows the tourists the town hall and other sights.",
+      "words": [
+        {
+          "text": "Giid",
+          "base": "giid",
+          "parts": [
+            {
+              "text": "Giid",
+              "meaning": "guide"
+            }
+          ]
+        },
+        {
+          "text": "näitab",
+          "base": "näitama",
+          "parts": [
+            {
+              "text": "näita",
+              "meaning": "show"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "turistidele",
+          "base": "turist",
+          "parts": [
+            {
+              "text": "turisti",
+              "meaning": "tourist"
+            },
+            {
+              "text": "dele",
+              "meaning": "to (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "raekoda",
+          "base": "raekoda",
+          "parts": [
+            {
+              "text": "raekoda",
+              "meaning": "town hall (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "teisi",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teisi",
+              "meaning": "other (object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "vaatamisväärsusi",
+          "base": "vaatamisväärsus",
+          "parts": [
+            {
+              "text": "vaatamisväärsus",
+              "meaning": "sight"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "plural-cases"
+      ]
+    }
+  ]
+}

@@ -1836,91 +1836,6 @@
     },
     {
       "id": "u08-l04-s23",
-      "et": "Otepääle sõidame bussiga, Tartusse rongiga.",
-      "en": "We go to Otepää by bus, to Tartu by train.",
-      "words": [
-        {
-          "text": "Otepääle",
-          "base": "Otepää",
-          "name": true,
-          "parts": [
-            {
-              "text": "Otepää",
-              "meaning": "Otepää"
-            },
-            {
-              "text": "le",
-              "meaning": "to",
-              "label": ["all"]
-            }
-          ]
-        },
-        {
-          "text": "sõidame",
-          "base": "sõitma",
-          "parts": [
-            {
-              "text": "sõida",
-              "meaning": "go, travel"
-            },
-            {
-              "text": "me",
-              "meaning": "we",
-              "label": ["1pl"]
-            }
-          ]
-        },
-        {
-          "text": "bussiga",
-          "base": "buss",
-          "parts": [
-            {
-              "text": "bussi",
-              "meaning": "bus"
-            },
-            {
-              "text": "ga",
-              "meaning": "with",
-              "label": ["kom"]
-            }
-          ]
-        },
-        {
-          "text": "Tartusse",
-          "base": "Tartu",
-          "name": true,
-          "parts": [
-            {
-              "text": "Tartu",
-              "meaning": "Tartu"
-            },
-            {
-              "text": "sse",
-              "meaning": "into, to",
-              "label": ["ill"]
-            }
-          ]
-        },
-        {
-          "text": "rongiga",
-          "base": "rong",
-          "parts": [
-            {
-              "text": "rongi",
-              "meaning": "train"
-            },
-            {
-              "text": "ga",
-              "meaning": "with",
-              "label": ["kom"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["present", "case-motion", "ga", "place-names"]
-    },
-    {
-      "id": "u08-l04-s24",
       "et": "Kas sa oled välismaal elanud? Ei, ainult Eestis.",
       "en": "Have you lived abroad? No, only in Estonia.",
       "words": [
@@ -2029,7 +1944,7 @@
       "patterns": ["pronouns", "olema", "case-where", "perfect"]
     },
     {
-      "id": "u08-l04-s25",
+      "id": "u08-l04-s24",
       "et": "Ma olen kodumaale lennanud ainult kaks korda.",
       "en": "I've flown to my home country only twice.",
       "words": [
@@ -2123,7 +2038,7 @@
       "patterns": ["pronouns", "olema", "case-motion", "numbers", "perfect"]
     },
     {
-      "id": "u08-l04-s26",
+      "id": "u08-l04-s25",
       "et": "Minu lend Ameerikasse kestis kümme tundi.",
       "en": "My flight to America took ten hours.",
       "words": [
