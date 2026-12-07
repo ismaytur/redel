@@ -36,22 +36,21 @@ everything ships finished: content, tests, docs.
   doubt, simpler.
 - Every word form must be recognised by Vabamorf with the label its parts claim.
 
-## Issues and the board
-- The work is GitHub issues on the project board (`gh project item-list 4 --owner
-  ismaytur`). Epics are issues with sub-issues.
+## Issues
+- v1.0 is finished. New work (a fix from daily use, or the parked exam lab) is a GitHub issue in
+  this repository, opened only on the organiser's word. There is no project board. Issue numbers
+  in commits up to v1.0 refer to the issues of the earlier private repository, archived on the
+  organiser's machine.
 - Each issue's body starts with **Current state**: what is done, what is next, open questions. At
   the end of every step, rewrite it and add a comment saying what was done and why. A new session
   reads the body; the comments only when it needs history.
-- Board status: Backlog (not agreed), Ready (agreed, buildable), In progress (builder started), In
-  review (builder handed to its reviewer), Done (joined). The builder moves its issue:
-  `gh project item-edit 4 --owner ismaytur --url <issue URL> --field Status --value
-  "In progress"`.
+- An open issue is agreed and buildable; closed means joined.
 - An agreement made in a conversation goes onto its issue before it is built.
 - Docs say how things are now; a change updates the docs it touches in the same branch.
 
 ## Sessions
 - **Coordinator**: starts one builder per issue and one reviewer per builder, with the model and
-  effort the issue names; checks reports against the branch and the board.
+  effort the issue names; checks reports against the branch and the issue.
 - **Builder**: builds its issue on its own branch (`issue-<n>-<slug>`, cut from `dev`) in its own
   worktree, with tests and docs; keeps Current state; asks its reviewer when the issue's
   agreements are checked one by one and `./redel check` passes.
@@ -59,7 +58,7 @@ everything ships finished: content, tests, docs.
   disputed goes to the organiser.
 - **Joining**: after the reviewer agrees, the builder merges `dev` into its branch, runs `./redel
   check`, pushes onto `dev` (`git push origin HEAD:dev`; a rejected push means merge again; never
-  force), comments, closes the issue and moves it to Done. `main` moves only by fast-forward to
+  force), comments and closes the issue. `main` moves only by fast-forward to
   `dev` on the organiser's word.
 - Commits: small, Conventional Commits (`feat:`, `fix:`, `content:`, `docs:`) with the issue
   number.
