@@ -14,6 +14,7 @@ content/
   units/u01/unit.json      the unit's plan (written from the curriculum)
   units/u01/u01-l01.json   one ladder: its sentences
   sounds.json              the Sounds page's words (docs/help.md)
+  forms.json               each base's key forms (written by ./redel content:forms, below)
   audio/                   one file per sentence (written by the audio generator, docs/audio.md)
 ```
 
@@ -65,7 +66,7 @@ and `max` words per sentence), `phrases` (the unit's fixed phrases), `anchors` (
       "name": true,
       "parts": [
         { "text": "Tallinna", "meaning": "Tallinn" },
-        { "text": "s", "meaning": "in", "label": ["in"] }
+        { "text": "s", "meaning": "in (inessive)", "label": ["in"] }
       ]
     }
   ],
@@ -90,6 +91,59 @@ and `max` words per sentence), `phrases` (the unit's fixed phrases), `anchors` (
 - `notes`: a note with `pattern` introduces that pattern; it sits on the pattern's first sentence
   only. A note without `pattern` is free (a second meaning, say).
 - `audio`: the file's name in `content/audio/`, written by the audio generator.
+
+**`forms.json`**: each base's key forms, which the parts panel shows (`docs/card.md`): a noun's,
+adjective's or numeral's nominative, genitive and partitive singular (`keel, keele, keelt`), a
+verb's ma-infinitive, da-infinitive and I-form (`rääkima, rääkida, räägin`).
+
+```json
+{
+  "overrides": {
+    "kool": { "forms": ["kool", "kooli", "kooli"] },
+    "jõulud": { "forms": ["jõulud", "jõulude", "jõule"], "note": "plural only" },
+    "ära": { "note": "the word for don't: ära, ärge, no infinitives" }
+  },
+  "forms": { "keel": ["keel", "keele", "keelt"], "rääkima": ["rääkima", "rääkida", "räägin"] }
+}
+```
+
+- `forms` is written by `./redel content:forms` with Vabamorf's synthesiser, overrides
+  included; don't edit it by hand. Run the task after adding or changing words, then the check.
+- A base has key forms when a word of the course has it and Vabamorf reads that word, with that
+  base, only as a verb, or only as a noun, adjective or numeral (a numeral may also read as a
+  pronoun: `üks`, `teine`). Adverbs, pronouns and words that also read as one (`siin`, `kõik`,
+  `mina`) have none. Names have none. A noun-like base is synthesised as a numeral first, then a
+  noun, then an adjective (`viis` is five, `seadus` is law).
+- `overrides` are written by hand, for a base the synthesiser gives two answers for (`kool`:
+  `koola` or `kooli`, from two words spelled `kool`; `muuseum`: `muuseumi` or `muuseumit`) or none
+  (a plural-only noun, `jõulud`). Pick the forms the course means and uses. A plural-only noun's
+  override gives its plural forms. An override with no forms hides them, with a `note` saying why
+  (`ära`, `kogu` = whole, which doesn't change). A base used in two senses (`koor`: choir `koori`,
+  cream `koore`) has one entry: the sense the course uses most, with a note naming the other.
+
+## How a meaning reads
+
+A part's `meaning` is plain English. A part that carries a case or the plural (its labels, below)
+names it, in one of four shapes:
+
+| Shape | When | Examples |
+| --- | --- | --- |
+| `<English> (<name>)` | the part means an English word | `-s` = `in (inessive)`, `kohvi` = `coffee (partitive)`, `-ga` = `with (comitative)` |
+| `<English> (<name>, <use>)` | an English word, with what the case does here | `jope` = `jacket (genitive, whole object)`, `aastal` = `in (adessive, a year)` |
+| `<name> (<use>)` | the part is only grammar: no English word | `-t` = `partitive (object)`, `-id` = `partitive plural (after palju)` |
+| `<name>` | only grammar, nothing more to say | `-d` = `plural` |
+
+- The name comes from the part's own labels: the case (`nominative`, `genitive`, `partitive`,
+  `illative`, `inessive`, `elative`, `allative`, `adessive`, `ablative`, `translative`,
+  `terminative`, `essive`, `abessive`, `comitative`), then `plural`: `partitive plural`,
+  `genitive plural`, or `plural` alone. A word's other parts are named by their own labels:
+  `kooli` + `-de` = `plural` + `-s` = `in (inessive)`.
+- One pair of parentheses, at the end; the use after a comma, never `(object) (plural)` or
+  `(plural, object)`. English that needs a word of explanation takes it without parentheses:
+  `made of (elative)`, `to the shop (illative)`, `cold, frost (partitive)`.
+- A part with no case and no plural label names no case. Verb endings say who and when in their
+  own words: `-n` = `I`, `-sin` = `I (past)`, `-ksin` = `I would`.
+- The app links each labelled part to its pattern page, so the meaning doesn't name a pattern.
 
 ## Labels
 
@@ -174,6 +228,15 @@ What Vabamorf reads, which writers need to know:
 - **Sounds**: a word on the Sounds page that isn't a form of its base, or breaks another rule
   there (`docs/help.md`).
 - **Audio**: a sentence with no audio file, or one not in `content/audio/`.
+- **Meanings**: a part's meaning not in the one style (above): a part with a case or the plural
+  that doesn't name it in one of the four shapes, or a part without one that names a case.
+- **Key forms** (once every file loads and every word reads with its base): a base with key forms
+  missing from `forms.json`, or other forms than the synthesiser and the overrides give, or an
+  entry no word needs (each: run `./redel content:forms`); a base the synthesiser gives two
+  answers or none for, with no override (it names the answers: add an override); an override form
+  that isn't that form of the base to Vabamorf (read so, or made so by the synthesiser), an
+  override that says what the synthesiser gives anyway, an override with no forms and no note,
+  and an override for a base no word has.
 
 Labels that show a pattern: `imp` imperative; `cond` a conditional pattern; `past` a past pattern;
 `imps` an impersonal; `tud` the -tud passive; `quot` reported; `des`, `mata`, `mas`/`mast`;
@@ -193,7 +256,8 @@ forms in half a second, and the rules over 2,000 sentences take a second or two,
 to load EstNLTK; tests hold both under 10 s. It runs in `./redel check`.
 
 The rules are tested in `tools/tests/`: a 5-sentence fixture ladder that passes
-(`tools/tests/fixtures/content/`), and one break of it per rule.
+(`tools/tests/fixtures/content/`, with its `forms.json`), and one break of it per rule.
+Synthesising the key forms of the course's 2,100 bases takes about a tenth of a second.
 
 ## How to write a ladder
 
@@ -203,10 +267,11 @@ The rules are tested in `tools/tests/`: a 5-sentence fixture ladder that passes
    its first 5-10 sentences (each changes one thing from the one before) and may then be a themed
    set, a topic ladder may be a themed set (a story ladder: one connected text),
    natural Estonian at the unit's level, within the length band, only patterns already introduced.
-3. For each word: its base (the Vabamorf lemma), its parts with meanings, a label on each part
-   that carries grammar. Tag every pattern the sentence uses; put the pattern's note on its first
-   sentence.
-4. Run `./redel content:check` and fix what it names. Run `./redel format` (Prettier keeps the
-   JSON in one style).
+3. For each word: its base (the Vabamorf lemma), its parts with meanings (in the one style,
+   above), a label on each part that carries grammar. Tag every pattern the sentence uses; put the
+   pattern's note on its first sentence.
+4. Run `./redel content:forms` (new bases get their key forms; it names any it can't decide: add
+   an override), then `./redel content:check` and fix what it names. Run `./redel format`
+   (Prettier keeps the JSON in one style).
 5. Generate the audio with `./redel audio` (`docs/audio.md`; it writes each sentence's `audio`
    field), then check again: every sentence needs its file.

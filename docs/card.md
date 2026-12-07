@@ -13,7 +13,8 @@ is given a sentence and a mode, and reports an answer.
   heading={<CardHeading />}  // optional: shown at the top (Today: unit and ladder)
   marked={[0, 2]}            // optional: words to mark as new, by index
   schedule={schedules[id]}   // for the intervals on the buttons; undefined for a new sentence
-  patterns={patternsById}    // optional: titles for the pattern note's link
+  patterns={patternsById}    // optional: titles for the pattern links
+  forms={formsByBase}        // optional: key forms by base (content/forms.json)
   onGrade={(grade) => ...}   // "again" | "good" | "easy"
   onFlag={(note) => ...}     // the learner flagged the sentence; the note may be empty
 />
@@ -48,9 +49,18 @@ is given a sentence and a mode, and reports an answer.
 | **Listen** | The sound plays; Replay and 0.75×; the text is hidden, with "Listen and try to understand it. Then show the text." | Show text: Estonian, English, parts, grade buttons |
 | **Recall** | The English; a field to type the Estonian, or say it aloud and Show answer (Enter on the empty field); Hold to speak | The Estonian, the letter-by-letter comparison, your recording if you made one, then the sound (once), grade buttons |
 
-- **Tapping a word** opens its parts under the sentence: the base (`kool`), each part with its
-  meaning (`kooli = school`, `-s = in`), a part's note (irregular), and whether the word is a name
-  or sits in a fixed phrase. Tapping again closes it. Words are real buttons (44px).
+- **Tapping a word** opens its parts under the sentence: its key forms ("Key forms: kool, kooli,
+  kooli"; a verb's "käima, käia, käin"), or the base (`kool`) for a word that has none (an
+  adverb, a pronoun, a name: `docs/content.md`); each part with its meaning (`kooli = school`,
+  `-s = in (inessive)`), a part's note (irregular), and whether the word is a name or sits in a
+  fixed phrase. Tapping again closes it. Words are real buttons (44px).
+- **Each labelled part links to its pattern**: the meaning (`in (inessive)`) is a link, 44px
+  tall, to the pattern page that explains the part, named "in (inessive), pattern: In, at" to a
+  screen reader. The pattern goes by the part's case first, then its mood or tense, then number
+  and person; of the patterns that explain that label, the one the sentence is tagged with, else
+  the most general (`-t` partitive: The partitive object; in a sentence tagged with Partitive
+  after numbers, that page). A case with the plural goes to Partitive plural or Plural cases
+  first. A stem with no label has no link. The table is `partPattern.ts`.
 - **A pattern's first sentence** carries its note under the sentence, with a link to the pattern.
   The link says "New pattern" on the sentence's first day and "Pattern" after. Other notes show
   as they are.

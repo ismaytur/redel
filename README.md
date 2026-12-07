@@ -27,7 +27,7 @@ git clone git@github.com:ismaytur/redel.git && cd redel
 ```
 
 Every command goes through `./redel <task>`; `./redel` alone lists them. The main ones:
-`dev`, `build`, `preview`, `deploy`, `lint`, `types`, `test`, `content:check`, `audio`, `audio:prune`, `check` (all checks, run
+`dev`, `build`, `preview`, `deploy`, `lint`, `types`, `test`, `content:check`, `content:forms`, `audio`, `audio:prune`, `check` (all checks, run
 before every push), `exec <command>` (a one-off with the pinned tools on PATH).
 
 Tools and caches live in the clone's git folder (`.git/redel/`), shared by its worktrees; deleting

@@ -23,7 +23,8 @@ this.
 `#/patterns/<id>`. The pattern's title, whether it is produced or recognised only, its explanation
 (`backticks` shown as code), its diagram if it names one (below), then every sentence that uses it
 in curriculum order, with how many are learned. Each sentence is a `SentenceRow`: the Estonian with
-tappable words (a word opens its parts, the card's `WordParts`, so the display is the card's own),
+tappable words (a word opens its parts, the card's `WordParts`, so the display is the card's own:
+key forms, and each part linked to its pattern),
 the English, a Play button when the sentence has audio, its notes, and a link to each pattern it
 uses. An unknown id says so and links back.
 
