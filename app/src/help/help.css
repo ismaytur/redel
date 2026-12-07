@@ -92,7 +92,7 @@
   color: var(--accent);
 }
 
-.help-contents {
+.help .help-contents {
   list-style: none;
   padding: 0;
   display: flex;
@@ -149,6 +149,12 @@
 .help-keys th {
   white-space: nowrap;
   font-weight: normal;
+}
+
+/* Shown even on a touch screen, where the card hides its key hints: this is the list of keys. */
+.help-keys kbd {
+  display: inline-block;
+  margin-left: 0;
 }
 
 .help-contents a:focus-visible {

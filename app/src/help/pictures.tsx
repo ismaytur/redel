@@ -1,13 +1,13 @@
 // Small drawings for the intro and Help, coloured by the design tokens so they follow dark mode.
 
 const RUNGS = [
-  { before: "Ma olen ", word: "kodus", after: ".", en: "I am at home." },
+  { before: "Ma olen kodus.", word: "", after: "", en: "I am at home." },
   { before: "", word: "Sa oled", after: " kodus.", en: "You are at home." },
   { before: "Sa oled ", word: "koolis", after: ".", en: "You are at school." },
   { before: "Sa oled ", word: "täna", after: " koolis.", en: "You are at school today." },
 ] as const;
 
-/** A ladder whose rungs are sentences, each with one new thing (in bold), climbing upwards. */
+/** A ladder whose rungs are sentences, each after the first with one new thing (in bold), climbing upwards. */
 export function LadderPicture() {
   const rungY = (index: number) => 182 - index * 48;
   return (
@@ -37,7 +37,7 @@ export function LadderPicture() {
 }
 
 const MODES = [
-  { name: "Read", when: "new", what: "text and parts" },
+  { name: "Read", when: "when new", what: "text and parts" },
   { name: "Listen", when: "from day 4", what: "hear it first" },
   { name: "Recall", when: "from week 4", what: "say it yourself" },
 ] as const;
