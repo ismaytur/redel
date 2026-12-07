@@ -1,0 +1,2004 @@
+{
+  "id": "u08-l07",
+  "sentences": [
+    {
+      "id": "u08-l07-s01",
+      "et": "Tere, kas teil on vabu tube?",
+      "en": "Hello, do you have any free rooms?",
+      "words": [
+        {
+          "text": "Tere",
+          "base": "tere",
+          "parts": [
+            {
+              "text": "Tere",
+              "meaning": "hello"
+            }
+          ]
+        },
+        {
+          "text": "kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teil",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you (plural, polite)"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vabu",
+          "base": "vaba",
+          "parts": [
+            {
+              "text": "vab",
+              "meaning": "free"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "tube",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "tub",
+              "meaning": "room"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "part-object", "mul-on", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l07-s02",
+      "et": "Ma sooviksin kahekohalist tuba kolmeks ööks.",
+      "en": "I'd like a double room for three nights.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sooviksin",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kahekohalist",
+          "base": "kahekohaline",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two"
+            },
+            {
+              "text": "kohalis",
+              "meaning": "-place"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuba",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "tuba",
+              "meaning": "room (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kolmeks",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolme",
+              "meaning": "three"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "ööks",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "part-object", "numbers", "cond-polite", "ks-for"]
+    },
+    {
+      "id": "u08-l07-s03",
+      "et": "Kas kahekohaline tuba on hommikusöögiga?",
+      "en": "Does the double room come with breakfast?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "kahekohaline",
+          "base": "kahekohaline",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two"
+            },
+            {
+              "text": "kohaline",
+              "meaning": "-place, -bed"
+            }
+          ]
+        },
+        {
+          "text": "tuba",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "tuba",
+              "meaning": "room"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hommikusöögiga",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "hommikusöögi",
+              "meaning": "breakfast"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "compounds", "ga"]
+    },
+    {
+      "id": "u08-l07-s04",
+      "et": "Ühekohaline tuba on odavam kui kahekohaline.",
+      "en": "A single room is cheaper than a double.",
+      "words": [
+        {
+          "text": "Ühekohaline",
+          "base": "ühekohaline",
+          "parts": [
+            {
+              "text": "Ühe",
+              "meaning": "one"
+            },
+            {
+              "text": "kohaline",
+              "meaning": "-place, -bed"
+            }
+          ]
+        },
+        {
+          "text": "tuba",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "tuba",
+              "meaning": "room"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "than"
+            }
+          ]
+        },
+        {
+          "text": "kahekohaline",
+          "base": "kahekohaline",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two"
+            },
+            {
+              "text": "kohaline",
+              "meaning": "-place, -bed"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u08-l07-s05",
+      "et": "Meie hotell on kesklinnas, sadama lähedal.",
+      "en": "Our hotel is in the city centre, near the harbour.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "hotell",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "hotell",
+              "meaning": "hotel"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kesklinnas",
+          "base": "kesklinn",
+          "parts": [
+            {
+              "text": "kesklinna",
+              "meaning": "city centre"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "sadama",
+          "base": "sadam",
+          "parts": [
+            {
+              "text": "sadama",
+              "meaning": "harbour",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lähedal",
+          "base": "lähedal",
+          "parts": [
+            {
+              "text": "lähedal",
+              "meaning": "near"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "compounds", "case-where", "postpositions"]
+    },
+    {
+      "id": "u08-l07-s06",
+      "et": "Me ööbime selles hotellis kaks ööd.",
+      "en": "We're staying two nights in this hotel.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ööbime",
+          "base": "ööbima",
+          "parts": [
+            {
+              "text": "ööbi",
+              "meaning": "stay the night"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "hotellis",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "hotelli",
+              "meaning": "hotel"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "ööd",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            },
+            {
+              "text": "d",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "numbers", "part-number", "demonstratives"]
+    },
+    {
+      "id": "u08-l07-s07",
+      "et": "Kus te tavaliselt ööbite? Hotellis või hostelis?",
+      "en": "Where do you usually stay? In a hotel or a hostel?",
+      "words": [
+        {
+          "text": "Kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "Kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tavaliselt",
+          "base": "tavaliselt",
+          "parts": [
+            {
+              "text": "tavaliselt",
+              "meaning": "usually"
+            }
+          ]
+        },
+        {
+          "text": "ööbite",
+          "base": "ööbima",
+          "parts": [
+            {
+              "text": "ööbi",
+              "meaning": "stay the night"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "Hotellis",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "Hotelli",
+              "meaning": "hotel"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "hostelis",
+          "base": "hostel",
+          "parts": [
+            {
+              "text": "hosteli",
+              "meaning": "hostel"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "conj-basic", "present", "case-where", "adverbs"]
+    },
+    {
+      "id": "u08-l07-s08",
+      "et": "Hostel on odav, aga seal on palju inimesi.",
+      "en": "A hostel is cheap, but there are a lot of people there.",
+      "words": [
+        {
+          "text": "Hostel",
+          "base": "hostel",
+          "parts": [
+            {
+              "text": "Hostel",
+              "meaning": "hostel"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odav",
+          "base": "odav",
+          "parts": [
+            {
+              "text": "odav",
+              "meaning": "cheap"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "inimesi",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "i",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "part-object", "place-adverbs", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l07-s09",
+      "et": "Ma broneerisin toa juba internetis.",
+      "en": "I already booked the room on the internet.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "broneerisin",
+          "base": "broneerima",
+          "parts": [
+            {
+              "text": "broneeri",
+              "meaning": "book"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "toa",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "toa",
+              "meaning": "room (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "internetis",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "interneti",
+              "meaning": "internet"
+            },
+            {
+              "text": "s",
+              "meaning": "on, in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "past", "total-object"]
+    },
+    {
+      "id": "u08-l07-s10",
+      "et": "Teie broneering on kolmeks ööks.",
+      "en": "Your booking is for three nights.",
+      "words": [
+        {
+          "text": "Teie",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "Teie",
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "broneering",
+          "base": "broneering",
+          "parts": [
+            {
+              "text": "broneering",
+              "meaning": "booking"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kolmeks",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolme",
+              "meaning": "three"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "ööks",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "numbers", "ks-for"]
+    },
+    {
+      "id": "u08-l07-s11",
+      "et": "Tere, mul on broneering kahele inimesele.",
+      "en": "Hello, I have a booking for two people.",
+      "words": [
+        {
+          "text": "Tere",
+          "base": "tere",
+          "parts": [
+            {
+              "text": "Tere",
+              "meaning": "hello"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "broneering",
+          "base": "broneering",
+          "parts": [
+            {
+              "text": "broneering",
+              "meaning": "booking"
+            }
+          ]
+        },
+        {
+          "text": "kahele",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two"
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "inimesele",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "mul-on", "numbers"]
+    },
+    {
+      "id": "u08-l07-s12",
+      "et": "Siin on teie toavõti, tuba on teisel korrusel.",
+      "en": "Here's your room key, the room is on the second floor.",
+      "words": [
+        {
+          "text": "Siin",
+          "base": "siin",
+          "parts": [
+            {
+              "text": "Siin",
+              "meaning": "here"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "teie",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "teie",
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "toavõti",
+          "base": "toavõti",
+          "parts": [
+            {
+              "text": "toa",
+              "meaning": "room"
+            },
+            {
+              "text": "võti",
+              "meaning": "key"
+            }
+          ]
+        },
+        {
+          "text": "tuba",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "tuba",
+              "meaning": "room"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "teisel",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teise",
+              "meaning": "second, other"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "korrusel",
+          "base": "korrus",
+          "parts": [
+            {
+              "text": "korruse",
+              "meaning": "floor, storey"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "place-adverbs", "ordinals"]
+    },
+    {
+      "id": "u08-l07-s13",
+      "et": "Hotelli administraator räägib ka inglise keelt.",
+      "en": "The hotel receptionist also speaks English.",
+      "words": [
+        {
+          "text": "Hotelli",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "Hotelli",
+              "meaning": "hotel",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "administraator",
+          "base": "administraator",
+          "parts": [
+            {
+              "text": "administraator",
+              "meaning": "receptionist"
+            }
+          ]
+        },
+        {
+          "text": "räägib",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "inglise",
+          "base": "inglise",
+          "parts": [
+            {
+              "text": "inglise",
+              "meaning": "English"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u08-l07-s14",
+      "et": "Administraator ütles, et hommikusöök on kella seitsmest.",
+      "en": "The receptionist said that breakfast is from seven o'clock.",
+      "words": [
+        {
+          "text": "Administraator",
+          "base": "administraator",
+          "parts": [
+            {
+              "text": "Administraator",
+              "meaning": "receptionist"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "hommikusöök",
+          "base": "hommikusöök",
+          "parts": [
+            {
+              "text": "hommikusöök",
+              "meaning": "breakfast"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kella",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kella",
+              "meaning": "o'clock",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "seitsmest",
+          "base": "seitse",
+          "parts": [
+            {
+              "text": "seitsme",
+              "meaning": "seven"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "case-motion", "numbers", "clock", "past", "conj-et"]
+    },
+    {
+      "id": "u08-l07-s15",
+      "et": "Administraator on vastuvõtus ööl ja päeval.",
+      "en": "The receptionist is at the front desk night and day.",
+      "words": [
+        {
+          "text": "Administraator",
+          "base": "administraator",
+          "parts": [
+            {
+              "text": "Administraator",
+              "meaning": "receptionist"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vastuvõtus",
+          "base": "vastuvõtt",
+          "parts": [
+            {
+              "text": "vastuvõtu",
+              "meaning": "reception, front desk"
+            },
+            {
+              "text": "s",
+              "meaning": "at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ööl",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "päeval",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "time-l"]
+    },
+    {
+      "id": "u08-l07-s16",
+      "et": "Kas toast on vaade merele?",
+      "en": "Does the room have a view of the sea?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "toast",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "toa",
+              "meaning": "room"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaade",
+          "base": "vaade",
+          "parts": [
+            {
+              "text": "vaade",
+              "meaning": "view"
+            }
+          ]
+        },
+        {
+          "text": "merele",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea"
+            },
+            {
+              "text": "le",
+              "meaning": "onto, to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "case-motion"]
+    },
+    {
+      "id": "u08-l07-s17",
+      "et": "Meie toast oli ilus vaade vanalinnale.",
+      "en": "From our room there was a beautiful view of the old town.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "toast",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "toa",
+              "meaning": "room"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "vaade",
+          "base": "vaade",
+          "parts": [
+            {
+              "text": "vaade",
+              "meaning": "view"
+            }
+          ]
+        },
+        {
+          "text": "vanalinnale",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "vanalinna",
+              "meaning": "old town"
+            },
+            {
+              "text": "le",
+              "meaning": "onto, to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-motion", "past"]
+    },
+    {
+      "id": "u08-l07-s18",
+      "et": "Kas tuppa saab panna lisavoodi?",
+      "en": "Can you put an extra bed in the room?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "tuppa",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "tuppa",
+              "meaning": "room",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "panna",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "panna",
+              "meaning": "put",
+              "label": ["da"],
+              "note": "irregular: the da-form of panema"
+            }
+          ]
+        },
+        {
+          "text": "lisavoodi",
+          "base": "lisavoodi",
+          "parts": [
+            {
+              "text": "lisa",
+              "meaning": "extra"
+            },
+            {
+              "text": "voodi",
+              "meaning": "bed"
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "present", "short-illative", "saab-da"]
+    },
+    {
+      "id": "u08-l07-s19",
+      "et": "Lisavoodi on väikestele lastele tasuta.",
+      "en": "The extra bed is free for small children.",
+      "words": [
+        {
+          "text": "Lisavoodi",
+          "base": "lisavoodi",
+          "parts": [
+            {
+              "text": "Lisa",
+              "meaning": "extra"
+            },
+            {
+              "text": "voodi",
+              "meaning": "bed"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väikestele",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väikes",
+              "meaning": "small"
+            },
+            {
+              "text": "tele",
+              "meaning": "for, to (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "lastele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "tasuta",
+          "base": "tasu",
+          "parts": [
+            {
+              "text": "tasu",
+              "meaning": "payment, fee"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "ta", "plural-cases"]
+    },
+    {
+      "id": "u08-l07-s20",
+      "et": "Ma ei leia oma toavõtit, ma kaotasin selle.",
+      "en": "I can't find my room key, I lost it.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "leia",
+          "base": "leidma",
+          "parts": [
+            {
+              "text": "leia",
+              "meaning": "find",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "toavõtit",
+          "base": "toavõti",
+          "parts": [
+            {
+              "text": "toa",
+              "meaning": "room"
+            },
+            {
+              "text": "võti",
+              "meaning": "key"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kaotasin",
+          "base": "kaotama",
+          "parts": [
+            {
+              "text": "kaota",
+              "meaning": "lose"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "neg-verb",
+        "part-neg",
+        "demonstratives",
+        "oma",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u08-l07-s21",
+      "et": "Kas te kaotasite oma toavõtme?",
+      "en": "Did you lose your room key?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kaotasite",
+          "base": "kaotama",
+          "parts": [
+            {
+              "text": "kaota",
+              "meaning": "lose"
+            },
+            {
+              "text": "site",
+              "meaning": "you (plural, polite; past)",
+              "label": ["past", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "toavõtme",
+          "base": "toavõti",
+          "parts": [
+            {
+              "text": "toavõtme",
+              "meaning": "room key (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "oma", "past", "total-object"]
+    },
+    {
+      "id": "u08-l07-s22",
+      "et": "Majutus on hotellis, kahekohalises toas.",
+      "en": "The accommodation is in a hotel, in a double room.",
+      "words": [
+        {
+          "text": "Majutus",
+          "base": "majutus",
+          "parts": [
+            {
+              "text": "Majutus",
+              "meaning": "accommodation"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hotellis",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "hotelli",
+              "meaning": "hotel"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kahekohalises",
+          "base": "kahekohaline",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two"
+            },
+            {
+              "text": "kohalise",
+              "meaning": "-place, -bed"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "toas",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "toa",
+              "meaning": "room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u08-l07-s23",
+      "et": "Majutus ja toitlustus on hinna sees.",
+      "en": "Accommodation and meals are included in the price.",
+      "words": [
+        {
+          "text": "Majutus",
+          "base": "majutus",
+          "parts": [
+            {
+              "text": "Majutus",
+              "meaning": "accommodation"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "toitlustus",
+          "base": "toitlustus",
+          "parts": [
+            {
+              "text": "toitlustus",
+              "meaning": "meals, catering"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hinna",
+          "base": "hind",
+          "parts": [
+            {
+              "text": "hinna",
+              "meaning": "price",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sees",
+          "base": "sees",
+          "parts": [
+            {
+              "text": "sees",
+              "meaning": "inside"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "postpositions"]
+    },
+    {
+      "id": "u08-l07-s24",
+      "et": "Toitlustus on hotelli restoranis, kolm korda päevas.",
+      "en": "Meals are in the hotel restaurant, three times a day.",
+      "words": [
+        {
+          "text": "Toitlustus",
+          "base": "toitlustus",
+          "parts": [
+            {
+              "text": "Toitlustus",
+              "meaning": "meals, catering"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hotelli",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "hotelli",
+              "meaning": "hotel",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "restoranis",
+          "base": "restoran",
+          "parts": [
+            {
+              "text": "restorani",
+              "meaning": "restaurant"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "päevas",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "päevas = a day (literally: in a day)"
+        }
+      ],
+      "patterns": ["olema", "case-where", "numbers"]
+    }
+  ]
+}

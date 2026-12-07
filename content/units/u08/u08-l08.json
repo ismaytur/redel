@@ -1,0 +1,1888 @@
+{
+  "id": "u08-l08",
+  "sentences": [
+    {
+      "id": "u08-l08-s01",
+      "et": "Tere, siin on reisibüroo Atlas.",
+      "en": "Hello, this is the Atlas travel agency.",
+      "words": [
+        {
+          "text": "Tere",
+          "base": "tere",
+          "parts": [
+            {
+              "text": "Tere",
+              "meaning": "hello"
+            }
+          ]
+        },
+        {
+          "text": "siin",
+          "base": "siin",
+          "parts": [
+            {
+              "text": "siin",
+              "meaning": "here"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "reisibüroo",
+          "base": "reisibüroo",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "büroo",
+              "meaning": "office, agency"
+            }
+          ]
+        },
+        {
+          "text": "Atlas",
+          "base": "Atlas",
+          "name": true,
+          "parts": [
+            {
+              "text": "Atlas",
+              "meaning": "Atlas (a name)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "place-adverbs"]
+    },
+    {
+      "id": "u08-l08-s02",
+      "et": "Reis Itaaliasse kestab nädal aega.",
+      "en": "The trip to Italy lasts a week.",
+      "words": [
+        {
+          "text": "Reis",
+          "base": "reis",
+          "parts": [
+            {
+              "text": "Reis",
+              "meaning": "trip"
+            }
+          ]
+        },
+        {
+          "text": "Itaaliasse",
+          "base": "Itaalia",
+          "name": true,
+          "parts": [
+            {
+              "text": "Itaalia",
+              "meaning": "Italy"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "kestab",
+          "base": "kestma",
+          "parts": [
+            {
+              "text": "kesta",
+              "meaning": "last"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "nädal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädal",
+              "meaning": "week"
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "time-phrases"]
+    },
+    {
+      "id": "u08-l08-s03",
+      "et": "Kas teil on ka puhkusereise?",
+      "en": "Do you also have holiday trips?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teil",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you (plural, polite)"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "puhkusereise",
+          "base": "puhkusereis",
+          "parts": [
+            {
+              "text": "puhkuse",
+              "meaning": "holiday"
+            },
+            {
+              "text": "reis",
+              "meaning": "trip"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "conj-basic",
+        "part-object",
+        "mul-on",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u08-l08-s04",
+      "et": "Kuhu te tahaksite puhkuse ajal reisida?",
+      "en": "Where would you like to travel during your holiday?",
+      "words": [
+        {
+          "text": "Kuhu",
+          "base": "kuhu",
+          "parts": [
+            {
+              "text": "Kuhu",
+              "meaning": "where to"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tahaksite",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "ksite",
+              "meaning": "you would (plural, polite)",
+              "label": ["cond", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "puhkuse",
+          "base": "puhkus",
+          "parts": [
+            {
+              "text": "puhkuse",
+              "meaning": "holiday",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "reisida",
+          "base": "reisima",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "case-where", "da-inf", "cond-polite"]
+    },
+    {
+      "id": "u08-l08-s05",
+      "et": "Millega te soovite sõita, lennuki või bussiga?",
+      "en": "How do you want to travel, by plane or by bus?",
+      "words": [
+        {
+          "text": "Millega",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mille",
+              "meaning": "what"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "soovite",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "te",
+              "meaning": "you (polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "sõita",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "travel, go"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "lennuki",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "lennuki",
+              "meaning": "plane",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "bussiga",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "conj-basic", "present", "q-cases", "ga", "da-inf"]
+    },
+    {
+      "id": "u08-l08-s06",
+      "et": "Nädal Hispaanias maksab umbes tuhat eurot.",
+      "en": "A week in Spain costs about a thousand euros.",
+      "words": [
+        {
+          "text": "Nädal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "Nädal",
+              "meaning": "week"
+            }
+          ]
+        },
+        {
+          "text": "Hispaanias",
+          "base": "Hispaania",
+          "name": true,
+          "parts": [
+            {
+              "text": "Hispaania",
+              "meaning": "Spain"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "maksab",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "cost"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "tuhat",
+          "base": "tuhat",
+          "parts": [
+            {
+              "text": "tuhat",
+              "meaning": "thousand"
+            }
+          ]
+        },
+        {
+          "text": "eurot",
+          "base": "euro",
+          "parts": [
+            {
+              "text": "euro",
+              "meaning": "euro"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u08-l08-s07",
+      "et": "Millised on elamistingimused selles hotellis?",
+      "en": "What are the living conditions in this hotel?",
+      "words": [
+        {
+          "text": "Millised",
+          "base": "milline",
+          "parts": [
+            {
+              "text": "Millise",
+              "meaning": "which, what kind"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "elamistingimused",
+          "base": "elamistingimus",
+          "parts": [
+            {
+              "text": "elamis",
+              "meaning": "living"
+            },
+            {
+              "text": "tingimuse",
+              "meaning": "condition"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "hotellis",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "hotelli",
+              "meaning": "hotel"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "case-where", "demonstratives", "plural", "q-cases"]
+    },
+    {
+      "id": "u08-l08-s08",
+      "et": "Elamistingimused on head: kahekohaline tuba vaatega merele.",
+      "en": "The living conditions are good: a double room with a sea view.",
+      "words": [
+        {
+          "text": "Elamistingimused",
+          "base": "elamistingimus",
+          "parts": [
+            {
+              "text": "Elamis",
+              "meaning": "living"
+            },
+            {
+              "text": "tingimuse",
+              "meaning": "condition"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kahekohaline",
+          "base": "kahekohaline",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two"
+            },
+            {
+              "text": "kohaline",
+              "meaning": "-place, -bed"
+            }
+          ]
+        },
+        {
+          "text": "tuba",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "tuba",
+              "meaning": "room"
+            }
+          ]
+        },
+        {
+          "text": "vaatega",
+          "base": "vaade",
+          "parts": [
+            {
+              "text": "vaate",
+              "meaning": "view"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "merele",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea"
+            },
+            {
+              "text": "le",
+              "meaning": "onto, to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "plural", "ga"]
+    },
+    {
+      "id": "u08-l08-s09",
+      "et": "Kas lastele on ka hinnasoodustusi?",
+      "en": "Are there also discounts for children?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "lastele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "hinnasoodustusi",
+          "base": "hinnasoodustus",
+          "parts": [
+            {
+              "text": "hinna",
+              "meaning": "price"
+            },
+            {
+              "text": "soodustus",
+              "meaning": "discount"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "conj-basic",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u08-l08-s10",
+      "et": "Jah, lastele on hinnasoodustus kakskümmend protsenti.",
+      "en": "Yes, for children there is a twenty per cent discount.",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "lastele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hinnasoodustus",
+          "base": "hinnasoodustus",
+          "parts": [
+            {
+              "text": "hinna",
+              "meaning": "price"
+            },
+            {
+              "text": "soodustus",
+              "meaning": "discount"
+            }
+          ]
+        },
+        {
+          "text": "kakskümmend",
+          "base": "kakskümmend",
+          "parts": [
+            {
+              "text": "kakskümmend",
+              "meaning": "twenty"
+            }
+          ]
+        },
+        {
+          "text": "protsenti",
+          "base": "protsent",
+          "parts": [
+            {
+              "text": "protsenti",
+              "meaning": "percent",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "numbers", "part-number", "plural-cases"]
+    },
+    {
+      "id": "u08-l08-s11",
+      "et": "Piletite broneerimine on internetis lihtne.",
+      "en": "Booking tickets on the internet is easy.",
+      "words": [
+        {
+          "text": "Piletite",
+          "base": "pilet",
+          "parts": [
+            {
+              "text": "Pileti",
+              "meaning": "ticket"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "broneerimine",
+          "base": "broneerimine",
+          "parts": [
+            {
+              "text": "broneeri",
+              "meaning": "book"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "internetis",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "interneti",
+              "meaning": "internet"
+            },
+            {
+              "text": "s",
+              "meaning": "on, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "lihtne",
+          "base": "lihtne",
+          "parts": [
+            {
+              "text": "lihtne",
+              "meaning": "simple, easy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "mine-noun", "plural-cases"]
+    },
+    {
+      "id": "u08-l08-s12",
+      "et": "Kas valiksite reisi giidiga või ilma?",
+      "en": "Would you choose a trip with a guide or without?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "valiksite",
+          "base": "valima",
+          "parts": [
+            {
+              "text": "vali",
+              "meaning": "choose"
+            },
+            {
+              "text": "ksite",
+              "meaning": "you would (plural, polite)",
+              "label": ["cond", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "reisi",
+          "base": "reis",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "trip (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "giidiga",
+          "base": "giid",
+          "parts": [
+            {
+              "text": "giidi",
+              "meaning": "guide"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "conj-basic", "ga", "total-object", "cond-polite"]
+    },
+    {
+      "id": "u08-l08-s13",
+      "et": "Mina valiksin reisi giidiga, see on huvitavam.",
+      "en": "I'd choose a trip with a guide, it's more interesting.",
+      "words": [
+        {
+          "text": "Mina",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mina",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "valiksin",
+          "base": "valima",
+          "parts": [
+            {
+              "text": "vali",
+              "meaning": "choose"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "reisi",
+          "base": "reis",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "trip (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "giidiga",
+          "base": "giid",
+          "parts": [
+            {
+              "text": "giidi",
+              "meaning": "guide"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "huvitavam",
+          "base": "huvitavam",
+          "parts": [
+            {
+              "text": "huvitava",
+              "meaning": "interesting"
+            },
+            {
+              "text": "m",
+              "meaning": "more (-er)",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "ga", "total-object", "comparison", "cond-polite"]
+    },
+    {
+      "id": "u08-l08-s14",
+      "et": "Reisi hinnas on ka ekskursioon vanalinna.",
+      "en": "A tour of the old town is also included in the price of the trip.",
+      "words": [
+        {
+          "text": "Reisi",
+          "base": "reis",
+          "parts": [
+            {
+              "text": "Reisi",
+              "meaning": "trip",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hinnas",
+          "base": "hind",
+          "parts": [
+            {
+              "text": "hinna",
+              "meaning": "price"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "ekskursioon",
+          "base": "ekskursioon",
+          "parts": [
+            {
+              "text": "ekskursioon",
+              "meaning": "guided tour"
+            }
+          ]
+        },
+        {
+          "text": "vanalinna",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "vanalinna",
+              "meaning": "old town",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "short-illative"]
+    },
+    {
+      "id": "u08-l08-s15",
+      "et": "Ekskursioon algab kell kümme hotelli juurest.",
+      "en": "The tour starts at ten from the hotel.",
+      "words": [
+        {
+          "text": "Ekskursioon",
+          "base": "ekskursioon",
+          "parts": [
+            {
+              "text": "Ekskursioon",
+              "meaning": "guided tour"
+            }
+          ]
+        },
+        {
+          "text": "algab",
+          "base": "algama",
+          "parts": [
+            {
+              "text": "alga",
+              "meaning": "begin"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "hotelli",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "hotelli",
+              "meaning": "hotel",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurest",
+          "base": "juurest",
+          "parts": [
+            {
+              "text": "juurest",
+              "meaning": "from (someone's)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "clock", "postpositions"]
+    },
+    {
+      "id": "u08-l08-s16",
+      "et": "Turistid käivad vanalinnas tihti ekskursioonil.",
+      "en": "Tourists often go on tours of the old town.",
+      "words": [
+        {
+          "text": "Turistid",
+          "base": "turist",
+          "parts": [
+            {
+              "text": "Turisti",
+              "meaning": "tourist"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "käivad",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (regularly)"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "vanalinnas",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "vanalinna",
+              "meaning": "old town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tihti",
+          "base": "tihti",
+          "parts": [
+            {
+              "text": "tihti",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "ekskursioonil",
+          "base": "ekskursioon",
+          "parts": [
+            {
+              "text": "ekskursiooni",
+              "meaning": "guided tour"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "plural"]
+    },
+    {
+      "id": "u08-l08-s17",
+      "et": "Tallinnas on palju turiste ja vaatamisväärsusi.",
+      "en": "There are lots of tourists and sights in Tallinn.",
+      "words": [
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "turiste",
+          "base": "turist",
+          "parts": [
+            {
+              "text": "turist",
+              "meaning": "tourist"
+            },
+            {
+              "text": "e",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vaatamisväärsusi",
+          "base": "vaatamisväärsus",
+          "parts": [
+            {
+              "text": "vaatamisväärsus",
+              "meaning": "sight"
+            },
+            {
+              "text": "i",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l08-s18",
+      "et": "Mis on Tallinna kõige huvitavam vaatamisväärsus?",
+      "en": "What is the most interesting sight in Tallinn?",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Tallinna",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "huvitavam",
+          "base": "huvitavam",
+          "parts": [
+            {
+              "text": "huvitava",
+              "meaning": "interesting"
+            },
+            {
+              "text": "m",
+              "meaning": "more (-er)",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "vaatamisväärsus",
+          "base": "vaatamisväärsus",
+          "parts": [
+            {
+              "text": "vaatamis",
+              "meaning": "seeing"
+            },
+            {
+              "text": "väärsus",
+              "meaning": "worth"
+            }
+          ],
+          "note": "vaatamisväärsus = a sight (worth seeing)"
+        }
+      ],
+      "patterns": ["olema", "questions", "comparison"]
+    },
+    {
+      "id": "u08-l08-s19",
+      "et": "Turistidele meeldib vanalinn kõige rohkem.",
+      "en": "Tourists like the old town best.",
+      "words": [
+        {
+          "text": "Turistidele",
+          "base": "turist",
+          "parts": [
+            {
+              "text": "Turisti",
+              "meaning": "tourist"
+            },
+            {
+              "text": "dele",
+              "meaning": "to (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "meeldib",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vanalinn",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            },
+            {
+              "text": "linn",
+              "meaning": "town"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "meeldima", "comparison", "plural-cases"]
+    },
+    {
+      "id": "u08-l08-s20",
+      "et": "Meie reisi sihtkoht on Pariis.",
+      "en": "The destination of our trip is Paris.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "reisi",
+          "base": "reis",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "trip",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sihtkoht",
+          "base": "sihtkoht",
+          "parts": [
+            {
+              "text": "siht",
+              "meaning": "aim"
+            },
+            {
+              "text": "koht",
+              "meaning": "place"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Pariis",
+          "base": "Pariis",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pariis",
+              "meaning": "Paris"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron"]
+    },
+    {
+      "id": "u08-l08-s21",
+      "et": "Sihtkohas ootab teid kohalik giid.",
+      "en": "A local guide is waiting for you at the destination.",
+      "words": [
+        {
+          "text": "Sihtkohas",
+          "base": "sihtkoht",
+          "parts": [
+            {
+              "text": "Siht",
+              "meaning": "aim"
+            },
+            {
+              "text": "koha",
+              "meaning": "place"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ootab",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "teid",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "teid",
+              "meaning": "you (object)",
+              "label": ["pl", "part"],
+              "note": "partitive of teie"
+            }
+          ]
+        },
+        {
+          "text": "kohalik",
+          "base": "kohalik",
+          "parts": [
+            {
+              "text": "kohalik",
+              "meaning": "local"
+            }
+          ]
+        },
+        {
+          "text": "giid",
+          "base": "giid",
+          "parts": [
+            {
+              "text": "giid",
+              "meaning": "guide"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u08-l08-s22",
+      "et": "Kas reisi hinnas on ka majutus ja toitlustus?",
+      "en": "Are accommodation and meals included in the price of the trip?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "reisi",
+          "base": "reis",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "trip",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hinnas",
+          "base": "hind",
+          "parts": [
+            {
+              "text": "hinna",
+              "meaning": "price"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "majutus",
+          "base": "majutus",
+          "parts": [
+            {
+              "text": "majutus",
+              "meaning": "accommodation"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "toitlustus",
+          "base": "toitlustus",
+          "parts": [
+            {
+              "text": "toitlustus",
+              "meaning": "meals, catering"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u08-l08-s23",
+      "et": "Reisibüroo pakub ka odavaid lende.",
+      "en": "The travel agency also offers cheap flights.",
+      "words": [
+        {
+          "text": "Reisibüroo",
+          "base": "reisibüroo",
+          "parts": [
+            {
+              "text": "Reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "büroo",
+              "meaning": "office, agency"
+            }
+          ]
+        },
+        {
+          "text": "pakub",
+          "base": "pakkuma",
+          "parts": [
+            {
+              "text": "paku",
+              "meaning": "offer"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "odavaid",
+          "base": "odav",
+          "parts": [
+            {
+              "text": "odava",
+              "meaning": "cheap"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "lende",
+          "base": "lend",
+          "parts": [
+            {
+              "text": "lend",
+              "meaning": "flight"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    }
+  ]
+}
