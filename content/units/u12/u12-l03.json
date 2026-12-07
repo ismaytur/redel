@@ -107,14 +107,11 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic", "da-inf", "pluperfect", "cond-past"],
+      "patterns": ["pronouns", "olema", "conj-basic", "da-inf", "past", "cond-past"],
       "notes": [
         {
           "pattern": "cond-past",
           "text": "oleksin tulnud = would have come: oleksin, oleksid, oleks … + the -nud form says what would have happened but didn't (recognise only)."
-        },
-        {
-          "text": "-pluperfect"
         }
       ]
     },
@@ -209,12 +206,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic", "pluperfect", "cond-past"],
-      "notes": [
-        {
-          "text": "-pluperfect"
-        }
-      ]
+      "patterns": ["pronouns", "olema", "conj-basic", "past", "cond-past"]
     },
     {
       "id": "u12-l03-s03",
@@ -732,7 +724,7 @@
             },
             {
               "text": "nud",
-              "meaning": "(past, after ei)",
+              "meaning": "(done, after oleks-)",
               "label": ["nud"]
             }
           ]
@@ -1690,12 +1682,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "short-illative", "plural", "conj-et", "pluperfect"],
-      "notes": [
-        {
-          "text": "-pluperfect +neg-past"
-        }
-      ]
+      "patterns": ["pronouns", "olema", "short-illative", "plural", "past", "neg-past", "conj-et"]
     },
     {
       "id": "u12-l03-s17",
