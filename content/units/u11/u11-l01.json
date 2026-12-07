@@ -1198,8 +1198,8 @@
     },
     {
       "id": "u11-l01-s13",
-      "et": "Eesti valitsus töötab Toompeal, presidendi kõrval.",
-      "en": "The Estonian government works on Toompea, next to the president.",
+      "et": "Eesti valitsus töötab Toompeal, president töötab Kadriorus.",
+      "en": "The Estonian government works on Toompea, the president works in Kadriorg.",
       "words": [
         {
           "text": "Eesti",
@@ -1255,28 +1255,48 @@
           ]
         },
         {
-          "text": "presidendi",
+          "text": "president",
           "base": "president",
           "parts": [
             {
-              "text": "presidendi",
-              "meaning": "president's",
-              "label": ["gen"]
+              "text": "president",
+              "meaning": "president"
             }
           ]
         },
         {
-          "text": "kõrval",
-          "base": "kõrval",
+          "text": "töötab",
+          "base": "töötama",
           "parts": [
             {
-              "text": "kõrval",
-              "meaning": "next to"
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Kadriorus",
+          "base": "Kadriorg",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kadrioru",
+              "meaning": "Kadriorg (a park district of Tallinn)"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         }
       ],
-      "patterns": ["present", "case-where", "postpositions", "place-names"]
+      "patterns": ["present", "case-where", "place-names"]
     },
     {
       "id": "u11-l01-s14",

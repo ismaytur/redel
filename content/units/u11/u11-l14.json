@@ -374,8 +374,8 @@
     },
     {
       "id": "u11-l14-s05",
-      "et": "Maja projekteerisid 1913. aastal soome arhitektid.",
-      "en": "The building was designed in 1913 by Finnish architects.",
+      "et": "Maja projekteerisid soome arhitektid ja see oli valmis 1913. aastal.",
+      "en": "Finnish architects designed the building and it was finished in 1913.",
       "words": [
         {
           "text": "Maja",
@@ -404,6 +404,76 @@
           ]
         },
         {
+          "text": "soome",
+          "base": "soome",
+          "parts": [
+            {
+              "text": "soome",
+              "meaning": "Finnish"
+            }
+          ]
+        },
+        {
+          "text": "arhitektid",
+          "base": "arhitekt",
+          "parts": [
+            {
+              "text": "arhitekti",
+              "meaning": "architect"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "valmis",
+          "base": "valmis",
+          "parts": [
+            {
+              "text": "valmis",
+              "meaning": "ready"
+            }
+          ]
+        },
+        {
           "text": "1913",
           "base": "1913",
           "parts": [
@@ -428,34 +498,9 @@
               "label": ["ad"]
             }
           ]
-        },
-        {
-          "text": "soome",
-          "base": "soome",
-          "parts": [
-            {
-              "text": "soome",
-              "meaning": "Finnish"
-            }
-          ]
-        },
-        {
-          "text": "arhitektid",
-          "base": "arhitekt",
-          "parts": [
-            {
-              "text": "arhitekti",
-              "meaning": "architect"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
         }
       ],
-      "patterns": ["case-where", "plural", "past"]
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "past"]
     },
     {
       "id": "u11-l14-s06",

@@ -88,9 +88,9 @@ Topics are the handbook's B1 topic blocks (section 4.2).
 | 8 | Reisimine: travel and transport | Travel, transport, sights; asking the way: plan trips, use transport, tell a travel story | S1, S2, L1, L2 | 16 | 366 | 220 |
 | 9 | Ilm ja loodus: weather and nature | Environment, places, nature, weather: seasons, forecasts, your region's nature | L1, R3, R4 | 15 | 342 | 210 |
 | 10 | Kool ja keeled: education and languages | Education; culture and languages, learning languages: your schooling, courses, describing people | L3, S2, W2 | 14 | 350 | 200 |
-| 11 | Eesti ja ühiskond: Estonia and society | Culture; people in society: Estonian history, holidays, culture, news, organisations | R2, R3, L2 | 14 | 318 | 200 |
+| 11 | Eesti ja ühiskond: Estonia and society | Culture; people in society: Estonian history, holidays, culture, news, organisations | R2, R3, L2 | 14 | 339 | 200 |
 | 12 | Plaanid ja kogemused: plans and experiences | The B1 general scale: describe experiences, events, dreams and goals, and give reasons for opinions and plans | W2, S1 | 12 | 270 | 160 |
-| | **Total** | | | **160** | **3,572** | **2,500** |
+| | **Total** | | | **160** | **3,593** | **2,500** |
 
 ## 3. How grammar is sequenced
 
@@ -655,20 +655,20 @@ introduction.
 
 | Ladder | Title | Adds | Patterns | Sentences |
 |---|---|---|---|---|
-| u11-l01 | Eestis elab 1,3 miljonit inimest | Country facts, counties and towns; large numbers and decimals | | 22 |
-| u11-l02 | Teater ehitati 1913. aastal | `ehitati, avati, asutati, tähistati` | imp-past | 22 |
-| u11-l03 | Maja on ehitatud… | `on ehitatud, oli suletud, kodus tehtud leib` | tud-passive | 22 |
-| u11-l04 | 19. sajandil | Centuries, war, independence; `oli juba lõppenud` | pluperfect | 22 |
-| u11-l05 | Jaanipäeval ja jõulude ajal | Holidays and customs (`jaanipäev, jõulud, vabariigi aastapäev, laulupidu`) | | 22 |
-| u11-l06 | Ajalehes kirjutati… | News and media; `Ta olevat…` | kaudne | 22 |
-| u11-l07 | Kuigi oli külm, tuli palju inimesi | `kuigi, ehkki, kuna, seetõttu, ent, kuid, nii … kui ka` | conj-text | 22 |
-| u11-l08 | Riigikogu ja valimised | Step ladder: the state (`riigikogu, parlament, minister, peaminister, ministeerium, erakond, valija, kandidaat, põhiseadus, linnapea, volikogu, demokraatia`; `hääl` as vote) | | 24 |
-| u11-l09 | Keskajast tänapäevani | Step ladder: history (`keskaeg, rüütel, talupoeg, kuningas, keiser, mõisnik, orjus, revolutsioon, võim, ajaloolane, vabadussõda`; `vallutama`) | | 24 |
-| u11-l10 | Vastlapäev ja mardipäev | Step ladder: the calendar of customs (`vastlapäev, mardipäev, kadripäev, jõululaupäev, jõuluvana, piparkook, verivorst, jaanituli, advent, emadepäev, isadepäev, vabariik`) | | 24 |
-| u11-l11 | Maalid ja luuletused | Step ladder: the arts (`maal, skulptuur, galerii, helilooja, dirigent, rahvalaul, rahvatants, luuletus, luuletaja, romaan, teos, kunstiteos`) | | 24 |
-| u11-l12 | Uudised ja sotsiaalmeedia | Step ladder: media (`uudisteportaal, telekanal, pealkiri, lugeja, kuulaja, vaataja, sotsiaalmeedia, postitus, kommentaar, otseülekanne, reportaaž`) | | 24 |
-| u11-l13 | Heategevus ja kogukond | Step ladder: helping and local life (`heategevus, annetus, töötus, eelarve, maksumaksja, mittetulundusühing, kokkutulek, hääletus`; `annetama, toetama`) | | 24 |
-| u11-l14 | Rahvusooper Estonia (story) | A reading-task-2-style article | | 20 |
+| u11-l01 | Eestis elab 1,3 miljonit inimest | Country facts, counties and towns; large numbers and decimals | | 24 |
+| u11-l02 | Teater ehitati 1913. aastal | `ehitati, avati, asutati, tähistati` | imp-past | 24 |
+| u11-l03 | Maja on ehitatud… | `on ehitatud, oli suletud, kodus tehtud leib` | tud-passive | 24 |
+| u11-l04 | 19. sajandil | Centuries, war, independence; `oli juba lõppenud` | pluperfect | 24 |
+| u11-l05 | Jaanipäeval ja jõulude ajal | Holidays and customs (`jaanipäev, jõulud, vabariigi aastapäev, laulupidu`) | | 24 |
+| u11-l06 | Ajalehes kirjutati… | News and media; `Ta olevat…` | kaudne | 24 |
+| u11-l07 | Kuigi oli külm, tuli palju inimesi | `kuigi, ehkki, kuna, seetõttu, ent, kuid, nii … kui ka` | conj-text | 24 |
+| u11-l08 | Riigikogu ja valimised | Step ladder: the state (`riigikogu, parlament, minister, peaminister, ministeerium, erakond, valija, kandidaat, põhiseadus, linnapea, volikogu, demokraatia`; `hääl` as vote) | | 25 |
+| u11-l09 | Keskajast tänapäevani | Step ladder: history (`keskaeg, rüütel, talupoeg, kuningas, keiser, mõisnik, orjus, revolutsioon, võim, ajaloolane, vabadussõda`; `vallutama`) | | 25 |
+| u11-l10 | Vastlapäev ja mardipäev | Step ladder: the calendar of customs (`vastlapäev, mardipäev, kadripäev, jõululaupäev, jõuluvana, piparkook, verivorst, jaanituli, advent, emadepäev, isadepäev, vabariik`) | | 25 |
+| u11-l11 | Maalid ja luuletused | Step ladder: the arts (`maal, skulptuur, galerii, helilooja, dirigent, rahvalaul, rahvatants, luuletus, luuletaja, romaan, teos, kunstiteos`) | | 25 |
+| u11-l12 | Uudised ja sotsiaalmeedia | Step ladder: media (`uudisteportaal, telekanal, pealkiri, lugeja, kuulaja, vaataja, sotsiaalmeedia, postitus, kommentaar, otseülekanne, reportaaž`) | | 25 |
+| u11-l13 | Heategevus ja kogukond | Step ladder: helping and local life (`heategevus, annetus, töötus, eelarve, maksumaksja, mittetulundusühing, kokkutulek, hääletus`; `annetama, toetama`) | | 25 |
+| u11-l14 | Rahvusooper Estonia (story) | A reading-task-2-style article | | 21 |
 
 ### Unit 12. Plaanid ja kogemused: plans and experiences
 
@@ -710,11 +710,11 @@ introduction.
 | Unit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 15 | 16 | 15 | 14 | 14 | 12 | 160 |
-| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 342 | 366 | 342 | 350 | 318 | 270 | 3,572 |
+| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 342 | 366 | 342 | 350 | 339 | 270 | 3,593 |
 | New words | 200 | 210 | 210 | 220 | 230 | 230 | 210 | 220 | 210 | 200 | 200 | 160 | 2,500 |
 | Patterns | 22 | 11 | 11 | 11 | 9 | 5 | 4 | 5 | 2 | 5 | 5 | 5 | 95 |
 
-Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 1,050, 640; 10-12: 938, 560.
+Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 1,050, 640; 10-12: 959, 560.
 
 ## 7. Rules for the four content batches
 
