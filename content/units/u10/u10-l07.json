@@ -3,15 +3,26 @@
   "sentences": [
     {
       "id": "u10-l07-s01",
-      "et": "Milline inimene on sinu uus tuttav?",
-      "en": "What kind of person is your new acquaintance?",
+      "et": "Kirjelda, milline inimene on sinu uus tuttav.",
+      "en": "Describe what kind of person your new acquaintance is.",
       "words": [
         {
-          "text": "Milline",
+          "text": "Kirjelda",
+          "base": "kirjeldama",
+          "parts": [
+            {
+              "text": "Kirjelda",
+              "meaning": "describe",
+              "label": ["imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "milline",
           "base": "milline",
           "parts": [
             {
-              "text": "Milline",
+              "text": "milline",
               "meaning": "which, what kind"
             }
           ]
@@ -70,7 +81,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "questions", "genitive-pron", "q-cases"]
+      "patterns": ["olema", "genitive-pron", "q-cases", "imperative", "indirect-q"]
     },
     {
       "id": "u10-l07-s02",
@@ -640,17 +651,38 @@
     },
     {
       "id": "u10-l07-s09",
-      "et": "Mart ei taha õhtul süüa ega magada.",
-      "en": "Mart doesn't want to eat or sleep in the evening.",
+      "et": "Pärast pikka koolipäeva ei taha Mart süüa ega magada.",
+      "en": "After a long school day Mart doesn't want to eat or sleep.",
       "words": [
         {
-          "text": "Mart",
-          "base": "Mart",
-          "name": true,
+          "text": "Pärast",
+          "base": "pärast",
           "parts": [
             {
-              "text": "Mart",
-              "meaning": "Mart"
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "pikka",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikka",
+              "meaning": "long",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "koolipäeva",
+          "base": "koolipäev",
+          "parts": [
+            {
+              "text": "koolipäeva",
+              "meaning": "school day",
+              "label": ["part"]
             }
           ]
         },
@@ -676,17 +708,13 @@
           ]
         },
         {
-          "text": "õhtul",
-          "base": "õhtu",
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
           "parts": [
             {
-              "text": "õhtu",
-              "meaning": "evening"
-            },
-            {
-              "text": "l",
-              "meaning": "in",
-              "label": ["ad"]
+              "text": "Mart",
+              "meaning": "Mart"
             }
           ]
         },
@@ -728,7 +756,7 @@
           ]
         }
       ],
-      "patterns": ["neg-verb", "time-l", "da-inf", "ega"]
+      "patterns": ["neg-verb", "part-neg", "da-inf", "enne-parast", "ega"]
     },
     {
       "id": "u10-l07-s10",
@@ -1287,8 +1315,8 @@
     },
     {
       "id": "u10-l07-s16",
-      "et": "Ta on kannatlik õpetaja ja seletab kõike mitu korda.",
-      "en": "He is a patient teacher and explains everything several times.",
+      "et": "Ta on kannatlik õpetaja ja seletab kõike selgelt.",
+      "en": "He is a patient teacher and explains everything clearly.",
       "words": [
         {
           "text": "Ta",
@@ -1374,23 +1402,16 @@
           ]
         },
         {
-          "text": "mitu",
-          "base": "mitu",
+          "text": "selgelt",
+          "base": "selgelt",
           "parts": [
             {
-              "text": "mitu",
-              "meaning": "how many"
-            }
-          ]
-        },
-        {
-          "text": "korda",
-          "base": "kord",
-          "parts": [
+              "text": "selge",
+              "meaning": "clear"
+            },
             {
-              "text": "korda",
-              "meaning": "time",
-              "label": ["part"]
+              "text": "lt",
+              "meaning": "-ly"
             }
           ]
         }
@@ -1401,7 +1422,6 @@
         "conj-basic",
         "present",
         "part-object",
-        "numbers",
         "person-words",
         "indefinite"
       ]
@@ -1927,8 +1947,8 @@
     },
     {
       "id": "u10-l07-s22",
-      "et": "Ta ei ole kunagi kurb ega vihane.",
-      "en": "He is never sad or angry.",
+      "et": "Ta ei ole kunagi isekas ega vihane.",
+      "en": "He is never selfish or angry.",
       "words": [
         {
           "text": "Ta",
@@ -1972,14 +1992,19 @@
           ]
         },
         {
-          "text": "kurb",
-          "base": "kurb",
+          "text": "isekas",
+          "base": "isekas",
           "parts": [
             {
-              "text": "kurb",
-              "meaning": "sad"
+              "text": "ise",
+              "meaning": "self"
+            },
+            {
+              "text": "kas",
+              "meaning": "-y"
             }
-          ]
+          ],
+          "note": "isekas = selfish"
         },
         {
           "text": "ega",
@@ -2003,6 +2028,317 @@
         }
       ],
       "patterns": ["pronouns", "ei-ole", "ega"]
+    },
+    {
+      "id": "u10-l07-s23",
+      "et": "Kati on viisakas ja abivalmis, ta aitab alati teisi.",
+      "en": "Kati is polite and helpful, she always helps others.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "viisakas",
+          "base": "viisakas",
+          "parts": [
+            {
+              "text": "viisakas",
+              "meaning": "polite"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "abivalmis",
+          "base": "abivalmis",
+          "parts": [
+            {
+              "text": "abi",
+              "meaning": "help"
+            },
+            {
+              "text": "valmis",
+              "meaning": "ready"
+            }
+          ],
+          "note": "abivalmis = helpful"
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "aitab",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aita",
+              "meaning": "help"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "teisi",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teisi",
+              "meaning": "other (object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "ordinals",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u10-l07-s24",
+      "et": "Mart on jutukas ja rõõmsameelne poiss.",
+      "en": "Mart is a talkative and cheerful boy.",
+      "words": [
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jutukas",
+          "base": "jutukas",
+          "parts": [
+            {
+              "text": "jutu",
+              "meaning": "talk"
+            },
+            {
+              "text": "kas",
+              "meaning": "-y"
+            }
+          ],
+          "note": "jutukas = talkative"
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rõõmsameelne",
+          "base": "rõõmsameelne",
+          "parts": [
+            {
+              "text": "rõõmsa",
+              "meaning": "cheerful"
+            },
+            {
+              "text": "meelne",
+              "meaning": "-minded"
+            }
+          ]
+        },
+        {
+          "text": "poiss",
+          "base": "poiss",
+          "parts": [
+            {
+              "text": "poiss",
+              "meaning": "boy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u10-l07-s25",
+      "et": "Tark ja aus inimene oskab ka oma vigu näha.",
+      "en": "A clever and honest person can also see his own mistakes.",
+      "words": [
+        {
+          "text": "Tark",
+          "base": "tark",
+          "parts": [
+            {
+              "text": "Tark",
+              "meaning": "clever"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "aus",
+          "base": "aus",
+          "parts": [
+            {
+              "text": "aus",
+              "meaning": "honest"
+            }
+          ]
+        },
+        {
+          "text": "inimene",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimene",
+              "meaning": "person"
+            }
+          ]
+        },
+        {
+          "text": "oskab",
+          "base": "oskama",
+          "parts": [
+            {
+              "text": "oska",
+              "meaning": "know how, can"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "vigu",
+          "base": "viga",
+          "parts": [
+            {
+              "text": "vig",
+              "meaning": "mistake"
+            },
+            {
+              "text": "u",
+              "meaning": "(plural, after palju)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "näha",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näha",
+              "meaning": "see",
+              "label": ["da"],
+              "note": "irregular: the da-form of nägema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "oma", "da-inf", "part-plural"]
     }
   ]
 }

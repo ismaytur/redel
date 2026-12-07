@@ -633,8 +633,8 @@
     },
     {
       "id": "u10-l05-s09",
-      "et": "Kas sa tead, kus raamatukogu asub?",
-      "en": "Do you know where the library is?",
+      "et": "Kas sa tead, kus õpetajatuba asub?",
+      "en": "Do you know where the staff room is?",
       "words": [
         {
           "text": "Kas",
@@ -682,19 +682,19 @@
           ]
         },
         {
-          "text": "raamatukogu",
-          "base": "raamatukogu",
+          "text": "õpetajatuba",
+          "base": "õpetajatuba",
           "parts": [
             {
-              "text": "raamatu",
-              "meaning": "book's"
+              "text": "õpetaja",
+              "meaning": "teacher"
             },
             {
-              "text": "kogu",
-              "meaning": "collection"
+              "text": "tuba",
+              "meaning": "room"
             }
           ],
-          "note": "raamatukogu = library"
+          "note": "õpetajatuba = staff room"
         },
         {
           "text": "asub",
@@ -803,8 +803,8 @@
     },
     {
       "id": "u10-l05-s11",
-      "et": "Ma ei mäleta, mis see sõna tähendab.",
-      "en": "I don't remember what this word means.",
+      "et": "Ma ei saa aru, mis murret see vanaema räägib.",
+      "en": "I don't understand what dialect that grandmother speaks.",
       "words": [
         {
           "text": "Ma",
@@ -814,7 +814,8 @@
               "text": "Ma",
               "meaning": "I"
             }
-          ]
+          ],
+          "phrase": "ma ei saa aru"
         },
         {
           "text": "ei",
@@ -824,18 +825,32 @@
               "text": "ei",
               "meaning": "not"
             }
-          ]
+          ],
+          "phrase": "ma ei saa aru"
         },
         {
-          "text": "mäleta",
-          "base": "mäletama",
+          "text": "saa",
+          "base": "saama",
           "parts": [
             {
-              "text": "mäleta",
-              "meaning": "remember",
+              "text": "saa",
+              "meaning": "can",
               "label": ["neg"]
             }
-          ]
+          ],
+          "phrase": "ma ei saa aru"
+        },
+        {
+          "text": "aru",
+          "base": "aru",
+          "parts": [
+            {
+              "text": "aru",
+              "meaning": "understanding"
+            }
+          ],
+          "note": "aru saama = to understand",
+          "phrase": "ma ei saa aru"
         },
         {
           "text": "mis",
@@ -844,6 +859,21 @@
             {
               "text": "mis",
               "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "murret",
+          "base": "murre",
+          "parts": [
+            {
+              "text": "murre",
+              "meaning": "dialect"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
             }
           ]
         },
@@ -858,22 +888,22 @@
           ]
         },
         {
-          "text": "sõna",
-          "base": "sõna",
+          "text": "vanaema",
+          "base": "vanaema",
           "parts": [
             {
-              "text": "sõna",
-              "meaning": "word"
+              "text": "vanaema",
+              "meaning": "grandmother"
             }
           ]
         },
         {
-          "text": "tähendab",
-          "base": "tähendama",
+          "text": "räägib",
+          "base": "rääkima",
           "parts": [
             {
-              "text": "tähenda",
-              "meaning": "mean"
+              "text": "räägi",
+              "meaning": "speak"
             },
             {
               "text": "b",
@@ -883,7 +913,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "neg-verb", "indirect-q"]
+      "patterns": ["compounds", "present", "part-object", "indirect-q"]
     },
     {
       "id": "u10-l05-s12",
@@ -1653,8 +1683,8 @@
     },
     {
       "id": "u10-l05-s20",
-      "et": "Kirjeldage, milline oli teie kool ja klass.",
-      "en": "Describe what your school and class were like.",
+      "et": "Kirjeldage, milline on teie tuttava välimus.",
+      "en": "Describe what your acquaintance looks like.",
       "words": [
         {
           "text": "Kirjeldage",
@@ -1682,17 +1712,14 @@
           ]
         },
         {
-          "text": "oli",
+          "text": "on",
           "base": "olema",
           "parts": [
             {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
@@ -1708,58 +1735,42 @@
           ]
         },
         {
-          "text": "kool",
-          "base": "kool",
+          "text": "tuttava",
+          "base": "tuttav",
           "parts": [
             {
-              "text": "kool",
-              "meaning": "school"
+              "text": "tuttava",
+              "meaning": "acquaintance's",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
+          "text": "välimus",
+          "base": "välimus",
           "parts": [
             {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "klass",
-          "base": "klass",
-          "parts": [
-            {
-              "text": "klass",
-              "meaning": "class"
+              "text": "välimus",
+              "meaning": "appearance"
             }
           ]
         }
       ],
-      "patterns": [
-        "olema",
-        "genitive-pron",
-        "conj-basic",
-        "q-cases",
-        "past",
-        "imperative",
-        "indirect-q"
-      ]
+      "patterns": ["olema", "genitive-pron", "q-cases", "imperative", "indirect-q"]
     },
     {
       "id": "u10-l05-s21",
-      "et": "Ma ei tea veel, millise kursuse ma valin.",
-      "en": "I don't know yet which course I'll choose.",
+      "et": "Kati ei tea veel, kas ta läheb gümnaasiumi või kutsekooli.",
+      "en": "Kati doesn't know yet whether she'll go to upper secondary school or vocational school.",
       "words": [
         {
-          "text": "Ma",
-          "base": "mina",
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
           "parts": [
             {
-              "text": "Ma",
-              "meaning": "I"
+              "text": "Kati",
+              "meaning": "Kati"
             }
           ]
         },
@@ -1795,54 +1806,77 @@
           ]
         },
         {
-          "text": "millise",
-          "base": "milline",
+          "text": "kas",
+          "base": "kas",
           "parts": [
             {
-              "text": "millise",
-              "meaning": "which",
-              "label": ["gen"]
+              "text": "kas",
+              "meaning": "(yes/no question)"
             }
           ]
         },
         {
-          "text": "kursuse",
-          "base": "kursus",
+          "text": "ta",
+          "base": "tema",
           "parts": [
             {
-              "text": "kursuse",
-              "meaning": "course's",
-              "label": ["gen"]
+              "text": "ta",
+              "meaning": "he, she"
             }
           ]
         },
         {
-          "text": "ma",
-          "base": "mina",
+          "text": "läheb",
+          "base": "minema",
           "parts": [
             {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "valin",
-          "base": "valima",
-          "parts": [
-            {
-              "text": "vali",
-              "meaning": "choose"
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
             },
             {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "gümnaasiumi",
+          "base": "gümnaasium",
+          "parts": [
+            {
+              "text": "gümnaasiumi",
+              "meaning": "upper secondary school",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "kutsekooli",
+          "base": "kutsekool",
+          "parts": [
+            {
+              "text": "kutsekooli",
+              "meaning": "vocational school",
+              "label": ["ill"],
+              "note": "short form of into"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "neg-verb", "q-cases", "indirect-q"]
+      "patterns": ["pronouns", "conj-basic", "present", "neg-verb", "short-illative", "indirect-q"]
     },
     {
       "id": "u10-l05-s22",
@@ -1935,6 +1969,305 @@
         }
       ],
       "patterns": ["olema", "person-words", "past", "perfect", "indirect-q"]
+    },
+    {
+      "id": "u10-l05-s23",
+      "et": "Õpetaja seletas, miks minu vastus oli vale.",
+      "en": "The teacher explained why my answer was wrong.",
+      "words": [
+        {
+          "text": "Õpetaja",
+          "base": "õpetaja",
+          "parts": [
+            {
+              "text": "Õpetaja",
+              "meaning": "teacher"
+            }
+          ]
+        },
+        {
+          "text": "seletas",
+          "base": "seletama",
+          "parts": [
+            {
+              "text": "seleta",
+              "meaning": "explain"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "miks",
+          "base": "miks",
+          "parts": [
+            {
+              "text": "miks",
+              "meaning": "why"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vastus",
+          "base": "vastus",
+          "parts": [
+            {
+              "text": "vastus",
+              "meaning": "answer"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vale",
+          "base": "vale",
+          "parts": [
+            {
+              "text": "vale",
+              "meaning": "wrong"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "person-words", "past", "indirect-q"]
+    },
+    {
+      "id": "u10-l05-s24",
+      "et": "Gümnasistid tahavad teada, millal algab vaheaeg.",
+      "en": "The upper secondary students want to know when the holidays start.",
+      "words": [
+        {
+          "text": "Gümnasistid",
+          "base": "gümnasist",
+          "parts": [
+            {
+              "text": "Gümnasisti",
+              "meaning": "upper secondary student"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tahavad",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "teada",
+          "base": "teadma",
+          "parts": [
+            {
+              "text": "tead",
+              "meaning": "know"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "millal",
+          "base": "millal",
+          "parts": [
+            {
+              "text": "millal",
+              "meaning": "when"
+            }
+          ]
+        },
+        {
+          "text": "algab",
+          "base": "algama",
+          "parts": [
+            {
+              "text": "alga",
+              "meaning": "begin"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vaheaeg",
+          "base": "vaheaeg",
+          "parts": [
+            {
+              "text": "vahe",
+              "meaning": "between"
+            },
+            {
+              "text": "aeg",
+              "meaning": "time"
+            }
+          ],
+          "note": "vaheaeg = school holiday"
+        }
+      ],
+      "patterns": ["present", "plural", "da-inf", "indirect-q"]
+    },
+    {
+      "id": "u10-l05-s25",
+      "et": "Ma ei tea, mis tasemel minu eesti keel praegu on.",
+      "en": "I don't know what level my Estonian is at now.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tea",
+          "base": "teadma",
+          "parts": [
+            {
+              "text": "tea",
+              "meaning": "know",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "tasemel",
+          "base": "tase",
+          "parts": [
+            {
+              "text": "taseme",
+              "meaning": "level"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keel",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            }
+          ]
+        },
+        {
+          "text": "praegu",
+          "base": "praegu",
+          "parts": [
+            {
+              "text": "praegu",
+              "meaning": "now, at the moment"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron", "case-where", "neg-verb", "indirect-q"]
     }
   ]
 }

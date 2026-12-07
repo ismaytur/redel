@@ -1,0 +1,2646 @@
+{
+  "id": "u10-l10",
+  "sentences": [
+    {
+      "id": "u10-l10-s01",
+      "et": "Minu sõber on tõlkija, ta tõlgib raamatuid soome keelest.",
+      "en": "My friend is a translator, he translates books from Finnish.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tõlkija",
+          "base": "tõlkija",
+          "parts": [
+            {
+              "text": "tõlki",
+              "meaning": "translate"
+            },
+            {
+              "text": "ja",
+              "meaning": "one who"
+            }
+          ],
+          "note": "tõlkija = translator"
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "tõlgib",
+          "base": "tõlkima",
+          "parts": [
+            {
+              "text": "tõlgi",
+              "meaning": "translate"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "raamatuid",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamatu",
+              "meaning": "book"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "soome",
+          "base": "soome",
+          "parts": [
+            {
+              "text": "soome",
+              "meaning": "Finnish"
+            }
+          ]
+        },
+        {
+          "text": "keelest",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "genitive-pron",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u10-l10-s02",
+      "et": "Tõlkija tegi sellest raamatust väga hea tõlke.",
+      "en": "The translator made a very good translation of this book.",
+      "words": [
+        {
+          "text": "Tõlkija",
+          "base": "tõlkija",
+          "parts": [
+            {
+              "text": "Tõlki",
+              "meaning": "translate"
+            },
+            {
+              "text": "ja",
+              "meaning": "one who"
+            }
+          ],
+          "note": "tõlkija = translator"
+        },
+        {
+          "text": "tegi",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tegi",
+              "meaning": "did, made",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of tegema"
+            }
+          ]
+        },
+        {
+          "text": "sellest",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "raamatust",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamatu",
+              "meaning": "book"
+            },
+            {
+              "text": "st",
+              "meaning": "of, from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "tõlke",
+          "base": "tõlge",
+          "parts": [
+            {
+              "text": "tõlke",
+              "meaning": "translation (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "demonstratives", "st-about", "past", "total-object"]
+    },
+    {
+      "id": "u10-l10-s03",
+      "et": "Selles raamatu tõlkes on palju vigu.",
+      "en": "There are many mistakes in this translation of the book.",
+      "words": [
+        {
+          "text": "Selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "raamatu",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamatu",
+              "meaning": "book's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tõlkes",
+          "base": "tõlge",
+          "parts": [
+            {
+              "text": "tõlke",
+              "meaning": "translation"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vigu",
+          "base": "viga",
+          "parts": [
+            {
+              "text": "vig",
+              "meaning": "mistake"
+            },
+            {
+              "text": "u",
+              "meaning": "(plural, after palju)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "demonstratives", "plural", "part-plural"]
+    },
+    {
+      "id": "u10-l10-s04",
+      "et": "Kakskeelne tõlk tõlgib kohe, kui inimesed räägivad.",
+      "en": "A bilingual interpreter translates right away while people are speaking.",
+      "words": [
+        {
+          "text": "Kakskeelne",
+          "base": "kakskeelne",
+          "parts": [
+            {
+              "text": "Kaks",
+              "meaning": "two"
+            },
+            {
+              "text": "keelne",
+              "meaning": "-language"
+            }
+          ],
+          "note": "kakskeelne = bilingual"
+        },
+        {
+          "text": "tõlk",
+          "base": "tõlk",
+          "parts": [
+            {
+              "text": "tõlk",
+              "meaning": "interpreter"
+            }
+          ]
+        },
+        {
+          "text": "tõlgib",
+          "base": "tõlkima",
+          "parts": [
+            {
+              "text": "tõlgi",
+              "meaning": "translate"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "räägivad",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "plural", "conj-kui"]
+    },
+    {
+      "id": "u10-l10-s05",
+      "et": "Koosolekul oli tõlk, sest Toomas ei räägi vene keelt.",
+      "en": "There was an interpreter at the meeting, because Toomas doesn't speak Russian.",
+      "words": [
+        {
+          "text": "Koosolekul",
+          "base": "koosolek",
+          "parts": [
+            {
+              "text": "Koosoleku",
+              "meaning": "meeting"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tõlk",
+          "base": "tõlk",
+          "parts": [
+            {
+              "text": "tõlk",
+              "meaning": "interpreter"
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "Toomas",
+          "base": "Toomas",
+          "name": true,
+          "parts": [
+            {
+              "text": "Toomas",
+              "meaning": "Toomas"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "räägi",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "vene",
+          "base": "vene",
+          "parts": [
+            {
+              "text": "vene",
+              "meaning": "Russian"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "neg-verb", "part-neg", "sest", "past"]
+    },
+    {
+      "id": "u10-l10-s06",
+      "et": "Anna laps on kakskeelne, ta räägib eesti ja inglise keelt.",
+      "en": "Anna's child is bilingual, he speaks Estonian and English.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kakskeelne",
+          "base": "kakskeelne",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            },
+            {
+              "text": "keelne",
+              "meaning": "-language"
+            }
+          ],
+          "note": "kakskeelne = bilingual"
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "räägib",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "inglise",
+          "base": "inglise",
+          "parts": [
+            {
+              "text": "inglise",
+              "meaning": "English"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u10-l10-s07",
+      "et": "Tallinn on mitmekeelne linn, siin elab palju kakskeelseid peresid.",
+      "en": "Tallinn is a multilingual city, many bilingual families live here.",
+      "words": [
+        {
+          "text": "Tallinn",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinn",
+              "meaning": "Tallinn"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mitmekeelne",
+          "base": "mitmekeelne",
+          "parts": [
+            {
+              "text": "mitme",
+              "meaning": "many"
+            },
+            {
+              "text": "keelne",
+              "meaning": "-language"
+            }
+          ],
+          "note": "mitmekeelne = multilingual"
+        },
+        {
+          "text": "linn",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linn",
+              "meaning": "town, city"
+            }
+          ]
+        },
+        {
+          "text": "siin",
+          "base": "siin",
+          "parts": [
+            {
+              "text": "siin",
+              "meaning": "here"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "kakskeelseid",
+          "base": "kakskeelne",
+          "parts": [
+            {
+              "text": "kakskeelse",
+              "meaning": "bilingual"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, after palju)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "peresid",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            },
+            {
+              "text": "sid",
+              "meaning": "(plural, after palju)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "part-object", "place-adverbs", "plural", "part-plural"]
+    },
+    {
+      "id": "u10-l10-s08",
+      "et": "Eesti tähestikus on neli tähte, mida inglise keeles ei ole.",
+      "en": "The Estonian alphabet has four letters that English doesn't have.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tähestikus",
+          "base": "tähestik",
+          "parts": [
+            {
+              "text": "tähestiku",
+              "meaning": "alphabet"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "neli",
+          "base": "neli",
+          "parts": [
+            {
+              "text": "neli",
+              "meaning": "four"
+            }
+          ]
+        },
+        {
+          "text": "tähte",
+          "base": "täht",
+          "parts": [
+            {
+              "text": "tähte",
+              "meaning": "letter",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mi",
+              "meaning": "which, that"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "inglise",
+          "base": "inglise",
+          "parts": [
+            {
+              "text": "inglise",
+              "meaning": "English"
+            }
+          ]
+        },
+        {
+          "text": "keeles",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "ei-ole",
+        "case-where",
+        "numbers",
+        "part-number",
+        "relative",
+        "relative-cases"
+      ],
+      "notes": [
+        {
+          "text": "täht = star; also a letter"
+        }
+      ]
+    },
+    {
+      "id": "u10-l10-s09",
+      "et": "Eesti tähestik on lihtne, aga hääldus on raske.",
+      "en": "The Estonian alphabet is simple, but the pronunciation is hard.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tähestik",
+          "base": "tähestik",
+          "parts": [
+            {
+              "text": "tähestik",
+              "meaning": "alphabet"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lihtne",
+          "base": "lihtne",
+          "parts": [
+            {
+              "text": "lihtne",
+              "meaning": "simple, easy"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "hääldus",
+          "base": "hääldus",
+          "parts": [
+            {
+              "text": "hääldus",
+              "meaning": "pronunciation"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult, heavy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u10-l10-s10",
+      "et": "Õpetaja parandab igas tunnis mu hääldust.",
+      "en": "The teacher corrects my pronunciation in every lesson.",
+      "words": [
+        {
+          "text": "Õpetaja",
+          "base": "õpetaja",
+          "parts": [
+            {
+              "text": "Õpetaja",
+              "meaning": "teacher"
+            }
+          ]
+        },
+        {
+          "text": "parandab",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "correct"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "igas",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tunnis",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tunni",
+              "meaning": "lesson"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hääldust",
+          "base": "hääldus",
+          "parts": [
+            {
+              "text": "hääldus",
+              "meaning": "pronunciation"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-where", "part-object", "person-words"]
+    },
+    {
+      "id": "u10-l10-s11",
+      "et": "Hispaania keele hääldus on eestlasele üsna lihtne.",
+      "en": "Spanish pronunciation is quite easy for an Estonian.",
+      "words": [
+        {
+          "text": "Hispaania",
+          "base": "hispaania",
+          "parts": [
+            {
+              "text": "Hispaania",
+              "meaning": "Spanish"
+            }
+          ]
+        },
+        {
+          "text": "keele",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hääldus",
+          "base": "hääldus",
+          "parts": [
+            {
+              "text": "hääldus",
+              "meaning": "pronunciation"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "eestlasele",
+          "base": "eestlane",
+          "parts": [
+            {
+              "text": "eestlase",
+              "meaning": "Estonian (person)"
+            },
+            {
+              "text": "le",
+              "meaning": "for (to)",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "üsna",
+          "base": "üsna",
+          "parts": [
+            {
+              "text": "üsna",
+              "meaning": "quite"
+            }
+          ]
+        },
+        {
+          "text": "lihtne",
+          "base": "lihtne",
+          "parts": [
+            {
+              "text": "lihtne",
+              "meaning": "simple, easy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "person-words"]
+    },
+    {
+      "id": "u10-l10-s12",
+      "et": "Ma räägin eesti keelt, aga mul on inglise aktsent.",
+      "en": "I speak Estonian, but I have an English accent.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "räägin",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "inglise",
+          "base": "inglise",
+          "parts": [
+            {
+              "text": "inglise",
+              "meaning": "English"
+            }
+          ]
+        },
+        {
+          "text": "aktsent",
+          "base": "aktsent",
+          "parts": [
+            {
+              "text": "aktsent",
+              "meaning": "accent"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "part-object", "mul-on"]
+    },
+    {
+      "id": "u10-l10-s13",
+      "et": "Anna räägib eesti keelt peaaegu ilma aktsendita.",
+      "en": "Anna speaks Estonian almost without an accent.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "räägib",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "peaaegu",
+          "base": "peaaegu",
+          "parts": [
+            {
+              "text": "peaaegu",
+              "meaning": "almost"
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "aktsendita",
+          "base": "aktsent",
+          "parts": [
+            {
+              "text": "aktsendi",
+              "meaning": "accent"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "ta"]
+    },
+    {
+      "id": "u10-l10-s14",
+      "et": "Saaremaal räägivad vanad inimesed oma murret.",
+      "en": "On Saaremaa old people speak their own dialect.",
+      "words": [
+        {
+          "text": "Saaremaal",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "räägivad",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "vanad",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "murret",
+          "base": "murre",
+          "parts": [
+            {
+              "text": "murre",
+              "meaning": "dialect"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "plural", "oma"]
+    },
+    {
+      "id": "u10-l10-s15",
+      "et": "Murret on raske mõista, isegi eestlasel.",
+      "en": "A dialect is hard to understand, even for an Estonian.",
+      "words": [
+        {
+          "text": "Murret",
+          "base": "murre",
+          "parts": [
+            {
+              "text": "Murre",
+              "meaning": "dialect"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult, heavy"
+            }
+          ]
+        },
+        {
+          "text": "mõista",
+          "base": "mõistma",
+          "parts": [
+            {
+              "text": "mõist",
+              "meaning": "understand"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "isegi",
+          "base": "isegi",
+          "parts": [
+            {
+              "text": "isegi",
+              "meaning": "even"
+            }
+          ]
+        },
+        {
+          "text": "eestlasel",
+          "base": "eestlane",
+          "parts": [
+            {
+              "text": "eestlase",
+              "meaning": "Estonian (person)"
+            },
+            {
+              "text": "l",
+              "meaning": "for (at)",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "person-words", "da-subject"]
+    },
+    {
+      "id": "u10-l10-s16",
+      "et": "Minu eesti keele sõnavara on veel väike.",
+      "en": "My Estonian vocabulary is still small.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keele",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõnavara",
+          "base": "sõnavara",
+          "parts": [
+            {
+              "text": "sõna",
+              "meaning": "word"
+            },
+            {
+              "text": "vara",
+              "meaning": "stock"
+            }
+          ],
+          "note": "sõnavara = vocabulary"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron"]
+    },
+    {
+      "id": "u10-l10-s17",
+      "et": "Kui sa loed palju, kasvab su sõnavara kiiresti.",
+      "en": "If you read a lot, your vocabulary grows quickly.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "loed",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "loe",
+              "meaning": "read"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "kasvab",
+          "base": "kasvama",
+          "parts": [
+            {
+              "text": "kasva",
+              "meaning": "grow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "su",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõnavara",
+          "base": "sõnavara",
+          "parts": [
+            {
+              "text": "sõna",
+              "meaning": "word"
+            },
+            {
+              "text": "vara",
+              "meaning": "stock"
+            }
+          ],
+          "note": "sõnavara = vocabulary"
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "present", "adverbs", "conj-kui"]
+    },
+    {
+      "id": "u10-l10-s18",
+      "et": "Anna räägib prantsuse ja hispaania keelt.",
+      "en": "Anna speaks French and Spanish.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "räägib",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "prantsuse",
+          "base": "prantsuse",
+          "parts": [
+            {
+              "text": "prantsuse",
+              "meaning": "French"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hispaania",
+          "base": "hispaania",
+          "parts": [
+            {
+              "text": "hispaania",
+              "meaning": "Spanish"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object"]
+    },
+    {
+      "id": "u10-l10-s19",
+      "et": "Mari õppis koolis prantsuse ja rootsi keelt, aga unustas need.",
+      "en": "Mari learned French and Swedish at school, but forgot them.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "õppis",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "study"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "prantsuse",
+          "base": "prantsuse",
+          "parts": [
+            {
+              "text": "prantsuse",
+              "meaning": "French"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rootsi",
+          "base": "rootsi",
+          "parts": [
+            {
+              "text": "rootsi",
+              "meaning": "Swedish"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "unustas",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "need",
+          "base": "see",
+          "parts": [
+            {
+              "text": "nee",
+              "meaning": "this"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "case-where", "part-object", "past"]
+    },
+    {
+      "id": "u10-l10-s20",
+      "et": "Soomes õpivad kõik lapsed koolis ka rootsi keelt.",
+      "en": "In Finland all children also learn Swedish at school.",
+      "words": [
+        {
+          "text": "Soomes",
+          "base": "Soome",
+          "name": true,
+          "parts": [
+            {
+              "text": "Soome",
+              "meaning": "Finland"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "õpivad",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õpi",
+              "meaning": "learn"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "rootsi",
+          "base": "rootsi",
+          "parts": [
+            {
+              "text": "rootsi",
+              "meaning": "Swedish"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "plural", "indefinite"]
+    },
+    {
+      "id": "u10-l10-s21",
+      "et": "Prantsuse, hispaania ja rootsi keelt saab Eestis koolis õppida.",
+      "en": "French, Spanish and Swedish can be learned at school in Estonia.",
+      "words": [
+        {
+          "text": "Prantsuse",
+          "base": "prantsuse",
+          "parts": [
+            {
+              "text": "Prantsuse",
+              "meaning": "French"
+            }
+          ]
+        },
+        {
+          "text": "hispaania",
+          "base": "hispaania",
+          "parts": [
+            {
+              "text": "hispaania",
+              "meaning": "Spanish"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rootsi",
+          "base": "rootsi",
+          "parts": [
+            {
+              "text": "rootsi",
+              "meaning": "Swedish"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "õppida",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "learn"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object", "da-inf"]
+    },
+    {
+      "id": "u10-l10-s22",
+      "et": "Mitme kuuga õppis Ilona jaapani keeles rääkima?",
+      "en": "In how many months did Ilona learn to speak Japanese?",
+      "words": [
+        {
+          "text": "Mitme",
+          "base": "mitu",
+          "parts": [
+            {
+              "text": "Mitme",
+              "meaning": "how many",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kuuga",
+          "base": "kuu",
+          "parts": [
+            {
+              "text": "kuu",
+              "meaning": "month"
+            },
+            {
+              "text": "ga",
+              "meaning": "in (it takes)",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "õppis",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "study"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "Ilona",
+          "base": "Ilona",
+          "name": true,
+          "parts": [
+            {
+              "text": "Ilona",
+              "meaning": "Ilona"
+            }
+          ]
+        },
+        {
+          "text": "jaapani",
+          "base": "jaapani",
+          "parts": [
+            {
+              "text": "jaapani",
+              "meaning": "Japanese"
+            }
+          ]
+        },
+        {
+          "text": "keeles",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "rääkima",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "rääki",
+              "meaning": "speak"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "case-where", "numbers", "ga", "ma-inf", "past"]
+    },
+    {
+      "id": "u10-l10-s23",
+      "et": "Ilona õppis kuue kuuga jaapani keeles rääkima.",
+      "en": "Ilona learned to speak Japanese in six months.",
+      "words": [
+        {
+          "text": "Ilona",
+          "base": "Ilona",
+          "name": true,
+          "parts": [
+            {
+              "text": "Ilona",
+              "meaning": "Ilona"
+            }
+          ]
+        },
+        {
+          "text": "õppis",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "study"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "kuue",
+          "base": "kuus",
+          "parts": [
+            {
+              "text": "kuue",
+              "meaning": "six",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kuuga",
+          "base": "kuu",
+          "parts": [
+            {
+              "text": "kuu",
+              "meaning": "month"
+            },
+            {
+              "text": "ga",
+              "meaning": "in (it takes)",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "jaapani",
+          "base": "jaapani",
+          "parts": [
+            {
+              "text": "jaapani",
+              "meaning": "Japanese"
+            }
+          ]
+        },
+        {
+          "text": "keeles",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "rääkima",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "rääki",
+              "meaning": "speak"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "numbers", "ga", "ma-inf", "past"]
+    },
+    {
+      "id": "u10-l10-s24",
+      "et": "Ilona õppis jaapani keelt Jaapanis, kus ta elas aasta.",
+      "en": "Ilona learned Japanese in Japan, where she lived for a year.",
+      "words": [
+        {
+          "text": "Ilona",
+          "base": "Ilona",
+          "name": true,
+          "parts": [
+            {
+              "text": "Ilona",
+              "meaning": "Ilona"
+            }
+          ]
+        },
+        {
+          "text": "õppis",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "study"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "jaapani",
+          "base": "jaapani",
+          "parts": [
+            {
+              "text": "jaapani",
+              "meaning": "Japanese"
+            }
+          ]
+        },
+        {
+          "text": "keelt",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Jaapanis",
+          "base": "Jaapan",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jaapani",
+              "meaning": "Japan"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "elas",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "part-object", "past", "relative"]
+    },
+    {
+      "id": "u10-l10-s25",
+      "et": "Hea keeleoskus aitab välismaal head tööd leida.",
+      "en": "Good language skills help to find a good job abroad.",
+      "words": [
+        {
+          "text": "Hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "Hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "keeleoskus",
+          "base": "keeleoskus",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language"
+            },
+            {
+              "text": "oskus",
+              "meaning": "skill"
+            }
+          ]
+        },
+        {
+          "text": "aitab",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aita",
+              "meaning": "help"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "välismaal",
+          "base": "välismaa",
+          "parts": [
+            {
+              "text": "välismaa",
+              "meaning": "abroad"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tööd",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "d",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "leida",
+          "base": "leidma",
+          "parts": [
+            {
+              "text": "leid",
+              "meaning": "find"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "da-inf"]
+    }
+  ]
+}

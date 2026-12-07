@@ -542,8 +542,8 @@
     },
     {
       "id": "u10-l03-s06",
-      "et": "Mul on vend, kes töötab koolis õpetajana.",
-      "en": "I have a brother who works at a school as a teacher.",
+      "et": "Mul on vend, kes töötab keskkoolis õpetajana.",
+      "en": "I have a brother who works at a secondary school as a teacher.",
       "words": [
         {
           "text": "Mul",
@@ -608,16 +608,20 @@
           ]
         },
         {
-          "text": "koolis",
-          "base": "kool",
+          "text": "keskkoolis",
+          "base": "keskkool",
           "parts": [
+            {
+              "text": "kesk",
+              "meaning": "middle"
+            },
             {
               "text": "kooli",
               "meaning": "school"
             },
             {
               "text": "s",
-              "meaning": "in, at",
+              "meaning": "in",
               "label": ["in"]
             }
           ]
@@ -723,8 +727,8 @@
     },
     {
       "id": "u10-l03-s08",
-      "et": "Tallinn on linn, kus ma elan ja töötan.",
-      "en": "Tallinn is the city where I live and work.",
+      "et": "Tallinn on mitmekeelne linn, kus ma elan ja töötan.",
+      "en": "Tallinn is the multilingual city where I live and work.",
       "words": [
         {
           "text": "Tallinn",
@@ -748,6 +752,21 @@
               "note": "irregular"
             }
           ]
+        },
+        {
+          "text": "mitmekeelne",
+          "base": "mitmekeelne",
+          "parts": [
+            {
+              "text": "mitme",
+              "meaning": "many"
+            },
+            {
+              "text": "keelne",
+              "meaning": "-language"
+            }
+          ],
+          "note": "mitmekeelne = multilingual"
         },
         {
           "text": "linn",
@@ -824,17 +843,17 @@
     },
     {
       "id": "u10-l03-s09",
-      "et": "Tartu on linn, kus on vana ülikool.",
-      "en": "Tartu is a city where there is an old university.",
+      "et": "Eesti on riik, kus haridus on väga tähtis.",
+      "en": "Estonia is a country where education is very important.",
       "words": [
         {
-          "text": "Tartu",
-          "base": "Tartu",
+          "text": "Eesti",
+          "base": "Eesti",
           "name": true,
           "parts": [
             {
-              "text": "Tartu",
-              "meaning": "Tartu",
+              "text": "Eesti",
+              "meaning": "Estonia's",
               "label": ["gen"]
             }
           ]
@@ -852,12 +871,12 @@
           ]
         },
         {
-          "text": "linn",
-          "base": "linn",
+          "text": "riik",
+          "base": "riik",
           "parts": [
             {
-              "text": "linn",
-              "meaning": "town, city"
+              "text": "riik",
+              "meaning": "country"
             }
           ]
         },
@@ -868,6 +887,16 @@
             {
               "text": "kus",
               "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "haridus",
+          "base": "haridus",
+          "parts": [
+            {
+              "text": "haridus",
+              "meaning": "education"
             }
           ]
         },
@@ -884,22 +913,22 @@
           ]
         },
         {
-          "text": "vana",
-          "base": "vana",
+          "text": "väga",
+          "base": "väga",
           "parts": [
             {
-              "text": "vana",
-              "meaning": "old"
+              "text": "väga",
+              "meaning": "very"
             }
           ]
         },
         {
-          "text": "ülikool",
-          "base": "ülikool",
+          "text": "tähtis",
+          "base": "tähtis",
           "parts": [
             {
-              "text": "ülikool",
-              "meaning": "university"
+              "text": "tähtis",
+              "meaning": "important"
             }
           ]
         }
@@ -1204,8 +1233,8 @@
     },
     {
       "id": "u10-l03-s13",
-      "et": "Mul on uus õpik, mis on väga hea.",
-      "en": "I have a new textbook that is very good.",
+      "et": "Mul on sõber, kes töötab tõlgina.",
+      "en": "I have a friend who works as an interpreter.",
       "words": [
         {
           "text": "Mul",
@@ -1235,69 +1264,57 @@
           ]
         },
         {
-          "text": "uus",
-          "base": "uus",
+          "text": "sõber",
+          "base": "sõber",
           "parts": [
             {
-              "text": "uus",
-              "meaning": "new"
+              "text": "sõber",
+              "meaning": "friend"
             }
           ]
         },
         {
-          "text": "õpik",
-          "base": "õpik",
+          "text": "kes",
+          "base": "kes",
           "parts": [
             {
-              "text": "õpik",
-              "meaning": "textbook"
+              "text": "kes",
+              "meaning": "who"
             }
           ]
         },
         {
-          "text": "mis",
-          "base": "mis",
+          "text": "töötab",
+          "base": "töötama",
           "parts": [
             {
-              "text": "mis",
-              "meaning": "which, that"
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "tõlgina",
+          "base": "tõlk",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "väga",
-          "base": "väga",
-          "parts": [
+              "text": "tõlgi",
+              "meaning": "interpreter"
+            },
             {
-              "text": "väga",
-              "meaning": "very"
-            }
-          ]
-        },
-        {
-          "text": "hea",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "hea",
-              "meaning": "good"
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "mul-on", "relative"]
+      "patterns": ["olema", "present", "mul-on", "na", "relative"]
     },
     {
       "id": "u10-l03-s14",
@@ -1537,8 +1554,8 @@
     },
     {
       "id": "u10-l03-s16",
-      "et": "Meie õppejõud on mees, kes on elanud Jaapanis.",
-      "en": "Our lecturer is a man who has lived in Japan.",
+      "et": "Meie õppejõud on doktor, kes on elanud Jaapanis.",
+      "en": "Our lecturer is a doctor who has lived in Japan.",
       "words": [
         {
           "text": "Meie",
@@ -1574,12 +1591,12 @@
           ]
         },
         {
-          "text": "mees",
-          "base": "mees",
+          "text": "doktor",
+          "base": "doktor",
           "parts": [
             {
-              "text": "mees",
-              "meaning": "man, husband"
+              "text": "doktor",
+              "meaning": "doctor"
             }
           ]
         },
@@ -2040,8 +2057,8 @@
     },
     {
       "id": "u10-l03-s21",
-      "et": "Anna on kolleeg, kes õpib ka eesti keelt.",
-      "en": "Anna is a colleague who is also learning Estonian.",
+      "et": "Anna on viisakas kolleeg, kes õpib ka eesti keelt.",
+      "en": "Anna is a polite colleague who is also learning Estonian.",
       "words": [
         {
           "text": "Anna",
@@ -2063,6 +2080,16 @@
               "meaning": "is",
               "label": ["3sg"],
               "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "viisakas",
+          "base": "viisakas",
+          "parts": [
+            {
+              "text": "viisakas",
+              "meaning": "polite"
             }
           ]
         },
@@ -2243,6 +2270,366 @@
         }
       ],
       "patterns": ["pronouns", "questions", "present", "part-object", "indefinite", "relative"]
+    },
+    {
+      "id": "u10-l03-s23",
+      "et": "Meie õppejõud on tark mees, kes seletab kõike väga selgelt.",
+      "en": "Our lecturer is a clever man who explains everything very clearly.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "õppejõud",
+          "base": "õppejõud",
+          "parts": [
+            {
+              "text": "õppejõud",
+              "meaning": "lecturer"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tark",
+          "base": "tark",
+          "parts": [
+            {
+              "text": "tark",
+              "meaning": "clever"
+            }
+          ]
+        },
+        {
+          "text": "mees",
+          "base": "mees",
+          "parts": [
+            {
+              "text": "mees",
+              "meaning": "man, husband"
+            }
+          ]
+        },
+        {
+          "text": "kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "seletab",
+          "base": "seletama",
+          "parts": [
+            {
+              "text": "seleta",
+              "meaning": "explain"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõike",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõike",
+              "meaning": "everything",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "selgelt",
+          "base": "selgelt",
+          "parts": [
+            {
+              "text": "selge",
+              "meaning": "clear"
+            },
+            {
+              "text": "lt",
+              "meaning": "-ly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "present", "part-object", "indefinite", "relative"]
+    },
+    {
+      "id": "u10-l03-s24",
+      "et": "Mart on tubli poiss, kes saab kunstis alati häid hindeid.",
+      "en": "Mart is a good boy who always gets good marks in art.",
+      "words": [
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tubli",
+          "base": "tubli",
+          "parts": [
+            {
+              "text": "tubli",
+              "meaning": "good, well-done"
+            }
+          ]
+        },
+        {
+          "text": "poiss",
+          "base": "poiss",
+          "parts": [
+            {
+              "text": "poiss",
+              "meaning": "boy"
+            }
+          ]
+        },
+        {
+          "text": "kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kunstis",
+          "base": "kunst",
+          "parts": [
+            {
+              "text": "kunsti",
+              "meaning": "art"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "häid",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "häid",
+              "meaning": "good",
+              "label": ["pl", "part"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hindeid",
+          "base": "hinne",
+          "parts": [
+            {
+              "text": "hinde",
+              "meaning": "mark"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "relative"
+      ]
+    },
+    {
+      "id": "u10-l03-s25",
+      "et": "Mart käib koolis, mis on meie maja lähedal.",
+      "en": "Mart goes to a school that is near our house.",
+      "words": [
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "käib",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mis",
+              "meaning": "which, that"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "maja",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lähedal",
+          "base": "lähedal",
+          "parts": [
+            {
+              "text": "lähedal",
+              "meaning": "near"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "present", "case-where", "postpositions", "relative"]
     }
   ]
 }

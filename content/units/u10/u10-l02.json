@@ -1687,21 +1687,21 @@
     },
     {
       "id": "u10-l02-s18",
-      "et": "Kodus on hea iga päev natuke harjutada.",
-      "en": "At home it is good to practise a little every day.",
+      "et": "Vaheajal on hea iga päev natuke harjutada.",
+      "en": "During the holidays it is good to practise a little every day.",
       "words": [
         {
-          "text": "Kodus",
-          "base": "kodu",
+          "text": "Vaheajal",
+          "base": "vaheaeg",
           "parts": [
             {
-              "text": "Kodu",
-              "meaning": "home"
+              "text": "Vaheaja",
+              "meaning": "holidays"
             },
             {
-              "text": "s",
-              "meaning": "in, at",
-              "label": ["in"]
+              "text": "l",
+              "meaning": "during",
+              "label": ["ad"]
             }
           ]
         },
@@ -1956,36 +1956,42 @@
     },
     {
       "id": "u10-l02-s21",
-      "et": "Minu arvates on eesti keelt huvitav õppida.",
-      "en": "In my opinion Estonian is interesting to learn.",
+      "et": "Mitmekeelses peres on lastel lihtne keeli õppida.",
+      "en": "In a multilingual family it is easy for children to learn languages.",
       "words": [
         {
-          "text": "Minu",
-          "base": "mina",
+          "text": "Mitmekeelses",
+          "base": "mitmekeelne",
           "parts": [
             {
-              "text": "Minu",
-              "meaning": "my",
-              "label": ["gen"]
-            }
-          ],
-          "phrase": "minu arvates"
-        },
-        {
-          "text": "arvates",
-          "base": "arvama",
-          "parts": [
-            {
-              "text": "arva",
-              "meaning": "think"
+              "text": "Mitme",
+              "meaning": "many"
             },
             {
-              "text": "tes",
-              "meaning": "(by): minu arvates = in my opinion",
-              "label": ["des"]
+              "text": "keelse",
+              "meaning": "-language"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
-          ],
-          "phrase": "minu arvates"
+          ]
+        },
+        {
+          "text": "peres",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
         },
         {
           "text": "on",
@@ -2000,17 +2006,32 @@
           ]
         },
         {
-          "text": "eesti",
-          "base": "eesti",
+          "text": "lastel",
+          "base": "laps",
           "parts": [
             {
-              "text": "eesti",
-              "meaning": "Estonian"
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "tel",
+              "meaning": "(have: at, plural)",
+              "label": ["pl", "ad"]
             }
           ]
         },
         {
-          "text": "keelt",
+          "text": "lihtne",
+          "base": "lihtne",
+          "parts": [
+            {
+              "text": "lihtne",
+              "meaning": "simple, easy"
+            }
+          ]
+        },
+        {
+          "text": "keeli",
           "base": "keel",
           "parts": [
             {
@@ -2018,19 +2039,9 @@
               "meaning": "language"
             },
             {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "huvitav",
-          "base": "huvitav",
-          "parts": [
-            {
-              "text": "huvitav",
-              "meaning": "interesting"
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
             }
           ]
         },
@@ -2050,7 +2061,15 @@
           ]
         }
       ],
-      "patterns": ["olema", "part-object", "da-subject"]
+      "patterns": [
+        "olema",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "plural-cases",
+        "da-subject"
+      ]
     },
     {
       "id": "u10-l02-s22",
@@ -2151,6 +2170,331 @@
         }
       ],
       "patterns": ["olema", "case-where", "part-object", "da-subject"]
+    },
+    {
+      "id": "u10-l02-s23",
+      "et": "Võõrkeele õppimine on alguses raske, aga hiljem lihtsam.",
+      "en": "Learning a foreign language is hard at first, but easier later.",
+      "words": [
+        {
+          "text": "Võõrkeele",
+          "base": "võõrkeel",
+          "parts": [
+            {
+              "text": "Võõrkeele",
+              "meaning": "foreign language's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õppimine",
+          "base": "õppimine",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "learn"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "alguses",
+          "base": "algus",
+          "parts": [
+            {
+              "text": "alguse",
+              "meaning": "beginning, start"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult, heavy"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "hiljem",
+          "base": "hiljem",
+          "parts": [
+            {
+              "text": "hiljem",
+              "meaning": "later"
+            }
+          ]
+        },
+        {
+          "text": "lihtsam",
+          "base": "lihtsam",
+          "parts": [
+            {
+              "text": "lihtsa",
+              "meaning": "easy"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "mine-noun", "comparison"]
+    },
+    {
+      "id": "u10-l02-s24",
+      "et": "Ülesannet on lihtne teha, kui sa saad tekstist aru.",
+      "en": "An exercise is easy to do if you understand the text.",
+      "words": [
+        {
+          "text": "Ülesannet",
+          "base": "ülesanne",
+          "parts": [
+            {
+              "text": "Ülesanne",
+              "meaning": "exercise"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lihtne",
+          "base": "lihtne",
+          "parts": [
+            {
+              "text": "lihtne",
+              "meaning": "simple, easy"
+            }
+          ]
+        },
+        {
+          "text": "teha",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teha",
+              "meaning": "do",
+              "label": ["da"],
+              "note": "irregular: the da-form of tegema"
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "saad",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "tekstist",
+          "base": "tekst",
+          "parts": [
+            {
+              "text": "teksti",
+              "meaning": "text"
+            },
+            {
+              "text": "st",
+              "meaning": "of, from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "aru",
+          "base": "aru",
+          "parts": [
+            {
+              "text": "aru",
+              "meaning": "understanding"
+            }
+          ],
+          "note": "aru saama = to understand"
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "present",
+        "case-motion",
+        "part-object",
+        "conj-kui",
+        "da-subject"
+      ]
+    },
+    {
+      "id": "u10-l02-s25",
+      "et": "Kooliaasta alguses on raske vara üles tõusta.",
+      "en": "At the start of the school year it is hard to get up early.",
+      "words": [
+        {
+          "text": "Kooliaasta",
+          "base": "kooliaasta",
+          "parts": [
+            {
+              "text": "Kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "aasta",
+              "meaning": "year"
+            }
+          ]
+        },
+        {
+          "text": "alguses",
+          "base": "algus",
+          "parts": [
+            {
+              "text": "alguse",
+              "meaning": "beginning, start"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult, heavy"
+            }
+          ]
+        },
+        {
+          "text": "vara",
+          "base": "vara",
+          "parts": [
+            {
+              "text": "vara",
+              "meaning": "early"
+            }
+          ]
+        },
+        {
+          "text": "üles",
+          "base": "üles",
+          "parts": [
+            {
+              "text": "üles",
+              "meaning": "up"
+            }
+          ]
+        },
+        {
+          "text": "tõusta",
+          "base": "tõusma",
+          "parts": [
+            {
+              "text": "tõus",
+              "meaning": "get up"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "particle-verbs", "da-subject"]
     }
   ]
 }

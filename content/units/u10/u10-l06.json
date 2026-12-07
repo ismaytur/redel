@@ -1086,6 +1086,101 @@
     },
     {
       "id": "u10-l06-s11",
+      "et": "Tundides on palju vestlust ja vähe grammatikat.",
+      "en": "In the lessons there is a lot of conversation and little grammar.",
+      "words": [
+        {
+          "text": "Tundides",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "Tundi",
+              "meaning": "lesson"
+            },
+            {
+              "text": "des",
+              "meaning": "in (plural)",
+              "label": ["in", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vestlust",
+          "base": "vestlus",
+          "parts": [
+            {
+              "text": "vestlus",
+              "meaning": "conversation"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vähe",
+          "base": "vähe",
+          "parts": [
+            {
+              "text": "vähe",
+              "meaning": "little, few"
+            }
+          ]
+        },
+        {
+          "text": "grammatikat",
+          "base": "grammatika",
+          "parts": [
+            {
+              "text": "grammatika",
+              "meaning": "grammar"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-amount", "plural-cases"]
+    },
+    {
+      "id": "u10-l06-s12",
       "et": "Kas kursus on tasuline või tasuta?",
       "en": "Is the course paid or free?",
       "words": [
@@ -1165,9 +1260,9 @@
       "patterns": ["olema", "questions", "conj-basic", "ta"]
     },
     {
-      "id": "u10-l06-s12",
-      "et": "Kursus on tasuline, see maksab kakssada eurot.",
-      "en": "The course is paid, it costs two hundred euros.",
+      "id": "u10-l06-s13",
+      "et": "Kursus on tasuline, see maksab sada viiskümmend eurot.",
+      "en": "The course is paid, it costs a hundred and fifty euros.",
       "words": [
         {
           "text": "Kursus",
@@ -1232,12 +1327,22 @@
           ]
         },
         {
-          "text": "kakssada",
-          "base": "kakssada",
+          "text": "sada",
+          "base": "sada",
           "parts": [
             {
-              "text": "kakssada",
-              "meaning": "two hundred"
+              "text": "sada",
+              "meaning": "hundred"
+            }
+          ]
+        },
+        {
+          "text": "viiskümmend",
+          "base": "viiskümmend",
+          "parts": [
+            {
+              "text": "viiskümmend",
+              "meaning": "fifty"
             }
           ]
         },
@@ -1260,8 +1365,8 @@
       "patterns": ["olema", "present", "numbers", "part-number"]
     },
     {
-      "id": "u10-l06-s13",
-      "et": "Kas teie kursusel on ka mingeid lisavõimalusi?",
+      "id": "u10-l06-s14",
+      "et": "Kas teie kursusel on ka muid lisavõimalusi?",
       "en": "Does your course have any extra options too?",
       "words": [
         {
@@ -1323,17 +1428,17 @@
           ]
         },
         {
-          "text": "mingeid",
-          "base": "mingi",
+          "text": "muid",
+          "base": "muu",
           "parts": [
             {
-              "text": "minge",
-              "meaning": "any, some"
+              "text": "mu",
+              "meaning": "other"
             },
             {
               "text": "id",
               "meaning": "(object, plural)",
-              "label": ["part", "pl"]
+              "label": ["pl", "part"]
             }
           ]
         },
@@ -1365,11 +1470,12 @@
         "case-where",
         "part-object",
         "plural",
-        "part-plural"
+        "part-plural",
+        "indefinite"
       ]
     },
     {
-      "id": "u10-l06-s14",
+      "id": "u10-l06-s15",
       "et": "Jah, kursuse lõpus saab sooritada eksami.",
       "en": "Yes, at the end of the course you can take an exam.",
       "words": [
@@ -1454,7 +1560,7 @@
       "patterns": ["present", "case-where", "da-inf", "total-object"]
     },
     {
-      "id": "u10-l06-s15",
+      "id": "u10-l06-s16",
       "et": "Kursuse lõpus saavad kõik osalejad tunnistuse.",
       "en": "At the end of the course all participants get a certificate.",
       "words": [
@@ -1539,7 +1645,7 @@
       "patterns": ["present", "case-where", "plural", "total-object", "indefinite"]
     },
     {
-      "id": "u10-l06-s16",
+      "id": "u10-l06-s17",
       "et": "Kust ma saan kursuse kohta rohkem infot?",
       "en": "Where can I get more information about the course?",
       "words": [
@@ -1628,7 +1734,7 @@
       "patterns": ["pronouns", "questions", "present", "part-amount"]
     },
     {
-      "id": "u10-l06-s17",
+      "id": "u10-l06-s18",
       "et": "Infot ja tunniplaani leiate meie kodulehelt.",
       "en": "You will find information and the timetable on our website.",
       "words": [
@@ -1713,7 +1819,7 @@
       "patterns": ["genitive-pron", "conj-basic", "present", "case-motion", "part-object"]
     },
     {
-      "id": "u10-l06-s18",
+      "id": "u10-l06-s19",
       "et": "Kuidas ma saan ennast kursusele registreerida?",
       "en": "How can I register for the course?",
       "words": [
@@ -1809,7 +1915,7 @@
       ]
     },
     {
-      "id": "u10-l06-s19",
+      "id": "u10-l06-s20",
       "et": "Registreerimine toimub meie kodulehel kuni esimese septembrini.",
       "en": "Registration is on our website until the first of September.",
       "words": [
@@ -1908,161 +2014,72 @@
       "patterns": ["genitive-pron", "present", "case-where", "ni", "ordinals", "mine-noun"]
     },
     {
-      "id": "u10-l06-s20",
-      "et": "Kas ma saan kursuse eest maksta kahes osas?",
-      "en": "Can I pay for the course in two parts?",
+      "id": "u10-l06-s21",
+      "et": "Esimeses tunnis tutvustab õpetaja kursust ja osalejad tutvuvad omavahel.",
+      "en": "In the first lesson the teacher introduces the course and the participants get to know each other.",
       "words": [
         {
-          "text": "Kas",
-          "base": "kas",
+          "text": "Esimeses",
+          "base": "esimene",
           "parts": [
             {
-              "text": "Kas",
-              "meaning": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "saan",
-          "base": "saama",
-          "parts": [
-            {
-              "text": "saa",
-              "meaning": "can"
+              "text": "Esimese",
+              "meaning": "first"
             },
             {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         },
         {
-          "text": "kursuse",
+          "text": "tunnis",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tunni",
+              "meaning": "lesson"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tutvustab",
+          "base": "tutvustama",
+          "parts": [
+            {
+              "text": "tutvusta",
+              "meaning": "introduce"
+            },
+            {
+              "text": "b",
+              "meaning": "she, he",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õpetaja",
+          "base": "õpetaja",
+          "parts": [
+            {
+              "text": "õpetaja",
+              "meaning": "teacher"
+            }
+          ]
+        },
+        {
+          "text": "kursust",
           "base": "kursus",
           "parts": [
             {
-              "text": "kursuse",
-              "meaning": "course's",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "eest",
-          "base": "eest",
-          "parts": [
-            {
-              "text": "eest",
-              "meaning": "against, for"
-            }
-          ]
-        },
-        {
-          "text": "maksta",
-          "base": "maksma",
-          "parts": [
-            {
-              "text": "maks",
-              "meaning": "pay"
-            },
-            {
-              "text": "ta",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
-        },
-        {
-          "text": "kahes",
-          "base": "kaks",
-          "parts": [
-            {
-              "text": "kahe",
-              "meaning": "two"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        },
-        {
-          "text": "osas",
-          "base": "osa",
-          "parts": [
-            {
-              "text": "osa",
-              "meaning": "part"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "questions", "present", "case-where", "numbers", "da-inf"]
-    },
-    {
-      "id": "u10-l06-s21",
-      "et": "Aitäh, ma registreerin ennast kohe kodulehel.",
-      "en": "Thank you, I'll register right away on the website.",
-      "words": [
-        {
-          "text": "Aitäh",
-          "base": "aitäh",
-          "parts": [
-            {
-              "text": "Aitäh",
-              "meaning": "thank you"
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "registreerin",
-          "base": "registreerima",
-          "parts": [
-            {
-              "text": "registreeri",
-              "meaning": "register, book"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "ennast",
-          "base": "ise",
-          "parts": [
-            {
-              "text": "ennas",
-              "meaning": "oneself"
+              "text": "kursus",
+              "meaning": "course"
             },
             {
               "text": "t",
@@ -2072,32 +2089,65 @@
           ]
         },
         {
-          "text": "kohe",
-          "base": "kohe",
+          "text": "ja",
+          "base": "ja",
           "parts": [
             {
-              "text": "kohe",
-              "meaning": "straight away"
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
         {
-          "text": "kodulehel",
-          "base": "koduleht",
+          "text": "osalejad",
+          "base": "osaleja",
           "parts": [
             {
-              "text": "kodulehe",
-              "meaning": "website"
+              "text": "osaleja",
+              "meaning": "participant"
             },
             {
-              "text": "l",
-              "meaning": "on",
-              "label": ["ad"]
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tutvuvad",
+          "base": "tutvuma",
+          "parts": [
+            {
+              "text": "tutvu",
+              "meaning": "get to know"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "omavahel",
+          "base": "omavahel",
+          "parts": [
+            {
+              "text": "omavahel",
+              "meaning": "among themselves, together"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-where", "part-object", "reflexive"]
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "ordinals",
+        "person-words"
+      ]
     },
     {
       "id": "u10-l06-s22",
@@ -2179,6 +2229,289 @@
         }
       ],
       "patterns": ["present", "case-where", "part-object", "pron-cases", "dates"]
+    },
+    {
+      "id": "u10-l06-s23",
+      "et": "Registreerimiseks kirjutage ankeeti oma nimi ja telefoninumber.",
+      "en": "To register, write your name and phone number on the form.",
+      "words": [
+        {
+          "text": "Registreerimiseks",
+          "base": "registreerimine",
+          "parts": [
+            {
+              "text": "Registreerimise",
+              "meaning": "registering"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "kirjutage",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "ge",
+              "meaning": "you (all, polite)",
+              "label": ["2pl", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "ankeeti",
+          "base": "ankeet",
+          "parts": [
+            {
+              "text": "ankeeti",
+              "meaning": "form",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "nimi",
+          "base": "nimi",
+          "parts": [
+            {
+              "text": "nimi",
+              "meaning": "name"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "telefoninumber",
+          "base": "telefoninumber",
+          "parts": [
+            {
+              "text": "telefoninumber",
+              "meaning": "phone number"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "compounds",
+        "conj-basic",
+        "short-illative",
+        "oma",
+        "mine-noun",
+        "imperative",
+        "ks-for"
+      ]
+    },
+    {
+      "id": "u10-l06-s24",
+      "et": "Kas kursusel saab ka eestlastega vestelda?",
+      "en": "Can you also talk with Estonians on the course?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "kursusel",
+          "base": "kursus",
+          "parts": [
+            {
+              "text": "kursuse",
+              "meaning": "course"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "eestlastega",
+          "base": "eestlane",
+          "parts": [
+            {
+              "text": "eestlas",
+              "meaning": "Estonian (person)"
+            },
+            {
+              "text": "tega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        },
+        {
+          "text": "vestelda",
+          "base": "vestlema",
+          "parts": [
+            {
+              "text": "vestel",
+              "meaning": "talk, chat"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "questions",
+        "conj-basic",
+        "present",
+        "case-where",
+        "ga",
+        "da-inf",
+        "person-words",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u10-l06-s25",
+      "et": "Meie keelekool pakub ka intensiivseid keelekursusi.",
+      "en": "Our language school also offers intensive language courses.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "keelekool",
+          "base": "keelekool",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language"
+            },
+            {
+              "text": "kool",
+              "meaning": "school"
+            }
+          ]
+        },
+        {
+          "text": "pakub",
+          "base": "pakkuma",
+          "parts": [
+            {
+              "text": "paku",
+              "meaning": "offer"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "intensiivseid",
+          "base": "intensiivne",
+          "parts": [
+            {
+              "text": "intensiivse",
+              "meaning": "intensive"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "keelekursusi",
+          "base": "keelekursus",
+          "parts": [
+            {
+              "text": "keelekursus",
+              "meaning": "language course"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "conj-basic", "present", "part-object", "plural", "part-plural"]
     }
   ]
 }

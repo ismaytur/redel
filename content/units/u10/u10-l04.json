@@ -914,79 +914,51 @@
     },
     {
       "id": "u10-l04-s10",
-      "et": "See on test, mille ma eile kodus tegin.",
-      "en": "This is the test that I did at home yesterday.",
+      "et": "Aine, mis mulle koolis kõige rohkem meeldis, oli kunst.",
+      "en": "The subject I liked most at school was art.",
       "words": [
         {
-          "text": "See",
-          "base": "see",
+          "text": "Aine",
+          "base": "aine",
           "parts": [
             {
-              "text": "See",
-              "meaning": "this, it"
+              "text": "Aine",
+              "meaning": "school subject"
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "test",
-          "base": "test",
-          "parts": [
-            {
-              "text": "test",
-              "meaning": "test"
-            }
-          ]
-        },
-        {
-          "text": "mille",
+          "text": "mis",
           "base": "mis",
           "parts": [
             {
-              "text": "mille",
-              "meaning": "which (whole object)",
-              "label": ["gen"]
+              "text": "mis",
+              "meaning": "which, that"
             }
           ]
         },
         {
-          "text": "ma",
+          "text": "mulle",
           "base": "mina",
           "parts": [
             {
-              "text": "ma",
-              "meaning": "I"
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
             }
           ]
         },
         {
-          "text": "eile",
-          "base": "eile",
+          "text": "koolis",
+          "base": "kool",
           "parts": [
             {
-              "text": "eile",
-              "meaning": "yesterday"
-            }
-          ]
-        },
-        {
-          "text": "kodus",
-          "base": "kodu",
-          "parts": [
-            {
-              "text": "kodu",
-              "meaning": "home"
+              "text": "kooli",
+              "meaning": "school"
             },
             {
               "text": "s",
@@ -996,29 +968,74 @@
           ]
         },
         {
-          "text": "tegin",
-          "base": "tegema",
+          "text": "kõige",
+          "base": "kõige",
           "parts": [
             {
-              "text": "teg",
-              "meaning": "do, make"
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "meeldis",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
             },
             {
-              "text": "in",
-              "meaning": "I (past)",
-              "label": ["past", "1sg"]
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kunst",
+          "base": "kunst",
+          "parts": [
+            {
+              "text": "kunst",
+              "meaning": "art"
             }
           ]
         }
       ],
       "patterns": [
-        "pronouns",
         "olema",
         "case-where",
+        "case-motion",
+        "meeldima",
         "past",
-        "total-object",
-        "relative",
-        "relative-cases"
+        "comparison",
+        "relative"
       ]
     },
     {
@@ -1142,21 +1159,91 @@
     },
     {
       "id": "u10-l04-s12",
-      "et": "Mul on sõber, kellel on kolm last.",
-      "en": "I have a friend who has three children.",
+      "et": "Oskus, mida ma kõige rohkem arendada tahan, on rääkimine.",
+      "en": "The skill I most want to develop is speaking.",
       "words": [
         {
-          "text": "Mul",
+          "text": "Oskus",
+          "base": "oskus",
+          "parts": [
+            {
+              "text": "Oskus",
+              "meaning": "skill"
+            }
+          ]
+        },
+        {
+          "text": "mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mi",
+              "meaning": "which, that"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
           "base": "mina",
           "parts": [
             {
-              "text": "Mu",
-              "meaning": "I, me"
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "arendada",
+          "base": "arendama",
+          "parts": [
+            {
+              "text": "arenda",
+              "meaning": "develop"
             },
             {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
             }
           ]
         },
@@ -1173,71 +1260,27 @@
           ]
         },
         {
-          "text": "sõber",
-          "base": "sõber",
+          "text": "rääkimine",
+          "base": "rääkimine",
           "parts": [
             {
-              "text": "sõber",
-              "meaning": "friend"
-            }
-          ]
-        },
-        {
-          "text": "kellel",
-          "base": "kes",
-          "parts": [
-            {
-              "text": "kelle",
-              "meaning": "who"
+              "text": "rääki",
+              "meaning": "speak"
             },
             {
-              "text": "l",
-              "meaning": "(has: at)",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "kolm",
-          "base": "kolm",
-          "parts": [
-            {
-              "text": "kolm",
-              "meaning": "three"
-            }
-          ]
-        },
-        {
-          "text": "last",
-          "base": "laps",
-          "parts": [
-            {
-              "text": "last",
-              "meaning": "child",
-              "label": ["part"],
-              "note": "irregular: laps, last"
+              "text": "mine",
+              "meaning": "-ing"
             }
           ]
         }
       ],
       "patterns": [
+        "pronouns",
         "olema",
-        "case-where",
-        "mul-on",
-        "numbers",
-        "part-number",
+        "present",
+        "da-inf",
+        "mine-noun",
+        "comparison",
         "relative",
         "relative-cases"
       ]
@@ -1356,8 +1399,8 @@
     },
     {
       "id": "u10-l04-s14",
-      "et": "See on teema, millest me eile tunnis rääkisime.",
-      "en": "This is the topic we talked about in class yesterday.",
+      "et": "See on seminar, millest me eile rääkisime.",
+      "en": "This is the seminar we talked about yesterday.",
       "words": [
         {
           "text": "See",
@@ -1382,12 +1425,12 @@
           ]
         },
         {
-          "text": "teema",
-          "base": "teema",
+          "text": "seminar",
+          "base": "seminar",
           "parts": [
             {
-              "text": "teema",
-              "meaning": "topic"
+              "text": "seminar",
+              "meaning": "seminar"
             }
           ]
         },
@@ -1428,21 +1471,6 @@
           ]
         },
         {
-          "text": "tunnis",
-          "base": "tund",
-          "parts": [
-            {
-              "text": "tunni",
-              "meaning": "lesson"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        },
-        {
           "text": "rääkisime",
           "base": "rääkima",
           "parts": [
@@ -1461,7 +1489,6 @@
       "patterns": [
         "pronouns",
         "olema",
-        "case-where",
         "case-motion",
         "st-about",
         "past",
@@ -1471,8 +1498,8 @@
     },
     {
       "id": "u10-l04-s15",
-      "et": "See on film, millest ma sulle rääkisin.",
-      "en": "This is the film I told you about.",
+      "et": "See on tõlkija, kellest ma sulle rääkisin.",
+      "en": "This is the translator I told you about.",
       "words": [
         {
           "text": "See",
@@ -1497,22 +1524,27 @@
           ]
         },
         {
-          "text": "film",
-          "base": "film",
+          "text": "tõlkija",
+          "base": "tõlkija",
           "parts": [
             {
-              "text": "film",
-              "meaning": "film"
+              "text": "tõlki",
+              "meaning": "translate"
+            },
+            {
+              "text": "ja",
+              "meaning": "one who"
             }
-          ]
+          ],
+          "note": "tõlkija = translator"
         },
         {
-          "text": "millest",
-          "base": "mis",
+          "text": "kellest",
+          "base": "kes",
           "parts": [
             {
-              "text": "mille",
-              "meaning": "which"
+              "text": "kelle",
+              "meaning": "whom"
             },
             {
               "text": "st",
@@ -1575,8 +1607,8 @@
     },
     {
       "id": "u10-l04-s16",
-      "et": "Kirjuta vihikusse sõnad, mida sa ei tea.",
-      "en": "Write in your notebook the words that you don't know.",
+      "et": "Kirjuta vihikusse uued sõnad ja nende tähendus.",
+      "en": "Write the new words and their meaning in your notebook.",
       "words": [
         {
           "text": "Kirjuta",
@@ -1605,6 +1637,21 @@
           ]
         },
         {
+          "text": "uued",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
           "text": "sõnad",
           "base": "sõna",
           "parts": [
@@ -1620,61 +1667,39 @@
           ]
         },
         {
-          "text": "mida",
-          "base": "mis",
+          "text": "ja",
+          "base": "ja",
           "parts": [
             {
-              "text": "mi",
-              "meaning": "which, that"
-            },
-            {
-              "text": "da",
-              "meaning": "(object)",
-              "label": ["part"]
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
         {
-          "text": "sa",
-          "base": "sina",
+          "text": "nende",
+          "base": "tema",
           "parts": [
             {
-              "text": "sa",
-              "meaning": "you"
+              "text": "nende",
+              "meaning": "their",
+              "label": ["pl", "gen"],
+              "note": "plural of tema"
             }
           ]
         },
         {
-          "text": "ei",
-          "base": "ei",
+          "text": "tähendus",
+          "base": "tähendus",
           "parts": [
             {
-              "text": "ei",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "tea",
-          "base": "teadma",
-          "parts": [
-            {
-              "text": "tea",
-              "meaning": "know",
-              "label": ["neg"]
+              "text": "tähendus",
+              "meaning": "meaning"
             }
           ]
         }
       ],
-      "patterns": [
-        "pronouns",
-        "case-motion",
-        "neg-verb",
-        "plural",
-        "imperative",
-        "relative",
-        "relative-cases"
-      ]
+      "patterns": ["genitive-pron", "conj-basic", "case-motion", "plural", "imperative"]
     },
     {
       "id": "u10-l04-s17",
@@ -1997,16 +2022,72 @@
     },
     {
       "id": "u10-l04-s20",
-      "et": "See on kodutöö, mille õpetaja meile eile andis.",
-      "en": "This is the homework that the teacher gave us yesterday.",
+      "et": "Märkmed, mille ma loengus tegin, on minu vihikus.",
+      "en": "The notes that I took in the lecture are in my exercise book.",
       "words": [
         {
-          "text": "See",
-          "base": "see",
+          "text": "Märkmed",
+          "base": "märge",
           "parts": [
             {
-              "text": "See",
-              "meaning": "this, it"
+              "text": "Märkme",
+              "meaning": "note"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural, whole object)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "mille",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mille",
+              "meaning": "which (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "loengus",
+          "base": "loeng",
+          "parts": [
+            {
+              "text": "loengu",
+              "meaning": "lecture"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tegin",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teg",
+              "meaning": "do, make"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
             }
           ]
         },
@@ -2023,87 +2104,38 @@
           ]
         },
         {
-          "text": "kodutöö",
-          "base": "kodutöö",
+          "text": "minu",
+          "base": "mina",
           "parts": [
             {
-              "text": "kodu",
-              "meaning": "home"
-            },
-            {
-              "text": "töö",
-              "meaning": "work"
-            }
-          ],
-          "note": "kodutöö = homework"
-        },
-        {
-          "text": "mille",
-          "base": "mis",
-          "parts": [
-            {
-              "text": "mille",
-              "meaning": "which (whole object)",
+              "text": "minu",
+              "meaning": "my",
               "label": ["gen"]
             }
           ]
         },
         {
-          "text": "õpetaja",
-          "base": "õpetaja",
+          "text": "vihikus",
+          "base": "vihik",
           "parts": [
             {
-              "text": "õpetaja",
-              "meaning": "teacher"
-            }
-          ]
-        },
-        {
-          "text": "meile",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "mei",
-              "meaning": "we, us"
+              "text": "vihiku",
+              "meaning": "exercise book"
             },
             {
-              "text": "le",
-              "meaning": "to",
-              "label": ["pl", "all"]
-            }
-          ]
-        },
-        {
-          "text": "eile",
-          "base": "eile",
-          "parts": [
-            {
-              "text": "eile",
-              "meaning": "yesterday"
-            }
-          ]
-        },
-        {
-          "text": "andis",
-          "base": "andma",
-          "parts": [
-            {
-              "text": "and",
-              "meaning": "give"
-            },
-            {
-              "text": "is",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         }
       ],
       "patterns": [
+        "pronouns",
         "olema",
-        "case-motion",
-        "person-words",
-        "pron-cases",
+        "genitive-pron",
+        "case-where",
+        "plural",
         "past",
         "total-object",
         "relative",
@@ -2342,6 +2374,350 @@
         "relative",
         "relative-cases"
       ]
+    },
+    {
+      "id": "u10-l04-s23",
+      "et": "Üliõpilane, kellega ma koos elan, õpib keemiat ja füüsikat.",
+      "en": "The student I live with studies chemistry and physics.",
+      "words": [
+        {
+          "text": "Üliõpilane",
+          "base": "üliõpilane",
+          "parts": [
+            {
+              "text": "Üliõpilane",
+              "meaning": "university student"
+            }
+          ]
+        },
+        {
+          "text": "kellega",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "kelle",
+              "meaning": "whom"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "koos",
+          "base": "koos",
+          "parts": [
+            {
+              "text": "koos",
+              "meaning": "together"
+            }
+          ]
+        },
+        {
+          "text": "elan",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "õpib",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õpi",
+              "meaning": "study, learn"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "keemiat",
+          "base": "keemia",
+          "parts": [
+            {
+              "text": "keemia",
+              "meaning": "chemistry"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "füüsikat",
+          "base": "füüsika",
+          "parts": [
+            {
+              "text": "füüsika",
+              "meaning": "physics"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "part-object",
+        "ga",
+        "relative",
+        "relative-cases"
+      ]
+    },
+    {
+      "id": "u10-l04-s24",
+      "et": "Lasteaed, kus Mart käis, on meie maja kõrval.",
+      "en": "The kindergarten Mart went to is next to our house.",
+      "words": [
+        {
+          "text": "Lasteaed",
+          "base": "lasteaed",
+          "parts": [
+            {
+              "text": "Lasteaed",
+              "meaning": "kindergarten"
+            }
+          ]
+        },
+        {
+          "text": "kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "käis",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "maja",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõrval",
+          "base": "kõrval",
+          "parts": [
+            {
+              "text": "kõrval",
+              "meaning": "next to"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "postpositions", "past", "relative"]
+    },
+    {
+      "id": "u10-l04-s25",
+      "et": "Sõna, mille tähendust ma ei tea, otsin ma sõnaraamatust.",
+      "en": "A word whose meaning I don't know, I look up in the dictionary.",
+      "words": [
+        {
+          "text": "Sõna",
+          "base": "sõna",
+          "parts": [
+            {
+              "text": "Sõna",
+              "meaning": "word"
+            }
+          ]
+        },
+        {
+          "text": "mille",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mille",
+              "meaning": "whose, of which",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tähendust",
+          "base": "tähendus",
+          "parts": [
+            {
+              "text": "tähendus",
+              "meaning": "meaning"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tea",
+          "base": "teadma",
+          "parts": [
+            {
+              "text": "tea",
+              "meaning": "know",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "otsin",
+          "base": "otsima",
+          "parts": [
+            {
+              "text": "otsi",
+              "meaning": "look for"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõnaraamatust",
+          "base": "sõnaraamat",
+          "parts": [
+            {
+              "text": "sõnaraamatu",
+              "meaning": "dictionary"
+            },
+            {
+              "text": "st",
+              "meaning": "in (out of)",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "neg-verb", "part-neg", "q-cases"]
     }
   ]
 }
