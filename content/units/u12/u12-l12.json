@@ -1223,8 +1223,8 @@
     },
     {
       "id": "u12-l12-s11",
-      "et": "Suvel me kihlusime ja sügisel abiellusime.",
-      "en": "In summer we got engaged and in autumn we got married.",
+      "et": "Suvel ostsin ma kihlasõrmuse, me kihlusime ja sügisel abiellusime.",
+      "en": "In summer I bought an engagement ring, we got engaged and in autumn we got married.",
       "words": [
         {
           "text": "Suvel",
@@ -1238,6 +1238,42 @@
               "text": "l",
               "meaning": "in",
               "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kihlasõrmuse",
+          "base": "kihlasõrmus",
+          "parts": [
+            {
+              "text": "kihlasõrmuse",
+              "meaning": "engagement ring (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1308,7 +1344,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "case-where", "past"]
+      "patterns": ["pronouns", "conj-basic", "case-where", "past", "total-object"]
     },
     {
       "id": "u12-l12-s12",
@@ -1442,8 +1478,8 @@
     },
     {
       "id": "u12-l12-s13",
-      "et": "Pulmapeol olid minu emal silmis pisarad.",
-      "en": "At the wedding party my mother had tears in her eyes.",
+      "et": "Pulmapeol sõid kõik pulmatorti ja minu emal olid silmis pisarad.",
+      "en": "At the wedding party everyone ate wedding cake and my mother had tears in her eyes.",
       "words": [
         {
           "text": "Pulmapeol",
@@ -1461,17 +1497,48 @@
           ]
         },
         {
-          "text": "olid",
-          "base": "olema",
+          "text": "sõid",
+          "base": "sööma",
           "parts": [
             {
-              "text": "ol",
-              "meaning": "be"
+              "text": "sõ",
+              "meaning": "eat"
             },
             {
               "text": "id",
-              "meaning": "they (past)",
-              "label": ["past", "3pl"]
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "pulmatorti",
+          "base": "pulmatort",
+          "parts": [
+            {
+              "text": "pulmatorti",
+              "meaning": "wedding cake (some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
@@ -1498,6 +1565,21 @@
               "text": "l",
               "meaning": "at, on (has)",
               "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1532,7 +1614,17 @@
           ]
         }
       ],
-      "patterns": ["olema", "genitive-pron", "case-where", "plural", "past", "plural-cases"]
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "plural",
+        "past",
+        "indefinite",
+        "plural-cases"
+      ]
     },
     {
       "id": "u12-l12-s14",

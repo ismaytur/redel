@@ -183,8 +183,8 @@
     },
     {
       "id": "u12-l08-s03",
-      "et": "Nad kihlusid eelmisel aastal kevadel Pariisis.",
-      "en": "They got engaged last spring in Paris.",
+      "et": "Nad kihlusid eelmisel kevadel Pariisis ja ta sai ilusa kihlasõrmuse.",
+      "en": "They got engaged last spring in Paris and she got a beautiful engagement ring.",
       "words": [
         {
           "text": "Nad",
@@ -229,21 +229,6 @@
           ]
         },
         {
-          "text": "aastal",
-          "base": "aasta",
-          "parts": [
-            {
-              "text": "aasta",
-              "meaning": "year"
-            },
-            {
-              "text": "l",
-              "meaning": "in (a year)",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
           "text": "kevadel",
           "base": "kevad",
           "parts": [
@@ -273,9 +258,66 @@
               "label": ["in"]
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "sai",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilusa",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kihlasõrmuse",
+          "base": "kihlasõrmus",
+          "parts": [
+            {
+              "text": "kihlasõrmuse",
+              "meaning": "engagement ring (whole object)",
+              "label": ["gen"]
+            }
+          ]
         }
       ],
-      "patterns": ["pronouns", "case-where", "past"]
+      "patterns": ["pronouns", "conj-basic", "case-where", "past", "total-object"]
     },
     {
       "id": "u12-l08-s04",
@@ -359,8 +401,8 @@
     },
     {
       "id": "u12-l08-s05",
-      "et": "Pärast kihlust hakkasid nad koos elama.",
-      "en": "After the engagement they started living together.",
+      "et": "Pärast kihlust kandis ta alati kihlasõrmust ja nad hakkasid koos elama.",
+      "en": "After the engagement she always wore the engagement ring and they started living together.",
       "words": [
         {
           "text": "Pärast",
@@ -388,17 +430,66 @@
           ]
         },
         {
-          "text": "hakkasid",
-          "base": "hakkama",
+          "text": "kandis",
+          "base": "kandma",
           "parts": [
             {
-              "text": "hakka",
-              "meaning": "start"
+              "text": "kand",
+              "meaning": "wear, carry"
             },
             {
-              "text": "sid",
-              "meaning": "they (past)",
-              "label": ["past", "3pl"]
+              "text": "is",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "kihlasõrmust",
+          "base": "kihlasõrmus",
+          "parts": [
+            {
+              "text": "kihla",
+              "meaning": "engagement"
+            },
+            {
+              "text": "sõrmus",
+              "meaning": "ring"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
@@ -411,6 +502,21 @@
               "meaning": "they",
               "label": ["pl"],
               "note": "plural of ta"
+            }
+          ]
+        },
+        {
+          "text": "hakkasid",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -440,7 +546,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "ma-inf", "enne-parast", "past"]
+      "patterns": ["pronouns", "conj-basic", "part-object", "ma-inf", "enne-parast", "past"]
     },
     {
       "id": "u12-l08-s06",
@@ -628,16 +734,25 @@
     },
     {
       "id": "u12-l08-s08",
-      "et": "Pruut kandis pikka valget kleiti ja naeratas.",
-      "en": "The bride wore a long white dress and smiled.",
+      "et": "Pulmapäeval kandis pruut pikka valget kleiti ja naeratas.",
+      "en": "On the wedding day the bride wore a long white dress and smiled.",
       "words": [
         {
-          "text": "Pruut",
-          "base": "pruut",
+          "text": "Pulmapäeval",
+          "base": "pulmapäev",
           "parts": [
             {
-              "text": "Pruut",
-              "meaning": "bride"
+              "text": "Pulma",
+              "meaning": "wedding"
+            },
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
             }
           ]
         },
@@ -653,6 +768,16 @@
               "text": "is",
               "meaning": "he, she, it (past)",
               "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pruut",
+          "base": "pruut",
+          "parts": [
+            {
+              "text": "pruut",
+              "meaning": "bride"
             }
           ]
         },
@@ -719,7 +844,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "part-object", "past"]
+      "patterns": ["conj-basic", "case-where", "part-object", "past"]
     },
     {
       "id": "u12-l08-s09",
@@ -988,31 +1113,24 @@
     },
     {
       "id": "u12-l08-s12",
-      "et": "Pruudi isal olid ka silmis pisarad.",
-      "en": "The bride's father had tears in his eyes too.",
+      "et": "Pulmapäeval olid ka pruudi isal silmis pisarad.",
+      "en": "On the wedding day the bride's father had tears in his eyes too.",
       "words": [
         {
-          "text": "Pruudi",
-          "base": "pruut",
+          "text": "Pulmapäeval",
+          "base": "pulmapäev",
           "parts": [
             {
-              "text": "Pruudi",
-              "meaning": "bride's",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "isal",
-          "base": "isa",
-          "parts": [
+              "text": "Pulma",
+              "meaning": "wedding"
+            },
             {
-              "text": "isa",
-              "meaning": "father"
+              "text": "päeva",
+              "meaning": "day"
             },
             {
               "text": "l",
-              "meaning": "at, has",
+              "meaning": "on",
               "label": ["ad"]
             }
           ]
@@ -1039,6 +1157,32 @@
             {
               "text": "ka",
               "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "pruudi",
+          "base": "pruut",
+          "parts": [
+            {
+              "text": "pruudi",
+              "meaning": "bride's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "isal",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "isa",
+              "meaning": "father"
+            },
+            {
+              "text": "l",
+              "meaning": "at, has",
+              "label": ["ad"]
             }
           ]
         },
@@ -1159,8 +1303,8 @@
     },
     {
       "id": "u12-l08-s14",
-      "et": "Pulmapeol oli kokku üle neljakümne külalise.",
-      "en": "There were more than forty guests at the wedding party in all.",
+      "et": "Pulmapeol oli üle neljakümne külalise ja suur pulmatort.",
+      "en": "At the wedding party there were more than forty guests and a big wedding cake.",
       "words": [
         {
           "text": "Pulmapeol",
@@ -1191,17 +1335,6 @@
               "label": ["past", "3sg"]
             }
           ]
-        },
-        {
-          "text": "kokku",
-          "base": "kokku",
-          "parts": [
-            {
-              "text": "kokku",
-              "meaning": "together"
-            }
-          ],
-          "note": "kokku leppima = to agree on"
         },
         {
           "text": "üle",
@@ -1235,14 +1368,48 @@
             }
           ],
           "note": "üle + a number in the genitive = more than"
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "pulmatort",
+          "base": "pulmatort",
+          "parts": [
+            {
+              "text": "pulma",
+              "meaning": "wedding"
+            },
+            {
+              "text": "tort",
+              "meaning": "cake"
+            }
+          ]
         }
       ],
-      "patterns": ["olema", "case-where", "numbers", "past"]
+      "patterns": ["olema", "conj-basic", "case-where", "numbers", "past"]
     },
     {
       "id": "u12-l08-s15",
-      "et": "Pulmapidu kestis kogu öö, kõik tantsisid.",
-      "en": "The wedding party lasted all night, everyone danced.",
+      "et": "Pulmapidu kestis kogu öö, kõik tantsisid ja sõid pulmatorti.",
+      "en": "The wedding party lasted all night, everyone danced and ate wedding cake.",
       "words": [
         {
           "text": "Pulmapidu",
@@ -1313,9 +1480,45 @@
               "label": ["past", "3pl"]
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sõid",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "id",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "pulmatorti",
+          "base": "pulmatort",
+          "parts": [
+            {
+              "text": "pulmatorti",
+              "meaning": "wedding cake (some)",
+              "label": ["part"]
+            }
+          ]
         }
       ],
-      "patterns": ["past", "indefinite"]
+      "patterns": ["conj-basic", "part-object", "past", "indefinite"]
     },
     {
       "id": "u12-l08-s16",
@@ -1403,35 +1606,24 @@
     },
     {
       "id": "u12-l08-s17",
-      "et": "Sellest päevast jäid kõigile väga ilusad mälestused.",
-      "en": "Everyone was left with very beautiful memories of that day.",
+      "et": "Pulmapäevast jäid kõigile väga ilusad mälestused.",
+      "en": "Everyone was left with very beautiful memories of the wedding day.",
       "words": [
         {
-          "text": "Sellest",
-          "base": "see",
+          "text": "Pulmapäevast",
+          "base": "pulmapäev",
           "parts": [
             {
-              "text": "Selle",
-              "meaning": "this, that"
+              "text": "Pulma",
+              "meaning": "wedding"
             },
-            {
-              "text": "st",
-              "meaning": "about",
-              "label": ["el"]
-            }
-          ]
-        },
-        {
-          "text": "päevast",
-          "base": "päev",
-          "parts": [
             {
               "text": "päeva",
               "meaning": "day"
             },
             {
               "text": "st",
-              "meaning": "about",
+              "meaning": "about, from",
               "label": ["el"]
             }
           ]
@@ -1504,15 +1696,7 @@
           ]
         }
       ],
-      "patterns": [
-        "case-motion",
-        "demonstratives",
-        "plural",
-        "st-about",
-        "past",
-        "indefinite",
-        "plural-cases"
-      ]
+      "patterns": ["case-motion", "plural", "past", "indefinite", "plural-cases"]
     },
     {
       "id": "u12-l08-s18",

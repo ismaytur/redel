@@ -1,6 +1,6 @@
 # The curriculum map
 
-The plan for every sentence from zero to the B1 exam: 12 units, 160 ladders, 3,540 sentences,
+The plan for every sentence from zero to the B1 exam: 12 units, 160 ladders, 3,613 sentences,
 about 2,500 words and 95 grammar patterns in teaching order. Content is written from this map in
 four batches (units 1-3, 4-6, 7-9, 10-12) that can be written at the same time and still fit
 together, because each batch knows exactly what the units before it taught (sections 4, 5 and 7).
@@ -89,8 +89,8 @@ Topics are the handbook's B1 topic blocks (section 4.2).
 | 9 | Ilm ja loodus: weather and nature | Environment, places, nature, weather: seasons, forecasts, your region's nature | L1, R3, R4 | 15 | 342 | 210 |
 | 10 | Kool ja keeled: education and languages | Education; culture and languages, learning languages: your schooling, courses, describing people | L3, S2, W2 | 14 | 350 | 200 |
 | 11 | Eesti ja ühiskond: Estonia and society | Culture; people in society: Estonian history, holidays, culture, news, organisations | R2, R3, L2 | 14 | 339 | 200 |
-| 12 | Plaanid ja kogemused: plans and experiences | The B1 general scale: describe experiences, events, dreams and goals, and give reasons for opinions and plans | W2, S1 | 12 | 270 | 160 |
-| | **Total** | | | **160** | **3,593** | **2,500** |
+| 12 | Plaanid ja kogemused: plans and experiences | The B1 general scale: describe experiences, events, dreams and goals, and give reasons for opinions and plans | W2, S1 | 12 | 290 | 160 |
+| | **Total** | | | **160** | **3,613** | **2,500** |
 
 ## 3. How grammar is sequenced
 
@@ -692,29 +692,29 @@ introduction.
 
 | Ladder | Title | Adds | Patterns | Sentences |
 |---|---|---|---|---|
-| u12-l01 | Järgmisel aastal kavatsen… | `kavatsen, plaanin, tahan` + da-inf; `hakkan` + ma-inf; `tulevikus` | | 22 |
-| u12-l02 | Kui mul oleks rohkem aega… | `kui` + conditional (`oleks, teeksin, sõidaksin`); `Mida te teeksite, kui…?` | cond-if | 22 |
-| u12-l03 | Ma oleksin tahtnud… | `oleksin teinud`, regrets | cond-past | 22 |
-| u12-l04 | Ma pole kunagi lund näinud | Experiences with `kunagi, mitte kunagi, juba, veel mitte` | | 22 |
-| u12-l05 | Kodus olles… | `olles, minnes, arvates`; `küsimata, ütlemata` | des, mata | 22 |
-| u12-l06 | Mul on hea meel, et… | Feelings and opinions: `Mul on hea meel/kahju, et…; minu arvates; mulle tundub, et…; ma ei ole nõus, sest…` | | 22 |
-| u12-l07 | Tere, Jüri! | The letter frame; a day out told in order (`kõigepealt, siis, pärast seda, lõpuks`) | letter | 22 |
-| u12-l08 | Pulmad ja juubelid | Step ladder: family events (`pruut, peigmees, kihlus, pulmapidu, lahutus, matus, ristimine, juubel, ämm, äi, rase`; `kihluma`) | | 24 |
-| u12-l09 | Uus töökoht | Step ladder: changing jobs (`ametikoht, töövestlus, palgatõus, ettevõtja, tööandja, töötaja`; `kandideerima, edutama, vallandama, koondama`) | | 24 |
-| u12-l10 | Häbi ja kergendus | Step ladder: more feelings (`ärevus, kergendus, häbi, lein, igatsus, piinlik, tänulik, kade, armukade`; `häbenema, solvuma, rahunema, muretsema`) | | 24 |
-| u12-l11 | Uues riigis | Step ladder: settling in a new country (`koduigatsus, sisserändaja, uustulnuk, maailmareis, reisiplaan`; `harjuma, kohanema, valmistuma`) | | 24 |
-| u12-l12 | Uus algus (story) | A newcomer's year in Estonia: experiences, plans, hopes | | 20 |
+| u12-l01 | Järgmisel aastal kavatsen… | `kavatsen, plaanin, tahan` + da-inf; `hakkan` + ma-inf; `tulevikus` | | 24 |
+| u12-l02 | Kui mul oleks rohkem aega… | `kui` + conditional (`oleks, teeksin, sõidaksin`); `Mida te teeksite, kui…?` | cond-if | 24 |
+| u12-l03 | Ma oleksin tahtnud… | `oleksin teinud`, regrets | cond-past | 24 |
+| u12-l04 | Ma pole kunagi lund näinud | Experiences with `kunagi, mitte kunagi, juba, veel mitte` | | 24 |
+| u12-l05 | Kodus olles… | `olles, minnes, arvates`; `küsimata, ütlemata` | des, mata | 24 |
+| u12-l06 | Mul on hea meel, et… | Feelings and opinions: `Mul on hea meel/kahju, et…; minu arvates; mulle tundub, et…; ma ei ole nõus, sest…` | | 24 |
+| u12-l07 | Tere, Jüri! | The letter frame; a day out told in order (`kõigepealt, siis, pärast seda, lõpuks`) | letter | 24 |
+| u12-l08 | Pulmad ja juubelid | Step ladder: family events (`pruut, peigmees, kihlus, pulmapidu, lahutus, matus, ristimine, juubel, ämm, äi, rase`; `kihluma`) | | 25 |
+| u12-l09 | Uus töökoht | Step ladder: changing jobs (`ametikoht, töövestlus, palgatõus, ettevõtja, tööandja, töötaja`; `kandideerima, edutama, vallandama, koondama`) | | 25 |
+| u12-l10 | Häbi ja kergendus | Step ladder: more feelings (`ärevus, kergendus, häbi, lein, igatsus, piinlik, tänulik, kade, armukade`; `häbenema, solvuma, rahunema, muretsema`) | | 25 |
+| u12-l11 | Uues riigis | Step ladder: settling in a new country (`koduigatsus, sisserändaja, uustulnuk, maailmareis, reisiplaan`; `harjuma, kohanema, valmistuma`) | | 25 |
+| u12-l12 | Uus algus (story) | A newcomer's year in Estonia: experiences, plans, hopes | | 22 |
 
 ## 6. Totals
 
 | Unit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 15 | 16 | 15 | 14 | 14 | 12 | 160 |
-| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 342 | 366 | 342 | 350 | 339 | 270 | 3,593 |
+| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 342 | 366 | 342 | 350 | 339 | 290 | 3,613 |
 | New words | 200 | 210 | 210 | 220 | 230 | 230 | 210 | 220 | 210 | 200 | 200 | 160 | 2,500 |
 | Patterns | 22 | 11 | 11 | 11 | 9 | 5 | 4 | 5 | 2 | 5 | 5 | 5 | 95 |
 
-Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 1,050, 640; 10-12: 959, 560.
+Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 1,050, 640; 10-12: 979, 560.
 
 ## 7. Rules for the four content batches
 
