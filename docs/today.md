@@ -80,7 +80,7 @@ the sentence playing; **Pause** stops it, **Resume** plays that sentence again f
 **From the start** begins again at the first, and the sentence playing is kept on screen. A
 sentence without a file is skipped. Keys: space
 plays and pauses, r starts over (a focused button keeps its own keys). Leaving the page stops the
-sound. The back link returns to the tab it came from, Today or Progress.
+sound. The back link returns to where it came from, Today or the unit on Progress.
 
 Reading is not graded: the page writes nothing to progress and changes no schedule.
 
