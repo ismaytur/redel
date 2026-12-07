@@ -1,0 +1,2032 @@
+{
+  "id": "u08-l04",
+  "sentences": [
+    {
+      "id": "u08-l04-s01",
+      "et": "Kas sa oled Saaremaal käinud?",
+      "en": "Have you been to Saaremaa?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Saaremaal",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "case-where", "perfect", "place-names"],
+      "notes": [
+        {
+          "pattern": "place-names",
+          "text": "Saaremaa-l = on Saaremaa: islands and some places take -l, -le, -lt (Saaremaal, Hiiumaal, Otepääl, maal); most towns and countries take -s, -sse, -st (Tartus, Eestis)."
+        },
+        {
+          "pattern": "perfect",
+          "text": "olen käi-nud = I have been: olema + the -nud form says something has happened (up to now); not: ma ei ole (pole) käinud."
+        }
+      ]
+    },
+    {
+      "id": "u08-l04-s02",
+      "et": "Jah, ma olen Saaremaal käinud.",
+      "en": "Yes, I've been to Saaremaa.",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Saaremaal",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "perfect", "place-names"]
+    },
+    {
+      "id": "u08-l04-s03",
+      "et": "Jah, ma olen ka Hiiumaal käinud.",
+      "en": "Yes, I've also been to Hiiumaa.",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "Hiiumaal",
+          "base": "Hiiumaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Hiiumaa",
+              "meaning": "Hiiumaa"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "case-where", "perfect", "place-names"]
+    },
+    {
+      "id": "u08-l04-s04",
+      "et": "Ei, ma ei ole Hiiumaal käinud.",
+      "en": "No, I haven't been to Hiiumaa.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "Hiiumaal",
+          "base": "Hiiumaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Hiiumaa",
+              "meaning": "Hiiumaa"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "ei-ole", "case-where", "perfect", "place-names"]
+    },
+    {
+      "id": "u08-l04-s05",
+      "et": "Ei, ma pole Otepääl käinud.",
+      "en": "No, I haven't been to Otepää.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "Otepääl",
+          "base": "Otepää",
+          "name": true,
+          "parts": [
+            {
+              "text": "Otepää",
+              "meaning": "Otepää"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "ei-ole", "case-where", "perfect", "place-names"]
+    },
+    {
+      "id": "u08-l04-s06",
+      "et": "Ma olen Tartus ja Pärnus käinud.",
+      "en": "I've been to Tartu and Pärnu.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "Pärnus",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "case-where", "perfect", "place-names"]
+    },
+    {
+      "id": "u08-l04-s07",
+      "et": "Ma käisin Pärnus eelmisel aastal.",
+      "en": "I went to Pärnu last year.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "käisin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Pärnus",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "eelmisel",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "eelmise",
+              "meaning": "last, previous"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "aastal",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "l",
+              "meaning": "in (a year)",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "past"]
+    },
+    {
+      "id": "u08-l04-s08",
+      "et": "Kas te olete välismaal käinud?",
+      "en": "Have you been abroad?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olete",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "välismaal",
+          "base": "välismaa",
+          "parts": [
+            {
+              "text": "välismaa",
+              "meaning": "abroad"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "case-where", "perfect"]
+    },
+    {
+      "id": "u08-l04-s09",
+      "et": "Jah, ma olen käinud Soomes ja Rootsis.",
+      "en": "Yes, I've been to Finland and Sweden.",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "Soomes",
+          "base": "Soome",
+          "name": true,
+          "parts": [
+            {
+              "text": "Soome",
+              "meaning": "Finland"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "Rootsis",
+          "base": "Rootsi",
+          "name": true,
+          "parts": [
+            {
+              "text": "Rootsi",
+              "meaning": "Sweden"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "case-where", "perfect"]
+    },
+    {
+      "id": "u08-l04-s10",
+      "et": "Ma olen Soomes mitu korda käinud.",
+      "en": "I've been to Finland several times.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Soomes",
+          "base": "Soome",
+          "name": true,
+          "parts": [
+            {
+              "text": "Soome",
+              "meaning": "Finland"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mitu",
+          "base": "mitu",
+          "parts": [
+            {
+              "text": "mitu",
+              "meaning": "how many"
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "numbers", "perfect"]
+    },
+    {
+      "id": "u08-l04-s11",
+      "et": "Ma ei ole kunagi Lätis käinud.",
+      "en": "I've never been to Latvia.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "Lätis",
+          "base": "Läti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Läti",
+              "meaning": "Latvia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "ei-ole", "case-where", "perfect"]
+    },
+    {
+      "id": "u08-l04-s12",
+      "et": "Kas sa oled kunagi lennukiga lennanud?",
+      "en": "Have you ever flown in a plane?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "lennukiga",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "lennuki",
+              "meaning": "plane"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "lennanud",
+          "base": "lendama",
+          "parts": [
+            {
+              "text": "lenna",
+              "meaning": "fly"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "ga", "perfect"]
+    },
+    {
+      "id": "u08-l04-s13",
+      "et": "Ma olen elus palju reisinud.",
+      "en": "I've travelled a lot in my life.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "elus",
+          "base": "elu",
+          "parts": [
+            {
+              "text": "elu",
+              "meaning": "life"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "reisinud",
+          "base": "reisima",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "perfect"]
+    },
+    {
+      "id": "u08-l04-s14",
+      "et": "Minu vanemad ei ole kunagi reisinud.",
+      "en": "My parents have never travelled.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vanemad",
+          "base": "vanem",
+          "parts": [
+            {
+              "text": "vanema",
+              "meaning": "parent"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "reisinud",
+          "base": "reisima",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "genitive-pron", "plural", "perfect"]
+    },
+    {
+      "id": "u08-l04-s15",
+      "et": "Kas te olete Tallinna vanalinnas olnud?",
+      "en": "Have you been to Tallinn's old town?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olete",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinna",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vanalinnas",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "vanalinna",
+              "meaning": "old town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "case-where", "perfect"]
+    },
+    {
+      "id": "u08-l04-s16",
+      "et": "Ma olen seal olnud, see on väga ilus.",
+      "en": "I've been there, it's very beautiful.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "place-adverbs", "perfect"]
+    },
+    {
+      "id": "u08-l04-s17",
+      "et": "Tõnu on Saaremaal elanud kümme aastat.",
+      "en": "Tõnu has lived on Saaremaa for ten years.",
+      "words": [
+        {
+          "text": "Tõnu",
+          "base": "Tõnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tõnu",
+              "meaning": "Tõnu"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Saaremaal",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "elanud",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "numbers", "part-number", "perfect", "place-names"]
+    },
+    {
+      "id": "u08-l04-s18",
+      "et": "Ma ei ole kaks aastat kodumaal käinud.",
+      "en": "I haven't been to my home country for two years.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kodumaal",
+          "base": "kodumaa",
+          "parts": [
+            {
+              "text": "kodumaa",
+              "meaning": "home country"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "ei-ole", "case-where", "numbers", "part-number", "perfect"]
+    },
+    {
+      "id": "u08-l04-s19",
+      "et": "Millal ise viimati reisisite? Kuhu?",
+      "en": "When did you last travel yourself? Where to?",
+      "words": [
+        {
+          "text": "Millal",
+          "base": "millal",
+          "parts": [
+            {
+              "text": "Millal",
+              "meaning": "when"
+            }
+          ]
+        },
+        {
+          "text": "ise",
+          "base": "ise",
+          "parts": [
+            {
+              "text": "ise",
+              "meaning": "yourself"
+            }
+          ]
+        },
+        {
+          "text": "viimati",
+          "base": "viimati",
+          "parts": [
+            {
+              "text": "viimati",
+              "meaning": "last (time)"
+            }
+          ]
+        },
+        {
+          "text": "reisisite",
+          "base": "reisima",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "site",
+              "meaning": "you (plural, polite; past)",
+              "label": ["past", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "Kuhu",
+          "base": "kuhu",
+          "parts": [
+            {
+              "text": "Kuhu",
+              "meaning": "where to"
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "past", "reflexive"]
+    },
+    {
+      "id": "u08-l04-s20",
+      "et": "Viimati reisisin ma kaks aastat tagasi Itaaliasse.",
+      "en": "I last travelled two years ago, to Italy.",
+      "words": [
+        {
+          "text": "Viimati",
+          "base": "viimati",
+          "parts": [
+            {
+              "text": "Viimati",
+              "meaning": "last (time)"
+            }
+          ]
+        },
+        {
+          "text": "reisisin",
+          "base": "reisima",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "ago"
+            }
+          ]
+        },
+        {
+          "text": "Itaaliasse",
+          "base": "Itaalia",
+          "name": true,
+          "parts": [
+            {
+              "text": "Itaalia",
+              "meaning": "Italy"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-motion", "numbers", "part-number", "past"]
+    },
+    {
+      "id": "u08-l04-s21",
+      "et": "Kas sa oled kunagi praamiga sõitnud?",
+      "en": "Have you ever travelled by ferry?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "praamiga",
+          "base": "praam",
+          "parts": [
+            {
+              "text": "praami",
+              "meaning": "ferry"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sõitnud",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "travel, go"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "ga", "perfect"]
+    },
+    {
+      "id": "u08-l04-s22",
+      "et": "Jah, ma olen praamiga Hiiumaale sõitnud.",
+      "en": "Yes, I've taken the ferry to Hiiumaa.",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "praamiga",
+          "base": "praam",
+          "parts": [
+            {
+              "text": "praami",
+              "meaning": "ferry"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "Hiiumaale",
+          "base": "Hiiumaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Hiiumaa",
+              "meaning": "Hiiumaa"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "sõitnud",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "travel, go"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion", "ga", "perfect", "place-names"]
+    },
+    {
+      "id": "u08-l04-s23",
+      "et": "Otepääle sõidame bussiga, Tartusse rongiga.",
+      "en": "We go to Otepää by bus, to Tartu by train.",
+      "words": [
+        {
+          "text": "Otepääle",
+          "base": "Otepää",
+          "name": true,
+          "parts": [
+            {
+              "text": "Otepää",
+              "meaning": "Otepää"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "sõidame",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "go, travel"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "bussiga",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "Tartusse",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "rongiga",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "ga", "place-names"]
+    },
+    {
+      "id": "u08-l04-s24",
+      "et": "Kas sa oled välismaal elanud? Ei, ainult Eestis.",
+      "en": "Have you lived abroad? No, only in Estonia.",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "välismaal",
+          "base": "välismaa",
+          "parts": [
+            {
+              "text": "välismaa",
+              "meaning": "abroad"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "elanud",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "perfect"]
+    }
+  ]
+}

@@ -1,0 +1,1855 @@
+{
+  "id": "u08-l03",
+  "sentences": [
+    {
+      "id": "u08-l03-s01",
+      "et": "Millega sa tavaliselt tööle sõidad?",
+      "en": "How do you usually get to work?",
+      "words": [
+        {
+          "text": "Millega",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mille",
+              "meaning": "what"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tavaliselt",
+          "base": "tavaliselt",
+          "parts": [
+            {
+              "text": "tavaliselt",
+              "meaning": "usually"
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "sõidad",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "case-motion", "q-cases", "ga", "adverbs"]
+    },
+    {
+      "id": "u08-l03-s02",
+      "et": "Millise bussiga sa kesklinna sõidad?",
+      "en": "Which bus do you take to the city centre?",
+      "words": [
+        {
+          "text": "Millise",
+          "base": "milline",
+          "parts": [
+            {
+              "text": "Millise",
+              "meaning": "which",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "bussiga",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "kesklinna",
+          "base": "kesklinn",
+          "parts": [
+            {
+              "text": "kesklinna",
+              "meaning": "city centre",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "sõidad",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "compounds",
+        "present",
+        "short-illative",
+        "q-cases",
+        "ga"
+      ]
+    },
+    {
+      "id": "u08-l03-s03",
+      "et": "Me sõidame Helsingisse alati laevaga.",
+      "en": "We always go to Helsinki by boat.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "sõidame",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "go, travel"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "Helsingisse",
+          "base": "Helsingi",
+          "name": true,
+          "parts": [
+            {
+              "text": "Helsingi",
+              "meaning": "Helsinki"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "laevaga",
+          "base": "laev",
+          "parts": [
+            {
+              "text": "laeva",
+              "meaning": "boat, ship"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "ga"]
+    },
+    {
+      "id": "u08-l03-s04",
+      "et": "Laev väljub sadamast kell kümme.",
+      "en": "The boat leaves the harbour at ten.",
+      "words": [
+        {
+          "text": "Laev",
+          "base": "laev",
+          "parts": [
+            {
+              "text": "Laev",
+              "meaning": "boat, ship"
+            }
+          ]
+        },
+        {
+          "text": "väljub",
+          "base": "väljuma",
+          "parts": [
+            {
+              "text": "välju",
+              "meaning": "leave, depart"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sadamast",
+          "base": "sadam",
+          "parts": [
+            {
+              "text": "sadama",
+              "meaning": "harbour"
+            },
+            {
+              "text": "st",
+              "meaning": "out of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "numbers", "clock"]
+    },
+    {
+      "id": "u08-l03-s05",
+      "et": "Praam on suur laev autodele ja inimestele.",
+      "en": "A ferry is a big boat for cars and people.",
+      "words": [
+        {
+          "text": "Praam",
+          "base": "praam",
+          "parts": [
+            {
+              "text": "Praam",
+              "meaning": "ferry"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "laev",
+          "base": "laev",
+          "parts": [
+            {
+              "text": "laev",
+              "meaning": "boat, ship"
+            }
+          ]
+        },
+        {
+          "text": "autodele",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            },
+            {
+              "text": "dele",
+              "meaning": "for, to (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "inimestele",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "tele",
+              "meaning": "for, to (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "plural-cases"]
+    },
+    {
+      "id": "u08-l03-s06",
+      "et": "Millega sõitis Tõnu suvilasse? Autoga.",
+      "en": "How did Tõnu get to his summer house? By car.",
+      "words": [
+        {
+          "text": "Millega",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mille",
+              "meaning": "what"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sõitis",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "go, travel"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tõnu",
+          "base": "Tõnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tõnu",
+              "meaning": "Tõnu"
+            }
+          ]
+        },
+        {
+          "text": "suvilasse",
+          "base": "suvila",
+          "parts": [
+            {
+              "text": "suvila",
+              "meaning": "summer house"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "Autoga",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "Auto",
+              "meaning": "car"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "q-cases", "ga", "past"]
+    },
+    {
+      "id": "u08-l03-s07",
+      "et": "Tõnu suvila on maal, linnast kaugel.",
+      "en": "Tõnu's summer house is in the country, far from town.",
+      "words": [
+        {
+          "text": "Tõnu",
+          "base": "Tõnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tõnu",
+              "meaning": "Tõnu"
+            }
+          ]
+        },
+        {
+          "text": "suvila",
+          "base": "suvila",
+          "parts": [
+            {
+              "text": "suvila",
+              "meaning": "summer house"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "maal",
+          "base": "maa",
+          "parts": [
+            {
+              "text": "maa",
+              "meaning": "country(side)"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "linnast",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "kaugel",
+          "base": "kaugel",
+          "parts": [
+            {
+              "text": "kaugel",
+              "meaning": "far"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "case-motion"]
+    },
+    {
+      "id": "u08-l03-s08",
+      "et": "Tõnu sõidab suvilasse alati oma autoga.",
+      "en": "Tõnu always drives to his summer house in his own car.",
+      "words": [
+        {
+          "text": "Tõnu",
+          "base": "Tõnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tõnu",
+              "meaning": "Tõnu"
+            }
+          ]
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suvilasse",
+          "base": "suvila",
+          "parts": [
+            {
+              "text": "suvila",
+              "meaning": "summer house"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "autoga",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "oma", "ga"]
+    },
+    {
+      "id": "u08-l03-s09",
+      "et": "Ma sõidan homme Londonisse lennukiga.",
+      "en": "I'm flying to London tomorrow.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõidan",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "Londonisse",
+          "base": "London",
+          "name": true,
+          "parts": [
+            {
+              "text": "Londoni",
+              "meaning": "London"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "lennukiga",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "lennuki",
+              "meaning": "plane"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "ga"]
+    },
+    {
+      "id": "u08-l03-s10",
+      "et": "Lennujaam on kesklinnast neli kilomeetrit.",
+      "en": "The airport is four kilometres from the city centre.",
+      "words": [
+        {
+          "text": "Lennujaam",
+          "base": "lennujaam",
+          "parts": [
+            {
+              "text": "Lennujaam",
+              "meaning": "airport"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kesklinnast",
+          "base": "kesklinn",
+          "parts": [
+            {
+              "text": "kesklinna",
+              "meaning": "city centre"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "neli",
+          "base": "neli",
+          "parts": [
+            {
+              "text": "neli",
+              "meaning": "four"
+            }
+          ]
+        },
+        {
+          "text": "kilomeetrit",
+          "base": "kilomeeter",
+          "parts": [
+            {
+              "text": "kilomeetri",
+              "meaning": "kilometre"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "case-motion", "numbers", "part-number"]
+    },
+    {
+      "id": "u08-l03-s11",
+      "et": "Ma sõidan lennujaama alati taksoga.",
+      "en": "I always take a taxi to the airport.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõidan",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "lennujaama",
+          "base": "lennujaam",
+          "parts": [
+            {
+              "text": "lennujaama",
+              "meaning": "to the airport",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "taksoga",
+          "base": "takso",
+          "parts": [
+            {
+              "text": "takso",
+              "meaning": "taxi"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "short-illative", "ga"]
+    },
+    {
+      "id": "u08-l03-s12",
+      "et": "Kas eelistate reisida auto, bussi või lennukiga?",
+      "en": "Do you prefer to travel by car, bus or plane?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "eelistate",
+          "base": "eelistama",
+          "parts": [
+            {
+              "text": "eelista",
+              "meaning": "prefer"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "reisida",
+          "base": "reisima",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "auto",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "bussi",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "lennukiga",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "lennuki",
+              "meaning": "plane"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "conj-basic", "present", "ga", "da-inf"]
+    },
+    {
+      "id": "u08-l03-s13",
+      "et": "Ma eelistan rongi, see on mugav.",
+      "en": "I prefer the train, it's comfortable.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "eelistan",
+          "base": "eelistama",
+          "parts": [
+            {
+              "text": "eelista",
+              "meaning": "prefer"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "rongi",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mugav",
+          "base": "mugav",
+          "parts": [
+            {
+              "text": "mugav",
+              "meaning": "comfortable"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object"]
+    },
+    {
+      "id": "u08-l03-s14",
+      "et": "Ma eelistan reisida rongiga, mitte bussiga.",
+      "en": "I prefer to travel by train, not by bus.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "eelistan",
+          "base": "eelistama",
+          "parts": [
+            {
+              "text": "eelista",
+              "meaning": "prefer"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "reisida",
+          "base": "reisima",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "rongiga",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "bussiga",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "ga", "da-inf"]
+    },
+    {
+      "id": "u08-l03-s15",
+      "et": "Helsingis sõidan ma tavaliselt metrooga.",
+      "en": "In Helsinki I usually take the metro.",
+      "words": [
+        {
+          "text": "Helsingis",
+          "base": "Helsingi",
+          "name": true,
+          "parts": [
+            {
+              "text": "Helsingi",
+              "meaning": "Helsinki"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "sõidan",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tavaliselt",
+          "base": "tavaliselt",
+          "parts": [
+            {
+              "text": "tavaliselt",
+              "meaning": "usually"
+            }
+          ]
+        },
+        {
+          "text": "metrooga",
+          "base": "metroo",
+          "parts": [
+            {
+              "text": "metroo",
+              "meaning": "metro"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "ga", "adverbs"]
+    },
+    {
+      "id": "u08-l03-s16",
+      "et": "Tallinnas ei ole metrood, aga on trammid.",
+      "en": "There's no metro in Tallinn, but there are trams.",
+      "words": [
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "metrood",
+          "base": "metroo",
+          "parts": [
+            {
+              "text": "metroo",
+              "meaning": "metro"
+            },
+            {
+              "text": "d",
+              "meaning": "(after not)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "trammid",
+          "base": "tramm",
+          "parts": [
+            {
+              "text": "trammi",
+              "meaning": "tram"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ei-ole", "conj-basic", "case-where", "part-neg", "plural"]
+    },
+    {
+      "id": "u08-l03-s17",
+      "et": "Noored inimesed sõidavad linnas tõukerattaga.",
+      "en": "Young people ride scooters in town.",
+      "words": [
+        {
+          "text": "Noored",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "Noore",
+              "meaning": "young"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "sõidavad",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tõukerattaga",
+          "base": "tõukeratas",
+          "parts": [
+            {
+              "text": "tõukeratta",
+              "meaning": "scooter"
+            },
+            {
+              "text": "ga",
+              "meaning": "on, by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "plural", "ga"]
+    },
+    {
+      "id": "u08-l03-s18",
+      "et": "Tõukeratas on kiire, aga natuke ohtlik.",
+      "en": "A scooter is fast but a bit dangerous.",
+      "words": [
+        {
+          "text": "Tõukeratas",
+          "base": "tõukeratas",
+          "parts": [
+            {
+              "text": "Tõukeratas",
+              "meaning": "scooter"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kiire",
+          "base": "kiire",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast, busy"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "ohtlik",
+          "base": "ohtlik",
+          "parts": [
+            {
+              "text": "ohtlik",
+              "meaning": "dangerous"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u08-l03-s19",
+      "et": "Minu vend sõidab tööle mootorrattaga.",
+      "en": "My brother rides to work on a motorbike.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vend",
+          "base": "vend",
+          "parts": [
+            {
+              "text": "vend",
+              "meaning": "brother"
+            }
+          ]
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "mootorrattaga",
+          "base": "mootorratas",
+          "parts": [
+            {
+              "text": "mootorratta",
+              "meaning": "motorbike"
+            },
+            {
+              "text": "ga",
+              "meaning": "on, by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-motion", "ga"]
+    },
+    {
+      "id": "u08-l03-s20",
+      "et": "Mootorratas on väike, aga väga kiire.",
+      "en": "A motorbike is small but very fast.",
+      "words": [
+        {
+          "text": "Mootorratas",
+          "base": "mootorratas",
+          "parts": [
+            {
+              "text": "Mootorratas",
+              "meaning": "motorbike"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "kiire",
+          "base": "kiire",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast, busy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u08-l03-s21",
+      "et": "Linnas on palju jalgrattaid, tõukerattaid ja mootorrattaid.",
+      "en": "There are lots of bicycles, scooters and motorbikes in town.",
+      "words": [
+        {
+          "text": "Linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "Linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "jalgrattaid",
+          "base": "jalgratas",
+          "parts": [
+            {
+              "text": "jalgratta",
+              "meaning": "bicycle"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "tõukerattaid",
+          "base": "tõukeratas",
+          "parts": [
+            {
+              "text": "tõukeratta",
+              "meaning": "scooter"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mootorrattaid",
+          "base": "mootorratas",
+          "parts": [
+            {
+              "text": "mootorratta",
+              "meaning": "motorbike"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "case-where", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l03-s22",
+      "et": "Kas sa sõidad Rootsi laeva või lennukiga?",
+      "en": "Are you going to Sweden by boat or by plane?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "sõidad",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Rootsi",
+          "base": "Rootsi",
+          "name": true,
+          "parts": [
+            {
+              "text": "Rootsi",
+              "meaning": "to Sweden",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "laeva",
+          "base": "laev",
+          "parts": [
+            {
+              "text": "laeva",
+              "meaning": "boat, ship",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "lennukiga",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "lennuki",
+              "meaning": "plane"
+            },
+            {
+              "text": "ga",
+              "meaning": "by",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "conj-basic", "present", "short-illative", "ga"]
+    },
+    {
+      "id": "u08-l03-s23",
+      "et": "Lennuk on kiirem, aga laev on odavam.",
+      "en": "The plane is faster, but the boat is cheaper.",
+      "words": [
+        {
+          "text": "Lennuk",
+          "base": "lennuk",
+          "parts": [
+            {
+              "text": "Lennuk",
+              "meaning": "plane"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kiirem",
+          "base": "kiirem",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "laev",
+          "base": "laev",
+          "parts": [
+            {
+              "text": "laev",
+              "meaning": "boat, ship"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "odavam",
+          "base": "odavam",
+          "parts": [
+            {
+              "text": "odavam",
+              "meaning": "cheaper",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "comparison"]
+    }
+  ]
+}
