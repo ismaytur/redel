@@ -1454,7 +1454,7 @@
           }
         },
         {
-          "text": "-teen is `-teist` (`kolmteist`, 13) and -ty is `-kümmend` (`kolmkümmend`, 30). Tens, ones and hundreds are separate words: `kolmkümmend viis` (35), `kaks tuhat kakskümmend seitse` (2027)."
+          "text": "-teen is `-teist` (`kolmteist`, 13) and -ty is `-kümmend` (`kolmkümmend`, 30). Tens and ones are separate words: `kolmkümmend viis` (35), `kaks tuhat kakskümmend seitse` (2027)."
         },
         {
           "text": "In a case, a number takes its noun's case: `kahe-s linna-s` (in two towns), `kella viie-ni` (until five o'clock)."
@@ -5213,217 +5213,1806 @@
       "title": "For (a purpose or a time)",
       "explanation": "`-ks`: `hommikusöögi-ks` for breakfast, `kingi-ks` as a gift, `nelja-ks päeva-ks` for four days.",
       "kind": "P",
-      "ladder": "u06-l01"
+      "ladder": "u06-l01",
+      "details": [
+        {
+          "text": "`-ks` on the genitive stem is 'for': a meal, a purpose, a role, or a planned stretch of time: `hommikusöögi-ks` (for breakfast), `kingi-ks` (as a gift), `nelja-ks päeva-ks` (for four days). Ask `milleks?` (what for?)."
+        },
+        {
+          "table": {
+            "head": ["", "", "for"],
+            "rows": [
+              [
+                "breakfast",
+                {
+                  "et": "hommikusöök",
+                  "base": "hommikusöök"
+                },
+                {
+                  "et": "hommikusöögi-ks",
+                  "base": "hommikusöök",
+                  "label": ["tr"]
+                }
+              ],
+              [
+                "lunch",
+                {
+                  "et": "lõuna",
+                  "base": "lõuna"
+                },
+                {
+                  "et": "lõuna-ks",
+                  "base": "lõuna",
+                  "label": ["tr"]
+                }
+              ],
+              [
+                "dinner",
+                {
+                  "et": "õhtusöök",
+                  "base": "õhtusöök"
+                },
+                {
+                  "et": "õhtusöögi-ks",
+                  "base": "õhtusöök",
+                  "label": ["tr"]
+                }
+              ],
+              [
+                "starter",
+                {
+                  "et": "eelroog",
+                  "base": "eelroog"
+                },
+                {
+                  "et": "eelroa-ks",
+                  "base": "eelroog",
+                  "label": ["tr"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "For a time planned ahead use `-ks`: `Ma sõidan Tartusse nädalaks.` For how long something lasts, unit 8 uses the plain form: `Ma olen Tartus nädal aega.`"
+        },
+        {
+          "examples": ["u06-l01-s02", "u06-l01-s10", "u06-l15-s05"]
+        }
+      ]
     },
     {
       "id": "ta",
       "title": "Without",
       "explanation": "`-ta`, often with `ilma`: `piima-ta` without milk, `ilma suhkru-ta`.",
       "kind": "P",
-      "ladder": "u06-l02"
+      "ladder": "u06-l02",
+      "details": [
+        {
+          "text": "`-ta` is 'without', on the genitive stem: `piima-ta` (without milk). `ilma` before it is common and makes it clearer: `ilma suhkru-ta`. It is the opposite of `-ga`: `piimaga või piimata?`"
+        },
+        {
+          "table": {
+            "head": ["", "genitive", "with", "without"],
+            "rows": [
+              [
+                "milk",
+                {
+                  "et": "piima",
+                  "base": "piim",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "piima-ga",
+                  "base": "piim",
+                  "label": ["kom"]
+                },
+                {
+                  "et": "piima-ta",
+                  "base": "piim",
+                  "label": ["ab"]
+                }
+              ],
+              [
+                "sugar",
+                {
+                  "et": "suhkru",
+                  "base": "suhkur",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "suhkru-ga",
+                  "base": "suhkur",
+                  "label": ["kom"]
+                },
+                {
+                  "et": "suhkru-ta",
+                  "base": "suhkur",
+                  "label": ["ab"]
+                }
+              ],
+              [
+                "meat",
+                {
+                  "et": "liha",
+                  "base": "liha",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "liha-ga",
+                  "base": "liha",
+                  "label": ["kom"]
+                },
+                {
+                  "et": "liha-ta",
+                  "base": "liha",
+                  "label": ["ab"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`tasuta` (without payment) is 'free of charge'."
+        },
+        {
+          "examples": ["u06-l02-s02", "u06-l02-s03", "u06-l02-s10"]
+        }
+      ]
     },
     {
       "id": "ara-done",
       "title": "Finished: ära",
       "explanation": "`ära` (also `läbi`, `valmis`) marks a finished action with a whole object: `Ma sõin koogi ära`; `Söö supp ära!`",
       "kind": "P",
-      "ladder": "u06-l03"
+      "ladder": "u06-l03",
+      "details": [
+        {
+          "text": "`ära` after the verb says the action is finished, the thing used up. The object is then whole, so it is in the genitive, or in the nominative with a command:"
+        },
+        {
+          "table": {
+            "head": ["", "going on", "finished"],
+            "rows": [
+              [
+                "cake",
+                [
+                  {
+                    "et": "sõin",
+                    "base": "sööma",
+                    "label": ["past", "1sg"]
+                  },
+                  {
+                    "et": "kooki",
+                    "base": "kook",
+                    "label": ["part"]
+                  }
+                ],
+                [
+                  {
+                    "et": "sõin",
+                    "base": "sööma",
+                    "label": ["past", "1sg"]
+                  },
+                  {
+                    "et": "koogi",
+                    "base": "kook",
+                    "label": ["gen"]
+                  },
+                  {
+                    "et": "ära",
+                    "base": "ära"
+                  }
+                ]
+              ],
+              [
+                "soup",
+                [
+                  {
+                    "et": "söö-n",
+                    "base": "sööma",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "suppi",
+                    "base": "supp",
+                    "label": ["part"]
+                  }
+                ],
+                [
+                  {
+                    "et": "söö-n",
+                    "base": "sööma",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "supi",
+                    "base": "supp",
+                    "label": ["gen"]
+                  },
+                  {
+                    "et": "ära",
+                    "base": "ära"
+                  }
+                ]
+              ],
+              [
+                "soup, a command",
+                "",
+                [
+                  {
+                    "et": "söö",
+                    "base": "sööma",
+                    "label": ["imp", "2sg"]
+                  },
+                  {
+                    "et": "supp",
+                    "base": "supp"
+                  },
+                  {
+                    "et": "ära",
+                    "base": "ära"
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`Ma sõin kooki` is 'I ate some cake' or 'I was eating cake'; `Ma sõin koogi ära` is 'I ate the cake up'. `läbi` (through) and `valmis` (ready) work the same way: `Ma lugesin raamatu läbi`, `Ma teen õhtusöögi valmis`."
+        },
+        {
+          "examples": ["u06-l03-s03", "u06-l03-s04", "u06-l03-s07"]
+        }
+      ]
     },
     {
       "id": "experiencer",
       "title": "I'm hungry, I'm cold",
       "explanation": "The person in `-l`: `Mul on kõht tühi`, `Mul on janu`, `Mul on külm`, `Mul on halb`; unit 7 adds aches in the same frame.",
       "kind": "P",
-      "ladder": "u06-l05"
+      "ladder": "u06-l05",
+      "details": [
+        {
+          "text": "How you feel goes into the `mul on` frame, with the person in `-l`: `Mul on külm` (I'm cold), `Mul on janu` (I'm thirsty), `Mul on halb` (I feel sick), `Mul on kõht tühi` (I'm hungry: at me the stomach is empty), `Mul on kõht täis` (I'm full)."
+        },
+        {
+          "text": "`Ma olen külm` would mean you are a cold person. Unit 7 adds aches in the same frame."
+        },
+        {
+          "examples": ["u06-l05-s01", "u06-l05-s02", "u06-l05-s17"]
+        }
+      ]
     },
     {
       "id": "plural-cases",
       "title": "Plural cases",
       "explanation": "Plural stem `-de-/-te-` + case ending: `sõpra-de-ga`, `poodi-de-s`, `laste-le`, `tomati-te-st`.",
       "kind": "P",
-      "ladder": "u06-l06"
+      "ladder": "u06-l06",
+      "details": [
+        {
+          "text": "The plural cases take the genitive plural, which ends in `-de` or `-te`, and add the case ending you already know: `sõprade` (of friends) → `sõprade-ga` (with friends)."
+        },
+        {
+          "table": {
+            "head": ["", "one", "genitive plural", "a case"],
+            "rows": [
+              [
+                "friend",
+                {
+                  "et": "sõber",
+                  "base": "sõber"
+                },
+                {
+                  "et": "sõprade",
+                  "base": "sõber",
+                  "label": ["pl", "gen"]
+                },
+                {
+                  "et": "sõpra-de-ga",
+                  "base": "sõber",
+                  "label": ["pl", "kom"]
+                }
+              ],
+              [
+                "tomato",
+                {
+                  "et": "tomat",
+                  "base": "tomat"
+                },
+                {
+                  "et": "tomatite",
+                  "base": "tomat",
+                  "label": ["pl", "gen"]
+                },
+                {
+                  "et": "tomati-te-st",
+                  "base": "tomat",
+                  "label": ["pl", "el"]
+                }
+              ],
+              [
+                "child",
+                {
+                  "et": "laps",
+                  "base": "laps"
+                },
+                {
+                  "et": "laste",
+                  "base": "laps",
+                  "label": ["pl", "gen"]
+                },
+                {
+                  "et": "las-te-le",
+                  "base": "laps",
+                  "label": ["pl", "all"]
+                }
+              ],
+              [
+                "shop",
+                {
+                  "et": "pood",
+                  "base": "pood"
+                },
+                {
+                  "et": "poodide",
+                  "base": "pood",
+                  "label": ["pl", "gen"]
+                },
+                {
+                  "et": "poodi-de-s",
+                  "base": "pood",
+                  "label": ["pl", "in"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "The genitive plural is learned by sight; the end of the word is the case: `-ga`, `-st`, `-le`, `-s`."
+        },
+        {
+          "examples": ["u06-l06-s02", "u06-l06-s05", "u06-l06-s07"]
+        }
+      ]
     },
     {
       "id": "modals",
       "title": "May, must not",
       "explanation": "`tohin` + da-inf = I'm allowed to; `ei tohi` = must not; `ei pea` + ma-inf = don't have to (`pean` = must, unit 3).",
       "kind": "P",
-      "ladder": "u07-l03"
+      "ladder": "u07-l03",
+      "details": [
+        {
+          "text": "`tohtima` is 'be allowed to'; `ei tohi` is 'must not'. Both take the da-infinitive. `pidama` is 'must'; `ei pea` is 'don't have to'. Both take the ma-infinitive."
+        },
+        {
+          "table": {
+            "head": ["", "yes", "not"],
+            "rows": [
+              [
+                "allowed",
+                [
+                  {
+                    "et": "tohi-n",
+                    "base": "tohtima",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "minna",
+                    "base": "minema",
+                    "label": ["da"]
+                  }
+                ],
+                [
+                  {
+                    "et": "ei",
+                    "base": "ei",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "tohi",
+                    "base": "tohtima",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "minna",
+                    "base": "minema",
+                    "label": ["da"]
+                  }
+                ]
+              ],
+              [
+                "must",
+                [
+                  {
+                    "et": "pea-n",
+                    "base": "pidama",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "minema",
+                    "base": "minema",
+                    "label": ["ma"]
+                  }
+                ],
+                [
+                  {
+                    "et": "ei",
+                    "base": "ei",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "pea",
+                    "base": "pidama",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "minema",
+                    "base": "minema",
+                    "label": ["ma"]
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "text": "English 'must not' is `ei tohi`, never `ei pea`: `Sa ei tohi suitsetada` (you mustn't smoke), `Ma ei pea täna tööle minema` (I don't have to go to work today)."
+        },
+        {
+          "examples": ["u07-l03-s02", "u07-l03-s05", "u07-l03-s08"]
+        }
+      ]
     },
     {
       "id": "tuleb",
       "title": "One has to",
       "explanation": "`Tuleb` + da-inf, with no person: `Tuleb juua palju vett`.",
       "kind": "P",
-      "ladder": "u07-l04"
+      "ladder": "u07-l04",
+      "details": [
+        {
+          "text": "`tuleb` + the da-infinitive is 'one has to, you should', with no person: `Gripi ajal tuleb palju vett juua.`"
+        },
+        {
+          "text": "A whole object stays in the nominative: `Kõik rohud tuleb osta apteegist.` A partial one is partitive, as usual: `Seda rohtu tuleb võtta õhtul.`"
+        },
+        {
+          "examples": ["u07-l04-s02", "u07-l04-s10", "u07-l11-s04"]
+        }
+      ]
     },
     {
       "id": "reflexive",
       "title": "Myself",
       "explanation": "`ise` (self), `ennast/end` (myself as object), `enda`, `endale`: `Ma tunnen end hästi`.",
       "kind": "P",
-      "ladder": "u07-l05"
+      "ladder": "u07-l05",
+      "details": [
+        {
+          "text": "`ise` is 'self', for emphasis: `Ma teen alati ise süüa` (I always cook myself). As an object, 'myself, yourself, herself' is `ennast` or the short `end`, for every person: `Ma tunnen end hästi`, `Kuidas sa end tunned?`"
+        },
+        {
+          "table": {
+            "head": ["", "myself, yourself …"],
+            "rows": [
+              [
+                "object",
+                {
+                  "et": "ennast",
+                  "base": "ise",
+                  "label": ["part"]
+                }
+              ],
+              [
+                "object, short",
+                {
+                  "et": "end",
+                  "base": "ise",
+                  "label": ["part"]
+                }
+              ],
+              [
+                "to, for oneself",
+                {
+                  "et": "endale",
+                  "base": "ise",
+                  "label": ["all"]
+                }
+              ],
+              [
+                "one's own",
+                {
+                  "et": "enda",
+                  "base": "ise",
+                  "label": ["gen"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`Ma ostsin endale uued tossud` (I bought myself new trainers). `enda` is like `oma`: `enda tuba`."
+        },
+        {
+          "examples": ["u07-l05-s01", "u07-l05-s06", "u07-l05-s08"]
+        }
+      ]
     },
     {
       "id": "ks-become",
       "title": "Become",
       "explanation": "`-ks` with `jääma`, `saama`, `minema` = become: `Ma jäin haige-ks`, `Ta sai terve-ks`; `-st` with `saama`: `Temast sai arst`.",
       "kind": "P",
-      "ladder": "u07-l07"
+      "ladder": "u07-l07",
+      "details": [
+        {
+          "text": "`-ks` with `jääma`, `saama` and `minema` says what something becomes: `Ma jäin haige-ks` (I fell ill), `Ta sai terve-ks` (she got well), `Supp läks külma-ks` (the soup went cold)."
+        },
+        {
+          "table": {
+            "head": ["", "", "becomes"],
+            "rows": [
+              [
+                "ill",
+                {
+                  "et": "haige",
+                  "base": "haige"
+                },
+                {
+                  "et": "haige-ks",
+                  "base": "haige",
+                  "label": ["tr"]
+                }
+              ],
+              [
+                "well",
+                {
+                  "et": "terve",
+                  "base": "terve"
+                },
+                {
+                  "et": "terve-ks",
+                  "base": "terve",
+                  "label": ["tr"]
+                }
+              ],
+              [
+                "cold",
+                {
+                  "et": "külm",
+                  "base": "külm"
+                },
+                {
+                  "et": "külma-ks",
+                  "base": "külm",
+                  "label": ["tr"]
+                }
+              ],
+              [
+                "angry",
+                {
+                  "et": "vihane",
+                  "base": "vihane"
+                },
+                {
+                  "et": "vihase-ks",
+                  "base": "vihane",
+                  "label": ["tr"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "For what a person becomes, `saama` puts the person in `-st`: `Temast sai arst` (she became a doctor)."
+        },
+        {
+          "examples": ["u07-l07-s02", "u07-l07-s04", "u07-l07-s07"]
+        }
+      ]
     },
     {
       "id": "time-phrases",
       "title": "In, during, for",
       "explanation": "`tunni pärast` in an hour, `kahe päeva jooksul` within two days, `nädal aega` for a week, `20 minuti-ga` in 20 minutes.",
       "kind": "P",
-      "ladder": "u08-l02"
+      "ladder": "u08-l02",
+      "details": [
+        {
+          "table": {
+            "head": ["", "Estonian"],
+            "rows": [
+              [
+                "in an hour (from now)",
+                [
+                  {
+                    "et": "tunni",
+                    "base": "tund",
+                    "label": ["gen"]
+                  },
+                  {
+                    "et": "pärast",
+                    "base": "pärast"
+                  }
+                ]
+              ],
+              [
+                "within two days",
+                [
+                  {
+                    "et": "kahe",
+                    "base": "kaks",
+                    "label": ["gen"]
+                  },
+                  {
+                    "et": "päeva",
+                    "base": "päev",
+                    "label": ["gen"]
+                  },
+                  {
+                    "et": "jooksul",
+                    "base": "jooksul"
+                  }
+                ]
+              ],
+              [
+                "for a week",
+                [
+                  {
+                    "et": "nädal",
+                    "base": "nädal"
+                  },
+                  {
+                    "et": "aega",
+                    "base": "aeg",
+                    "label": ["part"]
+                  }
+                ]
+              ],
+              [
+                "in an hour (it takes)",
+                {
+                  "et": "tunni-ga",
+                  "base": "tund",
+                  "label": ["kom"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`pärast` after a genitive is 'in, from now': `kümne minuti pärast`. Before a partitive, as in unit 3, it is 'after': `pärast tööd`. `jooksul` (within, during) also follows a genitive."
+        },
+        {
+          "text": "How long something lasts is the plain form + `aega`: `nädal aega`, `tund aega`. How long it takes is `-ga`: `Praamiga saab Hiiumaale tunniga.`"
+        },
+        {
+          "examples": ["u08-l02-s01", "u08-l02-s10", "u08-l02-s13"]
+        }
+      ]
     },
     {
       "id": "perfect",
       "title": "Have done",
       "explanation": "`olema` + `-nud`: `Olen käinud Saaremaal`; not: `Ma ei ole (pole) käinud`.",
       "kind": "P",
-      "ladder": "u08-l04"
+      "ladder": "u08-l04",
+      "details": [
+        {
+          "text": "The perfect is `olema` in the present + the nud-form: `Olen käinud Saaremaal` (I have been to Saaremaa). It tells what has happened up to now, often with `kunagi` (ever) or `mitu korda` (several times)."
+        },
+        {
+          "table": {
+            "head": ["", "have been"],
+            "rows": [
+              [
+                {
+                  "et": "ma",
+                  "base": "mina"
+                },
+                [
+                  {
+                    "et": "ole-n",
+                    "base": "olema",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "käi-nud",
+                    "base": "käima",
+                    "label": ["nud"]
+                  }
+                ]
+              ],
+              [
+                {
+                  "et": "sa",
+                  "base": "sina"
+                },
+                [
+                  {
+                    "et": "ole-d",
+                    "base": "olema",
+                    "label": ["2sg"]
+                  },
+                  {
+                    "et": "käi-nud",
+                    "base": "käima",
+                    "label": ["nud"]
+                  }
+                ]
+              ],
+              [
+                {
+                  "et": "ta",
+                  "base": "tema"
+                },
+                [
+                  {
+                    "et": "on",
+                    "base": "olema",
+                    "label": ["3sg"]
+                  },
+                  {
+                    "et": "käi-nud",
+                    "base": "käima",
+                    "label": ["nud"]
+                  }
+                ]
+              ],
+              [
+                "not",
+                [
+                  {
+                    "et": "ei",
+                    "base": "ei",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "ole",
+                    "base": "olema",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "käi-nud",
+                    "base": "käima",
+                    "label": ["nud"]
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "text": "The negative is `ei ole` or `pole` + the nud-form, for every person: `Ma pole Otepääl käinud.` With a past time word, use the past instead: `Eile käisin Tartus.`"
+        },
+        {
+          "examples": ["u08-l04-s01", "u08-l04-s04", "u08-l04-s13"]
+        }
+      ]
     },
     {
       "id": "place-names",
       "title": "Saaremaal, Tartus",
       "explanation": "Islands and some places take the outer cases (`Saaremaa-l, Hiiumaa-l, Otepää-l, maa-l`); most towns and countries take the inner (`Tartu-s, Eesti-s`).",
       "kind": "P",
-      "ladder": "u08-l04"
+      "ladder": "u08-l04",
+      "details": [
+        {
+          "text": "Most towns and countries take the inner cases: `Tartus, Tartusse, Tartust`. Islands, places ending in `-maa` and a few others take the outer cases: `Saaremaal`, `Lahemaal`, `Otepääl`, and `maal` (in the country). Learn each with its place."
+        },
+        {
+          "table": {
+            "head": ["", "where?", "to", "from"],
+            "rows": [
+              [
+                "Tartu",
+                {
+                  "et": "Tartu-s",
+                  "base": "Tartu",
+                  "label": ["in"],
+                  "name": true
+                },
+                {
+                  "et": "Tartu-sse",
+                  "base": "Tartu",
+                  "label": ["ill"],
+                  "name": true
+                },
+                {
+                  "et": "Tartu-st",
+                  "base": "Tartu",
+                  "label": ["el"],
+                  "name": true
+                }
+              ],
+              [
+                "Saaremaa",
+                {
+                  "et": "Saaremaa-l",
+                  "base": "Saaremaa",
+                  "label": ["ad"],
+                  "name": true
+                },
+                {
+                  "et": "Saaremaa-le",
+                  "base": "Saaremaa",
+                  "label": ["all"],
+                  "name": true
+                },
+                {
+                  "et": "Saaremaa-lt",
+                  "base": "Saaremaa",
+                  "label": ["abl"],
+                  "name": true
+                }
+              ],
+              [
+                "Otepää",
+                {
+                  "et": "Otepää-l",
+                  "base": "Otepää",
+                  "label": ["ad"],
+                  "name": true
+                },
+                {
+                  "et": "Otepää-le",
+                  "base": "Otepää",
+                  "label": ["all"],
+                  "name": true
+                },
+                {
+                  "et": "Otepää-lt",
+                  "base": "Otepää",
+                  "label": ["abl"],
+                  "name": true
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u08-l04-s01", "u08-l04-s06", "u08-l04-s22"]
+        }
+      ]
     },
     {
       "id": "saab-da",
       "title": "One can",
       "explanation": "`saab` + da-inf with no person = it is possible: `Pileteid saab osta internetist`.",
       "kind": "P",
-      "ladder": "u08-l06"
+      "ladder": "u08-l06",
+      "details": [
+        {
+          "text": "`saab` + the da-infinitive with no person is 'one can, it is possible': `Pileteid saab osta internetist` (you can buy tickets online)."
+        },
+        {
+          "text": "With a means of transport, `saab` alone is 'one can get': `Praamiga saab Hiiumaale umbes tunniga.`"
+        },
+        {
+          "examples": ["u08-l06-s01", "u08-l06-s08", "u08-l06-s23"]
+        }
+      ]
     },
     {
       "id": "imp-present",
       "title": "Is done (now)",
       "explanation": "Impersonal present `-takse/-dakse/-akse`, no doer: `Pileteid müü-akse kassas`, `Siin räägi-takse inglise keelt`.",
       "kind": "R",
-      "ladder": "u08-l06"
+      "ladder": "u08-l06",
+      "details": [
+        {
+          "text": "The impersonal says what is done without saying who does it: `Pileteid müüakse kassas` (tickets are sold at the ticket office), `Siin räägitakse inglise keelt` (English is spoken here). It is common in notices and the news; you only need to recognise it."
+        },
+        {
+          "table": {
+            "head": ["", "verb", "is done"],
+            "rows": [
+              [
+                "sell",
+                {
+                  "et": "müüma",
+                  "base": "müüma",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "müüakse",
+                  "base": "müüma",
+                  "label": ["imps"]
+                }
+              ],
+              [
+                "speak",
+                {
+                  "et": "rääkima",
+                  "base": "rääkima",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "räägitakse",
+                  "base": "rääkima",
+                  "label": ["imps"]
+                }
+              ],
+              [
+                "check",
+                {
+                  "et": "kontrollima",
+                  "base": "kontrollima",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "kontrollitakse",
+                  "base": "kontrollima",
+                  "label": ["imps"]
+                }
+              ],
+              [
+                "ask",
+                {
+                  "et": "paluma",
+                  "base": "paluma",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "palutakse",
+                  "base": "paluma",
+                  "label": ["imps"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "Its ending is `-takse`, `-dakse` or `-akse`, the same for every person. The object keeps its case: `Pileteid müüakse.`"
+        },
+        {
+          "examples": ["u08-l06-s05", "u08-l06-s10", "u08-l06-s21"]
+        }
+      ]
     },
     {
       "id": "future",
       "title": "Will",
       "explanation": "No future tense: present + time word (`Homme lähen ma…`), or `hakkama` + ma-inf (`Homme hakkab sadama`).",
       "kind": "P",
-      "ladder": "u09-l02"
+      "ladder": "u09-l02",
+      "details": [
+        {
+          "text": "Estonian has no future tense. The present with a time word says what will happen: `Homme sajab vihma` (it will rain tomorrow), `Homme lähen ma Tartusse`."
+        },
+        {
+          "text": "`hakkama` (start) + the ma-infinitive says what is going to begin: `Homme hakkab lund sadama.` Don't use `tahtma` or `saama` for 'will'."
+        },
+        {
+          "examples": ["u09-l02-s02", "u09-l02-s03", "u09-l02-s09"]
+        }
+      ]
     },
     {
       "id": "superlative-im",
       "title": "-est, short form",
-      "explanation": "`-im` / `-em` superlative: `parim` best, `suurim`, `pikim` (= `kõige pikem`).",
+      "explanation": "`-im` superlative: `parim` best, `suurim`, `pikim` (= `kõige pikem`).",
       "kind": "R",
-      "ladder": "u09-l04"
+      "ladder": "u09-l04",
+      "details": [
+        {
+          "text": "Besides `kõige` + the comparative, some adjectives have a short superlative in `-im`. It means the same; you only need to recognise it."
+        },
+        {
+          "table": {
+            "head": ["", "with kõige", "short"],
+            "rows": [
+              [
+                "best",
+                [
+                  {
+                    "et": "kõige",
+                    "base": "kõige"
+                  },
+                  {
+                    "et": "parem",
+                    "base": "parem",
+                    "label": ["comp"]
+                  }
+                ],
+                {
+                  "et": "parim",
+                  "base": "parim",
+                  "label": ["super"]
+                }
+              ],
+              [
+                "biggest",
+                [
+                  {
+                    "et": "kõige",
+                    "base": "kõige"
+                  },
+                  {
+                    "et": "suure-m",
+                    "base": "suurem",
+                    "label": ["comp"]
+                  }
+                ],
+                {
+                  "et": "suurim",
+                  "base": "suurim",
+                  "label": ["super"]
+                }
+              ],
+              [
+                "longest",
+                [
+                  {
+                    "et": "kõige",
+                    "base": "kõige"
+                  },
+                  {
+                    "et": "pike-m",
+                    "base": "pikem",
+                    "label": ["comp"]
+                  }
+                ],
+                {
+                  "et": "pikim",
+                  "base": "pikim",
+                  "label": ["super"]
+                }
+              ],
+              [
+                "shortest",
+                [
+                  {
+                    "et": "kõige",
+                    "base": "kõige"
+                  },
+                  {
+                    "et": "lühe-m",
+                    "base": "lühem",
+                    "label": ["comp"]
+                  }
+                ],
+                {
+                  "et": "lühim",
+                  "base": "lühim",
+                  "label": ["super"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u09-l04-s03", "u09-l04-s08", "u09-l04-s18"]
+        }
+      ]
     },
     {
       "id": "da-subject",
       "title": "It is hard to …",
       "explanation": "`On raske/lihtne/tähtis` + da-inf: `Eesti keelt on raske õppida`.",
       "kind": "P",
-      "ladder": "u10-l02"
+      "ladder": "u10-l02",
+      "details": [
+        {
+          "text": "`on raske`, `on lihtne`, `on tähtis` + the da-infinitive is 'it is hard, easy, important to': `Eesti keelt on raske õppida.` There is no word for that 'it'; the thing often comes first, in the case its verb needs."
+        },
+        {
+          "text": "The person goes in `-l`: `Mul on raske pikki tekste lugeda` (it is hard for me to read long texts)."
+        },
+        {
+          "examples": ["u10-l02-s01", "u10-l02-s10", "u10-l02-s14"]
+        }
+      ]
     },
     {
       "id": "relative",
       "title": "Who, which",
       "explanation": "`kes`, `mis`, `kus` join a describing clause: `Mul on sõber, kes elab Tartus`; `linn, kus ma elan`.",
       "kind": "P",
-      "ladder": "u10-l03"
+      "ladder": "u10-l03",
+      "details": [
+        {
+          "text": "`kes` (who) for people and `mis` (which, that) for things start a clause that describes a noun: `Mul on sõber, kes räägib viit keelt.` `kus` (where) does it for places: `Ülikool, kus Mari õppis, on Tartus.`"
+        },
+        {
+          "text": "A comma comes before the clause, and after it if the sentence goes on. English can leave 'that' out; Estonian can't."
+        },
+        {
+          "examples": ["u10-l03-s01", "u10-l03-s20", "u10-l03-s10"]
+        }
+      ]
     },
     {
       "id": "relative-cases",
       "title": "Whom, which (in cases)",
       "explanation": "`kes`/`mis` decline in the clause; the common forms are `mida`, `mille`, `kellega`: `raamat, mida ma loen`, `inimene, kellega ma räägin`.",
       "kind": "P",
-      "ladder": "u10-l04"
+      "ladder": "u10-l04",
+      "details": [
+        {
+          "text": "Inside the clause, `kes` and `mis` take the case their role needs, as question words do: `raamat, mida ma loen` (`lugema` takes a partitive object), `kolleeg, kellega ma õpin` (with whom)."
+        },
+        {
+          "table": {
+            "head": ["", "who", "which"],
+            "rows": [
+              [
+                "object",
+                {
+                  "et": "keda",
+                  "base": "kes",
+                  "label": ["part"]
+                },
+                {
+                  "et": "mida",
+                  "base": "mis",
+                  "label": ["part"]
+                }
+              ],
+              [
+                "with",
+                {
+                  "et": "kelle-ga",
+                  "base": "kes",
+                  "label": ["kom"]
+                },
+                {
+                  "et": "mille-ga",
+                  "base": "mis",
+                  "label": ["kom"]
+                }
+              ],
+              [
+                "about",
+                {
+                  "et": "kelle-st",
+                  "base": "kes",
+                  "label": ["el"]
+                },
+                {
+                  "et": "mille-st",
+                  "base": "mis",
+                  "label": ["el"]
+                }
+              ],
+              [
+                "to",
+                {
+                  "et": "kelle-le",
+                  "base": "kes",
+                  "label": ["all"]
+                },
+                {
+                  "et": "mille-le",
+                  "base": "mis",
+                  "label": ["all"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u10-l04-s01", "u10-l04-s06", "u10-l04-s14"]
+        }
+      ]
     },
     {
       "id": "indirect-q",
       "title": "I don't know where…",
       "explanation": "A question inside a sentence keeps its word and normal order: `Ma ei tea, kus ta elab`; `Küsi, kas ta tuleb`.",
       "kind": "P",
-      "ladder": "u10-l05"
+      "ladder": "u10-l05",
+      "details": [
+        {
+          "text": "A question inside a sentence keeps its question word and the normal word order: `Ma ei tea, kus kursus toimub.`"
+        },
+        {
+          "text": "A yes/no question inside a sentence keeps `kas` (whether, if): `Küsi õpetajalt, kas eksam on raske.` A comma comes before it, and there is no question mark unless the whole sentence asks."
+        },
+        {
+          "examples": ["u10-l05-s01", "u10-l05-s07", "u10-l05-s14"]
+        }
+      ]
     },
     {
       "id": "ega",
       "title": "Nor",
       "explanation": "`ei` … `ega` = not … nor: `Ta ei suitseta ega joo`.",
       "kind": "R",
-      "ladder": "u10-l07"
+      "ladder": "u10-l07",
+      "details": [
+        {
+          "text": "`ei … ega` is 'not … nor, neither … nor': `Ta ei suitseta ega joo.` The verb after `ega` is the bare stem, as after `ei`."
+        },
+        {
+          "examples": ["u10-l07-s05", "u10-l07-s06", "u10-l07-s08"]
+        }
+      ]
     },
     {
       "id": "imp-past",
       "title": "Was done",
       "explanation": "Impersonal past `-ti/-di`: `Teater ehita-ti 1913. aastal`, `Talve saabumist tähista-ti Otepääl`.",
       "kind": "R",
-      "ladder": "u11-l02"
+      "ladder": "u11-l02",
+      "details": [
+        {
+          "text": "The impersonal past ends in `-ti` or `-di`: it says what was done, without saying who did it. It is common in history texts and the news; you only need to recognise it."
+        },
+        {
+          "table": {
+            "head": ["", "verb", "was done"],
+            "rows": [
+              [
+                "build",
+                {
+                  "et": "ehitama",
+                  "base": "ehitama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "ehitati",
+                  "base": "ehitama",
+                  "label": ["imps", "past"]
+                }
+              ],
+              [
+                "open",
+                {
+                  "et": "avama",
+                  "base": "avama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "avati",
+                  "base": "avama",
+                  "label": ["imps", "past"]
+                }
+              ],
+              [
+                "found",
+                {
+                  "et": "asutama",
+                  "base": "asutama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "asutati",
+                  "base": "asutama",
+                  "label": ["imps", "past"]
+                }
+              ],
+              [
+                "close",
+                {
+                  "et": "sulgema",
+                  "base": "sulgema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "suleti",
+                  "base": "sulgema",
+                  "label": ["imps", "past"]
+                }
+              ],
+              [
+                "say",
+                {
+                  "et": "ütlema",
+                  "base": "ütlema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "öeldi",
+                  "base": "ütlema",
+                  "label": ["imps", "past"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u11-l02-s01", "u11-l02-s05", "u11-l02-s16"]
+        }
+      ]
     },
     {
       "id": "tud-passive",
       "title": "Has been done",
       "explanation": "`on/oli` + `-tud/-dud`: `Maja on ehita-tud`, `kodus tehtud leib`.",
       "kind": "R",
-      "ladder": "u11-l03"
+      "ladder": "u11-l03",
+      "details": [
+        {
+          "text": "`on` or `oli` + the tud-form says that something has been done, or is in that state: `Maja on ehitatud 1913. aastal` (the house was built in 1913), `Muuseum oli suletud` (the museum was closed)."
+        },
+        {
+          "table": {
+            "head": ["", "verb", "done"],
+            "rows": [
+              [
+                "build",
+                {
+                  "et": "ehitama",
+                  "base": "ehitama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "ehitatud",
+                  "base": "ehitama",
+                  "label": ["tud"]
+                }
+              ],
+              [
+                "close",
+                {
+                  "et": "sulgema",
+                  "base": "sulgema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "suletud",
+                  "base": "sulgema",
+                  "label": ["tud"]
+                }
+              ],
+              [
+                "make, do",
+                {
+                  "et": "tegema",
+                  "base": "tegema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "tehtud",
+                  "base": "tegema",
+                  "label": ["tud"]
+                }
+              ],
+              [
+                "allow",
+                {
+                  "et": "lubama",
+                  "base": "lubama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "lubatud",
+                  "base": "lubama",
+                  "label": ["tud"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "The tud-form also works as an adjective: `kodus tehtud leib` (bread made at home)."
+        },
+        {
+          "examples": ["u11-l03-s01", "u11-l03-s06", "u11-l03-s19"]
+        }
+      ]
     },
     {
       "id": "pluperfect",
       "title": "Had done",
       "explanation": "`olin` + `-nud`: `Kui me jõudsime, oli kontsert juba alanud`.",
       "kind": "R",
-      "ladder": "u11-l04"
+      "ladder": "u11-l04",
+      "details": [
+        {
+          "text": "`olin` (the past of `olema`) + the nud-form is 'had done': something finished before another past event: `Kui me jõudsime, oli kontsert juba alanud` (when we arrived, the concert had already begun)."
+        },
+        {
+          "text": "It works like the perfect, one step further back: `olen käinud` (I have been), `olin käinud` (I had been)."
+        },
+        {
+          "examples": ["u11-l04-s01", "u11-l04-s05", "u11-l04-s14"]
+        }
+      ]
     },
     {
       "id": "kaudne",
       "title": "Reportedly",
       "explanation": "`-vat` = it is said that: `Ta ole-vat haige` (he is said to be ill).",
       "kind": "R",
-      "ladder": "u11-l06"
+      "ladder": "u11-l06",
+      "details": [
+        {
+          "text": "`-vat` reports what others say, without vouching for it: `Sild olevat valmis` (the bridge is said to be finished). It is the same for every person."
+        },
+        {
+          "table": {
+            "head": ["", "verb", "reportedly"],
+            "rows": [
+              [
+                "be",
+                {
+                  "et": "olema",
+                  "base": "olema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "olevat",
+                  "base": "olema",
+                  "label": ["quot"]
+                }
+              ],
+              [
+                "come",
+                {
+                  "et": "tulema",
+                  "base": "tulema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "tulevat",
+                  "base": "tulema",
+                  "label": ["quot"]
+                }
+              ],
+              [
+                "live",
+                {
+                  "et": "elama",
+                  "base": "elama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "elavat",
+                  "base": "elama",
+                  "label": ["quot"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`olevat` + the nud-form reports the past: `Kirjastus olevat avaldanud tema uue raamatu.`"
+        },
+        {
+          "examples": ["u11-l06-s03", "u11-l06-s06", "u11-l06-s08"]
+        }
+      ]
     },
     {
       "id": "conj-text",
       "title": "Text connectors",
       "explanation": "`kuigi`/`ehkki` although, `kuna` since, `seetõttu` so, `ent`/`kuid` but, `nii … kui ka` both … and.",
       "kind": "R",
-      "ladder": "u11-l07"
+      "ladder": "u11-l07",
+      "details": [
+        {
+          "text": "These joining words belong to written texts and the news, and you meet them in the reading tasks:"
+        },
+        {
+          "table": {
+            "head": ["word", "means"],
+            "rows": [
+              [
+                {
+                  "et": "kuigi",
+                  "base": "kuigi"
+                },
+                "although"
+              ],
+              [
+                {
+                  "et": "ehkki",
+                  "base": "ehkki"
+                },
+                "although"
+              ],
+              [
+                {
+                  "et": "kuna",
+                  "base": "kuna"
+                },
+                "since, because"
+              ],
+              [
+                {
+                  "et": "seetõttu",
+                  "base": "seetõttu"
+                },
+                "so, because of that"
+              ],
+              [
+                {
+                  "et": "kuid",
+                  "base": "kuid"
+                },
+                "but"
+              ],
+              [
+                {
+                  "et": "ent",
+                  "base": "ent"
+                },
+                "but"
+              ],
+              ["`nii … kui ka`", "both … and"]
+            ]
+          }
+        },
+        {
+          "text": "After a `kuigi` or `kuna` part at the start, the rest begins with its verb: `Kuna sadas vihma, jäid paljud inimesed koju.`"
+        },
+        {
+          "examples": ["u11-l07-s01", "u11-l07-s05", "u11-l07-s16"]
+        }
+      ]
     },
     {
       "id": "cond-if",
       "title": "If I had …",
       "explanation": "`kui` + conditional, conditional in the main clause: `Kui mul oleks aega, siis ma reisiksin`.",
       "kind": "P",
-      "ladder": "u12-l02"
+      "ladder": "u12-l02",
+      "details": [
+        {
+          "text": "For something imagined, not real, both parts take the conditional: `Kui mul oleks aega, (siis) ma reisiksin` (if I had time, I would travel). Compare the real `kui` of unit 4: `Kui mul on aega, siis ma reisin` (when I have time, I travel)."
+        },
+        {
+          "table": {
+            "head": ["", "I would"],
+            "rows": [
+              [
+                "travel",
+                {
+                  "et": "reisi-ksi-n",
+                  "base": "reisima",
+                  "label": ["cond", "1sg"]
+                }
+              ],
+              [
+                "buy",
+                {
+                  "et": "osta-ksi-n",
+                  "base": "ostma",
+                  "label": ["cond", "1sg"]
+                }
+              ],
+              [
+                "live",
+                {
+                  "et": "ela-ksi-n",
+                  "base": "elama",
+                  "label": ["cond", "1sg"]
+                }
+              ],
+              [
+                "be",
+                {
+                  "et": "ole-ksi-n",
+                  "base": "olema",
+                  "label": ["cond", "1sg"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`oleks` serves every person: `Kui mul oleks rohkem raha…`"
+        },
+        {
+          "examples": ["u12-l02-s01", "u12-l02-s05", "u12-l02-s12"]
+        }
+      ]
     },
     {
       "id": "cond-past",
       "title": "Would have",
       "explanation": "`oleksin` + `-nud`: `Ma oleksin tulnud, aga…`",
       "kind": "R",
-      "ladder": "u12-l03"
+      "ladder": "u12-l03",
+      "details": [
+        {
+          "text": "`oleksin` + the nud-form is 'would have done': `Ma oleksin tulnud, aga ma olin haige` (I would have come, but I was ill). `oleks` serves every person: `Isa oleks olnud uhke, kui ta oleks seda näinud.`"
+        },
+        {
+          "examples": ["u12-l03-s02", "u12-l03-s04", "u12-l03-s20"]
+        }
+      ]
     },
     {
       "id": "des",
       "title": "While doing",
       "explanation": "`-des` = while, by doing: `Kodus olles loen palju`; `minu arvates` = in my opinion.",
       "kind": "R",
-      "ladder": "u12-l05"
+      "ladder": "u12-l05",
+      "details": [
+        {
+          "text": "`-des` says what is going on at the same time, done by the same person: `Kodus olles loen ma palju` (when I'm at home, I read a lot), `Tööle minnes kuulan ma raadiot` (on my way to work…)."
+        },
+        {
+          "text": "It is made from the da-form: `-da` or `-ta` becomes `-des` or `-tes`, and a final `-a` becomes `-es`:"
+        },
+        {
+          "table": {
+            "head": ["", "da-form", "-des"],
+            "rows": [
+              [
+                "be",
+                {
+                  "et": "olla",
+                  "base": "olema",
+                  "label": ["da"]
+                },
+                {
+                  "et": "olles",
+                  "base": "olema",
+                  "label": ["des"]
+                }
+              ],
+              [
+                "go",
+                {
+                  "et": "minna",
+                  "base": "minema",
+                  "label": ["da"]
+                },
+                {
+                  "et": "minnes",
+                  "base": "minema",
+                  "label": ["des"]
+                }
+              ],
+              [
+                "come",
+                {
+                  "et": "tulla",
+                  "base": "tulema",
+                  "label": ["da"]
+                },
+                {
+                  "et": "tulles",
+                  "base": "tulema",
+                  "label": ["des"]
+                }
+              ],
+              [
+                "listen",
+                {
+                  "et": "kuulata",
+                  "base": "kuulama",
+                  "label": ["da"]
+                },
+                {
+                  "et": "kuulates",
+                  "base": "kuulama",
+                  "label": ["des"]
+                }
+              ],
+              [
+                "look",
+                {
+                  "et": "vaadata",
+                  "base": "vaatama",
+                  "label": ["da"]
+                },
+                {
+                  "et": "vaadates",
+                  "base": "vaatama",
+                  "label": ["des"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`minu arvates` (in my opinion) is a fixed phrase from `arvama`: `Tema arvates on Eesti loodus imeline.`"
+        },
+        {
+          "examples": ["u12-l05-s01", "u12-l05-s04", "u12-l05-s13"]
+        }
+      ]
     },
     {
       "id": "mata",
       "title": "Without doing",
       "explanation": "`-mata` = without doing: `Ta läks küsi-mata ära`.",
       "kind": "R",
-      "ladder": "u12-l05"
+      "ladder": "u12-l05",
+      "details": [
+        {
+          "text": "`-mata` on the stem of the ma-form is 'without doing': `Ta läks küsimata ära` (he left without asking)."
+        },
+        {
+          "table": {
+            "head": ["", "verb", "without doing"],
+            "rows": [
+              [
+                "ask",
+                {
+                  "et": "küsima",
+                  "base": "küsima",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "küsi-mata",
+                  "base": "küsima",
+                  "label": ["mata"]
+                }
+              ],
+              [
+                "say",
+                {
+                  "et": "ütlema",
+                  "base": "ütlema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "ütle-mata",
+                  "base": "ütlema",
+                  "label": ["mata"]
+                }
+              ],
+              [
+                "drink",
+                {
+                  "et": "jooma",
+                  "base": "jooma",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "joo-mata",
+                  "base": "jooma",
+                  "label": ["mata"]
+                }
+              ],
+              [
+                "think",
+                {
+                  "et": "mõtlema",
+                  "base": "mõtlema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "mõtle-mata",
+                  "base": "mõtlema",
+                  "label": ["mata"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u12-l05-s16", "u12-l05-s17", "u12-l05-s19"]
+        }
+      ]
     },
     {
       "id": "letter",
       "title": "A personal letter",
       "explanation": "Opening, body, closing: `Tere, Jüri! Kuidas sa elad? … Kõike head soovides, Mari`.",
       "kind": "P",
-      "ladder": "u12-l07"
+      "ladder": "u12-l07",
+      "details": [
+        {
+          "text": "A personal letter (writing task 2) opens with a greeting, tells its news, and closes with a wish and your name. Use `sina` with a friend."
+        },
+        {
+          "table": {
+            "head": ["part", "say"],
+            "rows": [
+              ["greeting", "`Tere, Jüri!` `Kallis Jüri!`"],
+              ["first lines", "`Kuidas sa elad?` `Aitäh kirja eest!`"],
+              ["closing", "`Kirjuta varsti!` `Ootan sinu vastust!`"],
+              ["signing off", "`Kõike head soovides,` `Parimate soovidega,` then your name"]
+            ]
+          }
+        },
+        {
+          "text": "A formal letter uses `teie` and ends `Lugupidamisega,` (yours sincerely)."
+        },
+        {
+          "examples": ["u12-l07-s01", "u12-l07-s14", "u12-l07-s21"]
+        }
+      ]
     }
   ]
 }
