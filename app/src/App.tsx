@@ -9,6 +9,7 @@ import { BackupReminder } from "./backup/BackupReminder";
 import { saveFile, type SaveFile } from "./backup/saveFile";
 import { InstallHint } from "./pwa/InstallHint";
 import { OfflineStatus } from "./pwa/OfflineStatus";
+import { useDownload } from "./pwa/useDownload";
 import { useUpdate } from "./pwa/useUpdate";
 import type { DownloadWatch, InstallOffer, UpdateWatch } from "./pwa/offers";
 import { PatternsScreen } from "./patterns/PatternsScreen";
@@ -59,6 +60,7 @@ export function App({
   const handle = useProgress(storage, clock);
   const [inSession, setInSession] = useState(false);
   const updating = useUpdate(update, inSession);
+  const downloaded = useDownload(download);
   const [device] = useState(() => deviceId(storage, () => crypto.randomUUID()));
 
   return (
@@ -88,7 +90,7 @@ export function App({
                   clock={clock}
                   save={save}
                 />
-                <OfflineStatus watch={download} />
+                <OfflineStatus download={downloaded} />
                 <InstallHint offer={install} storage={storage} />
               </>
             }

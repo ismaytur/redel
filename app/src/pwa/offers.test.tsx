@@ -204,6 +204,26 @@ describe("the offline download", () => {
     expect(active.messages).toEqual(["download-audio", "download-audio"]);
   });
 
+  it("keeps asking for batches during a session and on other screens", async () => {
+    const { active, hear } = await open();
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    await hear(4, "more");
+    expect(active.messages).toHaveLength(2);
+    await act(() => {
+      location.hash = "#/settings";
+      window.dispatchEvent(new HashChangeEvent("hashchange"));
+    });
+    await hear(8, "more");
+    expect(active.messages).toHaveLength(3);
+    location.hash = "";
+  });
+
+  it("says when there is no room, not that it is offline", async () => {
+    const { hear } = await open();
+    await hear(4, "full");
+    expect(line()?.textContent).toContain("Not enough space");
+  });
+
   it("asks again when the connection comes back", async () => {
     const { active } = await open();
     await act(() => {

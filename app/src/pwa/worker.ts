@@ -118,8 +118,8 @@ export interface AudioProgress {
   type: typeof PROGRESS_MESSAGE;
   done: number;
   total: number;
-  /** `more`: ask again for the next batch. `stopped`: nothing could be saved (offline, disk full). */
-  state: "working" | "more" | "done" | "stopped";
+  /** `more`: ask again for the next batch. `stopped`: nothing arrived. `full`: no room to save. */
+  state: "working" | "more" | "done" | "stopped" | "full";
 }
 
 /**
@@ -145,23 +145,32 @@ export async function download(
   });
   const queue = missing.slice(0, BATCH);
   let saved = 0;
+  const disk = { full: false };
   if (queue.length > 0) report(progress("working"));
   const lane = async () => {
     for (let url = queue.shift(); url !== undefined; url = queue.shift()) {
+      let response: Response;
       try {
-        const response = await env.fetch(url);
-        if (!isAudio(response)) continue;
-        await cache.put(url, response);
-        saved++;
-        done++;
-        report(progress("working"));
+        response = await env.fetch(url);
       } catch {
-        // Left missing; a later run tries it again.
+        continue; // Left missing; a later run tries it again.
       }
+      if (!isAudio(response)) continue;
+      try {
+        await cache.put(url, response);
+      } catch {
+        // No room: the rest would be fetched only to be dropped.
+        disk.full = true;
+        queue.length = 0;
+        continue;
+      }
+      saved++;
+      done++;
+      report(progress("working"));
     }
   };
   await Promise.all(Array.from({ length: LANES }, lane));
-  return progress(done === total ? "done" : saved > 0 ? "more" : "stopped");
+  return progress(done === total ? "done" : disk.full ? "full" : saved > 0 ? "more" : "stopped");
 }
 
 /** The page or a build file: the stored one, so a version is never mixed with the next. */

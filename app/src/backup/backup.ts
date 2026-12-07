@@ -22,8 +22,13 @@ export function loadBackup(storage: KeyValueStorage): Backup {
   }
 }
 
+/** Full storage loses only the date: the reminder comes back next time. */
 export function saveBackup(storage: KeyValueStorage, backup: Backup): void {
-  storage.setItem(BACKUP_KEY, JSON.stringify(backup));
+  try {
+    storage.setItem(BACKUP_KEY, JSON.stringify(backup));
+  } catch {
+    // Nothing to tell: progress itself reports a full storage when it saves.
+  }
 }
 
 /**

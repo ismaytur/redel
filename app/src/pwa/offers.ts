@@ -73,7 +73,7 @@ const audioProgress = z.object({
   type: z.literal(PROGRESS_MESSAGE),
   done: z.int().min(0),
   total: z.int().min(0),
-  state: z.enum(["working", "more", "done", "stopped"]),
+  state: z.enum(["working", "more", "done", "stopped", "full"]),
 });
 
 export type Download = Omit<z.infer<typeof audioProgress>, "type">;

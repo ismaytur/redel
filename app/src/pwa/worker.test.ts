@@ -194,6 +194,18 @@ describe("the offline download", () => {
     expect(most).toBe(4);
   });
 
+  it("stops fetching and says so when there is no room", async () => {
+    const many = { ...config, audio: Array.from({ length: 20 }, (_, i) => `${String(i)}.mp3`) };
+    const { env, asked } = fakeEnv(mp3);
+    const open = env.caches.open.bind(env.caches);
+    env.caches.open = async (name) => ({
+      ...(await open(name)),
+      put: () => Promise.reject(new DOMException("full", "QuotaExceededError")),
+    });
+    expect(await download(env, many, () => undefined)).toMatchObject({ state: "full", done: 0 });
+    expect(asked.length).toBeLessThanOrEqual(4);
+  });
+
   it("does not store an answer that is not audio", async () => {
     const { env, stores } = fakeEnv(() => new Response("<html>"));
     expect(await download(env, config, () => undefined)).toMatchObject({ state: "stopped" });

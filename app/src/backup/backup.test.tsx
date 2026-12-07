@@ -68,6 +68,17 @@ describe("the reminder on Today", () => {
     expect(loadBackup(storage)).toEqual({});
   });
 
+  it("still goes away on Not now when the date cannot be stored", () => {
+    const set = storage.setItem.bind(storage);
+    storage.setItem = (key, value) => {
+      if (key === BACKUP_KEY) throw new DOMException("full", "QuotaExceededError");
+      set(key, value);
+    };
+    open(() => Promise.resolve(true));
+    fireEvent.click(screen.getByRole("button", { name: "Not now" }));
+    expect(reminder()).toBeNull();
+  });
+
   it("waits another 14 days after Not now", () => {
     open(() => Promise.resolve(true));
     fireEvent.click(screen.getByRole("button", { name: "Not now" }));
