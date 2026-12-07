@@ -1,0 +1,63 @@
+.diagram {
+  display: block;
+  width: 100%;
+  max-width: 24rem;
+  margin: var(--space-3) auto 0;
+  fill: var(--text);
+  font-size: 15px;
+  text-anchor: middle;
+}
+
+.diagram .d-ending {
+  fill: var(--accent);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.diagram .d-muted {
+  fill: var(--muted);
+  font-size: 14px;
+}
+
+.diagram .d-box {
+  fill: var(--surface);
+  stroke: var(--muted);
+  stroke-width: 2;
+}
+
+.diagram .d-arrow,
+.diagram .d-hour,
+.diagram .d-minute {
+  fill: none;
+  stroke-linecap: round;
+}
+
+.diagram .d-arrow {
+  stroke: var(--accent);
+  stroke-width: 2.5;
+}
+
+.diagram .d-head,
+.diagram .d-dot {
+  fill: var(--accent);
+}
+
+.diagram .d-gone {
+  fill: var(--accent);
+  opacity: 0.18;
+}
+
+.diagram .d-number {
+  font-size: 12px;
+  dominant-baseline: central;
+}
+
+.diagram .d-hour {
+  stroke: var(--text);
+  stroke-width: 6;
+}
+
+.diagram .d-minute {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
