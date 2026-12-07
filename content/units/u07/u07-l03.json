@@ -1,0 +1,1998 @@
+{
+  "id": "u07-l03",
+  "sentences": [
+    {
+      "id": "u07-l03-s01",
+      "et": "Ma pean täna arsti juurde minema.",
+      "en": "I have to go to the doctor today.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "arsti",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "arsti",
+              "meaning": "doctor's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        },
+        {
+          "text": "minema",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "postpositions", "ma-inf"]
+    },
+    {
+      "id": "u07-l03-s02",
+      "et": "Ma ei pea täna arsti juurde minema.",
+      "en": "I don't have to go to the doctor today.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "pea",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "arsti",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "arsti",
+              "meaning": "doctor's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        },
+        {
+          "text": "minema",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "postpositions", "ma-inf", "modals"],
+      "notes": [
+        {
+          "pattern": "modals",
+          "text": "Ma ei tohi = I must not: tohtima + the da-form = be allowed to (tohin suitsetada = I may smoke); ei tohi = must not; ei pea + the ma-form = don't have to (ma ei pea minema)."
+        }
+      ]
+    },
+    {
+      "id": "u07-l03-s03",
+      "et": "Ma ei pea täna tööle minema.",
+      "en": "I don't have to go to work today.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "pea",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "minema",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-motion", "neg-verb", "ma-inf", "modals"]
+    },
+    {
+      "id": "u07-l03-s04",
+      "et": "Ma ei tohi täna tööle minna.",
+      "en": "I mustn't go to work today.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-motion", "neg-verb", "modals"]
+    },
+    {
+      "id": "u07-l03-s05",
+      "et": "Ma olen haige, ma ei tohi tööle minna.",
+      "en": "I'm ill, I mustn't go to work.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion", "neg-verb", "modals"]
+    },
+    {
+      "id": "u07-l03-s06",
+      "et": "Ma olen haige, ma ei tohi suitsetada.",
+      "en": "I'm ill, I mustn't smoke.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "suitsetada",
+          "base": "suitsetama",
+          "parts": [
+            {
+              "text": "suitseta",
+              "meaning": "smoke"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "neg-verb", "modals"]
+    },
+    {
+      "id": "u07-l03-s07",
+      "et": "Arst ütles: sa ei tohi suitsetada.",
+      "en": "The doctor said: you mustn't smoke.",
+      "words": [
+        {
+          "text": "Arst",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "Arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "suitsetada",
+          "base": "suitsetama",
+          "parts": [
+            {
+              "text": "suitseta",
+              "meaning": "smoke"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "past", "modals"]
+    },
+    {
+      "id": "u07-l03-s08",
+      "et": "Kas ma tohin täna ujuma minna?",
+      "en": "May I go swimming today?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tohin",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "ujuma",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "ma-inf", "modals"]
+    },
+    {
+      "id": "u07-l03-s09",
+      "et": "Jah, te tohite ujuma minna.",
+      "en": "Yes, you may go swimming.",
+      "words": [
+        {
+          "text": "Jah",
+          "base": "jah",
+          "parts": [
+            {
+              "text": "Jah",
+              "meaning": "yes"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tohite",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed"
+            },
+            {
+              "text": "te",
+              "meaning": "you",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "ujuma",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "ma-inf", "modals"]
+    },
+    {
+      "id": "u07-l03-s10",
+      "et": "Ei, te ei tohi veel ujuma minna.",
+      "en": "No, you mustn't go swimming yet.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "no"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "ujuma",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "minna",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "minna",
+              "meaning": "go",
+              "label": ["da"],
+              "note": "irregular: the da-form of minema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "ma-inf", "modals"]
+    },
+    {
+      "id": "u07-l03-s11",
+      "et": "Kas sa tohid kohvi juua?",
+      "en": "Are you allowed to drink coffee?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "tohid",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juua",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "juu",
+              "meaning": "drink"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "part-object", "modals"]
+    },
+    {
+      "id": "u07-l03-s12",
+      "et": "Isa suitsetab palju, see on ohtlik.",
+      "en": "Father smokes a lot, it's dangerous.",
+      "words": [
+        {
+          "text": "Isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "Isa",
+              "meaning": "father"
+            }
+          ]
+        },
+        {
+          "text": "suitsetab",
+          "base": "suitsetama",
+          "parts": [
+            {
+              "text": "suitseta",
+              "meaning": "smoke"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ohtlik",
+          "base": "ohtlik",
+          "parts": [
+            {
+              "text": "ohtlik",
+              "meaning": "dangerous"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present"]
+    },
+    {
+      "id": "u07-l03-s13",
+      "et": "Kõrge palavik võib olla ohtlik.",
+      "en": "A high fever can be dangerous.",
+      "words": [
+        {
+          "text": "Kõrge",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "Kõrge",
+              "meaning": "high"
+            }
+          ]
+        },
+        {
+          "text": "palavik",
+          "base": "palavik",
+          "parts": [
+            {
+              "text": "palavik",
+              "meaning": "fever"
+            }
+          ]
+        },
+        {
+          "text": "võib",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "can, may"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "olla",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "olla",
+              "meaning": "to be",
+              "label": ["da"],
+              "note": "irregular: the da-form of olema"
+            }
+          ]
+        },
+        {
+          "text": "ohtlik",
+          "base": "ohtlik",
+          "parts": [
+            {
+              "text": "ohtlik",
+              "meaning": "dangerous"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "da-inf"]
+    },
+    {
+      "id": "u07-l03-s14",
+      "et": "Gripp võib vanale inimesele olla ohtlik.",
+      "en": "Flu can be dangerous for an old person.",
+      "words": [
+        {
+          "text": "Gripp",
+          "base": "gripp",
+          "parts": [
+            {
+              "text": "Gripp",
+              "meaning": "flu"
+            }
+          ]
+        },
+        {
+          "text": "võib",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "can, may"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vanale",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "inimesele",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "olla",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "olla",
+              "meaning": "to be",
+              "label": ["da"],
+              "note": "irregular: the da-form of olema"
+            }
+          ]
+        },
+        {
+          "text": "ohtlik",
+          "base": "ohtlik",
+          "parts": [
+            {
+              "text": "ohtlik",
+              "meaning": "dangerous"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-motion", "da-inf"]
+    },
+    {
+      "id": "u07-l03-s15",
+      "et": "Suitsetamine on tervisele väga kahjulik.",
+      "en": "Smoking is very harmful to your health.",
+      "words": [
+        {
+          "text": "Suitsetamine",
+          "base": "suitsetamine",
+          "parts": [
+            {
+              "text": "Suitseta",
+              "meaning": "smoke"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tervisele",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervise",
+              "meaning": "health"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "kahjulik",
+          "base": "kahjulik",
+          "parts": [
+            {
+              "text": "kahju",
+              "meaning": "harm"
+            },
+            {
+              "text": "lik",
+              "meaning": "-ful"
+            }
+          ],
+          "note": "kahjulik = harmful"
+        }
+      ],
+      "patterns": ["olema", "case-motion", "mine-noun"]
+    },
+    {
+      "id": "u07-l03-s16",
+      "et": "Ka alkohol on tervisele kahjulik.",
+      "en": "Alcohol is harmful to your health too.",
+      "words": [
+        {
+          "text": "Ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "Ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "alkohol",
+          "base": "alkohol",
+          "parts": [
+            {
+              "text": "alkohol",
+              "meaning": "alcohol"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tervisele",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervise",
+              "meaning": "health"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kahjulik",
+          "base": "kahjulik",
+          "parts": [
+            {
+              "text": "kahju",
+              "meaning": "harm"
+            },
+            {
+              "text": "lik",
+              "meaning": "-ful"
+            }
+          ],
+          "note": "kahjulik = harmful"
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion"]
+    },
+    {
+      "id": "u07-l03-s17",
+      "et": "Autojuht ei tohi alkoholi juua.",
+      "en": "A driver mustn't drink alcohol.",
+      "words": [
+        {
+          "text": "Autojuht",
+          "base": "autojuht",
+          "parts": [
+            {
+              "text": "Autojuht",
+              "meaning": "driver"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "alkoholi",
+          "base": "alkohol",
+          "parts": [
+            {
+              "text": "alkoholi",
+              "meaning": "alcohol",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juua",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "juu",
+              "meaning": "drink"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "neg-verb", "part-neg", "modals"]
+    },
+    {
+      "id": "u07-l03-s18",
+      "et": "Lapsed ei tohi alkoholi juua.",
+      "en": "Children mustn't drink alcohol.",
+      "words": [
+        {
+          "text": "Lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "alkoholi",
+          "base": "alkohol",
+          "parts": [
+            {
+              "text": "alkoholi",
+              "meaning": "alcohol",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juua",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "juu",
+              "meaning": "drink"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["neg-verb", "part-neg", "plural", "modals"]
+    },
+    {
+      "id": "u07-l03-s19",
+      "et": "Homme pean ma minema perearsti juurde.",
+      "en": "Tomorrow I have to go to the family doctor.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "minema",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "perearsti",
+          "base": "perearst",
+          "parts": [
+            {
+              "text": "perearsti",
+              "meaning": "family doctor's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "postpositions", "ma-inf"]
+    },
+    {
+      "id": "u07-l03-s20",
+      "et": "Perearst ütles, et ma ei pea tablette võtma.",
+      "en": "The family doctor said I don't have to take pills.",
+      "words": [
+        {
+          "text": "Perearst",
+          "base": "perearst",
+          "parts": [
+            {
+              "text": "Pere",
+              "meaning": "family"
+            },
+            {
+              "text": "arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "pea",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "tablette",
+          "base": "tablett",
+          "parts": [
+            {
+              "text": "tablett",
+              "meaning": "pill"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "võtma",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võt",
+              "meaning": "take"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "neg-verb",
+        "part-neg",
+        "plural",
+        "ma-inf",
+        "part-plural",
+        "past",
+        "conj-et",
+        "modals"
+      ]
+    },
+    {
+      "id": "u07-l03-s21",
+      "et": "Ma tulen praegu perearsti juurest.",
+      "en": "I'm coming from the family doctor now.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tulen",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "praegu",
+          "base": "praegu",
+          "parts": [
+            {
+              "text": "praegu",
+              "meaning": "now, at the moment"
+            }
+          ]
+        },
+        {
+          "text": "perearsti",
+          "base": "perearst",
+          "parts": [
+            {
+              "text": "perearsti",
+              "meaning": "family doctor's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurest",
+          "base": "juurest",
+          "parts": [
+            {
+              "text": "juurest",
+              "meaning": "from (someone's)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "postpositions"]
+    },
+    {
+      "id": "u07-l03-s22",
+      "et": "Mul valutab hammas, ma pean hambaarsti juurde minema.",
+      "en": "My tooth hurts, I have to go to the dentist.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "valutab",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hammas",
+          "base": "hammas",
+          "parts": [
+            {
+              "text": "hammas",
+              "meaning": "tooth"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hambaarsti",
+          "base": "hambaarst",
+          "parts": [
+            {
+              "text": "hambaarsti",
+              "meaning": "dentist's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juurde",
+          "base": "juurde",
+          "parts": [
+            {
+              "text": "juurde",
+              "meaning": "to (someone's)"
+            }
+          ]
+        },
+        {
+          "text": "minema",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "postpositions", "ma-inf", "experiencer"]
+    },
+    {
+      "id": "u07-l03-s23",
+      "et": "Hambaarst ütles: sa ei tohi kaks tundi süüa.",
+      "en": "The dentist said: you mustn't eat for two hours.",
+      "words": [
+        {
+          "text": "Hambaarst",
+          "base": "hambaarst",
+          "parts": [
+            {
+              "text": "Hamba",
+              "meaning": "tooth"
+            },
+            {
+              "text": "arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "süüa",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "süüa",
+              "meaning": "to eat",
+              "label": ["da"],
+              "note": "irregular: the da-form of sööma"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "numbers", "part-number", "past", "modals"]
+    },
+    {
+      "id": "u07-l03-s24",
+      "et": "Ma olin hambaarsti juures ja nüüd ei tohi ma süüa.",
+      "en": "I was at the dentist's and now I mustn't eat.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hambaarsti",
+          "base": "hambaarst",
+          "parts": [
+            {
+              "text": "hambaarsti",
+              "meaning": "dentist's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juures",
+          "base": "juures",
+          "parts": [
+            {
+              "text": "juures",
+              "meaning": "at, by"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nüüd",
+          "base": "nüüd",
+          "parts": [
+            {
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "süüa",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "süüa",
+              "meaning": "to eat",
+              "label": ["da"],
+              "note": "irregular: the da-form of sööma"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "neg-verb", "postpositions", "past", "modals"]
+    }
+  ]
+}

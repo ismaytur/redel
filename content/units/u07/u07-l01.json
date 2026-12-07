@@ -205,11 +205,12 @@
         },
         {
           "text": "taha",
-          "base": "taha",
+          "base": "tahtma",
           "parts": [
             {
               "text": "taha",
-              "meaning": "behind (to)"
+              "meaning": "want",
+              "label": ["neg"]
             }
           ]
         },
@@ -226,7 +227,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "mul-on", "da-inf", "experiencer"]
+      "patterns": ["pronouns", "olema", "neg-verb", "mul-on", "da-inf", "experiencer"]
     },
     {
       "id": "u07-l01-s04",
@@ -787,7 +788,7 @@
           "parts": [
             {
               "text": "Ei",
-              "meaning": "not"
+              "meaning": "no"
             }
           ]
         },
