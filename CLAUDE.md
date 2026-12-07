@@ -20,9 +20,9 @@ everything ships finished: content, tests, docs.
   Never call `node`, `pnpm`, `python`, `uv` or `vitest` directly. Plain reads (`git`, `gh`,
   reading files) stay outside. A script worth running twice becomes a task.
 - No personal data in the repository or in logs: no learner progress, no recordings of the
-  learner, no `.env`. Progress lives in the browser and the sync store only.
-- The repository is private and the Harno materials stay in it; they are served only behind the
-  host's login.
+  learner, no `.env`. Progress lives in the learner's browser only.
+- The repository is private and the Harno materials stay in it; they are never deployed. The app
+  is a public static site with nothing personal in it.
 - Content is data validated by `./redel content:check`. Nothing ships that fails it.
 
 ## Content rules
@@ -64,8 +64,8 @@ everything ships finished: content, tests, docs.
 - A session writes only in its own worktree and stops only processes it started.
 
 ## Code
-- TypeScript strict, no `any`; Zod at every boundary (content files, stored progress, the sync
-  API). Small pure functions; side effects at the edges.
+- TypeScript strict, no `any`; Zod at every boundary (content files, stored progress, imported
+  files). Small pure functions; side effects at the edges.
 - Few dependencies, each well maintained and doing real work. No UI framework beyond Preact; plain
   CSS with design tokens.
 - Every rule is held by a test that fails without it, its name saying the rule.

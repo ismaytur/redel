@@ -46,14 +46,18 @@ content to B1 ships inside it.
 **Running it**
 - Works on a phone and at a desk, installable to the home screen, the app and played audio usable
   offline.
-- Progress syncs between devices through one small storage endpoint; one user, behind a login the
-  host provides.
+- A static site on Cloudflare Pages: no backend, no login. Anyone with the link can use it; each
+  browser keeps its own progress and settings. Export and Import move progress between devices
+  (for example through a file in iCloud Drive) and serve as a backup.
 - Every command runs through mise: `./redel <task>`.
 
 ## What is out
 - Talking with an AI, AI marking of writing or speech, speech recognition. Conversation practice
   and handwriting marking happen in Claude sessions, outside the app.
-- Accounts, more than one learner, sharing, leaderboards, badges beyond a streak.
+- Accounts, logins, sharing between learners, leaderboards, badges beyond a streak.
+- Syncing progress between devices, for now. If wanted later: a sync code shown on one device and
+  typed on another, backed by one small free storage endpoint. (iCloud sync for a website needs a
+  native CloudKit app and a paid Apple developer account.)
 - Editing content in the app. Content changes are repository changes.
 - Native phone apps, push notifications, reminders.
 - The citizenship (constitution) exam, and anything past B1.
