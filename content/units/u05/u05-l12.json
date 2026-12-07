@@ -1138,12 +1138,13 @@
           "parts": [
             {
               "text": "vahetusraha",
-              "meaning": "change (money)"
+              "meaning": "change (whole object)",
+              "label": ["gen"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "ga"],
+      "patterns": ["pronouns", "present", "ga", "total-object"],
       "audio": "6dd101214db0141a.mp3"
     },
     {
@@ -1545,7 +1546,7 @@
           "parts": [
             {
               "text": "Kui",
-              "meaning": "how"
+              "meaning": "when, if"
             }
           ]
         },
@@ -1622,7 +1623,7 @@
           ]
         }
       ],
-      "patterns": ["present", "neg-verb", "demonstratives", "da-inf", "total-object"],
+      "patterns": ["present", "neg-verb", "demonstratives", "da-inf", "conj-kui", "total-object"],
       "audio": "c25ece17347aef8f.mp3"
     },
     {
@@ -1768,7 +1769,7 @@
             },
             {
               "text": "d",
-              "meaning": "(object)",
+              "meaning": "(after an amount)",
               "label": ["part"]
             }
           ]
@@ -1889,7 +1890,8 @@
           "parts": [
             {
               "text": "Garantii",
-              "meaning": "guarantee"
+              "meaning": "guarantee's",
+              "label": ["gen"]
             }
           ]
         },

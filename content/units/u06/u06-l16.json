@@ -277,13 +277,12 @@
           "parts": [
             {
               "text": "kala",
-              "meaning": "fish",
-              "label": ["part"]
+              "meaning": "fish"
             }
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "part-object"],
+      "patterns": ["olema", "case-where"],
       "audio": "210d93263e382f9f.mp3"
     },
     {
@@ -334,8 +333,8 @@
           "parts": [
             {
               "text": "kilogrammi",
-              "meaning": "kilogram",
-              "label": ["part"]
+              "meaning": "kilogram (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -351,7 +350,7 @@
           ]
         }
       ],
-      "patterns": ["case-motion", "part-object", "person-words", "past"],
+      "patterns": ["case-motion", "part-object", "person-words", "past", "total-object"],
       "audio": "89e3c3b075d0c667.mp3"
     },
     {
@@ -1065,13 +1064,12 @@
             {
               "text": "söö",
               "meaning": "eat",
-              "label": ["imp", "2sg"],
-              "note": "you: do it"
+              "label": ["neg"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "part-neg", "imperative"],
+      "patterns": ["pronouns", "neg-verb", "part-neg"],
       "audio": "02bb0a439d97b88f.mp3"
     },
     {

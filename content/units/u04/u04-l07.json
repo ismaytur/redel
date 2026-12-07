@@ -1569,8 +1569,8 @@
     },
     {
       "id": "u04-l07-s17",
-      "et": "Kui ma olen õnnelik, siis ma isegi laulan ja tantsin.",
-      "en": "When I'm happy, I even sing and dance.",
+      "et": "Kui ma olen õnnelik, siis ma laulan ja tantsin.",
+      "en": "When I'm happy, I sing and dance.",
       "words": [
         {
           "text": "Kui",
@@ -1638,16 +1638,6 @@
           ]
         },
         {
-          "text": "isegi",
-          "base": "isegi",
-          "parts": [
-            {
-              "text": "isegi",
-              "meaning": "even"
-            }
-          ]
-        },
-        {
           "text": "laulan",
           "base": "laulma",
           "parts": [
@@ -1689,7 +1679,7 @@
         }
       ],
       "patterns": ["pronouns", "olema", "conj-basic", "present", "conj-kui"],
-      "audio": "d99b890b37d1fa28.mp3"
+      "audio": "393ac4806dfc1ab3.mp3"
     },
     {
       "id": "u04-l07-s18",
@@ -2048,8 +2038,12 @@
           "base": "maalimine",
           "parts": [
             {
-              "text": "maalimis",
-              "meaning": "painting"
+              "text": "maali",
+              "meaning": "paint"
+            },
+            {
+              "text": "mis",
+              "meaning": "-ing"
             },
             {
               "text": "t",

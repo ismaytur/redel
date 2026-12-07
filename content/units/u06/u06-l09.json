@@ -455,18 +455,19 @@
           "parts": [
             {
               "text": "hakkliha",
-              "meaning": "mince"
+              "meaning": "mince (object)",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["present", "case-motion", "ks-for", "plural-cases"],
+      "patterns": ["present", "case-motion", "part-object", "ks-for", "plural-cases"],
       "audio": "15646f982f5efc5b.mp3"
     },
     {
       "id": "u06-l09-s07",
       "et": "Hakklihast teen kotlette või frikadelle.",
-      "en": "From mince I make cutlets or small soup cutlets.",
+      "en": "From mince I make cutlets or meatballs.",
       "words": [
         {
           "text": "Hakklihast",
@@ -609,8 +610,8 @@
             },
             {
               "text": "d",
-              "meaning": "(a wish)",
-              "label": ["part"]
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         }
@@ -621,7 +622,7 @@
     {
       "id": "u06-l09-s09",
       "et": "Mulle meeldib supp frikadellidega.",
-      "en": "I like soup with cutlets.",
+      "en": "I like soup with meatballs.",
       "words": [
         {
           "text": "Mulle",
@@ -878,7 +879,8 @@
           "parts": [
             {
               "text": "veiseliha",
-              "meaning": "beef"
+              "meaning": "beef (object)",
+              "label": ["part"]
             }
           ]
         },
@@ -904,7 +906,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "numbers", "part-number"],
+      "patterns": ["pronouns", "present", "part-object", "numbers", "part-number"],
       "audio": "d36ef97b6d29526d.mp3"
     },
     {
@@ -930,7 +932,8 @@
           "parts": [
             {
               "text": "sealiha",
-              "meaning": "pork"
+              "meaning": "pork (object)",
+              "label": ["part"]
             }
           ]
         },
@@ -1578,13 +1581,12 @@
           "parts": [
             {
               "text": "kala",
-              "meaning": "fish",
-              "label": ["part"]
+              "meaning": "fish"
             }
           ]
         }
       ],
-      "patterns": ["olema", "part-object"],
+      "patterns": ["olema"],
       "audio": "2faab2db5248cee3.mp3"
     },
     {

@@ -753,7 +753,7 @@
     },
     {
       "id": "u04-l10-s10",
-      "et": "Jalgpallis mängija palli ei viska, ta lööb seda.",
+      "et": "Jalgpallis ei viska mängija palli, ta lööb seda.",
       "en": "In football a player doesn't throw the ball, they kick it.",
       "words": [
         {
@@ -768,6 +768,27 @@
               "text": "s",
               "meaning": "in",
               "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "viska",
+          "base": "viskama",
+          "parts": [
+            {
+              "text": "viska",
+              "meaning": "throw",
+              "label": ["neg"]
             }
           ]
         },
@@ -794,27 +815,6 @@
               "text": "palli",
               "meaning": "ball",
               "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "ei",
-          "base": "ei",
-          "parts": [
-            {
-              "text": "ei",
-              "meaning": "not"
-            }
-          ]
-        },
-        {
-          "text": "viska",
-          "base": "viskama",
-          "parts": [
-            {
-              "text": "viska",
-              "meaning": "throw",
-              "label": ["neg"]
             }
           ]
         },
@@ -857,7 +857,7 @@
         }
       ],
       "patterns": ["pronouns", "present", "case-where", "neg-verb", "part-neg"],
-      "audio": "6728733551172962.mp3"
+      "audio": "41974bc6e6fc4e15.mp3"
     },
     {
       "id": "u04-l10-s11",
@@ -952,7 +952,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
@@ -1031,7 +1031,7 @@
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
@@ -2059,8 +2059,8 @@
     },
     {
       "id": "u04-l10-s25",
-      "et": "Mul on kodus palju auhindu, see on ilus medal.",
-      "en": "I have lots of prizes at home, this is a beautiful medal.",
+      "et": "Mul on kodus palju auhindu, isegi medaleid.",
+      "en": "I have lots of prizes at home, even medals.",
       "words": [
         {
           "text": "Mul",
@@ -2130,50 +2130,33 @@
           ]
         },
         {
-          "text": "see",
-          "base": "see",
+          "text": "isegi",
+          "base": "isegi",
           "parts": [
             {
-              "text": "see",
-              "meaning": "this, it"
+              "text": "isegi",
+              "meaning": "even"
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "ilus",
-          "base": "ilus",
-          "parts": [
-            {
-              "text": "ilus",
-              "meaning": "beautiful"
-            }
-          ]
-        },
-        {
-          "text": "medal",
+          "text": "medaleid",
           "base": "medal",
           "parts": [
             {
-              "text": "medal",
+              "text": "medale",
               "meaning": "medal"
+            },
+            {
+              "text": "id",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
             }
           ]
         }
       ],
       "patterns": ["olema", "case-where", "part-object", "mul-on", "plural", "part-plural"],
-      "audio": "e3893731d920abed.mp3"
+      "audio": "acda0e7e539c7f68.mp3"
     }
   ]
 }

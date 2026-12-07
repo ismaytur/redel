@@ -321,8 +321,8 @@
           "parts": [
             {
               "text": "telefoni",
-              "meaning": "phone",
-              "label": ["part"]
+              "meaning": "phone (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -332,7 +332,8 @@
           "parts": [
             {
               "text": "pusa",
-              "meaning": "hoodie"
+              "meaning": "hoodie's",
+              "label": ["gen"]
             }
           ]
         },
@@ -352,7 +353,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion", "part-object"],
+      "patterns": ["pronouns", "present", "case-motion", "total-object"],
       "audio": "e64ad9f1ef6c5fb1.mp3"
     },
     {
@@ -577,7 +578,8 @@
           "parts": [
             {
               "text": "must",
-              "meaning": "dirty"
+              "meaning": "black",
+              "note": "must also means dirty"
             }
           ]
         },

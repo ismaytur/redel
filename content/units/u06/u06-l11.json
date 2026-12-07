@@ -466,8 +466,8 @@
             },
             {
               "text": "d",
-              "meaning": "(a wish)",
-              "label": ["part"]
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         },
@@ -627,8 +627,8 @@
           "parts": [
             {
               "text": "liha",
-              "meaning": "meat",
-              "label": ["part"]
+              "meaning": "meat (-ga on the last word covers it)",
+              "label": ["gen"]
             }
           ]
         },
@@ -938,8 +938,9 @@
           "parts": [
             {
               "text": "Suppi",
-              "meaning": "soup",
-              "label": ["part"]
+              "meaning": "into the soup",
+              "label": ["ill"],
+              "note": "short form of into"
             }
           ]
         },
@@ -994,7 +995,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-amount"],
+      "patterns": ["pronouns", "present", "short-illative", "part-amount"],
       "audio": "590539507b3a0033.mp3"
     },
     {
@@ -1497,8 +1498,7 @@
             {
               "text": "joo",
               "meaning": "drink",
-              "label": ["imp", "2sg"],
-              "note": "you: do it"
+              "label": ["neg"]
             }
           ]
         },
@@ -1514,7 +1514,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "part-neg", "imperative"],
+      "patterns": ["pronouns", "neg-verb", "part-neg"],
       "audio": "112b50805edd0234.mp3"
     },
     {

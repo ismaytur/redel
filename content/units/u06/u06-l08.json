@@ -125,13 +125,12 @@
           "parts": [
             {
               "text": "kala",
-              "meaning": "fish",
-              "label": ["part"]
+              "meaning": "fish"
             }
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "case-where", "part-object"],
+      "patterns": ["olema", "conj-basic", "case-where"],
       "audio": "b721738ccdf6ec55.mp3"
     },
     {
@@ -157,8 +156,7 @@
           "parts": [
             {
               "text": "liha",
-              "meaning": "meat",
-              "label": ["part"]
+              "meaning": "meat (whole object)"
             }
           ]
         },
@@ -188,7 +186,7 @@
           ]
         }
       ],
-      "patterns": ["case-motion", "part-object", "imperative"],
+      "patterns": ["case-motion", "total-object", "imperative"],
       "audio": "049c4fc06cf129be.mp3"
     },
     {

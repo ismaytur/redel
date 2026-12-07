@@ -23,7 +23,8 @@
           "parts": [
             {
               "text": "jope",
-              "meaning": "jacket"
+              "meaning": "jacket's",
+              "label": ["gen"]
             }
           ]
         },
@@ -728,7 +729,7 @@
           "parts": [
             {
               "text": "pärast",
-              "meaning": "after"
+              "meaning": "because of"
             }
           ]
         },
@@ -774,7 +775,7 @@
           ]
         }
       ],
-      "patterns": ["case-motion", "enne-parast", "past", "total-object"],
+      "patterns": ["case-motion", "past", "total-object"],
       "audio": "14c6b4975207ee3e.mp3"
     },
     {
@@ -835,7 +836,8 @@
           "parts": [
             {
               "text": "pidu",
-              "meaning": "party"
+              "meaning": "party (after enne)",
+              "label": ["part"]
             }
           ]
         }
@@ -1630,7 +1632,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "neg-verb", "part-neg", "past"],
+      "patterns": ["pronouns", "conj-basic", "neg-verb", "past"],
       "audio": "3b4a2938b491e9ed.mp3"
     },
     {

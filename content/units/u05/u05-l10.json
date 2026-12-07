@@ -77,7 +77,8 @@
           "parts": [
             {
               "text": "aluspesu",
-              "meaning": "underwear"
+              "meaning": "underwear (object)",
+              "label": ["part"]
             }
           ]
         }
@@ -625,7 +626,7 @@
           "parts": [
             {
               "text": "Kui",
-              "meaning": "how"
+              "meaning": "when, if"
             }
           ]
         },
@@ -722,7 +723,15 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "present", "part-object", "plural", "part-plural"],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "present",
+        "part-object",
+        "plural",
+        "part-plural",
+        "conj-kui"
+      ],
       "audio": "cef143f4bedda215.mp3"
     },
     {
@@ -1217,7 +1226,7 @@
           "parts": [
             {
               "text": "pikk",
-              "meaning": "long"
+              "meaning": "long, tall"
             }
           ]
         },
@@ -1350,7 +1359,7 @@
           "parts": [
             {
               "text": "Musta",
-              "meaning": "dirty"
+              "meaning": "black"
             },
             {
               "text": "d",

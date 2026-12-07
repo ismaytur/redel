@@ -23,7 +23,7 @@
           "parts": [
             {
               "text": "pakk",
-              "meaning": "packet"
+              "meaning": "parcel"
             }
           ]
         },
@@ -627,7 +627,8 @@
           "parts": [
             {
               "text": "raha",
-              "meaning": "money"
+              "meaning": "money",
+              "label": ["part"]
             }
           ]
         },
@@ -647,7 +648,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion"],
+      "patterns": ["pronouns", "present", "case-motion", "part-object"],
       "audio": "9ae075689802a30e.mp3"
     },
     {
@@ -889,12 +890,13 @@
           "parts": [
             {
               "text": "raha",
-              "meaning": "money"
+              "meaning": "money",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion"],
+      "patterns": ["pronouns", "present", "case-motion", "part-object"],
       "audio": "178ca6fa9c0c639f.mp3"
     },
     {
@@ -1032,11 +1034,11 @@
           "parts": [
             {
               "text": "numbri",
-              "meaning": "number"
+              "meaning": "number, digit"
             },
             {
               "text": "t",
-              "meaning": "(object)",
+              "meaning": "(after a number)",
               "label": ["part"]
             }
           ]
@@ -1207,13 +1209,13 @@
           "parts": [
             {
               "text": "päeva",
-              "meaning": "day",
-              "label": ["part"]
+              "meaning": "day (whole object)",
+              "label": ["gen"]
             }
           ]
         }
       ],
-      "patterns": ["present", "numbers", "part-number"],
+      "patterns": ["present", "numbers", "total-object"],
       "audio": "3605b8dbf3fdebc3.mp3"
     },
     {

@@ -962,13 +962,14 @@
           "parts": [
             {
               "text": "suppi",
-              "meaning": "soup",
-              "label": ["part"]
+              "meaning": "into the soup",
+              "label": ["ill"],
+              "note": "short form of into"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object"],
+      "patterns": ["pronouns", "present", "part-object", "short-illative"],
       "audio": "7b559852df92844e.mp3"
     },
     {
@@ -1109,16 +1110,16 @@
       "words": [
         {
           "text": "Teed",
-          "base": "tegema",
+          "base": "tee",
           "parts": [
             {
               "text": "Tee",
-              "meaning": "do, make"
+              "meaning": "tea"
             },
             {
               "text": "d",
-              "meaning": "you",
-              "label": ["2sg"]
+              "meaning": "(object)",
+              "label": ["part"]
             }
           ]
         },
@@ -1175,7 +1176,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "ga"],
+      "patterns": ["conj-basic", "present", "part-object", "ga"],
       "audio": "ec0f386f531c8fa3.mp3"
     },
     {
@@ -1189,7 +1190,8 @@
           "parts": [
             {
               "text": "Tšilli",
-              "meaning": "chilli"
+              "meaning": "chilli (-ga on the last word covers it)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1288,8 +1290,8 @@
           "parts": [
             {
               "text": "soola",
-              "meaning": "salt",
-              "label": ["part"]
+              "meaning": "salt (-ga on the last word covers it)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1626,7 +1628,8 @@
           "parts": [
             {
               "text": "oliiviõli",
-              "meaning": "olive oil"
+              "meaning": "olive oil (-ga on the last word covers it)",
+              "label": ["gen"]
             }
           ]
         },

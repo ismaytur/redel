@@ -53,7 +53,7 @@
             },
             {
               "text": "e",
-              "meaning": "(object, plural)",
+              "meaning": "(some, plural)",
               "label": ["pl", "part"]
             }
           ]
@@ -73,7 +73,8 @@
           "parts": [
             {
               "text": "Kaubamaja",
-              "meaning": "department store"
+              "meaning": "department store's",
+              "label": ["gen"]
             }
           ]
         },
@@ -368,7 +369,8 @@
           "parts": [
             {
               "text": "kaubamaja",
-              "meaning": "department store"
+              "meaning": "department store's",
+              "label": ["gen"]
             }
           ]
         },
@@ -383,7 +385,7 @@
           ]
         }
       ],
-      "patterns": ["olema"],
+      "patterns": ["olema", "postpositions"],
       "audio": "26cdb0e4378d2adb.mp3"
     },
     {
@@ -569,8 +571,8 @@
           "parts": [
             {
               "text": "värvi",
-              "meaning": "paint (whole object)",
-              "label": ["gen"]
+              "meaning": "paint (some)",
+              "label": ["part"]
             }
           ]
         },
@@ -596,7 +598,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "case-where", "past", "total-object"],
+      "patterns": ["conj-basic", "case-where", "part-object", "past", "total-object"],
       "audio": "4f164c0228d96c58.mp3"
     },
     {
@@ -655,9 +657,8 @@
           "parts": [
             {
               "text": "linna",
-              "meaning": "town",
-              "label": ["ill"],
-              "note": "short form of into"
+              "meaning": "town's",
+              "label": ["gen"]
             }
           ]
         },
@@ -672,7 +673,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "short-illative"],
+      "patterns": ["conj-basic", "present", "postpositions"],
       "audio": "a6efa4e317dacf34.mp3"
     },
     {
@@ -829,7 +830,8 @@
           "parts": [
             {
               "text": "kaubamaja",
-              "meaning": "department store"
+              "meaning": "department store's",
+              "label": ["gen"]
             }
           ]
         },
@@ -1490,7 +1492,7 @@
     },
     {
       "id": "u05-l15-s22",
-      "et": "Mulle meeldib mood ja ilusad riided.",
+      "et": "Mulle meeldivad mood ja ilusad riided.",
       "en": "I like fashion and beautiful clothes.",
       "words": [
         {
@@ -1509,7 +1511,7 @@
           ]
         },
         {
-          "text": "meeldib",
+          "text": "meeldivad",
           "base": "meeldima",
           "parts": [
             {
@@ -1517,9 +1519,9 @@
               "meaning": "please (be liked)"
             },
             {
-              "text": "b",
-              "meaning": "he, she, it",
-              "label": ["3sg"]
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
             }
           ]
         },
@@ -1575,12 +1577,12 @@
         }
       ],
       "patterns": ["conj-basic", "present", "case-motion", "plural", "meeldima"],
-      "audio": "ee53e8847f373054.mp3"
+      "audio": "56462ab694da20d1.mp3"
     },
     {
       "id": "u05-l15-s23",
-      "et": "Mis on praegu moes? Täpiline ja triibuline.",
-      "en": "What's in fashion now? Polka dots and stripes.",
+      "et": "Mis on praegu moes? Täpiline kleit ja triibuline särk.",
+      "en": "What's in fashion now? A polka-dot dress and a striped shirt.",
       "words": [
         {
           "text": "Mis",
@@ -1640,6 +1642,16 @@
           ]
         },
         {
+          "text": "kleit",
+          "base": "kleit",
+          "parts": [
+            {
+              "text": "kleit",
+              "meaning": "dress"
+            }
+          ]
+        },
+        {
           "text": "ja",
           "base": "ja",
           "parts": [
@@ -1658,15 +1670,25 @@
               "meaning": "striped"
             }
           ]
+        },
+        {
+          "text": "särk",
+          "base": "särk",
+          "parts": [
+            {
+              "text": "särk",
+              "meaning": "shirt"
+            }
+          ]
         }
       ],
       "patterns": ["olema", "conj-basic", "case-where"],
-      "audio": "886eab020dff24af.mp3"
+      "audio": "3883a2bf9287d618.mp3"
     },
     {
       "id": "u05-l15-s24",
-      "et": "Ruuduline on jälle moes.",
-      "en": "Checks are in fashion again.",
+      "et": "Ruuduline mantel on jälle moes.",
+      "en": "Checked coats are in fashion again.",
       "words": [
         {
           "text": "Ruuduline",
@@ -1675,6 +1697,16 @@
             {
               "text": "Ruuduline",
               "meaning": "checked"
+            }
+          ]
+        },
+        {
+          "text": "mantel",
+          "base": "mantel",
+          "parts": [
+            {
+              "text": "mantel",
+              "meaning": "coat"
             }
           ]
         },
@@ -1717,7 +1749,7 @@
         }
       ],
       "patterns": ["olema", "case-where"],
-      "audio": "cec82dcbab39a95e.mp3"
+      "audio": "943574fd863b9f92.mp3"
     },
     {
       "id": "u05-l15-s25",

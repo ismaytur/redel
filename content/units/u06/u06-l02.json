@@ -982,8 +982,7 @@
             {
               "text": "söö",
               "meaning": "eat",
-              "label": ["imp", "2sg"],
-              "note": "you: do it"
+              "label": ["neg"]
             }
           ]
         },
@@ -999,7 +998,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "part-neg", "imperative"],
+      "patterns": ["pronouns", "olema", "neg-verb", "part-neg"],
       "audio": "78d55ead0894db77.mp3"
     },
     {
@@ -1996,7 +1995,8 @@
           "parts": [
             {
               "text": "Eesti",
-              "meaning": "Estonia"
+              "meaning": "Estonian",
+              "label": ["gen"]
             }
           ]
         },

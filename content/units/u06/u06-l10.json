@@ -267,7 +267,8 @@
           "parts": [
             {
               "text": "kodu",
-              "meaning": "home"
+              "meaning": "home's",
+              "label": ["gen"]
             }
           ]
         },
@@ -282,7 +283,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "genitive-pron"],
+      "patterns": ["olema", "genitive-pron", "postpositions"],
       "audio": "b5a2ecc262384529.mp3"
     },
     {
@@ -561,8 +562,9 @@
           "parts": [
             {
               "text": "Kooki",
-              "meaning": "cake",
-              "label": ["part"]
+              "meaning": "into the cake",
+              "label": ["ill"],
+              "note": "short form of into"
             }
           ]
         },
@@ -614,7 +616,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "part-object"],
+      "patterns": ["conj-basic", "present", "part-object", "short-illative"],
       "audio": "53a4ea3bc9c09533.mp3"
     },
     {
@@ -729,13 +731,13 @@
           "parts": [
             {
               "text": "tordi",
-              "meaning": "cake",
+              "meaning": "cake, gateau (whole object)",
               "label": ["gen"]
             }
           ]
         }
       ],
-      "patterns": ["present", "case-motion", "ks-for"],
+      "patterns": ["present", "case-motion", "total-object", "ks-for"],
       "audio": "0777308f5cd6e0da.mp3"
     },
     {
@@ -867,7 +869,8 @@
           "parts": [
             {
               "text": "vanaema",
-              "meaning": "grandmother"
+              "meaning": "grandmother's",
+              "label": ["gen"]
             }
           ]
         },
@@ -917,8 +920,7 @@
             {
               "text": "pane",
               "meaning": "put",
-              "label": ["imp", "2sg"],
-              "note": "you: do it"
+              "label": ["neg"]
             }
           ]
         },
@@ -950,7 +952,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "part-neg", "short-illative", "plural", "part-plural", "imperative"],
+      "patterns": ["pronouns", "neg-verb", "part-neg", "short-illative", "plural", "part-plural"],
       "audio": "1c68398b40a58edd.mp3"
     },
     {
@@ -1291,13 +1293,13 @@
           "parts": [
             {
               "text": "kringli",
-              "meaning": "kringle (sweet bread)",
+              "meaning": "kringle (whole object)",
               "label": ["gen"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "ks-for"],
+      "patterns": ["pronouns", "present", "total-object", "ks-for"],
       "audio": "6f0a9f3c2c1f8006.mp3"
     },
     {
@@ -1333,8 +1335,8 @@
           "parts": [
             {
               "text": "kaneeli",
-              "meaning": "cinnamon",
-              "label": ["part"]
+              "meaning": "cinnamon (-ga on the last word covers it)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1369,7 +1371,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "part-object", "ga", "plural-cases"],
+      "patterns": ["olema", "conj-basic", "ga", "plural-cases"],
       "audio": "bd1d87a9072fca39.mp3"
     },
     {
@@ -1556,8 +1558,7 @@
           "parts": [
             {
               "text": "jahu",
-              "meaning": "flour",
-              "label": ["part"]
+              "meaning": "flour"
             }
           ]
         },
@@ -1577,7 +1578,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "case-where", "part-object"],
+      "patterns": ["olema", "conj-basic", "case-where"],
       "audio": "e28bd9c7099773de.mp3"
     },
     {
@@ -1590,13 +1591,10 @@
           "base": "ostma",
           "parts": [
             {
-              "text": "Ost",
-              "meaning": "buy"
-            },
-            {
-              "text": "a",
-              "meaning": "to",
-              "label": ["da"]
+              "text": "Osta",
+              "meaning": "buy",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
             }
           ]
         },
@@ -1648,7 +1646,7 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "case-motion", "part-object", "da-inf"],
+      "patterns": ["conj-basic", "case-motion", "part-object", "imperative"],
       "audio": "e550796a7ee620ed.mp3"
     }
   ]

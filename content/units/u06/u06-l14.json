@@ -1430,7 +1430,8 @@
           "parts": [
             {
               "text": "kilo",
-              "meaning": "kilo"
+              "meaning": "kilo (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1475,7 +1476,15 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "present", "plural", "part-plural", "part-amount"],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "plural",
+        "part-plural",
+        "part-amount",
+        "total-object"
+      ],
       "audio": "dffccd7ec2e2105c.mp3"
     },
     {

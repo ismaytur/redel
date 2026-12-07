@@ -653,7 +653,8 @@
           "parts": [
             {
               "text": "käevõru",
-              "meaning": "bracelet"
+              "meaning": "bracelet (object)",
+              "label": ["part"]
             }
           ]
         }
@@ -1831,7 +1832,7 @@
     },
     {
       "id": "u05-l11-s24",
-      "et": "Beež mantel ja lilla vihmavari sobivad hästi.",
+      "et": "Beež mantel ja lilla vihmavari sobivad hästi kokku.",
       "en": "A beige coat and a purple umbrella go well together.",
       "words": [
         {
@@ -1908,10 +1909,21 @@
               "meaning": "well"
             }
           ]
+        },
+        {
+          "text": "kokku",
+          "base": "kokku",
+          "parts": [
+            {
+              "text": "kokku",
+              "meaning": "together"
+            }
+          ],
+          "note": "kokku sobima = to go well together"
         }
       ],
       "patterns": ["conj-basic", "present"],
-      "audio": "48655b22f94e57a1.mp3"
+      "audio": "f2b63bab1a0b4ce6.mp3"
     },
     {
       "id": "u05-l11-s25",

@@ -396,7 +396,7 @@
           "parts": [
             {
               "text": "kala",
-              "meaning": "fish",
+              "meaning": "fish (some)",
               "label": ["part"]
             }
           ]
@@ -557,8 +557,7 @@
           "parts": [
             {
               "text": "Kana",
-              "meaning": "chicken",
-              "label": ["part"]
+              "meaning": "chicken"
             }
           ]
         },
@@ -578,7 +577,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "part-object", "ga"],
+      "patterns": ["olema", "ga"],
       "audio": "fcbe6f6743c1134e.mp3"
     },
     {
@@ -1418,12 +1417,13 @@
           "parts": [
             {
               "text": "jootraha",
-              "meaning": "tip (money)"
+              "meaning": "tip (money)",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "case-motion"],
+      "patterns": ["pronouns", "present", "case-motion", "part-object"],
       "audio": "e3153a17b0658d32.mp3"
     },
     {
@@ -1457,7 +1457,8 @@
           "parts": [
             {
               "text": "jootraha",
-              "meaning": "tip (money)"
+              "meaning": "tip (money)",
+              "label": ["part"]
             }
           ]
         },
@@ -1477,7 +1478,7 @@
           ]
         }
       ],
-      "patterns": ["questions", "da-inf"],
+      "patterns": ["questions", "da-inf", "part-amount"],
       "audio": "b155373bbe9a69e2.mp3"
     },
     {
