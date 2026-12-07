@@ -39,8 +39,8 @@ in order:
 ## Grammar at a glance
 
 `#/grammar`, linked from the Patterns list and from Help ("The method"). Every pattern in teaching
-order, unit by unit: each unit's heading ("Unit 1 · Mina ja minu pere · me and my family"), then
-its patterns, each a link with its title (and "recognise only" for R) and its one-line rule. It
+order, unit by unit: each unit's heading ("Unit 1 · Mina ja minu pere", its English title under
+it), then its patterns, each a link with its title (and "recognise only" for R) and its one-line rule. It
 needs no unit loaded: the patterns and the unit titles are in the content index (`units`, from
 each `unit.json`). The grouping is `glanceUnits` (`glance.ts`): by the unit of the ladder that
 introduces a pattern, in the order of `summarisePatterns`. Patterns stays lit in the navigation.

@@ -27,8 +27,8 @@ export function GrammarScreen({ patterns, units }: GrammarScreenProps) {
         <section key={unit.unit} aria-labelledby={`glance-u${String(unit.unit)}`}>
           <h2 id={`glance-u${String(unit.unit)}`}>
             Unit {unit.unit} · <span lang="et">{unit.title}</span>
-            {unit.english && <span class="plink-count"> · {unit.english}</span>}
           </h2>
+          {unit.english && <p class="glance-english">{unit.english}</p>}
           <ol class="plist">
             {unit.patterns.map((pattern) => (
               <li key={pattern.id}>

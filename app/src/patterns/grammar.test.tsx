@@ -140,10 +140,8 @@ describe("Grammar at a glance", () => {
     open("#/grammar");
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Grammar at a glance");
     const units = screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent);
-    expect(units).toEqual([
-      "Unit 1 · Mina ja minu pere · me and my family",
-      "Unit 2 · Kodu ja kodukoht · home and hometown",
-    ]);
+    expect(units).toEqual(["Unit 1 · Mina ja minu pere", "Unit 2 · Kodu ja kodukoht"]);
+    expect(screen.getByText("me and my family").tagName).toBe("P");
     const links = screen.getAllByRole("link").filter((a) => a.classList.contains("plink"));
     expect(links.map((a) => a.getAttribute("href"))).toEqual([
       "#/patterns/case-where",

@@ -88,12 +88,17 @@ export function Details({ blocks, curriculum, player }: DetailsProps) {
           );
         }
         return (
-          <ul key={index} class="slist examples" aria-label="Examples from the course">
-            {block.examples.map((id) => {
-              const sentence = curriculum.sentences.get(id);
-              return sentence ? <SentenceRow key={id} sentence={sentence} player={player} /> : null;
-            })}
-          </ul>
+          <Fragment key={index}>
+            <h3 class="examples-title">Examples</h3>
+            <ul class="slist examples" aria-label="Examples from the course">
+              {block.examples.map((id) => {
+                const sentence = curriculum.sentences.get(id);
+                return sentence ? (
+                  <SentenceRow key={id} sentence={sentence} player={player} />
+                ) : null;
+              })}
+            </ul>
+          </Fragment>
         );
       })}
     </div>
