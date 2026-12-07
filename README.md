@@ -3,6 +3,24 @@
 A personal web app for learning Estonian from zero to the state B1 exam, through sentence ladders
 with every word shown in its parts, spaced repetition and audio.
 
+## Daily use
+
+1. **Install once.** On the iPhone, open <https://redelapp.pages.dev> in Safari, tap Share, then
+   **Add to Home Screen**, and use Redel from there. It downloads the whole course and works
+   offline. At a desk, just open the address.
+2. **Study each day.** Open **Learn** and press **Start**: reviews first, then the day's new
+   sentences (10 to start). Grade each card honestly; **Undo** takes back a wrong tap. Left in the
+   middle? **Continue** picks up where you were. When it says _Come back tomorrow_, you're done
+   (**Learn 5 more** if you want).
+3. **Back up every couple of weeks.** Settings → Backup → **Export** saves a file; keep it in
+   iCloud Drive. Redel reminds you after 14 days. Progress lives only in the browser, so this file
+   is the only copy.
+4. **Moving between devices.** Export on one, **Import** on the other (it merges; nothing is lost).
+   The Home Screen app and Safari keep separate progress, so do the same between them.
+5. **Updates.** After a change: `./redel deploy`. The app picks it up the next time it is opened.
+
+How learning works (ladders, parts, grades, how sentences come back) is in the app's **Help**.
+
 - What it is and isn't: `docs/product.md`
 - The exam: `docs/exam.md`
 - The content format and its check: `docs/content.md`
