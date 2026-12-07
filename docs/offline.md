@@ -22,9 +22,11 @@ test fails when they differ.
 
 ## Content a unit at a time
 
-The build makes a small index (the sentences' order and the patterns) and one chunk per unit
-(`app/plugins/content.ts`). Today's screen needs only the index; Start loads the day's units;
-Patterns and Progress load all of them.
+The build makes a small index (the sentences' order, the patterns, and the unit and ladder
+titles) and one chunk per unit: its ladders and each sentence's new words, worked out once over
+the whole course (`app/plugins/content.ts`). Today's screen, its story offer included, needs only
+the index; Start loads the day's units; a story loads its unit; Patterns and Progress load all of
+them.
 
 ## The files of a build
 
@@ -58,13 +60,14 @@ build: `./redel dev` and the tests have none.
 when the connection returns, and the worker fetches what it lacks, four files at once, a hundred a
 request, until none is left. What is stored is the record of how far it got, so closing the app or
 losing the connection only pauses it. Today shows a quiet line with the count meanwhile ("paused"
-when nothing arrived, "Not enough space" when the device cannot store more), and nothing once all
-is there. It goes on during a session and on other screens. It never holds up study.
+when nothing arrived, "Not enough space" when the device cannot store more); once all is there it
+says "The whole course is saved for offline use" one time (`redel.offline-saved`). The
+download goes on during a session and on other screens. It never holds up study.
 
 **Updates apply by themselves.** The app looks for a new build when it opens and each time it comes
 back to the screen. A new one installs beside the running one (copying the unchanged `assets/*`
-from the old cache), and the app switches to it and reloads as soon as no session or summary is on
-screen. While one is installing, Start says "Updating…", for at most 10 seconds
+from the old cache), and the app switches to it and reloads as soon as no session, summary or
+story page is on screen. While one is installing, Start says "Updating…", for at most 10 seconds
 (`UPDATE_WAIT_MS`); a learner who starts after that studies on the old version, and the switch
 waits for the session to end. On switching, the old version's files and the audio no sentence uses
 are removed, and only the new audio downloads.

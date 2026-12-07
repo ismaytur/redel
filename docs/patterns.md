@@ -6,11 +6,17 @@ stored progress (`docs/progress.md`) and writes nothing.
 
 ## The list
 
-`#/patterns`. Patterns in curriculum order (by the ladder that introduces them; within a ladder, the
-order of `patterns.json`), each a 44px link showing "*n* of *m* sentences learned". A sentence
-counts under every pattern it is tagged with (`patterns` in the ladder file). **Learned** means
-the sentence has reached Listen (`LISTEN_FROM_BOX`, `srs/rules.ts`): answered well on more than one
-day. `learned.ts` (`isLearned`, `summarisePatterns`) holds this.
+`#/patterns`, in two groups, each in curriculum order (by the ladder that introduces the pattern;
+within a ladder, the order of `patterns.json`):
+
+- **Met**: patterns with at least one started sentence (as counted on Progress), each a 44px link
+  showing "*n* of *m* sentences learned".
+- **Not yet**: the rest as quiet links, titles only, under the unit that introduces them.
+
+A sentence counts under every pattern it is tagged with (`patterns` in the ladder file).
+**Learned** means the sentence has reached Listen (`LISTEN_FROM_BOX`, `srs/rules.ts`): answered
+well on more than one day. `learned.ts` (`isLearned`, `summarisePatterns`, `notYetByUnit`) holds
+this.
 
 ## A pattern's page
 
@@ -58,4 +64,4 @@ total), each a `SentenceRow`.
 ## Navigation
 
 `screens.ts` reads `#/patterns/<id>` with `patternIdFromHash`; `App` keeps the hash and scrolls to
-the top when it changes. The card's "New pattern" note already links to `#/patterns/<id>`.
+the top when it changes. The card's pattern note already links to `#/patterns/<id>`.

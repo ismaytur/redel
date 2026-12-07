@@ -2,12 +2,13 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/pre
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { App } from "../App";
 import type { AudioPlayer } from "../card/audio";
+import { buildCurriculum } from "../content/load";
 import { recordAnswer } from "../progress/record";
 import { emptyProgress } from "../progress/schema";
 import { saveProgress } from "../progress/store";
 import { appStorage } from "../testing";
 import { patternsCurriculum } from "./fixture";
-import { isLearned, summarisePatterns } from "./learned";
+import { isLearned, notYetByUnit, summarisePatterns } from "./learned";
 
 const now = new Date(2027, 2, 1, 9, 0);
 
@@ -45,14 +46,50 @@ describe("learned sentences", () => {
 });
 
 describe("Patterns list", () => {
-  it("shows each pattern in curriculum order with how many of its sentences are learned", () => {
+  it("shows the met patterns with how many of their sentences are learned, the rest under Not yet", () => {
     const storage = appStorage();
     saveProgress(storage, learn("u01-l01-s01", 2), now);
     open("#/patterns", storage);
-    const links = screen.getAllByRole("link").filter((a) => a.classList.contains("plink"));
-    expect(links.map((a) => a.textContent)).toEqual([
+    const met = within(screen.getByRole("region", { name: "Met" }));
+    expect(met.getAllByRole("link").map((a) => a.textContent)).toEqual([
       "To be1 of 3 sentences learned",
-      "In, at0 of 2 sentences learned",
+    ]);
+    const rest = within(screen.getByRole("region", { name: "Not yet" }));
+    expect(rest.getByRole("heading", { level: 3 }).textContent).toBe("Unit 1");
+    expect(rest.getByRole("link").textContent).toBe("In, at");
+  });
+
+  it("a started sentence is enough to meet its pattern, learned or not", () => {
+    const summary = summarisePatterns(patternsCurriculum, learn("u01-l02-s01", 1));
+    expect(summary.map((s) => [s.pattern.id, s.met])).toEqual([
+      ["olema", false],
+      ["case-where", true],
+    ]);
+  });
+
+  it("groups the patterns not met by the unit that introduces them, in order", () => {
+    const entry = (id: string, ladder: string) => ({
+      id,
+      title: id,
+      explanation: "x",
+      kind: "P",
+      ladder,
+    });
+    const course = buildCurriculum(
+      {
+        patterns: [
+          entry("c", "u02-l01"),
+          entry("a", "u01-l01"),
+          entry("d", "u02-l02"),
+          entry("b", "u01-l02"),
+        ],
+      },
+      [],
+    );
+    const groups = notYetByUnit(summarisePatterns(course, emptyProgress()), course);
+    expect(groups.map((g) => [g.unit, g.patterns.map((p) => p.id)])).toEqual([
+      [1, ["a", "b"]],
+      [2, ["c", "d"]],
     ]);
   });
 

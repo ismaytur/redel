@@ -18,7 +18,16 @@ import { useUpdate } from "./pwa/useUpdate";
 import type { DownloadWatch, InstallOffer, UpdateWatch } from "./pwa/offers";
 import { PatternsScreen } from "./patterns/PatternsScreen";
 import { ProgressScreen } from "./progress-view/ProgressScreen";
-import { SCREENS, patternIdFromHash, screenFromHash, type ScreenId } from "./screens";
+import { UnitScreen } from "./progress-view/UnitScreen";
+import {
+  SCREENS,
+  patternIdFromHash,
+  progressUnitFromHash,
+  screenFromHash,
+  storyIdFromHash,
+  type ScreenId,
+} from "./screens";
+import { StoryScreen } from "./story/StoryScreen";
 import { SettingsScreen } from "./settings/SettingsScreen";
 import { TodayScreen } from "./today/TodayScreen";
 import { useProgress, type Clock } from "./useProgress";
@@ -37,6 +46,7 @@ export interface AppProps {
 }
 
 const systemClock: Clock = () => new Date();
+const BACK_TO_TODAY = { href: "#/today", label: "Today" };
 
 export function App({
   storage = localStorage,
@@ -49,8 +59,13 @@ export function App({
 }: AppProps) {
   const [hash, setHash] = useState(location.hash);
   const screen: ScreenId = screenFromHash(hash);
+  // A story goes back to the page it was opened from: Today or a unit on Progress.
+  const [fromHash, setFromHash] = useState(() => (screen === "story" ? "" : location.hash));
+  const from = screenFromHash(fromHash);
+  const unit = progressUnitFromHash(hash);
   useEffect(() => {
     const onHash = () => {
+      if (screenFromHash(location.hash) !== "story") setFromHash(location.hash);
       setHash(location.hash);
       scrollTo(0, 0);
     };
@@ -63,7 +78,8 @@ export function App({
   const loaded = useContent(source);
   const handle = useProgress(storage, clock);
   const [inSession, setInSession] = useState(false);
-  const updating = useUpdate(update, inSession);
+  // A story being read holds a new version back, as a session does.
+  const updating = useUpdate(update, inSession || screen === "story");
   const downloaded = useDownload(download);
   const [device] = useState(() => deviceId(storage, () => crypto.randomUUID()));
   // Shown once on a device, over whatever screen opened; Help opens it again.
@@ -114,10 +130,20 @@ export function App({
                   clock={clock}
                   save={save}
                 />
-                <OfflineStatus download={downloaded} />
+                <OfflineStatus download={downloaded} storage={storage} />
                 <InstallHint offer={install} storage={storage} />
               </>
             }
+          />
+        )}
+        {screen === "story" && (
+          <StoryScreen
+            ladderId={storyIdFromHash(hash) ?? ""}
+            curriculum={loaded.curriculum}
+            need={loaded.need}
+            loadFailed={loaded.failed}
+            speed={handle.progress.settings.audioSpeed.value}
+            back={from === "progress" ? { href: fromHash, label: "Progress" } : BACK_TO_TODAY}
           />
         )}
         {screen === "settings" && (
@@ -142,11 +168,15 @@ export function App({
         )}
         {screen === "progress" && (
           <AllContent title="Progress" source={source} handle={loaded}>
-            <ProgressScreen
-              progress={handle.progress}
-              curriculum={loaded.curriculum}
-              clock={clock}
-            />
+            {unit === undefined ? (
+              <ProgressScreen
+                progress={handle.progress}
+                curriculum={loaded.curriculum}
+                clock={clock}
+              />
+            ) : (
+              <UnitScreen unit={unit} progress={handle.progress} curriculum={loaded.curriculum} />
+            )}
           </AllContent>
         )}
         {screen === "patterns" && (
@@ -165,7 +195,9 @@ export function App({
             key={s.id}
             href={`#/${s.id}`}
             aria-current={
-              s.id === screen || (s.id === "today" && (screen === "settings" || screen === "help"))
+              s.id === screen ||
+              (s.id === "today" && (screen === "settings" || screen === "help")) ||
+              (s.id === from && screen === "story")
                 ? "page"
                 : undefined
             }

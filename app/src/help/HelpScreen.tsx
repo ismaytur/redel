@@ -1,6 +1,7 @@
 import type { ComponentChildren } from "preact";
 import { useEffect } from "preact/hooks";
 import { LadderPicture, ModesPicture } from "./pictures";
+import { RECALL_MAX_WORDS } from "../srs/rules";
 import "./help.css";
 
 export interface HelpSection {
@@ -51,8 +52,9 @@ export const HELP_SECTIONS: readonly HelpSection[] = [
             the text.
           </li>
           <li>
-            <strong>Recall</strong>: see the English, then say or type the Estonian. A sentence with
-            a pattern you only need to recognise stays in Listen.
+            <strong>Recall</strong>: see the English, then say or type the Estonian. A sentence of
+            more than {RECALL_MAX_WORDS} words, or with a pattern you only need to recognise, stays
+            in Listen.
           </li>
         </ul>
       </>
@@ -87,8 +89,9 @@ export const HELP_SECTIONS: readonly HelpSection[] = [
           <dd>Good: you said or wrote it right.</dd>
         </dl>
         <p>
-          Again brings the sentence back three cards later, in Read. Good moves it on; Easy moves it
-          further. Each button shows when the sentence would come back.
+          Again brings the sentence back three cards later, in Read (in Listen after a missed
+          Recall). Good moves it on; Easy moves it further. Each button shows when the sentence
+          would come back.
         </p>
       </>
     ),

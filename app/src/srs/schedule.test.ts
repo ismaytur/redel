@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { addDays, localDate } from "./days";
 import { INTERVAL_DAYS, LISTEN_FROM_BOX, MAX_BOX, RECALL_FROM_BOX } from "./rules";
-import { grade, isDue, modeFor, type Schedule } from "./schedule";
+import { grade, isFirstDay, isDue, modeFor, type Schedule } from "./schedule";
 
 // Local-time constructor: the tests hold in any time zone.
 const morning = new Date(2027, 2, 1, 9, 0);
@@ -29,6 +29,15 @@ describe("days", () => {
 });
 
 describe("grading", () => {
+  it("a sentence's first day is the day it was first answered, however often", () => {
+    const first = grade(undefined, "again", morning);
+    const later = grade(first, "good", morning);
+    expect(isFirstDay(undefined, today)).toBe(true);
+    expect(isFirstDay(later, today)).toBe(true);
+    expect(isFirstDay(grade(later, "good", morning), addDays(today, 1))).toBe(false);
+    expect(isFirstDay(inBox(0), today)).toBe(false);
+  });
+
   it("intervals grow with the box, and box 0 is due the same day", () => {
     expect(INTERVAL_DAYS[0]).toBe(0);
     for (let b = 1; b <= MAX_BOX; b++) {
@@ -74,6 +83,19 @@ describe("grading", () => {
     expect(grade(inBox(0, 2), "again", morning).lapses).toBe(2);
     expect(grade(undefined, "again", morning).lapses).toBe(0);
     expect(grade(inBox(3, 2), "good", morning).lapses).toBe(2);
+  });
+
+  it("Again on a Recall card puts the sentence in the Listen box, due today, with a lapse", () => {
+    expect(grade(inBox(6, 1), "again", morning, "recall")).toMatchObject({
+      box: LISTEN_FROM_BOX,
+      due: today,
+      lapses: 2,
+    });
+  });
+
+  it("Again on a Read or Listen card sends the sentence to box 0", () => {
+    expect(grade(inBox(1), "again", morning, "read").box).toBe(0);
+    expect(grade(inBox(6), "again", morning, "listen")).toMatchObject({ box: 0, lapses: 1 });
   });
 
   it("a review records the instant it happened", () => {

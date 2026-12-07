@@ -3,7 +3,12 @@ import { buildCurriculum } from "../content/load";
 import { flagSentence, recordAnswer, recordTime } from "../progress/record";
 import { emptyProgress, type Progress } from "../progress/schema";
 import { grade } from "../srs/schedule";
+import { fixtureCurriculum, ladderCurriculum } from "../testing";
 import {
+  currentLadder,
+  finish,
+  ladderProgress,
+  wordsMet,
   flaggedSentences,
   isLearned,
   isStrong,
@@ -84,8 +89,8 @@ describe("sentences learned per unit", () => {
     let p = atBox(emptyProgress(), "u01-l01-s01", 2);
     p = atBox(p, "u01-l01-s02", 1);
     expect(unitProgress(p, curriculum)).toEqual([
-      { unit: 1, learned: 1, total: 2 },
-      { unit: 2, learned: 0, total: 1 },
+      { unit: 1, title: undefined, learned: 1, total: 2 },
+      { unit: 2, title: undefined, learned: 0, total: 1 },
     ]);
   });
 });
@@ -114,6 +119,86 @@ describe("words known", () => {
     let p = atBox(emptyProgress(), "u01-l01-s01", 5);
     p = atBox(p, "u02-l01-s01", 4);
     expect(wordsKnown(p, curriculum)).toBe(2);
+  });
+});
+
+describe("words met", () => {
+  it("counts distinct bases of every started sentence, leaving out proper names", () => {
+    const p = atBox(atBox(emptyProgress(), "u01-l01-s01", 0), "u01-l01-s02", 1);
+    expect(wordsMet(p, curriculum)).toBe(2);
+    expect(wordsMet(emptyProgress(), curriculum)).toBe(0);
+  });
+});
+
+describe("current ladder", () => {
+  const started = (...ids: string[]) => ids.reduce((p, id) => atBox(p, id, 1), emptyProgress());
+
+  it("is the ladder of the first sentence not started, counted within its unit", () => {
+    const course = ladderCurriculum();
+    expect(currentLadder(emptyProgress(), course)).toEqual({ unit: 1, ladder: 1, ladders: 2 });
+    const two = started("u01-l01-s01", "u01-l01-s02");
+    expect(currentLadder(two, course)).toEqual({ unit: 1, ladder: 1, ladders: 2 });
+    expect(currentLadder(atBox(two, "u01-l01-s03", 1), course)).toEqual({
+      unit: 1,
+      ladder: 2,
+      ladders: 2,
+    });
+  });
+
+  it("moves to the next unit, and is none once every sentence is started", () => {
+    const first = started("u01-l01-s01", "u01-l01-s02");
+    expect(currentLadder(first, curriculum)).toEqual({ unit: 2, ladder: 1, ladders: 1 });
+    expect(currentLadder(atBox(first, "u02-l01-s01", 1), curriculum)).toBeUndefined();
+  });
+});
+
+describe("ladders of a unit", () => {
+  it("gives each ladder its title, kind, and how many are met and learned", () => {
+    const p = atBox(atBox(emptyProgress(), "u01-l02-s01", 2), "u01-l02-s02", 0);
+    expect(ladderProgress(p, ladderCurriculum(), 1)).toMatchObject([
+      { number: 1, title: "Tervitused", story: false, met: 0, learned: 0, total: 3 },
+      { number: 2, title: "Hommik", story: true, met: 2, learned: 1, total: 3 },
+    ]);
+  });
+});
+
+describe("finish date", () => {
+  const course = fixtureCurriculum(7);
+  const perDay = (value: number): Progress => ({
+    ...emptyProgress(),
+    settings: {
+      ...emptyProgress().settings,
+      newPerDay: { value, at: "2027-03-01T00:00:00.000Z" },
+    },
+  });
+
+  it("is the day the last sentence is started at the learner's limit, counting today", () => {
+    expect(finish(perDay(3), course, "2027-03-10")).toEqual({
+      unit: 1,
+      newPerDay: 3,
+      remaining: 7,
+      date: "2027-03-12",
+    });
+    expect(finish(perDay(7), course, "2027-03-10")?.date).toBe("2027-03-10");
+  });
+
+  it("counts only what is left, and what today's limit has left", () => {
+    let p = perDay(3);
+    for (const id of ["u01-l01-s01", "u01-l01-s02", "u01-l01-s03"])
+      p = recordAnswer(p, id, "good", day(10), "d");
+    // Today's three are used up: four left take tomorrow and the day after.
+    expect(finish(p, course, "2027-03-10")).toMatchObject({ remaining: 4, date: "2027-03-12" });
+    // The next day three of them fit at once.
+    expect(finish(p, course, "2027-03-11")?.date).toBe("2027-03-12");
+  });
+
+  it("has no date at 0 a day or with nothing left", () => {
+    expect(finish(perDay(0), course, "2027-03-10")).toMatchObject({ date: undefined });
+    const done = atBox(emptyProgress(), "u01-l01-s01", 1);
+    expect(finish(done, fixtureCurriculum(1), "2027-03-10")).toMatchObject({
+      remaining: 0,
+      date: undefined,
+    });
   });
 });
 
@@ -155,7 +240,7 @@ describe("flagged sentences", () => {
 describe("progressStats", () => {
   it("is empty for a new learner, and the streak counts from the injected day", () => {
     const stats = progressStats(emptyProgress(), curriculum, "2027-03-10");
-    expect(stats).toMatchObject({ words: 0, streak: 0, flagged: [] });
+    expect(stats).toMatchObject({ words: { met: 0, known: 0 }, streak: 0, flagged: [] });
     expect(stats.weeks).toHaveLength(8);
     const p = recordAnswer(emptyProgress(), "u01-l01-s01", "good", day(10), "d");
     expect(progressStats(p, curriculum, "2027-03-10").streak).toBe(1);

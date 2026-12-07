@@ -81,7 +81,7 @@ export function SettingsScreen(props: SettingsScreenProps) {
             {speed === 1 ? "Normal" : "Slow (0.75×)"}
           </label>
         ))}
-        <p class="field-help">The speed sound plays at by itself. Replay is always normal.</p>
+        <p class="field-help">Speed of the sound that plays by itself. Replay is always normal.</p>
       </fieldset>
 
       <BackupSection

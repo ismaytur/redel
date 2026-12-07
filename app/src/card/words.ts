@@ -28,3 +28,23 @@ export function splitSentence(et: string, words: Sentence["words"]): Piece[] {
   if (from < et.length) pieces.push({ kind: "gap", text: et.slice(from) });
   return pieces;
 }
+
+/** A word with the punctuation right after it (`kohvi` + `.`), or the space between. */
+export type Token = { kind: "gap"; text: string } | { kind: "word"; index: number; after: string };
+
+/** Joins each word to the punctuation that follows it, so a line never starts with a comma. */
+export function wordsWithPunctuation(pieces: readonly Piece[]): Token[] {
+  const tokens: Token[] = [];
+  for (const piece of pieces) {
+    const last = tokens.at(-1);
+    if (piece.kind === "word") {
+      tokens.push({ kind: "word", index: piece.index, after: "" });
+      continue;
+    }
+    const stuck = /^\S*/.exec(piece.text)?.[0] ?? "";
+    if (last?.kind === "word" && stuck !== "") last.after = stuck;
+    const rest = last?.kind === "word" ? piece.text.slice(stuck.length) : piece.text;
+    if (rest !== "") tokens.push({ kind: "gap", text: rest });
+  }
+  return tokens;
+}

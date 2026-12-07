@@ -16,6 +16,7 @@ export const scheduleSchema = z.object({
   due: localDate,
   lastReviewed: instant,
   lapses: count,
+  introduced: localDate.optional(),
 }) satisfies z.ZodType<Schedule>;
 
 /** One device's counts for one day. Counters only grow, so a merge can keep the larger. */

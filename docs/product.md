@@ -18,7 +18,7 @@ content to B1 ships inside it.
   past tense) has one explanation and the list of every sentence that uses it.
 - **Spaced repetition on sentences.** One schedule per sentence. As a sentence gets stronger, its
   review moves from reading it, to hearing it before seeing it, to producing it from the English;
-  a sentence with a recognise-only pattern stops at hearing.
+  a sentence of more than 7 words, or with a recognise-only pattern, stops at hearing.
 - **Audio for every sentence.** Generated once with the University of Tartu's Estonian speech
   synthesis (TartuNLP), several voices, playable at normal or 0.75x speed.
 
@@ -32,7 +32,10 @@ content to B1 ships inside it.
   missing ä/õ/ö/ü marked).
 - Speak: record yourself saying a sentence, hear yourself, then the voice. Nothing is stored.
 - Patterns: every pattern with its explanation and its sentences; search in Estonian and English.
-- Progress: sentences learned per unit, patterns met, words known, streak.
+- Each card names its unit and ladder and marks what is new in a sentence. Each story ladder,
+  once its sentences are met, can be read and heard as one text (ungraded).
+- Progress: where you are and when the course ends at your pace, sentences learned per unit and
+  ladder, patterns met, words met and known, streak.
 - Flag a sentence that looks wrong; the flags are kept in progress for a later fix.
 
 **Content (to B1)**

@@ -174,6 +174,11 @@ describe("Read", () => {
     );
   });
 
+  it("calls a pattern new only on the sentence's first day", () => {
+    show("read", { firstDay: false });
+    expect(screen.getByRole("link", { name: "Pattern: In, at" })).toBeTruthy();
+  });
+
   it("a sentence without a note shows no note box", () => {
     show("read", { sentence: withoutNote });
     expect(document.querySelector(".notes")).toBeNull();

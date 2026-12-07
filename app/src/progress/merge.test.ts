@@ -19,6 +19,7 @@ const schedule = fc.record({
   due: day,
   lastReviewed: instant,
   lapses: small,
+  introduced: fc.option(fc.constantFrom("2027-03-01", "2027-03-02"), { nil: undefined }),
 });
 const counts = fc.record({ reviews: small, new: small, seconds: small });
 const setting = <T>(value: fc.Arbitrary<T>) => fc.record({ value, at: instant });
