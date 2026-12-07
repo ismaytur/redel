@@ -54,7 +54,7 @@ is given a sentence and a mode, and reports an answer.
   nothing to listen to.
 - **Grade buttons** show the interval each grade would give, read from the scheduler (`grade()`):
   for a new sentence Again today, Good 1 day, Easy 3 days. After a Recall check the likely grade
-  is outlined: Good for an exact match or one that only lacks ä, õ, ö, ü marks (the slip is named; a phone keyboard may not have them), Again otherwise. The learner may choose any.
+  is outlined: Good for an exact match, another right wording, or one that only lacks ä, õ, ö, ü marks (the slip is named; a phone keyboard may not have them), Again otherwise. The learner may choose any.
 - **Flag**: "Flag this sentence" opens a note field; "Send flag" calls `onFlag`. It is always
   available, in every mode and before the answer.
 
@@ -92,8 +92,8 @@ spaces are collapsed. So case, full stops, commas and extra spaces never count. 
 aligned letter by letter with the fewest single-letter edits (a wrong letter is one edit, not a
 gap and an extra; with a doubled letter the edit lands on the later one). The result:
 
-- `status`: `exact`; `diacritics` (the only differences are an ä, õ, ö or ü typed as its plain
-  letter a, o, o, u); or `different`;
+- `status`: `exact`; `also` (another right wording, below); `diacritics` (the only differences
+  are an ä, õ, ö or ü typed as its plain letter a, o, o, u); or `different`;
 - two lines of letters, the answer's (each `ok`, `wrong` or `missing`) and the typed text's (each
   `ok`, `wrong` or `extra`), shown in the card with a style besides colour (wrong underlined,
   missing boxed, extra struck through; a missing or extra space shows as ␣);
@@ -101,6 +101,13 @@ gap and an extra; with a doubled letter the edit lands on the later one). The re
   `Missing ä (a with two dots) in "käin"`, or, when another letter stands there, `Expected õ (o
   with a tilde) in "kõik", you typed ö`. Dots typed where the answer has none are an ordinary
   wrong letter.
+
+**Also correct.** Before saying "Not quite", the typed words are held against the sentence and
+each of its `alt` wordings (`docs/content.md`): the same words, in any order, where a short and a
+long pronoun count as the same (ma/mina, sa/sina, ta/tema, me/meie, te/teie, nad/nemad, mu/minu,
+su/sinu). Then the card says "Also correct.", shows the course's wording instead of the letters,
+and outlines Good. The letters must be right: a dotted letter typed plain is forgiven only against
+the sentence in its own wording.
 
 ## Keys (desktop)
 

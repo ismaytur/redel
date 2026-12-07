@@ -113,7 +113,7 @@ function Card(props: SentenceCardProps) {
     event.preventDefault();
     // Enter on an empty field shows the answer: the way to reveal it after saying it aloud.
     if (typed.trim() === "") reveal();
-    else reveal(compareAnswer(sentence.et, typed));
+    else reveal(compareAnswer(sentence.et, typed, sentence.alt));
   };
 
   const toggleAutoplay = () => {
@@ -314,7 +314,7 @@ function Card(props: SentenceCardProps) {
               {sentence.en}
             </p>
           )}
-          {comparison && <Differences comparison={comparison} />}
+          {comparison && <Differences comparison={comparison} answer={sentence.et} />}
           {sound}
           {word ? <WordParts word={word} /> : <p class="card-hint">Tap a word to see its parts.</p>}
           <Notes sentence={sentence} patterns={props.patterns} href={props.patternHref} />
@@ -458,17 +458,23 @@ function Notes(props: {
 
 const STATUS: Record<Comparison["status"], string> = {
   exact: "Matches.",
+  also: "Also correct.",
   diacritics: "Nearly: the letters are right, but some ä, õ, ö or ü are missing their marks.",
   different: "Not quite. Marked letter by letter:",
 };
 
-function Differences({ comparison }: { comparison: Comparison }) {
+function Differences({ comparison, answer }: { comparison: Comparison; answer: string }) {
   return (
     <section class="compare" aria-label="Your answer compared with the answer">
       <p class="compare-status" role="status">
         {STATUS[comparison.status]}
       </p>
-      {comparison.status !== "exact" && (
+      {comparison.status === "also" && (
+        <p>
+          The course says: <span lang="et">{answer}</span>
+        </p>
+      )}
+      {(comparison.status === "diacritics" || comparison.status === "different") && (
         <>
           <Row label="You" cells={comparison.typed} />
           <Row label="Answer" cells={comparison.expected} />

@@ -393,3 +393,34 @@ def test_a_written_ladder_uses_the_patterns_it_introduces(fixture: Fixture) -> N
     fixture.sentence(4, untag)
     [message] = only(fixture, "pattern-note")
     assert 'introduces the pattern "case-where", but none of its sentences is tagged' in message
+
+
+# Alts
+
+
+def test_an_alt_of_known_forms_passes(fixture: Fixture) -> None:
+    fixture.sentence(3, lambda s: s.update(alt=["Mina elan Tallinnas!"]))
+    assert fixture.problems() == []
+
+
+def test_an_alt_may_use_a_name_of_its_sentence_that_vabamorf_lacks(fixture: Fixture) -> None:
+    def add(sentence: Json) -> None:
+        sentence["words"][0]["name"] = True
+        sentence["words"][0]["text"] = "Novak"
+        sentence["alt"] = ["Novak."]
+
+    assert not fixture.morph.readings("Novak")
+    fixture.sentence(3, add)
+    assert not [p for p in fixture.problems() if "alt" in str(p)]
+
+
+def test_an_alt_with_a_form_vabamorf_does_not_know_is_refused(fixture: Fixture) -> None:
+    fixture.sentence(3, lambda s: s.update(alt=["Mina elan.", "Mina elanx."]))
+    [message] = only(fixture, "vabamorf-unknown")
+    assert 'word "elanx"' in message and 'in the alt "Mina elanx."' in message
+
+
+def test_an_alt_without_words_is_refused(fixture: Fixture) -> None:
+    fixture.sentence(3, lambda s: s.update(alt=["..."]))
+    [message] = only(fixture, "vabamorf-unknown")
+    assert "has no words" in message

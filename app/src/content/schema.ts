@@ -95,6 +95,7 @@ export const Sentence = z.strictObject({
   et: text,
   en: text,
   words: z.array(Word).min(1),
+  alt: z.array(text).min(1).optional().describe("Other right wordings Recall accepts; no audio."),
   patterns: z.array(patternId).describe("Every pattern the sentence uses."),
   notes: z.array(SentenceNote).optional(),
   audio: text.optional().describe("The file in content/audio/; written by the audio generator."),
