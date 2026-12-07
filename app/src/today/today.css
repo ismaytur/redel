@@ -41,6 +41,12 @@
   font-size: var(--text-big);
 }
 
+.today-done h2 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
 .today-counts {
   display: flex;
   flex-wrap: wrap;

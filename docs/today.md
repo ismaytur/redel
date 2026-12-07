@@ -7,7 +7,7 @@ progress as component state) and `app/src/content/` (the bundled content). The c
 
 ## Today
 
-Before a session it shows the **streak**, today's counts (reviews, new sentences, minutes; all
+Before a session it shows the **streak**, **Done today** (cards and minutes; all
 devices added up), what the session holds ("12 to review, 15 new") and **Start**.
 Links to Help and Settings sit at the top; neither is in the bottom navigation. Help, and the
 first-run intro shown before Today on a device's first visit, are `docs/help.md`.
@@ -29,7 +29,8 @@ count and the install offer (`docs/offline.md`). While a new version installs, S
   back three cards later in Read (`afterAnswer`). A flag is saved with `flagSentence`. "End
   session" stops early. The card's sound plays at the stored `audioSpeed`.
 - **Summary** after the last card: reviews, new, minutes, how many answers
-  were Again, the streak. "Back to Today" returns.
+  were Again, the streak, and "Tomorrow: about N cards" (what is due by tomorrow plus the next new
+  sentences; left out when there are none). "Back to Today" returns.
 - **Empty states**, with no Start: *no sentences yet* (no content), *every sentence introduced*
   and none due, *today's new sentences are done* (the limit is used up or 0, nothing due).
 

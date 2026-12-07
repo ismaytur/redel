@@ -113,7 +113,7 @@ export function App({
                   clock={clock}
                   save={save}
                 />
-                <OfflineStatus download={downloaded} />
+                <OfflineStatus download={downloaded} storage={storage} />
                 <InstallHint offer={install} storage={storage} />
               </>
             }

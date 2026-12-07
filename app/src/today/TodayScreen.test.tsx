@@ -28,9 +28,8 @@ describe("Today, before a session", () => {
   it("shows the streak, today's counts and Start", () => {
     open(30);
     expect(screen.getByText(/in a row/).textContent).toBe("0 days in a row");
-    expect(screen.getByRole("list", { name: "Done today" }).textContent).toBe(
-      "0 reviews0 new0 min",
-    );
+    expect(screen.getByRole("list", { name: "Done today" }).textContent).toBe("0 cards0 min");
+    expect(screen.getByRole("heading", { name: "Done today" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Start" })).toBeTruthy();
     expect(screen.getByText("15 new")).toBeTruthy();
   });
@@ -38,9 +37,7 @@ describe("Today, before a session", () => {
   it("counts what was done earlier today, on any device", () => {
     saveProgress(storage, recordAnswer(emptyProgress(), "u01-l01-s01", "good", now, "desk"), now);
     open(30);
-    expect(screen.getByRole("list", { name: "Done today" }).textContent).toBe(
-      "0 reviews1 new0 min",
-    );
+    expect(screen.getByRole("list", { name: "Done today" }).textContent).toBe("1 card0 min");
     expect(screen.getByText(/day in a row/).textContent).toBe("1 day in a row");
   });
 
@@ -95,7 +92,7 @@ describe("a session", () => {
     fireEvent.click(screen.getByRole("button", { name: /Good/ }));
     expect(screen.getByText(/1 answer was Again/)).toBeTruthy();
     expect(screen.getByRole("list", { name: "This session" }).textContent).toBe(
-      "1 reviews1 new0 min",
+      "1 review1 new0 min",
     );
   });
 
@@ -143,6 +140,25 @@ describe("a session", () => {
     );
     fireEvent.click(screen.getByRole("button", { name: "Back to Today" }));
     expect(screen.getByRole("button", { name: "Start" })).toBeTruthy();
+  });
+});
+
+describe("the summary and the card's labels", () => {
+  it("tells how many cards tomorrow holds: what is due by then and the next new ones", () => {
+    saveProgress(storage, changeSetting(emptyProgress(), "newPerDay", 2, now), now);
+    open(3);
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    fireEvent.click(screen.getByRole("button", { name: /Good/ }));
+    fireEvent.click(screen.getByRole("button", { name: /Easy/ }));
+    // One due tomorrow, one in three days, one not yet met.
+    expect(screen.getByText(/^Tomorrow/).textContent).toBe("Tomorrow: about 2 cards");
+  });
+
+  it("says card, not cards, for one tomorrow", () => {
+    open(1);
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    fireEvent.click(screen.getByRole("button", { name: /Good/ }));
+    expect(screen.getByText(/^Tomorrow/).textContent).toBe("Tomorrow: about 1 card");
   });
 });
 

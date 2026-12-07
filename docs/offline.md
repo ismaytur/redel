@@ -58,8 +58,9 @@ build: `./redel dev` and the tests have none.
 when the connection returns, and the worker fetches what it lacks, four files at once, a hundred a
 request, until none is left. What is stored is the record of how far it got, so closing the app or
 losing the connection only pauses it. Today shows a quiet line with the count meanwhile ("paused"
-when nothing arrived, "Not enough space" when the device cannot store more), and nothing once all
-is there. It goes on during a session and on other screens. It never holds up study.
+when nothing arrived, "Not enough space" when the device cannot store more); once all is there it
+says "The whole course is saved for offline use" one time (`redel.offline-saved`). The
+download goes on during a session and on other screens. It never holds up study.
 
 **Updates apply by themselves.** The app looks for a new build when it opens and each time it comes
 back to the screen. A new one installs beside the running one (copying the unchanged `assets/*`

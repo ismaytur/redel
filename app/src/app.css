@@ -38,6 +38,8 @@ body {
   position: fixed;
   inset: auto 0 0;
   display: flex;
+  /* On a wide window the tabs stay over the screen's column. */
+  padding-inline: max(0px, (100% - 40rem) / 2);
   background: var(--surface);
   border-top: 1px solid var(--line);
   padding-bottom: env(safe-area-inset-bottom);

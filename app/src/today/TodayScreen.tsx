@@ -8,10 +8,10 @@ import { dayTotals, flagSentence, recordAnswer, recordTime } from "../progress/r
 import type { Progress } from "../progress/schema";
 import { streak } from "../progress/streak";
 import { localDate } from "../srs/days";
-import type { Grade } from "../srs/schedule";
+import { isFirstDay, type Grade } from "../srs/schedule";
 import { afterAnswer, type Card } from "../srs/today";
 import type { Clock } from "../useProgress";
-import { buildSession, type EmptyReason, type Session } from "./session";
+import { buildSession, tomorrowCards, type EmptyReason, type Session } from "./session";
 import "./today.css";
 
 /** A card left open for long (a phone put down) counts as at most this much study time. */
@@ -52,6 +52,7 @@ const EMPTY_TEXT: Record<EmptyReason, string> = {
 };
 
 const minutes = (seconds: number) => Math.round(seconds / 60);
+const plural = (count: number, word: string) => (count === 1 ? word : `${word}s`);
 
 /** Today: the streak and counts, Start, then the session's cards, the summary. */
 export function TodayScreen(props: TodayScreenProps) {
@@ -96,6 +97,7 @@ export function TodayScreen(props: TodayScreenProps) {
       <Summary
         tally={run.tally}
         streakDays={streak(progress, localDate(clock()))}
+        tomorrow={tomorrowCards(progress, curriculum.order, clock())}
         onDone={() => {
           setRun({ step: "home" });
         }}
@@ -127,12 +129,13 @@ export function TodayScreen(props: TodayScreenProps) {
   return (
     <div class="today">
       <p class="today-progress" aria-live="polite">
-        {run.queue.length} {run.queue.length === 1 ? "card" : "cards"} left
+        {run.queue.length} {plural(run.queue.length, "card")} left
       </p>
       <SentenceCard
         sentence={sentence}
         mode={card.mode}
         schedule={progress.schedules[card.sentenceId]}
+        firstDay={isFirstDay(progress.schedules[card.sentenceId], localDate(clock()))}
         patterns={curriculum.patterns}
         speed={progress.settings.audioSpeed.value}
         onGrade={onGrade}
@@ -172,19 +175,20 @@ function Home(props: TodayScreenProps & { onStart: () => void; session: Session 
         </div>
       </header>
       <p class="today-streak">
-        <strong>{days}</strong> {days === 1 ? "day" : "days"} in a row
+        <strong>{days}</strong> {plural(days, "day")} in a row
       </p>
-      <ul class="today-counts" aria-label="Done today">
-        <li>
-          <strong>{totals.reviews}</strong> reviews
-        </li>
-        <li>
-          <strong>{totals.new}</strong> new
-        </li>
-        <li>
-          <strong>{minutes(totals.seconds)}</strong> min
-        </li>
-      </ul>
+      <section class="today-done">
+        <h2 id="today-done">Done today</h2>
+        <ul class="today-counts" aria-labelledby="today-done">
+          <li>
+            <strong>{totals.reviews + totals.new}</strong>{" "}
+            {plural(totals.reviews + totals.new, "card")}
+          </li>
+          <li>
+            <strong>{minutes(totals.seconds)}</strong> min
+          </li>
+        </ul>
+      </section>
       {session.empty ? (
         <p class="empty" role="status">
           {EMPTY_TEXT[session.empty]}
@@ -219,14 +223,19 @@ function planText(session: Session): string {
   return parts.join(", ");
 }
 
-function Summary(props: { tally: Tally; streakDays: number; onDone: () => void }) {
-  const { tally, streakDays, onDone } = props;
+function Summary(props: {
+  tally: Tally;
+  streakDays: number;
+  tomorrow: number;
+  onDone: () => void;
+}) {
+  const { tally, streakDays, tomorrow, onDone } = props;
   return (
     <div class="today">
       <h1>Done for now</h1>
       <ul class="today-counts" aria-label="This session">
         <li>
-          <strong>{tally.reviews}</strong> reviews
+          <strong>{tally.reviews}</strong> {plural(tally.reviews, "review")}
         </li>
         <li>
           <strong>{tally.fresh}</strong> new
@@ -242,8 +251,13 @@ function Summary(props: { tally: Tally; streakDays: number; onDone: () => void }
         </p>
       )}
       <p class="today-streak">
-        <strong>{streakDays}</strong> {streakDays === 1 ? "day" : "days"} in a row
+        <strong>{streakDays}</strong> {plural(streakDays, "day")} in a row
       </p>
+      {tomorrow > 0 && (
+        <p>
+          Tomorrow: about {tomorrow} {plural(tomorrow, "card")}
+        </p>
+      )}
       <button type="button" class="button button--primary" onClick={onDone}>
         Back to Today
       </button>
