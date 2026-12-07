@@ -1,0 +1,2377 @@
+{
+  "id": "u12-l07",
+  "sentences": [
+    {
+      "id": "u12-l07-s01",
+      "et": "Tere, Jüri! Kuidas sa elad? Ma igatsen sind väga.",
+      "en": "Hi, Jüri! How are you? I miss you a lot.",
+      "words": [
+        {
+          "text": "Tere",
+          "base": "tere",
+          "parts": [
+            {
+              "text": "Tere",
+              "meaning": "hello"
+            }
+          ]
+        },
+        {
+          "text": "Jüri",
+          "base": "Jüri",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jüri",
+              "meaning": "Jüri"
+            }
+          ]
+        },
+        {
+          "text": "Kuidas",
+          "base": "kuidas",
+          "parts": [
+            {
+              "text": "Kuidas",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "elad",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "igatsen",
+          "base": "igatsema",
+          "parts": [
+            {
+              "text": "igatse",
+              "meaning": "miss, long for"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "pron-cases", "letter"],
+      "notes": [
+        {
+          "pattern": "letter",
+          "text": "Tere, Jüri! = Hi, Jüri!: a personal letter opens with a greeting and a question (Kuidas sa elad?), tells its news, and closes with a wish and the name (Kõike head soovides, Mari)."
+        }
+      ],
+      "audio": "f3de904f57c0e0fc.mp3"
+    },
+    {
+      "id": "u12-l07-s02",
+      "et": "Tere, Jüri! Tahan sulle kirjutada ühest toredast päevast.",
+      "en": "Hi, Jüri! I want to write to you about a lovely day.",
+      "words": [
+        {
+          "text": "Tere",
+          "base": "tere",
+          "parts": [
+            {
+              "text": "Tere",
+              "meaning": "hello"
+            }
+          ]
+        },
+        {
+          "text": "Jüri",
+          "base": "Jüri",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jüri",
+              "meaning": "Jüri"
+            }
+          ]
+        },
+        {
+          "text": "Tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "Taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sulle",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kirjutada",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ühest",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "ühe",
+              "meaning": "one, a"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "toredast",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "toreda",
+              "meaning": "lovely"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "päevast",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "present",
+        "case-motion",
+        "numbers",
+        "da-inf",
+        "pron-cases",
+        "st-about",
+        "letter"
+      ],
+      "audio": "a6af2080f6a3a96c.mp3"
+    },
+    {
+      "id": "u12-l07-s03",
+      "et": "Eelmisel laupäeval käisime me Mariga Pärnus.",
+      "en": "Last Saturday Mari and I went to Pärnu.",
+      "words": [
+        {
+          "text": "Eelmisel",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "Eelmise",
+              "meaning": "last, previous"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "laupäeval",
+          "base": "laupäev",
+          "parts": [
+            {
+              "text": "laupäeva",
+              "meaning": "Saturday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käisime",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "Mariga",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "Pärnus",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "time-l", "ga", "past"],
+      "audio": "16f98e631bc54fac.mp3"
+    },
+    {
+      "id": "u12-l07-s04",
+      "et": "Kõigepealt jalutasime vanalinnas ja jõime kohvi.",
+      "en": "First we walked in the old town and drank coffee.",
+      "words": [
+        {
+          "text": "Kõigepealt",
+          "base": "kõigepealt",
+          "parts": [
+            {
+              "text": "Kõigepealt",
+              "meaning": "first"
+            }
+          ]
+        },
+        {
+          "text": "jalutasime",
+          "base": "jalutama",
+          "parts": [
+            {
+              "text": "jaluta",
+              "meaning": "walk"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "vanalinnas",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "vanalinna",
+              "meaning": "old town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jõime",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "jõ",
+              "meaning": "drink"
+            },
+            {
+              "text": "ime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "case-where", "part-object", "past"],
+      "audio": "dc6d96242368eebd.mp3"
+    },
+    {
+      "id": "u12-l07-s05",
+      "et": "Siis ujusime meres, see oli suur elamus.",
+      "en": "Then we swam in the sea, it was a great experience.",
+      "words": [
+        {
+          "text": "Siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "Siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ujusime",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "meres",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "elamus",
+          "base": "elamus",
+          "parts": [
+            {
+              "text": "elamus",
+              "meaning": "experience (something lived through)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "past"],
+      "audio": "9a02a8c20b72338d.mp3"
+    },
+    {
+      "id": "u12-l07-s06",
+      "et": "Pärast seda sõime ühes restoranis kala.",
+      "en": "After that we ate fish in a restaurant.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "sõime",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "ime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "ühes",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "ühe",
+              "meaning": "one"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "restoranis",
+          "base": "restoran",
+          "parts": [
+            {
+              "text": "restorani",
+              "meaning": "restaurant"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kala",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "part-object", "numbers", "enne-parast", "past"],
+      "audio": "ed2e1d61d381c550.mp3"
+    },
+    {
+      "id": "u12-l07-s07",
+      "et": "Lõpuks sõitsime õhtul rongiga koju tagasi.",
+      "en": "Finally in the evening we went back home by train.",
+      "words": [
+        {
+          "text": "Lõpuks",
+          "base": "lõpuks",
+          "parts": [
+            {
+              "text": "Lõpuks",
+              "meaning": "finally"
+            }
+          ]
+        },
+        {
+          "text": "sõitsime",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "drive, travel"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "rongiga",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        }
+      ],
+      "patterns": ["time-l", "short-illative", "particle-verbs", "ga", "past"],
+      "audio": "92775d252913ba55.mp3"
+    },
+    {
+      "id": "u12-l07-s08",
+      "et": "Ilm oli suurepärane ja päev oli väga tore.",
+      "en": "The weather was excellent and the day was very nice.",
+      "words": [
+        {
+          "text": "Ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "Ilm",
+              "meaning": "weather"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suurepärane",
+          "base": "suurepärane",
+          "parts": [
+            {
+              "text": "suurepärane",
+              "meaning": "excellent"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "tore",
+          "base": "tore",
+          "parts": [
+            {
+              "text": "tore",
+              "meaning": "nice, great"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "past"],
+      "audio": "7e85a6fd056260ea.mp3"
+    },
+    {
+      "id": "u12-l07-s09",
+      "et": "Mari saadab sulle ka palju tervitusi.",
+      "en": "Mari sends you lots of greetings too.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "saadab",
+          "base": "saatma",
+          "parts": [
+            {
+              "text": "saada",
+              "meaning": "send"
+            },
+            {
+              "text": "b",
+              "meaning": "she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sulle",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "tervitusi",
+          "base": "tervitus",
+          "parts": [
+            {
+              "text": "tervitus",
+              "meaning": "greeting"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "pron-cases"
+      ],
+      "audio": "082d755be0c0f906.mp3"
+    },
+    {
+      "id": "u12-l07-s10",
+      "et": "Ma olin väga üllatunud, kui sain sinu postkaardi.",
+      "en": "I was very surprised when I got your postcard.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "üllatunud",
+          "base": "üllatunud",
+          "parts": [
+            {
+              "text": "üllatunud",
+              "meaning": "surprised"
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "sain",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "postkaardi",
+          "base": "postkaart",
+          "parts": [
+            {
+              "text": "postkaardi",
+              "meaning": "postcard (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron", "past", "conj-kui", "total-object"],
+      "audio": "b7d52a17373f90d5.mp3"
+    },
+    {
+      "id": "u12-l07-s11",
+      "et": "Ma saatsin sulle Saaremaalt postkaardi ja palju tervitusi.",
+      "en": "I sent you a postcard and lots of greetings from Saaremaa.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "saatsin",
+          "base": "saatma",
+          "parts": [
+            {
+              "text": "saat",
+              "meaning": "send"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sulle",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "Saaremaalt",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "postkaardi",
+          "base": "postkaart",
+          "parts": [
+            {
+              "text": "postkaardi",
+              "meaning": "postcard (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "tervitusi",
+          "base": "tervitus",
+          "parts": [
+            {
+              "text": "tervitus",
+              "meaning": "greeting"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "pron-cases",
+        "past",
+        "total-object"
+      ],
+      "audio": "e1c098502ba5646f.mp3"
+    },
+    {
+      "id": "u12-l07-s12",
+      "et": "Aitäh kutse eest, ma tulen sinu juubelile hea meelega!",
+      "en": "Thank you for the invitation, I'll gladly come to your big birthday!",
+      "words": [
+        {
+          "text": "Aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "Aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        },
+        {
+          "text": "kutse",
+          "base": "kutse",
+          "parts": [
+            {
+              "text": "kutse",
+              "meaning": "invitation",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "eest",
+          "base": "eest",
+          "parts": [
+            {
+              "text": "eest",
+              "meaning": "against, for"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tulen",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "juubelile",
+          "base": "juubel",
+          "parts": [
+            {
+              "text": "juubeli",
+              "meaning": "big birthday"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good",
+              "label": ["gen"]
+            }
+          ],
+          "note": "the first word before a shared -ga is genitive"
+        },
+        {
+          "text": "meelega",
+          "base": "meel",
+          "parts": [
+            {
+              "text": "meele",
+              "meaning": "mind"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ],
+          "note": "hea meelega = gladly"
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "present", "case-motion", "ga"],
+      "audio": "56f546609897bc66.mp3"
+    },
+    {
+      "id": "u12-l07-s13",
+      "et": "Ma tänan sind abi eest, sa oled väga hea sõber.",
+      "en": "I thank you for your help, you're a very good friend.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tänan",
+          "base": "tänama",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "thank"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "abi",
+          "base": "abi",
+          "parts": [
+            {
+              "text": "abi",
+              "meaning": "help",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "eest",
+          "base": "eest",
+          "parts": [
+            {
+              "text": "eest",
+              "meaning": "against, for"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõber",
+              "meaning": "friend"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object", "pron-cases"],
+      "audio": "6ba4ed8049e3d98a.mp3"
+    },
+    {
+      "id": "u12-l07-s14",
+      "et": "Kallis Jüri, õnnitlen sind südamest sünnipäevaks!",
+      "en": "Dear Jüri, warm congratulations on your birthday!",
+      "words": [
+        {
+          "text": "Kallis",
+          "base": "kallis",
+          "parts": [
+            {
+              "text": "Kallis",
+              "meaning": "dear"
+            }
+          ]
+        },
+        {
+          "text": "Jüri",
+          "base": "Jüri",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jüri",
+              "meaning": "Jüri"
+            }
+          ]
+        },
+        {
+          "text": "õnnitlen",
+          "base": "õnnitlema",
+          "parts": [
+            {
+              "text": "õnnitle",
+              "meaning": "congratulate"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "südamest",
+          "base": "süda",
+          "parts": [
+            {
+              "text": "südame",
+              "meaning": "heart"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "sünnipäevaks",
+          "base": "sünnipäev",
+          "parts": [
+            {
+              "text": "sünnipäeva",
+              "meaning": "birthday"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "pron-cases", "ks-for", "letter"],
+      "notes": [
+        {
+          "text": "kallis = dear (second meaning; first: expensive)"
+        }
+      ],
+      "audio": "b745f26e24dc8b4a.mp3"
+    },
+    {
+      "id": "u12-l07-s15",
+      "et": "Mu õpetaja kiitis mind eile hea töö eest.",
+      "en": "My teacher praised me yesterday for good work.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õpetaja",
+          "base": "õpetaja",
+          "parts": [
+            {
+              "text": "õpetaja",
+              "meaning": "teacher"
+            }
+          ]
+        },
+        {
+          "text": "kiitis",
+          "base": "kiitma",
+          "parts": [
+            {
+              "text": "kiit",
+              "meaning": "praise"
+            },
+            {
+              "text": "is",
+              "meaning": "she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "töö",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "eest",
+          "base": "eest",
+          "parts": [
+            {
+              "text": "eest",
+              "meaning": "against, for"
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "part-object", "person-words", "pron-cases", "past"],
+      "audio": "c903c77d4c9e7e03.mp3"
+    },
+    {
+      "id": "u12-l07-s16",
+      "et": "Tervita palun oma ema ja isa!",
+      "en": "Please say hello to your mum and dad!",
+      "words": [
+        {
+          "text": "Tervita",
+          "base": "tervitama",
+          "parts": [
+            {
+              "text": "Tervita",
+              "meaning": "greet, say hello to",
+              "label": ["imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "isa",
+              "meaning": "father"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "oma", "imperative"],
+      "audio": "b33bf4fade27d465.mp3"
+    },
+    {
+      "id": "u12-l07-s17",
+      "et": "Sinu kiri oli mulle suur rõõm.",
+      "en": "Your letter was a great joy to me.",
+      "words": [
+        {
+          "text": "Sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "Sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kiri",
+          "base": "kiri",
+          "parts": [
+            {
+              "text": "kiri",
+              "meaning": "letter"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "rõõm",
+          "base": "rõõm",
+          "parts": [
+            {
+              "text": "rõõm",
+              "meaning": "joy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-motion", "pron-cases", "past", "letter"],
+      "audio": "3cf5ae85fdc27d4d.mp3"
+    },
+    {
+      "id": "u12-l07-s18",
+      "et": "Soovin sulle palju edu uues töökohas!",
+      "en": "I wish you lots of success in your new job!",
+      "words": [
+        {
+          "text": "Soovin",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "Soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sulle",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "edu",
+          "base": "edu",
+          "parts": [
+            {
+              "text": "edu",
+              "meaning": "success",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "uues",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "töökohas",
+          "base": "töökoht",
+          "parts": [
+            {
+              "text": "töökoha",
+              "meaning": "job"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "compounds",
+        "present",
+        "case-where",
+        "case-motion",
+        "pron-cases",
+        "part-amount"
+      ],
+      "audio": "47bc5d5fd298e02a.mp3"
+    },
+    {
+      "id": "u12-l07-s19",
+      "et": "Ma kirjutan sulle iga kuu, see on lubadus.",
+      "en": "I'll write to you every month, that's a promise.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kirjutan",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sulle",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "kuu",
+          "base": "kuu",
+          "parts": [
+            {
+              "text": "kuu",
+              "meaning": "month"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lubadus",
+          "base": "lubadus",
+          "parts": [
+            {
+              "text": "lubadus",
+              "meaning": "promise"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "case-motion", "pron-cases"],
+      "audio": "d4fed13850a0eddc.mp3"
+    },
+    {
+      "id": "u12-l07-s20",
+      "et": "Meie sõprus on mulle väga tähtis.",
+      "en": "Our friendship is very important to me.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõprus",
+          "base": "sõprus",
+          "parts": [
+            {
+              "text": "sõprus",
+              "meaning": "friendship"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "tähtis",
+          "base": "tähtis",
+          "parts": [
+            {
+              "text": "tähtis",
+              "meaning": "important"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-motion", "pron-cases"],
+      "audio": "59df9aad2e530882.mp3"
+    },
+    {
+      "id": "u12-l07-s21",
+      "et": "Ootan sinu vastust! Kõike head soovides, Mari",
+      "en": "I'm waiting for your answer! All the best, Mari",
+      "words": [
+        {
+          "text": "Ootan",
+          "base": "ootama",
+          "parts": [
+            {
+              "text": "Oota",
+              "meaning": "wait"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vastust",
+          "base": "vastus",
+          "parts": [
+            {
+              "text": "vastus",
+              "meaning": "answer"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Kõike",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "Kõike",
+              "meaning": "everything",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "kõike head soovides"
+        },
+        {
+          "text": "head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "kõike head soovides"
+        },
+        {
+          "text": "soovides",
+          "base": "soovima",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "des",
+              "meaning": "(-ing)",
+              "label": ["des"]
+            }
+          ],
+          "phrase": "kõike head soovides"
+        },
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "part-object", "letter"],
+      "audio": "02dcf914f1b3f84d.mp3"
+    },
+    {
+      "id": "u12-l07-s22",
+      "et": "Kirjuta varsti! Parimate soovidega, sinu sõber Anna",
+      "en": "Write soon! Best wishes, your friend Anna",
+      "words": [
+        {
+          "text": "Kirjuta",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "Kirjuta",
+              "meaning": "write",
+              "label": ["imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "varsti",
+          "base": "varsti",
+          "parts": [
+            {
+              "text": "varsti",
+              "meaning": "soon"
+            }
+          ]
+        },
+        {
+          "text": "Parimate",
+          "base": "parim",
+          "parts": [
+            {
+              "text": "Parima",
+              "meaning": "best"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["gen", "pl", "super"]
+            }
+          ],
+          "phrase": "parimate soovidega"
+        },
+        {
+          "text": "soovidega",
+          "base": "soov",
+          "parts": [
+            {
+              "text": "soovi",
+              "meaning": "wish"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ],
+          "phrase": "parimate soovidega"
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "imperative", "letter"],
+      "audio": "810935b66a1b2915.mp3"
+    },
+    {
+      "id": "u12-l07-s23",
+      "et": "Loodetavasti näeme varsti, ma juba igatsen sind.",
+      "en": "Hopefully we'll see each other soon, I already miss you.",
+      "words": [
+        {
+          "text": "Loodetavasti",
+          "base": "loodetavasti",
+          "parts": [
+            {
+              "text": "Loodetavasti",
+              "meaning": "hopefully"
+            }
+          ]
+        },
+        {
+          "text": "näeme",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näe",
+              "meaning": "see"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "varsti",
+          "base": "varsti",
+          "parts": [
+            {
+              "text": "varsti",
+              "meaning": "soon"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "igatsen",
+          "base": "igatsema",
+          "parts": [
+            {
+              "text": "igatse",
+              "meaning": "miss, long for"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "part-object", "pron-cases"],
+      "audio": "2bd87ac1e9c2901f.mp3"
+    },
+    {
+      "id": "u12-l07-s24",
+      "et": "Ma olen kindel, et sulle meeldiks Pärnu väga.",
+      "en": "I'm sure you would like Pärnu very much.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kindel",
+          "base": "kindel",
+          "parts": [
+            {
+              "text": "kindel",
+              "meaning": "sure"
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "sulle",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "meeldiks",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
+            }
+          ]
+        },
+        {
+          "text": "Pärnu",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion", "meeldima", "conj-et", "cond-polite"],
+      "audio": "e92ec8ccf106dff7.mp3"
+    }
+  ]
+}

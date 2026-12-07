@@ -1,6 +1,6 @@
 # The curriculum map
 
-The plan for every sentence from zero to the B1 exam: 12 units, 144 ladders, 3,106 sentences,
+The plan for every sentence from zero to the B1 exam: 12 units, 160 ladders, 3,613 sentences,
 about 2,500 words and 95 grammar patterns in teaching order. Content is written from this map in
 four batches (units 1-3, 4-6, 7-9, 10-12) that can be written at the same time and still fit
 together, because each batch knows exactly what the units before it taught (sections 4, 5 and 7).
@@ -87,10 +87,10 @@ Topics are the handbook's B1 topic blocks (section 4.2).
 | 7 | Tervis: health | Feeling and health: say you feel unwell, describe symptoms, see a doctor, healthy living | W2, R4, L4, S2 | 15 | 342 | 210 |
 | 8 | Reisimine: travel and transport | Travel, transport, sights; asking the way: plan trips, use transport, tell a travel story | S1, S2, L1, L2 | 16 | 366 | 220 |
 | 9 | Ilm ja loodus: weather and nature | Environment, places, nature, weather: seasons, forecasts, your region's nature | L1, R3, R4 | 15 | 342 | 210 |
-| 10 | Kool ja keeled: education and languages | Education; culture and languages, learning languages: your schooling, courses, describing people | L3, S2, W2 | 8 | 158 | 200 |
-| 11 | Eesti ja ühiskond: Estonia and society | Culture; people in society: Estonian history, holidays, culture, news, organisations | R2, R3, L2 | 8 | 158 | 200 |
-| 12 | Plaanid ja kogemused: plans and experiences | The B1 general scale: describe experiences, events, dreams and goals, and give reasons for opinions and plans | W2, S1 | 8 | 156 | 160 |
-| | **Total** | | | **144** | **3,106** | **2,500** |
+| 10 | Kool ja keeled: education and languages | Education; culture and languages, learning languages: your schooling, courses, describing people | L3, S2, W2 | 14 | 350 | 200 |
+| 11 | Eesti ja ühiskond: Estonia and society | Culture; people in society: Estonian history, holidays, culture, news, organisations | R2, R3, L2 | 14 | 339 | 200 |
+| 12 | Plaanid ja kogemused: plans and experiences | The B1 general scale: describe experiences, events, dreams and goals, and give reasons for opinions and plans | W2, S1 | 12 | 290 | 160 |
+| | **Total** | | | **160** | **3,613** | **2,500** |
 
 ## 3. How grammar is sequenced
 
@@ -606,7 +606,7 @@ introduction.
 
 **Anchor words**
 - School: haridus, lasteaed, põhikool, gümnaasium, keskkool, kutsekool, ülikool, eriala, õpilane, üliõpilane, tudeng, õppejõud, klass, loeng, kursus, eksam, test, hinne, tunnistus, aine, matemaatika, raamatukogu
-- Verbs: õpetama, astuma, sooritama, harjutama, mõistma, tõlkima, hääldama, kirjeldama, tutvustama, tutvuma, vestlema
+- Verbs: õpetama, astuma, sooritama, harjutama, mõistma, tõlkima, hääldama, kirjeldama, tutvustama, tutvuma, vestlema, arutama
 - Language: lause, tekst, grammatika, sõnaraamat, vihik, pliiats, pastakas, kodutöö, ülesanne, viga, vale, võõrkeel, välismaalane, oskus, vestlus
 - Describing: tähtis, ega
 - Character: iseloom, abivalmis, tark, laisk, usin, tubli, jutukas, rõõmsameelne, aus, viisakas, kannatlik
@@ -614,14 +614,20 @@ introduction.
 
 | Ladder | Title | Adds | Patterns | Sentences |
 |---|---|---|---|---|
-| u10-l01 | Ma õppisin ülikoolis | Schools; `käisin koolis, lõpetasin, astusin ülikooli`; `2005. aastal` | | 20 |
-| u10-l02 | Eesti keelt on raske õppida | `On raske/lihtne/huvitav/tähtis` + da-inf; `õppimine, lugemine` | da-subject | 20 |
-| u10-l03 | Mul on sõber, kes räägib viit keelt | `kes, mis, kus` clauses | relative | 20 |
-| u10-l04 | Raamat, mida ma loen | `mida, mille, kellega` in clauses; rarer forms met (`kellel, millest`) | relative-cases | 20 |
-| u10-l05 | Ma ei tea, kus kursus toimub | `kus, mis, millal, kas` inside a sentence; the examiner's `Arutage omavahel, millal ja kus…`, `…mida te kaasa peate võtma` | indirect-q | 20 |
-| u10-l06 | Keelekursusel | The *TEA keeleõpetus* card as question-answer pairs | | 20 |
-| u10-l07 | Milline inimene ta on? | Character words; `ei … ega`; the *Uus tuttav* prompts | ega | 20 |
-| u10-l08 | Noormees Austraaliast (story) | A listening-task-3-style monologue about learning Estonian and moving to Estonia | | 18 |
+| u10-l01 | Ma õppisin ülikoolis | Schools; `käisin koolis, lõpetasin, astusin ülikooli`; `2005. aastal` | | 25 |
+| u10-l02 | Eesti keelt on raske õppida | `On raske/lihtne/huvitav/tähtis` + da-inf; `õppimine, lugemine` | da-subject | 25 |
+| u10-l03 | Mul on sõber, kes räägib viit keelt | `kes, mis, kus` clauses | relative | 25 |
+| u10-l04 | Raamat, mida ma loen | `mida, mille, kellega` in clauses; rarer forms met (`kellel, millest`) | relative-cases | 25 |
+| u10-l05 | Ma ei tea, kus kursus toimub | `kus, mis, millal, kas` inside a sentence; the examiner's `Arutage omavahel, millal ja kus…`, `…mida te kaasa peate võtma` | indirect-q | 25 |
+| u10-l06 | Keelekursusel | The *TEA keeleõpetus* card as question-answer pairs | | 25 |
+| u10-l07 | Milline inimene ta on? | Character words; `ei … ega`; the *Uus tuttav* prompts | ega | 25 |
+| u10-l08 | Tahvel ja vahetund | Step ladder: in the classroom (`tahvel, kriit, joonlaud, kustukumm, kalkulaator, vahetund, koolikott, koolivorm, kontrolltöö, klassijuhataja`; `puuduma`) | | 25 |
+| u10-l09 | Ülikoolis | Step ladder: university (`bakalaureus, magister, doktor, professor, teaduskond, lõputöö, õppemaks, seminar, praktika, rektor, lõpetaja`; `kaitsma` as defend a thesis) | | 25 |
+| u10-l10 | Tõlk ja tõlkija | Step ladder: languages and translating (`tõlge, tõlk, tõlkija, murre, aktsent, hääldus, sõnavara, tähestik, kakskeelne, mitmekeelne`; `prantsuse, hispaania, rootsi, jaapani, hiina` keel) | | 25 |
+| u10-l11 | Koolitusel | Step ladder: training and course admin (`koolitus, koolitaja, osaleja, ankeet, tunniplaan, algtase, edasijõudnu, intensiivne, õhtukursus, veebikursus, lisavõimalus, registreerimine`) | | 25 |
+| u10-l12 | Pikk ja sale | Step ladder: appearance and more character (`välimus, sale, paks, kõhn, blond, lokkis, vunts, range, häbelik, uudishimulik, kärsitu, isekas, enesekindel`) | | 25 |
+| u10-l13 | Sõnakaardid ja äpid | Step ladder: ways to study (`kordamine, harjutus, märge, kokkuvõte, rakendus, äpp, nutitelefon, veebileht, subtiiter, taskuhääling, sõnakaart`; `meelde jätma, pähe õppima`) | | 25 |
+| u10-l14 | Noormees Austraaliast (story) | A listening-task-3-style monologue about learning Estonian and moving to Estonia | | 25 |
 
 ### Unit 11. Eesti ja ühiskond: Estonia and society
 
@@ -645,18 +651,24 @@ introduction.
 - Media: uudis, ajakiri, saade, artikkel, ajakirjandus
 - Describing: kuulus, tuntud, rahvusvaheline
 - Connectors: kuigi, ehkki, kuna, seetõttu, ent, kuid
-- More: loss, mõis, torn, monument, okupatsioon, lihavõtted, küünal, ilutulestik, rahvariie, teade, sõnum, intervjuu, toimetaja, avaldama, maks, toetus, kogukond, korraldama, arutama, hääletama
+- More: loss, mõis, torn, monument, okupatsioon, lihavõtted, küünal, ilutulestik, rahvariie, teade, sõnum, intervjuu, toimetaja, avaldama, maks, toetus, kogukond, korraldama, hääletama
 
 | Ladder | Title | Adds | Patterns | Sentences |
 |---|---|---|---|---|
-| u11-l01 | Eestis elab 1,3 miljonit inimest | Country facts, counties and towns; large numbers and decimals | | 20 |
-| u11-l02 | Teater ehitati 1913. aastal | `ehitati, avati, asutati, tähistati` | imp-past | 20 |
-| u11-l03 | Maja on ehitatud… | `on ehitatud, oli suletud, kodus tehtud leib` | tud-passive | 20 |
-| u11-l04 | 19. sajandil | Centuries, war, independence; `oli juba lõppenud` | pluperfect | 20 |
-| u11-l05 | Jaanipäeval ja jõulude ajal | Holidays and customs (`jaanipäev, jõulud, vabariigi aastapäev, laulupidu`) | | 20 |
-| u11-l06 | Ajalehes kirjutati… | News and media; `Ta olevat…` | kaudne | 20 |
-| u11-l07 | Kuigi oli külm, tuli palju inimesi | `kuigi, ehkki, kuna, seetõttu, ent, kuid, nii … kui ka` | conj-text | 20 |
-| u11-l08 | Rahvusooper Estonia (story) | A reading-task-2-style article | | 18 |
+| u11-l01 | Eestis elab 1,3 miljonit inimest | Country facts, counties and towns; large numbers and decimals | | 24 |
+| u11-l02 | Teater ehitati 1913. aastal | `ehitati, avati, asutati, tähistati` | imp-past | 24 |
+| u11-l03 | Maja on ehitatud… | `on ehitatud, oli suletud, kodus tehtud leib` | tud-passive | 24 |
+| u11-l04 | 19. sajandil | Centuries, war, independence; `oli juba lõppenud` | pluperfect | 24 |
+| u11-l05 | Jaanipäeval ja jõulude ajal | Holidays and customs (`jaanipäev, jõulud, vabariigi aastapäev, laulupidu`) | | 24 |
+| u11-l06 | Ajalehes kirjutati… | News and media; `Ta olevat…` | kaudne | 24 |
+| u11-l07 | Kuigi oli külm, tuli palju inimesi | `kuigi, ehkki, kuna, seetõttu, ent, kuid, nii … kui ka` | conj-text | 24 |
+| u11-l08 | Riigikogu ja valimised | Step ladder: the state (`riigikogu, parlament, minister, peaminister, ministeerium, erakond, valija, kandidaat, põhiseadus, linnapea, volikogu, demokraatia`; `hääl` as vote) | | 25 |
+| u11-l09 | Keskajast tänapäevani | Step ladder: history (`keskaeg, rüütel, talupoeg, kuningas, keiser, mõisnik, orjus, revolutsioon, võim, ajaloolane, vabadussõda`; `vallutama`) | | 25 |
+| u11-l10 | Vastlapäev ja mardipäev | Step ladder: the calendar of customs (`vastlapäev, mardipäev, kadripäev, jõululaupäev, jõuluvana, piparkook, verivorst, jaanituli, advent, emadepäev, isadepäev, vabariik`) | | 25 |
+| u11-l11 | Maalid ja luuletused | Step ladder: the arts (`maal, skulptuur, galerii, helilooja, dirigent, rahvalaul, rahvatants, luuletus, luuletaja, romaan, teos, kunstiteos`) | | 25 |
+| u11-l12 | Uudised ja sotsiaalmeedia | Step ladder: media (`uudisteportaal, telekanal, pealkiri, lugeja, kuulaja, vaataja, sotsiaalmeedia, postitus, kommentaar, otseülekanne, reportaaž`) | | 25 |
+| u11-l13 | Heategevus ja kogukond | Step ladder: helping and local life (`heategevus, annetus, töötus, eelarve, maksumaksja, mittetulundusühing, kokkutulek, hääletus`; `annetama, toetama`) | | 25 |
+| u11-l14 | Rahvusooper Estonia (story) | A reading-task-2-style article | | 21 |
 
 ### Unit 12. Plaanid ja kogemused: plans and experiences
 
@@ -680,25 +692,29 @@ introduction.
 
 | Ladder | Title | Adds | Patterns | Sentences |
 |---|---|---|---|---|
-| u12-l01 | Järgmisel aastal kavatsen… | `kavatsen, plaanin, tahan` + da-inf; `hakkan` + ma-inf; `tulevikus` | | 20 |
-| u12-l02 | Kui mul oleks rohkem aega… | `kui` + conditional (`oleks, teeksin, sõidaksin`); `Mida te teeksite, kui…?` | cond-if | 22 |
-| u12-l03 | Ma oleksin tahtnud… | `oleksin teinud`, regrets | cond-past | 18 |
-| u12-l04 | Ma pole kunagi lund näinud | Experiences with `kunagi, mitte kunagi, juba, veel mitte` | | 20 |
-| u12-l05 | Kodus olles… | `olles, minnes, arvates`; `küsimata, ütlemata` | des, mata | 18 |
-| u12-l06 | Mul on hea meel, et… | Feelings and opinions: `Mul on hea meel/kahju, et…; minu arvates; mulle tundub, et…; ma ei ole nõus, sest…` | | 20 |
-| u12-l07 | Tere, Jüri! | The letter frame; a day out told in order (`kõigepealt, siis, pärast seda, lõpuks`) | letter | 20 |
-| u12-l08 | Uus algus (story) | A newcomer's year in Estonia: experiences, plans, hopes | | 18 |
+| u12-l01 | Järgmisel aastal kavatsen… | `kavatsen, plaanin, tahan` + da-inf; `hakkan` + ma-inf; `tulevikus` | | 24 |
+| u12-l02 | Kui mul oleks rohkem aega… | `kui` + conditional (`oleks, teeksin, sõidaksin`); `Mida te teeksite, kui…?` | cond-if | 24 |
+| u12-l03 | Ma oleksin tahtnud… | `oleksin teinud`, regrets | cond-past | 24 |
+| u12-l04 | Ma pole kunagi lund näinud | Experiences with `kunagi, mitte kunagi, juba, veel mitte` | | 24 |
+| u12-l05 | Kodus olles… | `olles, minnes, arvates`; `küsimata, ütlemata` | des, mata | 24 |
+| u12-l06 | Mul on hea meel, et… | Feelings and opinions: `Mul on hea meel/kahju, et…; minu arvates; mulle tundub, et…; ma ei ole nõus, sest…` | | 24 |
+| u12-l07 | Tere, Jüri! | The letter frame; a day out told in order (`kõigepealt, siis, pärast seda, lõpuks`) | letter | 24 |
+| u12-l08 | Pulmad ja juubelid | Step ladder: family events (`pruut, peigmees, kihlus, pulmapidu, lahutus, matus, ristimine, juubel, ämm, äi, rase`; `kihluma`) | | 25 |
+| u12-l09 | Uus töökoht | Step ladder: changing jobs (`ametikoht, töövestlus, palgatõus, ettevõtja, tööandja, töötaja`; `kandideerima, edutama, vallandama, koondama`) | | 25 |
+| u12-l10 | Häbi ja kergendus | Step ladder: more feelings (`ärevus, kergendus, häbi, lein, igatsus, piinlik, tänulik, kade, armukade`; `häbenema, solvuma, rahunema, muretsema`) | | 25 |
+| u12-l11 | Uues riigis | Step ladder: settling in a new country (`koduigatsus, sisserändaja, uustulnuk, maailmareis, reisiplaan`; `harjuma, kohanema, valmistuma`) | | 25 |
+| u12-l12 | Uus algus (story) | A newcomer's year in Estonia: experiences, plans, hopes | | 22 |
 
 ## 6. Totals
 
 | Unit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 15 | 16 | 15 | 8 | 8 | 8 | 144 |
-| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 342 | 366 | 342 | 158 | 158 | 156 | 3,106 |
+| Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 15 | 16 | 15 | 14 | 14 | 12 | 160 |
+| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 342 | 366 | 342 | 350 | 339 | 290 | 3,613 |
 | New words | 200 | 210 | 210 | 220 | 230 | 230 | 210 | 220 | 210 | 200 | 200 | 160 | 2,500 |
 | Patterns | 22 | 11 | 11 | 11 | 9 | 5 | 4 | 5 | 2 | 5 | 5 | 5 | 95 |
 
-Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 1,050, 640; 10-12: 472, 560.
+Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 1,050, 640; 10-12: 979, 560.
 
 ## 7. Rules for the four content batches
 

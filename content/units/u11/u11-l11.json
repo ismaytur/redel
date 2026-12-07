@@ -1,0 +1,2401 @@
+{
+  "id": "u11-l11",
+  "sentences": [
+    {
+      "id": "u11-l11-s01",
+      "et": "Kunstnik maalis selle maali eelmisel suvel.",
+      "en": "The artist painted this painting last summer.",
+      "words": [
+        {
+          "text": "Kunstnik",
+          "base": "kunstnik",
+          "parts": [
+            {
+              "text": "Kunstnik",
+              "meaning": "artist"
+            }
+          ]
+        },
+        {
+          "text": "maalis",
+          "base": "maalima",
+          "parts": [
+            {
+              "text": "maali",
+              "meaning": "paint"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "maali",
+          "base": "maal",
+          "parts": [
+            {
+              "text": "maali",
+              "meaning": "painting (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "eelmisel",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "eelmise",
+              "meaning": "last, previous"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "suvel",
+          "base": "suvi",
+          "parts": [
+            {
+              "text": "suve",
+              "meaning": "summer"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "demonstratives", "past", "total-object"],
+      "audio": "a5970c811efc2e9e.mp3"
+    },
+    {
+      "id": "u11-l11-s02",
+      "et": "Väikeses galeriis on uue kunstniku maalid.",
+      "en": "In the small gallery there are paintings by a new artist.",
+      "words": [
+        {
+          "text": "Väikeses",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "Väikese",
+              "meaning": "small"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "galeriis",
+          "base": "galerii",
+          "parts": [
+            {
+              "text": "galerii",
+              "meaning": "gallery"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kunstniku",
+          "base": "kunstnik",
+          "parts": [
+            {
+              "text": "kunstniku",
+              "meaning": "artist's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "maalid",
+          "base": "maal",
+          "parts": [
+            {
+              "text": "maali",
+              "meaning": "painting"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural"],
+      "audio": "ff2d1f3b0b5cdcf4.mp3"
+    },
+    {
+      "id": "u11-l11-s03",
+      "et": "Galerii aias on ka mitu skulptuuri.",
+      "en": "In the gallery's garden there are also several sculptures.",
+      "words": [
+        {
+          "text": "Galerii",
+          "base": "galerii",
+          "parts": [
+            {
+              "text": "Galerii",
+              "meaning": "gallery"
+            }
+          ]
+        },
+        {
+          "text": "aias",
+          "base": "aed",
+          "parts": [
+            {
+              "text": "aia",
+              "meaning": "garden"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "mitu",
+          "base": "mitu",
+          "parts": [
+            {
+              "text": "mitu",
+              "meaning": "several"
+            }
+          ]
+        },
+        {
+          "text": "skulptuuri",
+          "base": "skulptuur",
+          "parts": [
+            {
+              "text": "skulptuuri",
+              "meaning": "sculpture",
+              "label": ["part"],
+              "note": "after mitu"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "numbers", "part-number"],
+      "audio": "4a471fe3aafdd32e.mp3"
+    },
+    {
+      "id": "u11-l11-s04",
+      "et": "Iga maal ja skulptuur on kunstiteos.",
+      "en": "Every painting and sculpture is a work of art.",
+      "words": [
+        {
+          "text": "Iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "maal",
+          "base": "maal",
+          "parts": [
+            {
+              "text": "maal",
+              "meaning": "painting"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "skulptuur",
+          "base": "skulptuur",
+          "parts": [
+            {
+              "text": "skulptuur",
+              "meaning": "sculpture"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kunstiteos",
+          "base": "kunstiteos",
+          "parts": [
+            {
+              "text": "kunstiteos",
+              "meaning": "work of art"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"],
+      "audio": "81b7337f767d7ebb.mp3"
+    },
+    {
+      "id": "u11-l11-s05",
+      "et": "Suures muuseumis on tuhandeid kunstiteoseid ja maale.",
+      "en": "The big museum has thousands of works of art and paintings.",
+      "words": [
+        {
+          "text": "Suures",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "Suure",
+              "meaning": "big"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "muuseumis",
+          "base": "muuseum",
+          "parts": [
+            {
+              "text": "muuseumi",
+              "meaning": "museum"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tuhandeid",
+          "base": "tuhat",
+          "parts": [
+            {
+              "text": "tuhande",
+              "meaning": "thousand"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "kunstiteoseid",
+          "base": "kunstiteos",
+          "parts": [
+            {
+              "text": "kunstiteose",
+              "meaning": "work of art"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "maale",
+          "base": "maal",
+          "parts": [
+            {
+              "text": "maal",
+              "meaning": "painting"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "numbers",
+        "part-number",
+        "plural",
+        "part-plural"
+      ],
+      "audio": "98e0862b56b7e0bf.mp3"
+    },
+    {
+      "id": "u11-l11-s06",
+      "et": "Selle kirjaniku tuntud teos on pikk romaan Tartu elust.",
+      "en": "This writer's well-known work is a long novel about life in Tartu.",
+      "words": [
+        {
+          "text": "Selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kirjaniku",
+          "base": "kirjanik",
+          "parts": [
+            {
+              "text": "kirjaniku",
+              "meaning": "writer's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tuntud",
+          "base": "tuntud",
+          "parts": [
+            {
+              "text": "tuntud",
+              "meaning": "well-known"
+            }
+          ]
+        },
+        {
+          "text": "teos",
+          "base": "teos",
+          "parts": [
+            {
+              "text": "teos",
+              "meaning": "work"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "romaan",
+          "base": "romaan",
+          "parts": [
+            {
+              "text": "romaan",
+              "meaning": "novel"
+            }
+          ]
+        },
+        {
+          "text": "Tartu",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "elust",
+          "base": "elu",
+          "parts": [
+            {
+              "text": "elu",
+              "meaning": "life"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "demonstratives", "st-about"],
+      "audio": "8bad17eb27b33eee.mp3"
+    },
+    {
+      "id": "u11-l11-s07",
+      "et": "Ma lugesin selle romaani kahe nädalaga läbi.",
+      "en": "I read this novel in two weeks.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lugesin",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "luge",
+              "meaning": "read"
+            },
+            {
+              "text": "sin",
+              "meaning": "I",
+              "label": ["1sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "romaani",
+          "base": "romaan",
+          "parts": [
+            {
+              "text": "romaani",
+              "meaning": "novel (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kahe",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nädalaga",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "ga",
+              "meaning": "in (taking)",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "läbi",
+          "base": "läbi",
+          "parts": [
+            {
+              "text": "läbi",
+              "meaning": "through"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "numbers", "demonstratives", "ga", "past", "total-object"],
+      "audio": "24e7ee2e70776930.mp3"
+    },
+    {
+      "id": "u11-l11-s08",
+      "et": "See romaan sai eelmisel aastal tähtsa preemia.",
+      "en": "Last year this novel won an important prize.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "romaan",
+          "base": "romaan",
+          "parts": [
+            {
+              "text": "romaan",
+              "meaning": "novel"
+            }
+          ]
+        },
+        {
+          "text": "sai",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "eelmisel",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "eelmise",
+              "meaning": "last, previous"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "aastal",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "l",
+              "meaning": "in (a year)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tähtsa",
+          "base": "tähtis",
+          "parts": [
+            {
+              "text": "tähtsa",
+              "meaning": "important",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "preemia",
+          "base": "preemia",
+          "parts": [
+            {
+              "text": "preemia",
+              "meaning": "prize (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "past", "total-object"],
+      "audio": "c06a46855c6a927d.mp3"
+    },
+    {
+      "id": "u11-l11-s09",
+      "et": "Luuletaja kirjutas uue luuletuse oma kodukohast.",
+      "en": "The poet wrote a new poem about his home place.",
+      "words": [
+        {
+          "text": "Luuletaja",
+          "base": "luuletaja",
+          "parts": [
+            {
+              "text": "Luuletaja",
+              "meaning": "poet"
+            }
+          ]
+        },
+        {
+          "text": "kirjutas",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "luuletuse",
+          "base": "luuletus",
+          "parts": [
+            {
+              "text": "luuletuse",
+              "meaning": "poem (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "kodukohast",
+          "base": "kodukoht",
+          "parts": [
+            {
+              "text": "kodukoha",
+              "meaning": "home town"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "case-motion", "oma", "st-about", "past", "total-object"],
+      "audio": "64e9133bb4880c5b.mp3"
+    },
+    {
+      "id": "u11-l11-s10",
+      "et": "Selle luuletaja luuletustest on tehtud palju laule.",
+      "en": "Many songs have been made from this poet's poems.",
+      "words": [
+        {
+          "text": "Selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "luuletaja",
+          "base": "luuletaja",
+          "parts": [
+            {
+              "text": "luuletaja",
+              "meaning": "poet"
+            }
+          ]
+        },
+        {
+          "text": "luuletustest",
+          "base": "luuletus",
+          "parts": [
+            {
+              "text": "luuletus",
+              "meaning": "poem"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["el", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tehtud",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tehtud",
+              "meaning": "done, made",
+              "label": ["tud"],
+              "note": "irregular: the -tud form of tegema"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "laule",
+          "base": "laul",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "song"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "case-motion",
+        "part-object",
+        "demonstratives",
+        "plural",
+        "part-plural",
+        "plural-cases",
+        "tud-passive"
+      ],
+      "audio": "02be180746780515.mp3"
+    },
+    {
+      "id": "u11-l11-s11",
+      "et": "Eesti luulet on avaldatud ka inglise ja saksa keeles.",
+      "en": "Estonian poetry has also been published in English and German.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "luulet",
+          "base": "luule",
+          "parts": [
+            {
+              "text": "luule",
+              "meaning": "poetry"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "avaldatud",
+          "base": "avaldama",
+          "parts": [
+            {
+              "text": "avalda",
+              "meaning": "publish"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: published)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "inglise",
+          "base": "inglise",
+          "parts": [
+            {
+              "text": "inglise",
+              "meaning": "English"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "saksa",
+          "base": "saksa",
+          "parts": [
+            {
+              "text": "saksa",
+              "meaning": "German"
+            }
+          ]
+        },
+        {
+          "text": "keeles",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-object", "tud-passive"],
+      "audio": "624f7387367ab513.mp3"
+    },
+    {
+      "id": "u11-l11-s12",
+      "et": "Raadios loeb tuntud luuletaja igal pühapäeval eesti luulet.",
+      "en": "On the radio a well-known poet reads Estonian poetry every Sunday.",
+      "words": [
+        {
+          "text": "Raadios",
+          "base": "raadio",
+          "parts": [
+            {
+              "text": "Raadio",
+              "meaning": "radio"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "loeb",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "loe",
+              "meaning": "read"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tuntud",
+          "base": "tuntud",
+          "parts": [
+            {
+              "text": "tuntud",
+              "meaning": "well-known"
+            }
+          ]
+        },
+        {
+          "text": "luuletaja",
+          "base": "luuletaja",
+          "parts": [
+            {
+              "text": "luuletaja",
+              "meaning": "poet"
+            }
+          ]
+        },
+        {
+          "text": "igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "pühapäeval",
+          "base": "pühapäev",
+          "parts": [
+            {
+              "text": "pühapäeva",
+              "meaning": "Sunday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "luulet",
+          "base": "luule",
+          "parts": [
+            {
+              "text": "luule",
+              "meaning": "poetry"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "time-l"],
+      "audio": "5bda25dec2099a4c.mp3"
+    },
+    {
+      "id": "u11-l11-s13",
+      "et": "Tuntud helilooja kirjutas laulupeoks uue laulu.",
+      "en": "A well-known composer wrote a new song for the song festival.",
+      "words": [
+        {
+          "text": "Tuntud",
+          "base": "tuntud",
+          "parts": [
+            {
+              "text": "Tuntud",
+              "meaning": "well-known"
+            }
+          ]
+        },
+        {
+          "text": "helilooja",
+          "base": "helilooja",
+          "parts": [
+            {
+              "text": "helilooja",
+              "meaning": "composer"
+            }
+          ]
+        },
+        {
+          "text": "kirjutas",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "laulupeoks",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "laulupeo",
+              "meaning": "song festival"
+            },
+            {
+              "text": "ks",
+              "meaning": "into, for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "laulu",
+          "base": "laul",
+          "parts": [
+            {
+              "text": "laulu",
+              "meaning": "song (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["past", "total-object", "ks-for"],
+      "audio": "bcc8766b25d50177.mp3"
+    },
+    {
+      "id": "u11-l11-s14",
+      "et": "See helilooja sai oma muusika eest rahvusvahelise preemia.",
+      "en": "This composer won an international prize for their music.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "helilooja",
+          "base": "helilooja",
+          "parts": [
+            {
+              "text": "helilooja",
+              "meaning": "composer"
+            }
+          ]
+        },
+        {
+          "text": "sai",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "muusika",
+          "base": "muusika",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            }
+          ]
+        },
+        {
+          "text": "eest",
+          "base": "eest",
+          "parts": [
+            {
+              "text": "eest",
+              "meaning": "against, for"
+            }
+          ]
+        },
+        {
+          "text": "rahvusvahelise",
+          "base": "rahvusvaheline",
+          "parts": [
+            {
+              "text": "rahvusvahelise",
+              "meaning": "international",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "preemia",
+          "base": "preemia",
+          "parts": [
+            {
+              "text": "preemia",
+              "meaning": "prize (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["oma", "past", "total-object"],
+      "audio": "05713799566bac19.mp3"
+    },
+    {
+      "id": "u11-l11-s15",
+      "et": "Laulupeol juhatab suurt koori tuntud dirigent.",
+      "en": "At the song festival a well-known conductor leads the big choir.",
+      "words": [
+        {
+          "text": "Laulupeol",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "Laulupeo",
+              "meaning": "song festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "juhatab",
+          "base": "juhatama",
+          "parts": [
+            {
+              "text": "juhata",
+              "meaning": "lead, conduct"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suurt",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "koori",
+          "base": "koor",
+          "parts": [
+            {
+              "text": "koori",
+              "meaning": "choir",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuntud",
+          "base": "tuntud",
+          "parts": [
+            {
+              "text": "tuntud",
+              "meaning": "well-known"
+            }
+          ]
+        },
+        {
+          "text": "dirigent",
+          "base": "dirigent",
+          "parts": [
+            {
+              "text": "dirigent",
+              "meaning": "conductor"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object"],
+      "audio": "1d1ca22a4cfa675d.mp3"
+    },
+    {
+      "id": "u11-l11-s16",
+      "et": "Dirigent seisab lava ees ja juhatab suurt koori.",
+      "en": "The conductor stands in front of the stage and leads a big choir.",
+      "words": [
+        {
+          "text": "Dirigent",
+          "base": "dirigent",
+          "parts": [
+            {
+              "text": "Dirigent",
+              "meaning": "conductor"
+            }
+          ]
+        },
+        {
+          "text": "seisab",
+          "base": "seisma",
+          "parts": [
+            {
+              "text": "seisa",
+              "meaning": "stand"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lava",
+          "base": "lava",
+          "parts": [
+            {
+              "text": "lava",
+              "meaning": "stage"
+            }
+          ]
+        },
+        {
+          "text": "ees",
+          "base": "ees",
+          "parts": [
+            {
+              "text": "ees",
+              "meaning": "in front of"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "juhatab",
+          "base": "juhatama",
+          "parts": [
+            {
+              "text": "juhata",
+              "meaning": "lead, conduct"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suurt",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "koori",
+          "base": "koor",
+          "parts": [
+            {
+              "text": "koori",
+              "meaning": "choir",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "postpositions"],
+      "audio": "be070fe088ce0e11.mp3"
+    },
+    {
+      "id": "u11-l11-s17",
+      "et": "Rahvalaul on vana laul, mida laulis rahvas.",
+      "en": "A folk song is an old song that the people sang.",
+      "words": [
+        {
+          "text": "Rahvalaul",
+          "base": "rahvalaul",
+          "parts": [
+            {
+              "text": "Rahvalaul",
+              "meaning": "folk song"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "laul",
+          "base": "laul",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "song"
+            }
+          ]
+        },
+        {
+          "text": "mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mi",
+              "meaning": "which, that"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "laulis",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "sing"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "rahvas",
+          "base": "rahvas",
+          "parts": [
+            {
+              "text": "rahvas",
+              "meaning": "people, nation"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "past", "relative", "relative-cases"],
+      "audio": "a3fd308e8d7c18b4.mp3"
+    },
+    {
+      "id": "u11-l11-s18",
+      "et": "Rahvalaulud ja rahvatantsud on tähtis osa eesti kultuurist.",
+      "en": "Folk songs and folk dances are an important part of Estonian culture.",
+      "words": [
+        {
+          "text": "Rahvalaulud",
+          "base": "rahvalaul",
+          "parts": [
+            {
+              "text": "Rahvalaulu",
+              "meaning": "folk song"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rahvatantsud",
+          "base": "rahvatants",
+          "parts": [
+            {
+              "text": "rahvatantsu",
+              "meaning": "folk dance"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tähtis",
+          "base": "tähtis",
+          "parts": [
+            {
+              "text": "tähtis",
+              "meaning": "important"
+            }
+          ]
+        },
+        {
+          "text": "osa",
+          "base": "osa",
+          "parts": [
+            {
+              "text": "osa",
+              "meaning": "part"
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "kultuurist",
+          "base": "kultuur",
+          "parts": [
+            {
+              "text": "kultuuri",
+              "meaning": "culture"
+            },
+            {
+              "text": "st",
+              "meaning": "of (part of)",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "plural"],
+      "audio": "8490fed187bca77d.mp3"
+    },
+    {
+      "id": "u11-l11-s19",
+      "et": "Laulupeo ajal tantsivad noored staadionil rahvatantse.",
+      "en": "During the song festival young people dance folk dances at the stadium.",
+      "words": [
+        {
+          "text": "Laulupeo",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "Laulupeo",
+              "meaning": "song festival's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tantsivad",
+          "base": "tantsima",
+          "parts": [
+            {
+              "text": "tantsi",
+              "meaning": "dance"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "noored",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noore",
+              "meaning": "young"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "staadionil",
+          "base": "staadion",
+          "parts": [
+            {
+              "text": "staadioni",
+              "meaning": "stadium"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "rahvatantse",
+          "base": "rahvatants",
+          "parts": [
+            {
+              "text": "rahvatants",
+              "meaning": "folk dance"
+            },
+            {
+              "text": "e",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "plural", "part-plural"],
+      "audio": "1c65ba0fc83627a8.mp3"
+    },
+    {
+      "id": "u11-l11-s20",
+      "et": "Rahvatantsu jaoks on vaja ilusaid rahvariideid.",
+      "en": "For folk dance you need beautiful folk costumes.",
+      "words": [
+        {
+          "text": "Rahvatantsu",
+          "base": "rahvatants",
+          "parts": [
+            {
+              "text": "Rahvatantsu",
+              "meaning": "folk dance",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jaoks",
+          "base": "jaoks",
+          "parts": [
+            {
+              "text": "jaoks",
+              "meaning": "for"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "ilusaid",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "rahvariideid",
+          "base": "rahvariie",
+          "parts": [
+            {
+              "text": "rahvariide",
+              "meaning": "folk costume"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "postpositions", "plural", "part-plural", "vaja"],
+      "audio": "aa0fea0e3528feaf.mp3"
+    },
+    {
+      "id": "u11-l11-s21",
+      "et": "Uuel näitusel on noorte kunstnike teosed.",
+      "en": "At the new exhibition there are works by young artists.",
+      "words": [
+        {
+          "text": "Uuel",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "Uue",
+              "meaning": "new"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "näitusel",
+          "base": "näitus",
+          "parts": [
+            {
+              "text": "näituse",
+              "meaning": "exhibition"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "noorte",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noor",
+              "meaning": "young"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "kunstnike",
+          "base": "kunstnik",
+          "parts": [
+            {
+              "text": "kunstnik",
+              "meaning": "artist"
+            },
+            {
+              "text": "e",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "teosed",
+          "base": "teos",
+          "parts": [
+            {
+              "text": "teose",
+              "meaning": "work"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "plural-cases"],
+      "audio": "fe19511e56046116.mp3"
+    },
+    {
+      "id": "u11-l11-s22",
+      "et": "Teatris mängitakse uut näidendit, mille lavastaja on väga noor.",
+      "en": "The theatre is staging a new play whose director is very young.",
+      "words": [
+        {
+          "text": "Teatris",
+          "base": "teater",
+          "parts": [
+            {
+              "text": "Teatri",
+              "meaning": "theatre"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mängitakse",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play, perform"
+            },
+            {
+              "text": "takse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "näidendit",
+          "base": "näidend",
+          "parts": [
+            {
+              "text": "näidendi",
+              "meaning": "play"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "mille",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mille",
+              "meaning": "whose, of which",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lavastaja",
+          "base": "lavastaja",
+          "parts": [
+            {
+              "text": "lavastaja",
+              "meaning": "director (of a play)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "noor",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noor",
+              "meaning": "young"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "case-where",
+        "part-object",
+        "imp-present",
+        "relative",
+        "relative-cases"
+      ],
+      "audio": "63941987fb2c7725.mp3"
+    },
+    {
+      "id": "u11-l11-s23",
+      "et": "Vanalinna galeriid müüvad maale ja suveniire.",
+      "en": "The galleries in the old town sell paintings and souvenirs.",
+      "words": [
+        {
+          "text": "Vanalinna",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "Vanalinna",
+              "meaning": "old town",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "galeriid",
+          "base": "galerii",
+          "parts": [
+            {
+              "text": "galerii",
+              "meaning": "gallery"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "müüvad",
+          "base": "müüma",
+          "parts": [
+            {
+              "text": "müü",
+              "meaning": "sell"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "maale",
+          "base": "maal",
+          "parts": [
+            {
+              "text": "maal",
+              "meaning": "painting"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "suveniire",
+          "base": "suveniir",
+          "parts": [
+            {
+              "text": "suveniir",
+              "meaning": "souvenir"
+            },
+            {
+              "text": "e",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"],
+      "audio": "509f1917f263d3d7.mp3"
+    },
+    {
+      "id": "u11-l11-s24",
+      "et": "Tartu kesklinnas on kuulsa kirjaniku monument.",
+      "en": "In the centre of Tartu there is a monument to a famous writer.",
+      "words": [
+        {
+          "text": "Tartu",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kesklinnas",
+          "base": "kesklinn",
+          "parts": [
+            {
+              "text": "kesklinna",
+              "meaning": "city centre"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kuulsa",
+          "base": "kuulus",
+          "parts": [
+            {
+              "text": "kuulsa",
+              "meaning": "famous",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kirjaniku",
+          "base": "kirjanik",
+          "parts": [
+            {
+              "text": "kirjaniku",
+              "meaning": "writer's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "monument",
+          "base": "monument",
+          "parts": [
+            {
+              "text": "monument",
+              "meaning": "monument"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "case-where"],
+      "audio": "be0a43e3a4ca8186.mp3"
+    },
+    {
+      "id": "u11-l11-s25",
+      "et": "Monumendi kõrval on väike park, mille projekteeris noor arhitekt.",
+      "en": "Next to the monument is a small park designed by a young architect.",
+      "words": [
+        {
+          "text": "Monumendi",
+          "base": "monument",
+          "parts": [
+            {
+              "text": "Monumendi",
+              "meaning": "monument",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõrval",
+          "base": "kõrval",
+          "parts": [
+            {
+              "text": "kõrval",
+              "meaning": "next to"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "park",
+          "base": "park",
+          "parts": [
+            {
+              "text": "park",
+              "meaning": "park"
+            }
+          ]
+        },
+        {
+          "text": "mille",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mille",
+              "meaning": "which (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "projekteeris",
+          "base": "projekteerima",
+          "parts": [
+            {
+              "text": "projekteeri",
+              "meaning": "design (a building)"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "noor",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noor",
+              "meaning": "young"
+            }
+          ]
+        },
+        {
+          "text": "arhitekt",
+          "base": "arhitekt",
+          "parts": [
+            {
+              "text": "arhitekt",
+              "meaning": "architect"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions", "past", "total-object", "relative", "relative-cases"],
+      "audio": "ec813965abe241b4.mp3"
+    }
+  ]
+}

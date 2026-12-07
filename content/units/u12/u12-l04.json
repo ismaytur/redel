@@ -1,0 +1,2356 @@
+{
+  "id": "u12-l04",
+  "sentences": [
+    {
+      "id": "u12-l04-s01",
+      "et": "Ma ei ole kunagi Jaapanis käinud.",
+      "en": "I have never been to Japan.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "Jaapanis",
+          "base": "Jaapan",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jaapani",
+              "meaning": "Japan"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "ei-ole", "case-where", "perfect"],
+      "audio": "77d5607bd4a24609.mp3"
+    },
+    {
+      "id": "u12-l04-s02",
+      "et": "Mu sõber pole kunagi Jaapanis käinud.",
+      "en": "My friend has never been to Japan.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõber",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõber",
+              "meaning": "friend"
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "Jaapanis",
+          "base": "Jaapan",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jaapani",
+              "meaning": "Japan"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "käinud",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "genitive-pron", "case-where", "perfect"],
+      "audio": "a0555dc14fb7a78b.mp3"
+    },
+    {
+      "id": "u12-l04-s03",
+      "et": "Ma pole elus kunagi lund näinud.",
+      "en": "I've never seen snow in my life.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "elus",
+          "base": "elu",
+          "parts": [
+            {
+              "text": "elu",
+              "meaning": "life"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "lund",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lund",
+              "meaning": "snow",
+              "label": ["part"],
+              "note": "irregular: the partitive of lumi"
+            }
+          ]
+        },
+        {
+          "text": "näinud",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näinud",
+              "meaning": "seen (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of nägema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "ei-ole", "case-where", "part-neg", "perfect"],
+      "audio": "c70b12228d2fa4a8.mp3"
+    },
+    {
+      "id": "u12-l04-s04",
+      "et": "Mida pole Joel kunagi näinud? — Lund.",
+      "en": "What has Joel never seen? Snow.",
+      "words": [
+        {
+          "text": "Mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mi",
+              "meaning": "what"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "Joel",
+          "base": "Joel",
+          "name": true,
+          "parts": [
+            {
+              "text": "Joel",
+              "meaning": "Joel"
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "näinud",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näinud",
+              "meaning": "seen (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of nägema"
+            }
+          ]
+        },
+        {
+          "text": "Lund",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "Lund",
+              "meaning": "snow",
+              "label": ["part"],
+              "note": "irregular: the partitive of lumi"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "part-neg", "q-cases", "perfect"],
+      "audio": "a8584f438f9713c3.mp3"
+    },
+    {
+      "id": "u12-l04-s05",
+      "et": "Joel on pärit Austraaliast ja ta pole kunagi lund näinud.",
+      "en": "Joel is from Australia and he has never seen snow.",
+      "words": [
+        {
+          "text": "Joel",
+          "base": "Joel",
+          "name": true,
+          "parts": [
+            {
+              "text": "Joel",
+              "meaning": "Joel"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pärit",
+          "base": "pärit",
+          "parts": [
+            {
+              "text": "pärit",
+              "meaning": "from (by origin)"
+            }
+          ]
+        },
+        {
+          "text": "Austraaliast",
+          "base": "Austraalia",
+          "name": true,
+          "parts": [
+            {
+              "text": "Austraalia",
+              "meaning": "Australia"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "lund",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lund",
+              "meaning": "snow",
+              "label": ["part"],
+              "note": "irregular: the partitive of lumi"
+            }
+          ]
+        },
+        {
+          "text": "näinud",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näinud",
+              "meaning": "seen (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of nägema"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "ei-ole",
+        "conj-basic",
+        "case-motion",
+        "part-neg",
+        "perfect"
+      ],
+      "audio": "4613ff8cb3e8de64.mp3"
+    },
+    {
+      "id": "u12-l04-s06",
+      "et": "Kas sa oled kunagi virmalisi näinud?",
+      "en": "Have you ever seen the northern lights?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "virmalisi",
+          "base": "virmalised",
+          "parts": [
+            {
+              "text": "virmalis",
+              "meaning": "northern lights"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "näinud",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näinud",
+              "meaning": "seen (after olema)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of nägema"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "questions",
+        "part-object",
+        "plural",
+        "part-plural",
+        "perfect"
+      ],
+      "audio": "dbb5cd7ab5d9f635.mp3"
+    },
+    {
+      "id": "u12-l04-s07",
+      "et": "Ma pole kunagi nii kohutavat ilma näinud.",
+      "en": "I have never seen such terrible weather.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "nii",
+          "base": "nii",
+          "parts": [
+            {
+              "text": "nii",
+              "meaning": "so, such"
+            }
+          ]
+        },
+        {
+          "text": "kohutavat",
+          "base": "kohutav",
+          "parts": [
+            {
+              "text": "kohutava",
+              "meaning": "terrible"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "weather",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "näinud",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näinud",
+              "meaning": "seen (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of nägema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "ei-ole", "part-neg", "perfect"],
+      "audio": "22afde8676aa40c3.mp3"
+    },
+    {
+      "id": "u12-l04-s08",
+      "et": "Ei, ma pole virmalisi veel näinud, aga unistan neist.",
+      "en": "No, I haven't seen the northern lights yet, but I dream of them.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "virmalisi",
+          "base": "virmalised",
+          "parts": [
+            {
+              "text": "virmalis",
+              "meaning": "northern lights"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "näinud",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näinud",
+              "meaning": "seen (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of nägema"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "unistan",
+          "base": "unistama",
+          "parts": [
+            {
+              "text": "unista",
+              "meaning": "dream"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "neist",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nei",
+              "meaning": "them"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["pl", "el"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "ei-ole",
+        "conj-basic",
+        "present",
+        "case-motion",
+        "part-neg",
+        "plural",
+        "part-plural",
+        "pron-cases",
+        "st-about",
+        "perfect"
+      ],
+      "audio": "e49491711dcca28d.mp3"
+    },
+    {
+      "id": "u12-l04-s09",
+      "et": "Kolme aastaga olen ma Eestis saanud palju kogemusi.",
+      "en": "In three years in Estonia I have gained a lot of experience.",
+      "words": [
+        {
+          "text": "Kolme",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "Kolme",
+              "meaning": "three",
+              "label": ["gen"],
+              "note": "before -ga the word takes this form"
+            }
+          ]
+        },
+        {
+          "text": "aastaga",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "ga",
+              "meaning": "in (it takes)",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "saanud",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "kogemusi",
+          "base": "kogemus",
+          "parts": [
+            {
+              "text": "kogemus",
+              "meaning": "experience"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "case-where",
+        "part-object",
+        "numbers",
+        "plural",
+        "ga",
+        "part-plural",
+        "perfect"
+      ],
+      "audio": "e4cc757b5e82cfba.mp3"
+    },
+    {
+      "id": "u12-l04-s10",
+      "et": "See oli tõesti suur elamus, ma ei unusta seda kunagi.",
+      "en": "It was a real experience, I will never forget it.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tõesti",
+          "base": "tõesti",
+          "parts": [
+            {
+              "text": "tõesti",
+              "meaning": "really, truly"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "elamus",
+          "base": "elamus",
+          "parts": [
+            {
+              "text": "elamus",
+              "meaning": "experience (something lived through)"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "unusta",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "neg-verb", "past"],
+      "audio": "6740df2dd8fa1cb2.mp3"
+    },
+    {
+      "id": "u12-l04-s11",
+      "et": "Mul on hea kogemus Eesti arstidega.",
+      "en": "I've had a good experience with Estonian doctors.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "kogemus",
+          "base": "kogemus",
+          "parts": [
+            {
+              "text": "kogemus",
+              "meaning": "experience"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "arstidega",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "arsti",
+              "meaning": "doctor"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "ga", "plural-cases"],
+      "audio": "7c4e4955df99d717.mp3"
+    },
+    {
+      "id": "u12-l04-s12",
+      "et": "Mul on sellest reisist palju ilusaid mälestusi.",
+      "en": "I have many beautiful memories of that trip.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sellest",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "reisist",
+          "base": "reis",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "trip"
+            },
+            {
+              "text": "st",
+              "meaning": "of, about",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "ilusaid",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "mälestusi",
+          "base": "mälestus",
+          "parts": [
+            {
+              "text": "mälestus",
+              "meaning": "memory"
+            },
+            {
+              "text": "i",
+              "meaning": "(after palju, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "case-motion",
+        "part-object",
+        "mul-on",
+        "demonstratives",
+        "plural",
+        "part-plural",
+        "st-about"
+      ],
+      "audio": "399a153b7201c2be.mp3"
+    },
+    {
+      "id": "u12-l04-s13",
+      "et": "Minu lapsepõlv maal oli väga õnnelik.",
+      "en": "My childhood in the country was very happy.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lapsepõlv",
+          "base": "lapsepõlv",
+          "parts": [
+            {
+              "text": "lapsepõlv",
+              "meaning": "childhood"
+            }
+          ]
+        },
+        {
+          "text": "maal",
+          "base": "maa",
+          "parts": [
+            {
+              "text": "maa",
+              "meaning": "country(side)"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "õnnelik",
+          "base": "õnnelik",
+          "parts": [
+            {
+              "text": "õnnelik",
+              "meaning": "happy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "past"],
+      "audio": "f4d344a6af1dad47.mp3"
+    },
+    {
+      "id": "u12-l04-s14",
+      "et": "Lapsepõlves oli vanaisa mulle suur eeskuju.",
+      "en": "In my childhood grandfather was a great example to me.",
+      "words": [
+        {
+          "text": "Lapsepõlves",
+          "base": "lapsepõlv",
+          "parts": [
+            {
+              "text": "Lapsepõlve",
+              "meaning": "childhood"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "eeskuju",
+          "base": "eeskuju",
+          "parts": [
+            {
+              "text": "eeskuju",
+              "meaning": "example, role model"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "case-where", "case-motion", "pron-cases", "past"],
+      "audio": "76621d045853dc50.mp3"
+    },
+    {
+      "id": "u12-l04-s15",
+      "et": "Nooruses mängisin ma ühes bändis kitarri.",
+      "en": "In my youth I played the guitar in a band.",
+      "words": [
+        {
+          "text": "Nooruses",
+          "base": "noorus",
+          "parts": [
+            {
+              "text": "Nooruse",
+              "meaning": "youth"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "mängisin",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ühes",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "ühe",
+              "meaning": "one"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "bändis",
+          "base": "bänd",
+          "parts": [
+            {
+              "text": "bändi",
+              "meaning": "band"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kitarri",
+          "base": "kitarr",
+          "parts": [
+            {
+              "text": "kitarri",
+              "meaning": "guitar",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "part-object", "numbers", "past"],
+      "audio": "575af239eefcaf5e.mp3"
+    },
+    {
+      "id": "u12-l04-s16",
+      "et": "Laulupidu on Eestis väga tähtis sündmus.",
+      "en": "The song festival is a very important event in Estonia.",
+      "words": [
+        {
+          "text": "Laulupidu",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "Laulupidu",
+              "meaning": "song festival"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "tähtis",
+          "base": "tähtis",
+          "parts": [
+            {
+              "text": "tähtis",
+              "meaning": "important"
+            }
+          ]
+        },
+        {
+          "text": "sündmus",
+          "base": "sündmus",
+          "parts": [
+            {
+              "text": "sündmus",
+              "meaning": "event"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"],
+      "audio": "f19a758d3a801371.mp3"
+    },
+    {
+      "id": "u12-l04-s17",
+      "et": "Kontsert oli suurepärane sündmus, kõik laulsid kaasa.",
+      "en": "The concert was an excellent event, everyone sang along.",
+      "words": [
+        {
+          "text": "Kontsert",
+          "base": "kontsert",
+          "parts": [
+            {
+              "text": "Kontsert",
+              "meaning": "concert"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suurepärane",
+          "base": "suurepärane",
+          "parts": [
+            {
+              "text": "suurepärane",
+              "meaning": "excellent"
+            }
+          ]
+        },
+        {
+          "text": "sündmus",
+          "base": "sündmus",
+          "parts": [
+            {
+              "text": "sündmus",
+              "meaning": "event"
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "laulsid",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "sing"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kaasa",
+          "base": "kaasa",
+          "parts": [
+            {
+              "text": "kaasa",
+              "meaning": "along (with someone)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "past", "indefinite"],
+      "audio": "83e702ee5e184e61.mp3"
+    },
+    {
+      "id": "u12-l04-s18",
+      "et": "Pärast vanaisa matust olen ma tundnud suurt leina.",
+      "en": "Since grandfather's funeral I have felt deep grief.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "vanaisa",
+              "meaning": "grandfather's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "matust",
+          "base": "matus",
+          "parts": [
+            {
+              "text": "matus",
+              "meaning": "funeral"
+            },
+            {
+              "text": "t",
+              "meaning": "(after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tundnud",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tund",
+              "meaning": "feel"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "suurt",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "leina",
+          "base": "lein",
+          "parts": [
+            {
+              "text": "leina",
+              "meaning": "grief (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "compounds", "part-object", "enne-parast", "perfect"],
+      "audio": "16649ceac687882f.mp3"
+    },
+    {
+      "id": "u12-l04-s19",
+      "et": "Vaade lossi tornist oli lihtsalt imeline.",
+      "en": "The view from the castle tower was simply wonderful.",
+      "words": [
+        {
+          "text": "Vaade",
+          "base": "vaade",
+          "parts": [
+            {
+              "text": "Vaade",
+              "meaning": "view"
+            }
+          ]
+        },
+        {
+          "text": "lossi",
+          "base": "loss",
+          "parts": [
+            {
+              "text": "lossi",
+              "meaning": "castle",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "tornist",
+          "base": "torn",
+          "parts": [
+            {
+              "text": "torni",
+              "meaning": "tower"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lihtsalt",
+          "base": "lihtsalt",
+          "parts": [
+            {
+              "text": "lihtsalt",
+              "meaning": "simply"
+            }
+          ]
+        },
+        {
+          "text": "imeline",
+          "base": "imeline",
+          "parts": [
+            {
+              "text": "imeline",
+              "meaning": "wonderful"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "adverbs", "past"],
+      "audio": "605139e86b23ffc6.mp3"
+    },
+    {
+      "id": "u12-l04-s20",
+      "et": "Vanaisa räägib meile tihti oma noorusest.",
+      "en": "Grandfather often tells us about his youth.",
+      "words": [
+        {
+          "text": "Vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "Vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "räägib",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "meile",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "tihti",
+          "base": "tihti",
+          "parts": [
+            {
+              "text": "tihti",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "noorusest",
+          "base": "noorus",
+          "parts": [
+            {
+              "text": "nooruse",
+              "meaning": "youth"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "case-motion", "oma", "pron-cases", "st-about"],
+      "audio": "8d93e6d8a9e4f447.mp3"
+    },
+    {
+      "id": "u12-l04-s21",
+      "et": "Mul õnnestus lõpuks leida hea korter.",
+      "en": "I finally managed to find a good flat.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "õnnestus",
+          "base": "õnnestuma",
+          "parts": [
+            {
+              "text": "õnnestu",
+              "meaning": "succeed, go well"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõpuks",
+          "base": "lõpuks",
+          "parts": [
+            {
+              "text": "lõpuks",
+              "meaning": "finally"
+            }
+          ]
+        },
+        {
+          "text": "leida",
+          "base": "leidma",
+          "parts": [
+            {
+              "text": "leid",
+              "meaning": "find"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "korter",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korter",
+              "meaning": "flat"
+            }
+          ]
+        }
+      ],
+      "patterns": ["da-inf", "past"],
+      "audio": "f7f8105d97bbaa6f.mp3"
+    },
+    {
+      "id": "u12-l04-s22",
+      "et": "Eelmisel suvel elasime nädal aega ühes villas Itaalias.",
+      "en": "Last summer we lived in a villa in Italy for a week.",
+      "words": [
+        {
+          "text": "Eelmisel",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "Eelmise",
+              "meaning": "last, previous"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "suvel",
+          "base": "suvi",
+          "parts": [
+            {
+              "text": "suve",
+              "meaning": "summer"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "elasime",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "nädal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädal",
+              "meaning": "week"
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ühes",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "ühe",
+              "meaning": "one"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "villas",
+          "base": "villa",
+          "parts": [
+            {
+              "text": "villa",
+              "meaning": "villa"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Itaalias",
+          "base": "Itaalia",
+          "name": true,
+          "parts": [
+            {
+              "text": "Itaalia",
+              "meaning": "Italy"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "part-object", "numbers", "past"],
+      "audio": "18718f166a1d1d7c.mp3"
+    },
+    {
+      "id": "u12-l04-s23",
+      "et": "Mul pole kunagi olnud nii suurt ärevust kui eile.",
+      "en": "I've never been as anxious as yesterday.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "pole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "pole",
+              "meaning": "is not, am not, are not",
+              "label": ["neg"],
+              "note": "short for ei ole"
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have been, after pole)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "nii",
+          "base": "nii",
+          "parts": [
+            {
+              "text": "nii",
+              "meaning": "so, such"
+            }
+          ]
+        },
+        {
+          "text": "suurt",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ärevust",
+          "base": "ärevus",
+          "parts": [
+            {
+              "text": "ärevus",
+              "meaning": "anxiety"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "as"
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ei-ole", "mul-on", "part-neg", "perfect"],
+      "audio": "a0f90629af1bf429.mp3"
+    },
+    {
+      "id": "u12-l04-s24",
+      "et": "Me nägime ookeanis delfiine, see oli imeline elamus.",
+      "en": "We saw dolphins in the ocean, it was a wonderful experience.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "nägime",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näg",
+              "meaning": "see"
+            },
+            {
+              "text": "ime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "ookeanis",
+          "base": "ookean",
+          "parts": [
+            {
+              "text": "ookeani",
+              "meaning": "ocean"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "delfiine",
+          "base": "delfiin",
+          "parts": [
+            {
+              "text": "delfiin",
+              "meaning": "dolphin"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "imeline",
+          "base": "imeline",
+          "parts": [
+            {
+              "text": "imeline",
+              "meaning": "wonderful"
+            }
+          ]
+        },
+        {
+          "text": "elamus",
+          "base": "elamus",
+          "parts": [
+            {
+              "text": "elamus",
+              "meaning": "experience (something lived through)"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "past"
+      ],
+      "audio": "05840124fd97ee53.mp3"
+    }
+  ]
+}
