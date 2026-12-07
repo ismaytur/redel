@@ -1,5 +1,5 @@
 import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/preact";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { App } from "../App";
 import type { AudioPlayer, AudioUrl } from "../card/audio";
 import type { Curriculum } from "../content/load";
@@ -10,6 +10,10 @@ import type { UpdateWatch } from "../pwa/offers";
 import { ladderCurriculum, memoryStorage } from "../testing";
 import { StoryScreen } from "./StoryScreen";
 
+// jsdom does not lay out, so it has no scrolling; the page asks for it while playing.
+beforeEach(() => {
+  Element.prototype.scrollIntoView = () => undefined;
+});
 afterEach(() => {
   cleanup();
   location.hash = "";
@@ -105,6 +109,18 @@ describe("the story page", () => {
     await end();
     const current = document.querySelector('[aria-current="true"]');
     expect(current?.textContent.trim()).toBe("Mari joob kohvi.");
+  });
+
+  it("keeps the sentence playing on screen", async () => {
+    const scrolled: (string | null)[] = [];
+    Element.prototype.scrollIntoView = function (this: Element) {
+      scrolled.push(this.textContent.trim());
+    };
+    const { player, end } = fakePlayer();
+    show(player);
+    fireEvent.click(button(/^Play/));
+    await end();
+    expect(scrolled).toEqual(["Mari ärkab.", "Mari joob kohvi."]);
   });
 
   it("pauses, and resumes on the same sentence", async () => {

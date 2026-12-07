@@ -154,6 +154,12 @@ function StoryText(props: StoryScreenProps & { sentences: readonly Sentence[] })
   }, []);
 
   const current = playback.status === "stopped" ? undefined : track?.at;
+  // The sentence playing stays on screen, however long the story is on a phone.
+  const bodyRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (current === undefined) return;
+    bodyRef.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: "nearest" });
+  }, [current]);
   // The text runs as one paragraph; with English shown, each sentence stands with its English.
   // An open word's parts go right after its sentence, so the paragraph breaks there.
   const groups: number[][] = english
@@ -206,7 +212,7 @@ function StoryText(props: StoryScreenProps & { sentences: readonly Sentence[] })
           {message}
         </p>
       )}
-      <div class="story-body">
+      <div class="story-body" ref={bodyRef}>
         {groups.map((group) => (
           <div key={group[0]} class="story-group">
             <p class="story-text" lang="et">

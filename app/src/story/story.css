@@ -58,9 +58,20 @@
   white-space: nowrap;
 }
 
-/* A short word keeps its 44px target; its text sits at the end, against its punctuation. */
+/* In running text a word is as wide as its letters; an invisible box keeps its 44px target. */
 .story-text .word {
-  text-align: end;
+  position: relative;
+  min-width: 0;
+}
+
+.story-text .word::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, var(--touch));
+  height: var(--touch);
+  transform: translate(-50%, -50%);
 }
 
 /* The sentence playing: tinted, with a bar at its start so it does not rest on colour alone. */
