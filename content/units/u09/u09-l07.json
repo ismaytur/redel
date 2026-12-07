@@ -624,8 +624,8 @@
     },
     {
       "id": "u09-l07-s09",
-      "et": "Kodus tuleb energiat kokku hoida.",
-      "en": "At home you have to save energy.",
+      "et": "Kodus ei tohi energiat raisata.",
+      "en": "You mustn't waste energy at home.",
       "words": [
         {
           "text": "Kodus",
@@ -643,20 +643,25 @@
           ]
         },
         {
-          "text": "tuleb",
-          "base": "tulema",
+          "text": "ei",
+          "base": "ei",
           "parts": [
             {
-              "text": "tule",
-              "meaning": "one has to"
-            },
-            {
-              "text": "b",
-              "meaning": "it",
-              "label": ["3sg"]
+              "text": "ei",
+              "meaning": "not"
             }
-          ],
-          "note": "tulema = come; tuleb + the da-form = one has to"
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
         },
         {
           "text": "energiat",
@@ -674,33 +679,22 @@
           ]
         },
         {
-          "text": "kokku",
-          "base": "kokku",
+          "text": "raisata",
+          "base": "raiskama",
           "parts": [
             {
-              "text": "kokku",
-              "meaning": "together"
-            }
-          ],
-          "note": "kokku leppima = to agree on"
-        },
-        {
-          "text": "hoida",
-          "base": "hoidma",
-          "parts": [
-            {
-              "text": "hoid",
-              "meaning": "keep, look after"
+              "text": "raisa",
+              "meaning": "waste"
             },
             {
-              "text": "a",
+              "text": "ta",
               "meaning": "to",
               "label": ["da"]
             }
           ]
         }
       ],
-      "patterns": ["present", "case-where", "part-object", "tuleb"]
+      "patterns": ["case-where", "neg-verb", "part-neg", "modals"]
     },
     {
       "id": "u09-l07-s10",

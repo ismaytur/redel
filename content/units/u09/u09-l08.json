@@ -237,80 +237,6 @@
     },
     {
       "id": "u09-l08-s04",
-      "et": "Suvel tuleb Eestis sageli äike.",
-      "en": "In summer there are often thunderstorms in Estonia.",
-      "words": [
-        {
-          "text": "Suvel",
-          "base": "suvi",
-          "parts": [
-            {
-              "text": "Suve",
-              "meaning": "summer"
-            },
-            {
-              "text": "l",
-              "meaning": "in",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "tuleb",
-          "base": "tulema",
-          "parts": [
-            {
-              "text": "tule",
-              "meaning": "come"
-            },
-            {
-              "text": "b",
-              "meaning": "he, she, it",
-              "label": ["3sg"]
-            }
-          ]
-        },
-        {
-          "text": "Eestis",
-          "base": "Eesti",
-          "name": true,
-          "parts": [
-            {
-              "text": "Eesti",
-              "meaning": "Estonia"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        },
-        {
-          "text": "sageli",
-          "base": "sageli",
-          "parts": [
-            {
-              "text": "sageli",
-              "meaning": "often"
-            }
-          ]
-        },
-        {
-          "text": "äike",
-          "base": "äike",
-          "parts": [
-            {
-              "text": "äike",
-              "meaning": "thunderstorm"
-            }
-          ]
-        }
-      ],
-      "patterns": ["present", "case-where", "time-l"]
-    },
-    {
-      "id": "u09-l08-s05",
       "et": "Äikese ajal on taevas palju välku.",
       "en": "During a thunderstorm there is a lot of lightning in the sky.",
       "words": [
@@ -387,7 +313,7 @@
       "patterns": ["olema", "part-amount"]
     },
     {
-      "id": "u09-l08-s06",
+      "id": "u09-l08-s05",
       "et": "Välk on ohtlik, ära seisa puu all.",
       "en": "Lightning is dangerous, don't stand under a tree.",
       "words": [
@@ -470,7 +396,7 @@
       "patterns": ["olema", "neg-verb", "postpositions", "imperative"]
     },
     {
-      "id": "u09-l08-s07",
+      "id": "u09-l08-s06",
       "et": "Kaugel müristab, varsti tuleb äike.",
       "en": "It's thundering in the distance, a storm is coming soon.",
       "words": [
@@ -538,7 +464,7 @@
       "patterns": ["present"]
     },
     {
-      "id": "u09-l08-s08",
+      "id": "u09-l08-s07",
       "et": "Kõigepealt tuleb välk, siis müristab.",
       "en": "First comes the lightning, then the thunder.",
       "words": [
@@ -606,7 +532,7 @@
       "patterns": ["present"]
     },
     {
-      "id": "u09-l08-s09",
+      "id": "u09-l08-s08",
       "et": "Äikese ajal müristab ja tuleb hoovihm.",
       "en": "During a thunderstorm it thunders and there's a downpour.",
       "words": [
@@ -695,7 +621,7 @@
       "patterns": ["conj-basic", "present"]
     },
     {
-      "id": "u09-l08-s10",
+      "id": "u09-l08-s09",
       "et": "Rahe ja hoovihm tulevad sageli koos äikesega.",
       "en": "Hail and downpours often come with a thunderstorm.",
       "words": [
@@ -788,7 +714,7 @@
       "patterns": ["conj-basic", "present", "ga"]
     },
     {
-      "id": "u09-l08-s11",
+      "id": "u09-l08-s10",
       "et": "Pärast rahet olid aias lilled katki.",
       "en": "After the hail the flowers in the garden were broken.",
       "words": [
@@ -876,7 +802,7 @@
       "patterns": ["olema", "case-where", "plural", "enne-parast", "past"]
     },
     {
-      "id": "u09-l08-s12",
+      "id": "u09-l08-s11",
       "et": "Eile sadas Tartus suurt rahet.",
       "en": "Yesterday large hail fell in Tartu.",
       "words": [
@@ -955,7 +881,7 @@
       "patterns": ["case-where", "past"]
     },
     {
-      "id": "u09-l08-s13",
+      "id": "u09-l08-s12",
       "et": "Sügisel on sageli udu ja uduvihm.",
       "en": "In autumn there is often fog and drizzle.",
       "words": [
@@ -1035,7 +961,7 @@
       "patterns": ["olema", "conj-basic", "time-l"]
     },
     {
-      "id": "u09-l08-s14",
+      "id": "u09-l08-s13",
       "et": "Novembris on sageli uduvihm või lörts.",
       "en": "In November there is often drizzle or sleet.",
       "words": [
@@ -1115,7 +1041,7 @@
       "patterns": ["olema", "conj-basic", "case-where", "dates"]
     },
     {
-      "id": "u09-l08-s15",
+      "id": "u09-l08-s14",
       "et": "Talvel on mõnikord tuisk ja tugev tuul.",
       "en": "In winter there is sometimes a blizzard and a strong wind.",
       "words": [
@@ -1200,7 +1126,7 @@
       "patterns": ["olema", "conj-basic", "time-l"]
     },
     {
-      "id": "u09-l08-s16",
+      "id": "u09-l08-s15",
       "et": "Öösel oli suur lumesadu ja tuisk, hommikul tuul nõrgenes.",
       "en": "At night there was heavy snowfall and a blizzard; in the morning the wind died down.",
       "words": [
@@ -1317,7 +1243,7 @@
       "patterns": ["olema", "conj-basic", "time-l", "past"]
     },
     {
-      "id": "u09-l08-s17",
+      "id": "u09-l08-s16",
       "et": "Tuisu ja lumesaju ajal ei saa autoga sõita.",
       "en": "You can't drive during a blizzard and snowfall.",
       "words": [
@@ -1423,7 +1349,7 @@
       "patterns": ["conj-basic", "neg-verb", "ga", "da-inf"]
     },
     {
-      "id": "u09-l08-s18",
+      "id": "u09-l08-s17",
       "et": "Märtsis hakkab lumi kiiresti sulama.",
       "en": "In March the snow starts to melt quickly.",
       "words": [
@@ -1496,7 +1422,7 @@
       "patterns": ["present", "case-where", "ma-inf", "adverbs", "dates"]
     },
     {
-      "id": "u09-l08-s19",
+      "id": "u09-l08-s18",
       "et": "Kui lumi sulab, voolab jõgedes palju vett.",
       "en": "When the snow melts, a lot of water flows in the rivers.",
       "words": [
@@ -1599,7 +1525,7 @@
       "patterns": ["present", "case-where", "conj-kui", "part-amount", "plural-cases"]
     },
     {
-      "id": "u09-l08-s20",
+      "id": "u09-l08-s19",
       "et": "Kui lumi sulab kiiresti, tuleb jõel üleujutus.",
       "en": "When the snow melts quickly, the river floods.",
       "words": [
@@ -1697,7 +1623,7 @@
       "patterns": ["present", "case-where", "adverbs", "conj-kui"]
     },
     {
-      "id": "u09-l08-s21",
+      "id": "u09-l08-s20",
       "et": "Detsembris hakkab järv tavaliselt külmuma.",
       "en": "In December the lake usually starts to freeze.",
       "words": [
@@ -1770,7 +1696,7 @@
       "patterns": ["present", "case-where", "ma-inf", "adverbs", "dates"]
     },
     {
-      "id": "u09-l08-s22",
+      "id": "u09-l08-s21",
       "et": "Talvel jõgi külmub, aga meri ei külmu.",
       "en": "In winter the river freezes, but the sea doesn't freeze.",
       "words": [
@@ -1859,7 +1785,7 @@
       "patterns": ["conj-basic", "present", "neg-verb", "time-l"]
     },
     {
-      "id": "u09-l08-s23",
+      "id": "u09-l08-s22",
       "et": "Suvel oli pikk põud, kuu aega ei tulnud vihma.",
       "en": "In summer there was a long drought, no rain came for a month.",
       "words": [
@@ -1974,7 +1900,7 @@
       "patterns": ["olema", "part-neg", "time-l", "past", "neg-past", "time-phrases"]
     },
     {
-      "id": "u09-l08-s24",
+      "id": "u09-l08-s23",
       "et": "Pikk põud ja kuumus on taimedele ohtlikud.",
       "en": "A long drought and heat are dangerous for plants.",
       "words": [
@@ -2069,7 +1995,7 @@
       "patterns": ["olema", "conj-basic", "case-motion", "plural", "plural-cases"]
     },
     {
-      "id": "u09-l08-s25",
+      "id": "u09-l08-s24",
       "et": "Kuumalaine ajal oli kuumus üle kolmekümne kraadi.",
       "en": "During the heatwave the heat was over thirty degrees.",
       "words": [
@@ -2163,7 +2089,7 @@
       "patterns": ["olema", "numbers", "past"]
     },
     {
-      "id": "u09-l08-s26",
+      "id": "u09-l08-s25",
       "et": "Kuumalaine ajal on linnas väga palav.",
       "en": "During a heatwave it's very hot in town.",
       "words": [

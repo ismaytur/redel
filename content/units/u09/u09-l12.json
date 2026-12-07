@@ -943,8 +943,8 @@
     },
     {
       "id": "u09-l12-s11",
-      "et": "Heki all elavad hiired ja konnad.",
-      "en": "Mice and frogs live under the hedge.",
+      "et": "Heki all elavad siilid, hiired ja konnad.",
+      "en": "Hedgehogs, mice and frogs live under the hedge.",
       "words": [
         {
           "text": "Heki",
@@ -979,6 +979,21 @@
               "text": "vad",
               "meaning": "they",
               "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "siilid",
+          "base": "siil",
+          "parts": [
+            {
+              "text": "siili",
+              "meaning": "hedgehog"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
             }
           ]
         },
@@ -1101,84 +1116,6 @@
     },
     {
       "id": "u09-l12-s13",
-      "et": "Taimed kasvavad hästi heas mullas.",
-      "en": "Plants grow well in good soil.",
-      "words": [
-        {
-          "text": "Taimed",
-          "base": "taim",
-          "parts": [
-            {
-              "text": "Taime",
-              "meaning": "plant"
-            },
-            {
-              "text": "d",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            }
-          ]
-        },
-        {
-          "text": "kasvavad",
-          "base": "kasvama",
-          "parts": [
-            {
-              "text": "kasva",
-              "meaning": "grow"
-            },
-            {
-              "text": "vad",
-              "meaning": "they",
-              "label": ["3pl"]
-            }
-          ]
-        },
-        {
-          "text": "hästi",
-          "base": "hästi",
-          "parts": [
-            {
-              "text": "hästi",
-              "meaning": "well"
-            }
-          ]
-        },
-        {
-          "text": "heas",
-          "base": "hea",
-          "parts": [
-            {
-              "text": "hea",
-              "meaning": "good"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        },
-        {
-          "text": "mullas",
-          "base": "muld",
-          "parts": [
-            {
-              "text": "mulla",
-              "meaning": "soil"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["present", "case-where", "plural"]
-    },
-    {
-      "id": "u09-l12-s14",
       "et": "Ma istutan tomatid heasse mulda.",
       "en": "I'm planting the tomatoes in good soil.",
       "words": [
@@ -1253,7 +1190,7 @@
       "patterns": ["pronouns", "present", "case-motion", "short-illative", "plural", "total-object"]
     },
     {
-      "id": "u09-l12-s15",
+      "id": "u09-l12-s14",
       "et": "Muld peab olema niiske ja soe.",
       "en": "The soil has to be damp and warm.",
       "words": [
@@ -1331,7 +1268,7 @@
       "patterns": ["olema", "conj-basic", "present", "ma-inf"]
     },
     {
-      "id": "u09-l12-s16",
+      "id": "u09-l12-s15",
       "et": "Pargis kasvavad pärnad, vahtrad ja kased, seal elavad varesed.",
       "en": "Lime trees, maples and birches grow in the park, and crows live there.",
       "words": [
@@ -1464,7 +1401,7 @@
       "patterns": ["conj-basic", "present", "case-where", "place-adverbs", "plural"]
     },
     {
-      "id": "u09-l12-s17",
+      "id": "u09-l12-s16",
       "et": "Sügisel on vahtra lehed punased ja kollased.",
       "en": "In autumn the maple's leaves are red and yellow.",
       "words": [
@@ -1565,7 +1502,7 @@
       "patterns": ["olema", "conj-basic", "time-l", "plural"]
     },
     {
-      "id": "u09-l12-s18",
+      "id": "u09-l12-s17",
       "et": "Juulis õitsevad pargis vanad pärnad.",
       "en": "In July the old lime trees in the park bloom.",
       "words": [
@@ -1648,7 +1585,7 @@
       "patterns": ["present", "case-where", "plural", "dates"]
     },
     {
-      "id": "u09-l12-s19",
+      "id": "u09-l12-s18",
       "et": "Vana pärna okstel laulab ööbik.",
       "en": "A nightingale sings in the branches of the old lime tree.",
       "words": [
@@ -1722,7 +1659,7 @@
       "patterns": ["present", "case-where", "plural-cases"]
     },
     {
-      "id": "u09-l12-s20",
+      "id": "u09-l12-s19",
       "et": "Kadakas ja pihlakas kasvavad metsa ääres.",
       "en": "Junipers and rowans grow at the edge of the forest.",
       "words": [
@@ -1801,7 +1738,7 @@
       "patterns": ["conj-basic", "present", "case-where", "postpositions"]
     },
     {
-      "id": "u09-l12-s21",
+      "id": "u09-l12-s20",
       "et": "Linnud söövad talvel pihlaka marju.",
       "en": "In winter birds eat rowan berries.",
       "words": [
@@ -1880,7 +1817,7 @@
       "patterns": ["present", "part-object", "time-l", "plural", "part-plural"]
     },
     {
-      "id": "u09-l12-s22",
+      "id": "u09-l12-s21",
       "et": "Kadakas, mänd ja kuusk on ka talvel rohelised.",
       "en": "The juniper, the pine and the spruce are green even in winter.",
       "words": [
@@ -1980,7 +1917,7 @@
       "patterns": ["olema", "conj-basic", "time-l", "plural"]
     },
     {
-      "id": "u09-l12-s23",
+      "id": "u09-l12-s22",
       "et": "Aia nurgas on suur kivi ja seal elavad sipelgad.",
       "en": "In the corner of the garden there's a big stone and ants live there.",
       "words": [
@@ -2105,7 +2042,7 @@
       ]
     },
     {
-      "id": "u09-l12-s24",
+      "id": "u09-l12-s23",
       "et": "Vanade kivide peal kasvab sammal.",
       "en": "Moss grows on the old stones.",
       "words": [
@@ -2178,7 +2115,7 @@
       "patterns": ["present", "postpositions", "plural-cases"]
     },
     {
-      "id": "u09-l12-s25",
+      "id": "u09-l12-s24",
       "et": "Põõsa okstel on suur ämblik.",
       "en": "There's a big spider in the branches of the bush.",
       "words": [
@@ -2249,7 +2186,7 @@
       "patterns": ["olema", "case-where", "plural-cases"]
     },
     {
-      "id": "u09-l12-s26",
+      "id": "u09-l12-s25",
       "et": "Mulle ei meeldi ämblikud ja maod.",
       "en": "I don't like spiders and snakes.",
       "words": [

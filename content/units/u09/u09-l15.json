@@ -1885,8 +1885,8 @@
     },
     {
       "id": "u09-l15-s19",
-      "et": "Suvel grillivad pered järve ääres ja lapsed ujuvad.",
-      "en": "In summer families have barbecues by the lake and children swim.",
+      "et": "Suvel grillivad pered järve ääres ja lapsed mängivad liivas.",
+      "en": "In summer families have barbecues by the lake and children play in the sand.",
       "words": [
         {
           "text": "Suvel",
@@ -1986,17 +1986,32 @@
           ]
         },
         {
-          "text": "ujuvad",
-          "base": "ujuma",
+          "text": "mängivad",
+          "base": "mängima",
           "parts": [
             {
-              "text": "uju",
-              "meaning": "swim"
+              "text": "mängi",
+              "meaning": "play"
             },
             {
               "text": "vad",
               "meaning": "they",
               "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "liivas",
+          "base": "liiv",
+          "parts": [
+            {
+              "text": "liiva",
+              "meaning": "sand"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         }

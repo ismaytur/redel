@@ -866,87 +866,6 @@
     },
     {
       "id": "u09-l09-s11",
-      "et": "Suvel on väljas palav, istu varjus.",
-      "en": "In summer it's hot outside, sit in the shade.",
-      "words": [
-        {
-          "text": "Suvel",
-          "base": "suvi",
-          "parts": [
-            {
-              "text": "Suve",
-              "meaning": "summer"
-            },
-            {
-              "text": "l",
-              "meaning": "in",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "väljas",
-          "base": "väljas",
-          "parts": [
-            {
-              "text": "väljas",
-              "meaning": "outside"
-            }
-          ]
-        },
-        {
-          "text": "palav",
-          "base": "palav",
-          "parts": [
-            {
-              "text": "palav",
-              "meaning": "hot"
-            }
-          ]
-        },
-        {
-          "text": "istu",
-          "base": "istuma",
-          "parts": [
-            {
-              "text": "istu",
-              "meaning": "sit",
-              "label": ["2sg", "imp"]
-            }
-          ]
-        },
-        {
-          "text": "varjus",
-          "base": "vari",
-          "parts": [
-            {
-              "text": "varju",
-              "meaning": "shade"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "time-l", "imperative"]
-    },
-    {
-      "id": "u09-l09-s12",
       "et": "Suure puu all on vari ja jahe.",
       "en": "Under a big tree there's shade and it's cool.",
       "words": [
@@ -1028,7 +947,7 @@
       "patterns": ["olema", "conj-basic", "existential", "postpositions"]
     },
     {
-      "id": "u09-l09-s13",
+      "id": "u09-l09-s12",
       "et": "Kuumalaine ajal võib saada päikesepiste.",
       "en": "During a heatwave you can get sunstroke.",
       "words": [
@@ -1110,7 +1029,7 @@
       "patterns": ["present", "da-inf"]
     },
     {
-      "id": "u09-l09-s14",
+      "id": "u09-l09-s13",
       "et": "Lapsel oli päikesepiste ja peavalu.",
       "en": "The child had sunstroke and a headache.",
       "words": [
@@ -1187,7 +1106,7 @@
       "patterns": ["olema", "conj-basic", "case-where", "past"]
     },
     {
-      "id": "u09-l09-s15",
+      "id": "u09-l09-s14",
       "et": "Kui sul on päikesepiste, lama varjus ja joo vett.",
       "en": "If you have sunstroke, lie in the shade and drink water.",
       "words": [
@@ -1318,7 +1237,7 @@
       ]
     },
     {
-      "id": "u09-l09-s16",
+      "id": "u09-l09-s15",
       "et": "Soos kasvavad jõhvikad, seal on suvel palju sääski.",
       "en": "Cranberries grow in the bog, and in summer there are lots of mosquitoes there.",
       "words": [
@@ -1441,7 +1360,7 @@
       ]
     },
     {
-      "id": "u09-l09-s17",
+      "id": "u09-l09-s16",
       "et": "Õhtul tulevad järve äärde sääsed ja kärbsed.",
       "en": "In the evening mosquitoes and flies come to the lakeside.",
       "words": [
@@ -1545,7 +1464,7 @@
       "patterns": ["conj-basic", "present", "time-l", "postpositions", "short-illative", "plural"]
     },
     {
-      "id": "u09-l09-s18",
+      "id": "u09-l09-s17",
       "et": "Kärbes ja sääsk on putukad.",
       "en": "The fly and the mosquito are insects.",
       "words": [
@@ -1610,7 +1529,7 @@
       "patterns": ["olema", "conj-basic", "plural"]
     },
     {
-      "id": "u09-l09-s19",
+      "id": "u09-l09-s18",
       "et": "Metsas ja kõrges rohus elavad puugid.",
       "en": "Ticks live in the forest and in tall grass.",
       "words": [
@@ -1708,7 +1627,7 @@
       ]
     },
     {
-      "id": "u09-l09-s20",
+      "id": "u09-l09-s19",
       "et": "Kui ma metsast tulin, leidsin oma jalalt puugi.",
       "en": "When I came back from the forest, I found a tick on my leg.",
       "words": [
@@ -1817,7 +1736,7 @@
       "patterns": ["pronouns", "case-motion", "oma", "past", "conj-kui", "total-object"]
     },
     {
-      "id": "u09-l09-s21",
+      "id": "u09-l09-s20",
       "et": "Puugid on ohtlikud, nad võivad tuua haigusi.",
       "en": "Ticks are dangerous, they can bring diseases.",
       "words": [
@@ -1921,7 +1840,7 @@
       "patterns": ["pronouns", "olema", "present", "part-object", "plural", "da-inf", "part-plural"]
     },
     {
-      "id": "u09-l09-s22",
+      "id": "u09-l09-s21",
       "et": "Aias lendavad liblikad ja mesilased.",
       "en": "Butterflies and bees fly in the garden.",
       "words": [
@@ -1999,7 +1918,7 @@
       "patterns": ["conj-basic", "present", "case-where", "plural"]
     },
     {
-      "id": "u09-l09-s23",
+      "id": "u09-l09-s22",
       "et": "Mesilased korjavad suvel lilledelt mett.",
       "en": "In summer bees gather honey from flowers.",
       "words": [
@@ -2092,7 +2011,7 @@
       ]
     },
     {
-      "id": "u09-l09-s24",
+      "id": "u09-l09-s23",
       "et": "Lapsed vaatavad aias ilusat liblikat.",
       "en": "The children are watching a beautiful butterfly in the garden.",
       "words": [
@@ -2175,7 +2094,7 @@
       "patterns": ["present", "case-where", "part-object", "plural"]
     },
     {
-      "id": "u09-l09-s25",
+      "id": "u09-l09-s24",
       "et": "Suvel grillime aias liha ja vorsti.",
       "en": "In summer we grill meat and sausage in the garden.",
       "words": [
@@ -2260,7 +2179,7 @@
       "patterns": ["conj-basic", "present", "case-where", "part-object", "time-l"]
     },
     {
-      "id": "u09-l09-s26",
+      "id": "u09-l09-s25",
       "et": "Laupäeval grillisime järve ääres ja ujusime.",
       "en": "On Saturday we had a barbecue by the lake and went swimming.",
       "words": [

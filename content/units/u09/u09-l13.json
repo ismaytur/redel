@@ -968,77 +968,6 @@
     },
     {
       "id": "u09-l13-s12",
-      "et": "Ära raiska elektrit ja vett!",
-      "en": "Don't waste electricity and water!",
-      "words": [
-        {
-          "text": "Ära",
-          "base": "ära",
-          "parts": [
-            {
-              "text": "Ära",
-              "meaning": "don't",
-              "label": ["neg", "imp", "2sg"]
-            }
-          ]
-        },
-        {
-          "text": "raiska",
-          "base": "raiskama",
-          "parts": [
-            {
-              "text": "raiska",
-              "meaning": "waste",
-              "label": ["2sg", "imp"],
-              "note": "after ära: don't do it"
-            }
-          ]
-        },
-        {
-          "text": "elektrit",
-          "base": "elekter",
-          "parts": [
-            {
-              "text": "elektri",
-              "meaning": "electricity"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "ja",
-          "base": "ja",
-          "parts": [
-            {
-              "text": "ja",
-              "meaning": "and"
-            }
-          ]
-        },
-        {
-          "text": "vett",
-          "base": "vesi",
-          "parts": [
-            {
-              "text": "ve",
-              "meaning": "water"
-            },
-            {
-              "text": "tt",
-              "meaning": "(some)",
-              "label": ["part"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["conj-basic", "neg-verb", "part-neg", "imperative"]
-    },
-    {
-      "id": "u09-l13-s13",
       "et": "Kütus saastab õhku, kui see põleb.",
       "en": "Fuel pollutes the air when it burns.",
       "words": [
@@ -1118,7 +1047,7 @@
       "patterns": ["present", "part-object", "conj-kui"]
     },
     {
-      "id": "u09-l13-s14",
+      "id": "u09-l13-s13",
       "et": "Mere reostus on halb kaladele ja kajakatele.",
       "en": "Sea pollution is bad for fish and gulls.",
       "words": [
@@ -1209,7 +1138,7 @@
       "patterns": ["olema", "conj-basic", "case-motion", "plural-cases"]
     },
     {
-      "id": "u09-l13-s15",
+      "id": "u09-l13-s14",
       "et": "Kliimamuutuse pärast on talved Eestis soojemad ja lund on vähem.",
       "en": "Because of climate change, winters in Estonia are warmer and there is less snow.",
       "words": [
@@ -1348,7 +1277,7 @@
       ]
     },
     {
-      "id": "u09-l13-s16",
+      "id": "u09-l13-s15",
       "et": "Kliimamuutus ja reostus on meie aja suurimad probleemid.",
       "en": "Climate change and pollution are the biggest problems of our time.",
       "words": [
@@ -1455,7 +1384,7 @@
       "patterns": ["olema", "genitive-pron", "conj-basic", "plural", "superlative-im"]
     },
     {
-      "id": "u09-l13-s17",
+      "id": "u09-l13-s16",
       "et": "Keskkonnasõbralik inimene sõidab jalgrattaga, bussiga või elektriautoga.",
       "en": "An environmentally friendly person goes by bike, by bus or by electric car.",
       "words": [
@@ -1553,7 +1482,7 @@
       "patterns": ["compounds", "conj-basic", "present", "ga"]
     },
     {
-      "id": "u09-l13-s18",
+      "id": "u09-l13-s17",
       "et": "Keskkonnasõbralik pood müüb ainult paberist kotte.",
       "en": "An environmentally friendly shop sells only paper bags.",
       "words": [
@@ -1636,7 +1565,7 @@
       "patterns": ["present", "case-motion", "part-object", "plural", "part-plural"]
     },
     {
-      "id": "u09-l13-s19",
+      "id": "u09-l13-s18",
       "et": "Meie katusel on kaks päikesepaneeli.",
       "en": "There are two solar panels on our roof.",
       "words": [
@@ -1704,7 +1633,7 @@
       "patterns": ["olema", "genitive-pron", "case-where", "numbers", "part-number"]
     },
     {
-      "id": "u09-l13-s20",
+      "id": "u09-l13-s19",
       "et": "Päikesepaneel teeb päikese valgusest elektrit.",
       "en": "A solar panel makes electricity from sunlight.",
       "words": [
@@ -1778,7 +1707,7 @@
       "patterns": ["present", "case-motion", "part-object"]
     },
     {
-      "id": "u09-l13-s21",
+      "id": "u09-l13-s20",
       "et": "Kui taevas on pilves, annavad päikesepaneelid vähe energiat.",
       "en": "When the sky is cloudy, solar panels give little energy.",
       "words": [
@@ -1889,7 +1818,7 @@
       "patterns": ["olema", "present", "case-where", "plural", "conj-kui", "part-amount"]
     },
     {
-      "id": "u09-l13-s22",
+      "id": "u09-l13-s21",
       "et": "Tuulik töötab, kui tuul puhub kolm meetrit sekundis.",
       "en": "A wind turbine works when the wind blows at three metres a second.",
       "words": [
@@ -1997,7 +1926,7 @@
       "patterns": ["present", "case-where", "numbers", "part-number", "conj-kui"]
     },
     {
-      "id": "u09-l13-s23",
+      "id": "u09-l13-s22",
       "et": "Tuulisel päeval saame tuulikutest palju energiat.",
       "en": "On a windy day we get a lot of energy from wind turbines.",
       "words": [
@@ -2090,7 +2019,7 @@
       "patterns": ["present", "case-where", "case-motion", "time-l", "part-amount", "plural-cases"]
     },
     {
-      "id": "u09-l13-s24",
+      "id": "u09-l13-s23",
       "et": "Kui tuul tugevneb, annavad tuulikud rohkem elektrit.",
       "en": "When the wind gets stronger, the wind turbines give more electricity.",
       "words": [
@@ -2188,7 +2117,7 @@
       "patterns": ["present", "plural", "conj-kui", "part-amount"]
     },
     {
-      "id": "u09-l13-s25",
+      "id": "u09-l13-s24",
       "et": "Elektriauto ei vaja kütust ja sõidab vaikselt.",
       "en": "An electric car doesn't need fuel and drives quietly.",
       "words": [
@@ -2281,7 +2210,7 @@
       "patterns": ["conj-basic", "present", "neg-verb", "part-neg"]
     },
     {
-      "id": "u09-l13-s26",
+      "id": "u09-l13-s25",
       "et": "Elektriauto ei saasta õhku, see on keskkonnasõbralik.",
       "en": "An electric car doesn't pollute the air, it's environmentally friendly.",
       "words": [
