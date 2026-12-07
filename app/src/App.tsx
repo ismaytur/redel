@@ -5,13 +5,7 @@ import type { KeyValueStorage } from "./progress/store";
 import { deviceId } from "./progress/store";
 import { PatternsScreen } from "./patterns/PatternsScreen";
 import { ProgressScreen } from "./progress-view/ProgressScreen";
-import {
-  SETTINGS_SCREEN,
-  SCREENS,
-  patternIdFromHash,
-  screenFromHash,
-  type ScreenId,
-} from "./screens";
+import { SCREENS, patternIdFromHash, screenFromHash, type ScreenId } from "./screens";
 import { SettingsScreen } from "./settings/SettingsScreen";
 import { TodayScreen } from "./today/TodayScreen";
 import { useProgress, type Clock } from "./useProgress";
@@ -44,7 +38,6 @@ export function App({
   }, []);
   const handle = useProgress(storage, clock);
   const [device] = useState(() => deviceId(storage, () => crypto.randomUUID()));
-  const current = [...SCREENS, SETTINGS_SCREEN].find((s) => s.id === screen) ?? SCREENS[0];
 
   return (
     <div class="shell">
@@ -81,15 +74,6 @@ export function App({
             patternId={patternIdFromHash(hash)}
           />
         )}
-        {screen !== "today" &&
-          screen !== "settings" &&
-          screen !== "patterns" &&
-          screen !== "progress" && (
-            <>
-              <h1>{current.label}</h1>
-              <p class="empty">Nothing here yet.</p>
-            </>
-          )}
       </main>
       <nav class="tabs" aria-label="Main">
         {SCREENS.map((s) => (

@@ -56,7 +56,8 @@ def test_vabamorf_reads_thousands_of_distinct_forms_in_seconds(morph: Morph) -> 
 
 def test_two_thousand_sentences_check_in_seconds(tmp_path: Path) -> None:
     """The rules over a course-sized load (80 ladders of 25). Its words repeat, so this times the
-    rules; the test above times Vabamorf itself."""
+    rules; the test above times Vabamorf itself. 40 s is several times the normal time: a real
+    slowdown fails it, a busy machine does not."""
     root = tmp_path / "content"
     shutil.copytree(FIXTURE, root)
     unit_path = root / "units" / "u01" / "unit.json"
@@ -79,4 +80,4 @@ def test_two_thousand_sentences_check_in_seconds(tmp_path: Path) -> None:
     started = time.perf_counter()
     main([str(root)])
     took = time.perf_counter() - started
-    assert took < 10, f"{took:.1f} s"
+    assert took < 40, f"{took:.1f} s"

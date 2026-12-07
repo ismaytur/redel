@@ -9,12 +9,21 @@ afterEach(() => {
 });
 
 describe("app shell", () => {
-  it("bottom navigation offers Today, Patterns, Exam and Progress, in that order", () => {
+  it("bottom navigation offers only Today, Patterns and Progress, in that order (no Exam tab)", () => {
     render(<App />);
     const links = within(screen.getByRole("navigation"))
       .getAllByRole("link")
       .map((a) => a.textContent);
-    expect(links).toEqual(["Today", "Patterns", "Exam", "Progress"]);
+    expect(links).toEqual(["Today", "Patterns", "Progress"]);
+  });
+
+  it("every navigation link opens a screen that shows its own heading", () => {
+    for (const s of SCREENS) {
+      location.hash = `#/${s.id}`;
+      render(<App />);
+      expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(s.label);
+      cleanup();
+    }
   });
 
   it("opens on Today and marks it as the current tab", () => {
