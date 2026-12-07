@@ -94,7 +94,13 @@ export function Details({ blocks, curriculum, player }: DetailsProps) {
               {block.examples.map((id) => {
                 const sentence = curriculum.sentences.get(id);
                 return sentence ? (
-                  <SentenceRow key={id} sentence={sentence} player={player} />
+                  <SentenceRow
+                    key={id}
+                    sentence={sentence}
+                    patterns={curriculum.patterns}
+                    forms={curriculum.forms}
+                    player={player}
+                  />
                 ) : null;
               })}
             </ul>

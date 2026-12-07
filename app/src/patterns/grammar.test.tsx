@@ -86,6 +86,7 @@ const curriculum = buildCurriculum(
     unitFile(1, "Mina ja minu pere", ["u01-l01", "u01-l03"]),
     unitFile(2, "Kodu ja kodukoht", ["u02-l02", "u02-l06"]),
   ],
+  { overrides: {}, forms: { lause: ["lause", "lause", "lauset"] } },
 );
 
 const open = (hash: string) => {
@@ -135,6 +136,15 @@ describe("A pattern page's details", () => {
         .getAllByRole("listitem")
         .map((li) => li.textContent),
     ).toEqual([expect.stringContaining("Lause 2.") as string]);
+  });
+
+  it("an example's words open with their key forms, like the sentences below", () => {
+    open("#/patterns/case-where");
+    const examples = screen.getByRole("list", { name: "Examples from the course" });
+    fireEvent.click(within(examples).getByRole("button", { name: "Lause" }));
+    expect(within(examples).getByRole("region", { name: "Parts of Lause" }).textContent).toContain(
+      "Key forms: lause, lause, lauset",
+    );
   });
 });
 
