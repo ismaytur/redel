@@ -20,5 +20,21 @@ export const RECALL_MAX_WORDS = 7;
 export const AGAIN_GAP = 3;
 
 /** New sentences per day until the learner changes it in Settings, and the range allowed. */
-export const DEFAULT_NEW_PER_DAY = 15;
+export const DEFAULT_NEW_PER_DAY = 10;
 export const MAX_NEW_PER_DAY = 50;
+
+/** Once the learner reaches this unit, Today suggests once going up to this many new a day. */
+export const SUGGEST_FROM_UNIT = 4;
+export const SUGGESTED_NEW_PER_DAY = 15;
+
+/** A session takes at most this many due reviews; while more are due, no new sentences come. */
+export const REVIEW_CAP = 100;
+
+/** How many new sentences "Learn 5 more" brings, past the day's limit. */
+export const LEARN_MORE = 5;
+
+/** Seconds per card for the time estimate before the learner has history. */
+export const DEFAULT_SECONDS_PER_CARD = 30;
+
+/** The time estimate uses the learner's median over this many most recent days studied. */
+export const ESTIMATE_DAYS = 14;

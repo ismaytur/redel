@@ -122,7 +122,7 @@ describe("the first-run intro", () => {
     click("Next");
     click("Next");
     expect(intro()?.textContent).toContain(
-      "then 15 new ones. At first that takes about 15 minutes",
+      "then 10 new ones. At first that takes about 10 minutes",
     );
   });
 

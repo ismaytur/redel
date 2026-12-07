@@ -11,19 +11,26 @@ export function memoryStorage(): KeyValueStorage & { items: Map<string, string> 
   };
 }
 
-/** A curriculum of `count` one-word sentences without audio, ids u01-l01-s01 and on. */
-export function fixtureCurriculum(count: number): Curriculum {
-  const sentences = Array.from({ length: count }, (_, i) => {
-    const n = String(i + 1).padStart(2, "0");
-    return {
-      id: `u01-l01-s${n}`,
-      et: `Tere ${String.fromCharCode(97 + i)}`,
+/**
+ * A curriculum of `count` one-word sentences without audio, ids u01-l01-s01 and on (or unit
+ * `unit`), 50 to a ladder.
+ */
+export function fixtureCurriculum(count: number, unit = 1): Curriculum {
+  const two = (n: number) => String(n).padStart(2, "0");
+  const ladders = new Map<string, { id: string; sentences: unknown[] }>();
+  for (let i = 0; i < count; i++) {
+    const id = `u${two(unit)}-l${two(Math.floor(i / 50) + 1)}`;
+    const ladder = ladders.get(id) ?? { id, sentences: [] };
+    ladder.sentences.push({
+      id: `${id}-s${two((i % 50) + 1)}`,
+      et: `Tere ${String.fromCharCode(97 + (i % 26))}`,
       en: `Hello ${String(i + 1)}`,
       words: [{ text: "Tere", base: "tere", parts: [{ text: "Tere", meaning: "hello" }] }],
       patterns: [],
-    };
-  });
-  return buildCurriculum(undefined, count === 0 ? [] : [{ id: "u01-l01", sentences }]);
+    });
+    ladders.set(id, ladder);
+  }
+  return buildCurriculum(undefined, [...ladders.values()]);
 }
 
 /** Storage for rendering the whole app past the first-run intro, as on a device that has seen it. */

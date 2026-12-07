@@ -1,16 +1,25 @@
 import { addDays, localDate } from "../srs/days";
 import type { Progress } from "../progress/schema";
-import { todayCards } from "../progress/record";
-import { planToday, type Card, type CurriculumSentence } from "../srs/today";
+import { isChanged } from "../progress/schema";
+import { studyDays, todayPlan } from "../progress/record";
+import { estimateMinutes, secondsPerCard, suggestMoreNew } from "../srs/load";
+import { LEARN_MORE } from "../srs/rules";
+import { moreNew, planToday, type Card, type CurriculumSentence } from "../srs/today";
 
 /** Why a session has no cards, when it has none. */
 export type EmptyReason = "no-content" | "all-introduced" | "limit-reached";
 
 export interface Session {
-  /** Due reviews, oldest first, then the day's new sentences. */
+  /** Due reviews, oldest first and at most REVIEW_CAP, then the day's new sentences. */
   cards: Card[];
   due: number;
   fresh: number;
+  /** Every review due today, also those past the cap. */
+  dueTotal: number;
+  /** More reviews are due than the cap: new sentences wait. */
+  newHeld: boolean;
+  /** About how long the session takes, from the learner's own pace. */
+  minutes: number;
   /** Set when there is nothing to do today. */
   empty?: EmptyReason;
 }
@@ -21,11 +30,49 @@ export function buildSession(
   sentences: readonly CurriculumSentence[],
   now: Date,
 ): Session {
-  const cards = todayCards(progress, sentences, now);
+  const plan = todayPlan(progress, sentences, now);
+  return sessionOf(progress, sentences, plan.cards, plan.dueTotal, plan.newHeld);
+}
+
+/** "Learn 5 more": the next new sentences past the day's limit; the setting is unchanged. */
+export function learnMoreSession(
+  progress: Progress,
+  sentences: readonly CurriculumSentence[],
+): Session {
+  return sessionOf(
+    progress,
+    sentences,
+    moreNew(sentences, progress.schedules, LEARN_MORE),
+    0,
+    false,
+  );
+}
+
+function sessionOf(
+  progress: Progress,
+  sentences: readonly CurriculumSentence[],
+  cards: Card[],
+  dueTotal: number,
+  newHeld: boolean,
+): Session {
   const fresh = cards.filter((c) => c.isNew).length;
-  const session: Session = { cards, due: cards.length - fresh, fresh };
+  const minutes = estimateMinutes(cards.length, secondsPerCard(studyDays(progress)));
+  const session: Session = { cards, due: cards.length - fresh, fresh, dueTotal, newHeld, minutes };
   if (cards.length > 0) return session;
   return { ...session, empty: emptyReason(progress, sentences) };
+}
+
+/** True when Today should ask once about going up to more new sentences a day. */
+export function offerMoreNew(
+  progress: Progress,
+  sentences: readonly CurriculumSentence[],
+): boolean {
+  const { newPerDay } = progress.settings;
+  return suggestMoreNew(
+    { value: newPerDay.value, changed: isChanged(newPerDay) },
+    sentences,
+    progress.schedules,
+  );
 }
 
 /** How many cards tomorrow's session would hold if nothing more were answered today. */

@@ -25,8 +25,8 @@ function learned(by: Record<string, Date>, base: Progress = emptyProgress()): Pr
 describe("building the day's session", () => {
   it("a fresh learner gets the day's limit of new sentences, in curriculum order", () => {
     const s = buildSession(emptyProgress(), ids(40), at(2027, 3, 1));
-    expect(s.cards.map((c) => c.sentenceId)).toEqual(ids(15).map((x) => x.id));
-    expect(s).toMatchObject({ due: 0, fresh: 15 });
+    expect(s.cards.map((c) => c.sentenceId)).toEqual(ids(10).map((x) => x.id));
+    expect(s).toMatchObject({ due: 0, fresh: 10 });
   });
 
   it("due reviews come first, oldest first, then new sentences up to the limit", () => {

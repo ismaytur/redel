@@ -51,7 +51,7 @@ describe("Progress screen", () => {
     );
     expect(screen.getByText(/^Now:/).textContent).toBe("Now: Unit 1, ladder 1 of 2");
     expect(screen.getByText(/^At /).textContent).toBe(
-      "At 15 a day you reach the end of unit 1 around 10 March 2027.",
+      "At 10 a day you reach the end of unit 1 around 10 March 2027.",
     );
   });
 

@@ -1,6 +1,7 @@
 import { localDate, type LocalDate } from "../srs/days";
 import { grade, type Grade, type Mode } from "../srs/schedule";
-import { planToday, type Card, type CurriculumSentence } from "../srs/today";
+import type { StudyDay } from "../srs/load";
+import { planDay, type CurriculumSentence, type DayPlan } from "../srs/today";
 import {
   emptyProgress,
   type DayCounts,
@@ -60,19 +61,27 @@ export function dayTotals(progress: Progress, day: LocalDate): DayCounts {
   );
 }
 
-/** Today's cards from the stored progress and the curriculum. */
-export function todayCards(
+/** Today's plan from the stored progress and the curriculum. */
+export function todayPlan(
   progress: Progress,
   sentences: readonly CurriculumSentence[],
   now: Date,
-): Card[] {
+): DayPlan {
   const today = localDate(now);
-  return planToday({
+  return planDay({
     sentences,
     schedules: progress.schedules,
     today,
     newPerDay: progress.settings.newPerDay.value,
     newStartedToday: dayTotals(progress, today).new,
+  });
+}
+
+/** Every day in the log with its cards and seconds, all devices added up. */
+export function studyDays(progress: Progress): StudyDay[] {
+  return Object.keys(progress.log).map((day) => {
+    const t = dayTotals(progress, day);
+    return { day, cards: t.reviews + t.new, seconds: t.seconds };
   });
 }
 
