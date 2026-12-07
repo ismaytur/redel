@@ -6,6 +6,12 @@ export class ProgressError extends Error {
   override name = "ProgressError";
 }
 
+/** A value that is not Redel progress at all, as opposed to a damaged copy of it. */
+export class ForeignProgressError extends ProgressError {}
+
+/** Progress written by a newer build than this one. */
+export class NewerProgressError extends ProgressError {}
+
 type Doc = Record<string, unknown>;
 /** Turns a version-n document into version n+1. */
 export type Migration = (doc: Doc) => Doc;
@@ -22,9 +28,13 @@ export function migrate(
   migrations: Readonly<Record<number, Migration>> = MIGRATIONS,
 ): Doc {
   const head = envelope.safeParse(raw);
-  if (!head.success) throw new ProgressError("not a Redel progress file");
+  if (!head.success) {
+    const ours = z.looseObject({ format: z.literal(PROGRESS_FORMAT) }).safeParse(raw).success;
+    if (ours) throw new ProgressError("progress is damaged: no version");
+    throw new ForeignProgressError("not a Redel progress file");
+  }
   if (head.data.version > target) {
-    throw new ProgressError(
+    throw new NewerProgressError(
       `progress is from a newer version (${String(head.data.version)}); update the app`,
     );
   }
@@ -57,7 +67,7 @@ export function parseProgressText(text: string): Progress {
   try {
     raw = JSON.parse(text);
   } catch {
-    throw new ProgressError("not a Redel progress file");
+    throw new ForeignProgressError("not a Redel progress file");
   }
   return parseProgress(raw);
 }

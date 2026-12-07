@@ -1,10 +1,10 @@
 import { useState } from "preact/hooks";
 import type { Progress } from "../progress/schema";
 import type { KeyValueStorage } from "../progress/store";
-import { exportProgress } from "../progress/sync";
 import { localDate } from "../srs/days";
 import type { Clock } from "../useProgress";
-import { backupDue, exportName, loadBackup, saveBackup } from "./backup";
+import { backupDue, loadBackup, saveBackup } from "./backup";
+import { exportBackup } from "./exportBackup";
 import type { SaveFile } from "./saveFile";
 
 export function BackupReminder(props: {
@@ -18,11 +18,6 @@ export function BackupReminder(props: {
   const [failed, setFailed] = useState(false);
   const today = localDate(clock());
   if (!backupDue(progress, backup, today)) return null;
-  const remember = (change: typeof backup) => {
-    const next = { ...backup, ...change };
-    saveBackup(storage, next);
-    setBackup(next);
-  };
   return (
     <aside class="reminder" aria-label="Backup">
       <p>{failed ? "The export did not work. Try again." : "Back up your progress."}</p>
@@ -31,9 +26,9 @@ export function BackupReminder(props: {
         class="button"
         onClick={() => {
           setFailed(false);
-          save(exportName(today), exportProgress(progress)).then(
+          exportBackup(progress, storage, today, save).then(
             (kept) => {
-              if (kept) remember({ exportedOn: today });
+              if (kept) setBackup(kept);
             },
             () => {
               setFailed(true);
@@ -47,7 +42,9 @@ export function BackupReminder(props: {
         type="button"
         class="button button--quiet"
         onClick={() => {
-          remember({ dismissedOn: today });
+          const next = { ...backup, dismissedOn: today };
+          saveBackup(storage, next);
+          setBackup(next);
         }}
       >
         Not now
