@@ -208,9 +208,9 @@ export function TodayScreen(props: TodayScreenProps) {
   };
   const undoRef = useRef(undoLast);
   // The pattern panel pauses Undo's keys, as it does the card's.
-  const panelOpen = useRef(false);
+  const panelOpenRef = useRef(false);
   useEffect(() => {
-    panelOpen.current = pattern !== undefined;
+    panelOpenRef.current = pattern !== undefined;
   }, [pattern]);
   useEffect(() => {
     undoRef.current = undoLast;
@@ -221,7 +221,7 @@ export function TodayScreen(props: TodayScreenProps) {
       setUndo(undefined);
     }, UNDO_SECONDS * 1000);
     const onKey = (event: KeyboardEvent) => {
-      if (panelOpen.current || !isUndoKey(event)) return;
+      if (panelOpenRef.current || !isUndoKey(event)) return;
       event.preventDefault();
       undoRef.current();
     };
