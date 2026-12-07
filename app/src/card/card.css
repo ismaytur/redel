@@ -316,3 +316,23 @@ kbd {
   flex-direction: column;
   gap: var(--space-2);
 }
+
+/* Holding must not select text or open the phone's long-press menu. */
+.speak-hold {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.speak-hold--on {
+  border-color: var(--bad);
+  background: var(--bad-bg);
+  color: var(--bad);
+}
+
+.speak {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}

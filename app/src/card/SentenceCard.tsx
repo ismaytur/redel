@@ -10,6 +10,9 @@ import {
 import { compareAnswer, describeSlips, type Cell, type Comparison } from "./compare.ts";
 import { GRADES, nextIntervals } from "./interval.ts";
 import { loadAutoplay, saveAutoplay } from "./preferences.ts";
+import { browserRecorder, type Recorder } from "./recorder.ts";
+import { SpeakControls } from "./SpeakControls.tsx";
+import { useSpeak } from "./useSpeak.ts";
 import { splitSentence } from "./words.ts";
 import "./card.css";
 
@@ -27,6 +30,8 @@ export interface SentenceCardProps {
   audioUrl?: AudioUrl | undefined;
   /** Plays the sound; defaults to the browser's audio element. */
   player?: AudioPlayer | undefined;
+  /** Records the learner for Speak; defaults to the browser's microphone. */
+  recorder?: Recorder | undefined;
   /** Speed of the sound that plays by itself; Replay is always 1 and Slow 0.75. */
   speed?: 1 | 0.75 | undefined;
   onGrade: (grade: Grade) => void;
@@ -72,6 +77,13 @@ function Card(props: SentenceCardProps) {
     });
   };
 
+  const speak = useSpeak({
+    recorder: props.recorder ?? browserRecorder,
+    player,
+    voiceUrl: url,
+    voiceSpeed: props.speed ?? 1,
+  });
+
   // Read plays once on opening (unless turned off), Listen always; Recall plays once the answer shows.
   const soundNow = mode === "listen" || (mode === "read" && autoplay);
   useEffect(() => {
@@ -116,6 +128,7 @@ function Card(props: SentenceCardProps) {
     suggested,
     reveal,
     play,
+    speak,
     onGrade,
   });
   useEffect(() => {
@@ -126,16 +139,19 @@ function Card(props: SentenceCardProps) {
       suggested,
       reveal,
       play,
+      speak,
       onGrade,
     };
   });
   useEffect(() => {
-    const swallow = (event: KeyboardEvent) => {
+    const onKeyUp = (event: KeyboardEvent) => {
       if (event.key === " " && !leavesKeyToTarget(event)) event.preventDefault();
+      if (event.key.toLowerCase() === "s") latestRef.current.speak.release();
     };
     const onKey = (event: KeyboardEvent) => {
       if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return;
-      const { revealed, mode, hasSound, suggested, reveal, play, onGrade } = latestRef.current;
+      const { revealed, mode, hasSound, suggested, reveal, play, speak, onGrade } =
+        latestRef.current;
       if (isTyping(event.target)) return;
       const key = event.key.toLowerCase();
       if (key === " " && !leavesKeyToTarget(event)) {
@@ -147,13 +163,15 @@ function Card(props: SentenceCardProps) {
         onGrade(GRADES[Number(key) - 1] ?? "good");
       } else if (key === "r" && hasSound && (revealed || mode !== "recall")) {
         play(1);
+      } else if (key === "s" && (revealed || mode !== "recall")) {
+        speak.press();
       }
     };
     addEventListener("keydown", onKey);
-    addEventListener("keyup", swallow);
+    addEventListener("keyup", onKeyUp);
     return () => {
       removeEventListener("keydown", onKey);
-      removeEventListener("keyup", swallow);
+      removeEventListener("keyup", onKeyUp);
     };
   }, []);
 
@@ -195,6 +213,7 @@ function Card(props: SentenceCardProps) {
           {message}
         </p>
       )}
+      <SpeakControls speak={speak} hasVoice={url !== undefined} />
     </div>
   );
 
