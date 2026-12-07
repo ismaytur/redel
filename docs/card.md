@@ -35,7 +35,7 @@ is given a sentence and a mode, and reports an answer.
 | | Before the answer | After |
 |---|---|---|
 | **Read** | The Estonian large, the English below, the sound plays once, the grade buttons | (nothing to reveal) |
-| **Listen** | The sound plays; Replay and 0.75×; the text is hidden | Show text: Estonian, English, parts, grade buttons |
+| **Listen** | The sound plays; Replay and 0.75×; the text is hidden, with "Listen and try to understand it. Then show the text." | Show text: Estonian, English, parts, grade buttons |
 | **Recall** | The English; a field to type the Estonian, or say it aloud and Show answer (Enter on the empty field); Hold to speak | The Estonian, the letter-by-letter comparison, your recording if you made one, then the sound (once), grade buttons |
 
 - **Tapping a word** opens its parts under the sentence: the base (`kool`), each part with its
@@ -55,6 +55,10 @@ is given a sentence and a mode, and reports an answer.
 - **Grade buttons** show the interval each grade would give, read from the scheduler (`grade()`):
   for a new sentence Again today, Good 1 day, Easy 3 days. After a Recall check the likely grade
   is outlined: Good for an exact match or one that only lacks ä, õ, ö, ü marks (the slip is named; a phone keyboard may not have them), Again otherwise. The learner may choose any.
+- **Under the grade buttons**, one line says what the grades mean in this mode (Read: "Again:
+  didn't follow it · Good: understood it with the help · Easy: knew it already"; Listen: "Good:
+  understood it before seeing the text"; Recall: "Good: said or wrote it right"), so a misread
+  Good does not move sentences on too fast (`docs/help.md`).
 - **Flag**: "Flag this sentence" opens a note field; "Send flag" calls `onFlag`. It is always
   available, in every mode and before the answer.
 

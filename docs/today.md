@@ -9,7 +9,8 @@ progress as component state) and `app/src/content/` (the bundled content). The c
 
 Before a session it shows the **streak**, today's counts (reviews, new sentences, minutes; all
 devices added up), what the session holds ("12 to review, 15 new") and **Start**.
-A link to Settings sits at the top; Settings is not in the bottom navigation.
+Links to Help and Settings sit at the top; neither is in the bottom navigation. Help, and the
+first-run intro shown before Today on a device's first visit, are `docs/help.md`.
 Under the plan, when they apply: the backup reminder (`docs/progress.md`), the offline download's
 count and the install offer (`docs/offline.md`). While a new version installs, Start says
 "Updating…" (`docs/offline.md`).
@@ -37,7 +38,7 @@ tests set the day.
 
 ## Settings
 
-Each setting is saved as soon as it is valid, through the progress store (`changeSetting`, then
+A link under the heading opens Help (`docs/help.md`). Each setting is saved as soon as it is valid, through the progress store (`changeSetting`, then
 `saveProgress`), and merges between devices by its own change time.
 
 | Setting | Values | Default |
