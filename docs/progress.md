@@ -44,10 +44,12 @@ evenings never shift them.
 
 **Today's cards**, in order:
 1. Due reviews (due today or earlier), the most overdue first; equally due ones in curriculum
-   order.
+   order. A session takes at most 100 (`REVIEW_CAP`); the rest wait for the next session. Reviews
+   are capped so a missed week never shows several hundred at once.
 2. New sentences in curriculum order (unit, ladder, position in the ladder), up to the day's limit
-   (Settings, 15 by default, 0-50). New sentences already started today on any device count
-   against it.
+   (Settings, 10 by default, 0-50; Today suggests 15 once the learner reaches unit 4). New
+   sentences already started today on any device count against it. While more than 100 reviews
+   are due, no new sentences come. **Learn 5 more** adds the next 5 past the limit (`moreNew`).
 
 **In a session**, Again puts the sentence back three cards later (or last, if fewer remain),
 shown in Read, or in Listen after a missed Recall; Good and Easy take it out of the session. The

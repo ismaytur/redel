@@ -25,7 +25,9 @@ content to B1 ships inside it.
 ## What is in
 
 **Learning (daily)**
-- Today: one button (`docs/today.md`). Due reviews first, then the day's new sentences (a set number).
+- Today: one button (`docs/today.md`). Due reviews first, at most 100 a session, then the day's
+  new sentences (10 a day to start, held back while more than 100 reviews are due), with about how
+  long it takes.
 - A first-run intro and a Help page explain the method, the grades and the keys (`docs/help.md`).
 - Sentence card in three modes: Read (text + audio + parts), Listen (audio first, then text),
   Recall (English shown; say or type the Estonian; typed answers are compared letter by letter,
