@@ -1,0 +1,2020 @@
+{
+  "id": "u09-l04",
+  "sentences": [
+    {
+      "id": "u09-l04-s01",
+      "et": "Minu arvates on juuli kõige soojem kuu.",
+      "en": "In my opinion July is the warmest month.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "arvates",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think"
+            },
+            {
+              "text": "tes",
+              "meaning": "(by): minu arvates = in my opinion",
+              "label": ["des"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juuli",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "juuli",
+              "meaning": "July"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "soojem",
+          "base": "soojem",
+          "parts": [
+            {
+              "text": "soojem",
+              "meaning": "warmer",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kuu",
+          "base": "kuu",
+          "parts": [
+            {
+              "text": "kuu",
+              "meaning": "month"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u09-l04-s02",
+      "et": "Minu arvates on juuli kõige parem kuu.",
+      "en": "In my opinion July is the best month.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "arvates",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think"
+            },
+            {
+              "text": "tes",
+              "meaning": "(by): minu arvates = in my opinion",
+              "label": ["des"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juuli",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "juuli",
+              "meaning": "July"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "parem",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parem",
+              "meaning": "better",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kuu",
+          "base": "kuu",
+          "parts": [
+            {
+              "text": "kuu",
+              "meaning": "month"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u09-l04-s03",
+      "et": "Minu arvates on juuli parim kuu.",
+      "en": "In my opinion July is the best month.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "arvates",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think"
+            },
+            {
+              "text": "tes",
+              "meaning": "(by): minu arvates = in my opinion",
+              "label": ["des"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juuli",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "juuli",
+              "meaning": "July"
+            }
+          ]
+        },
+        {
+          "text": "parim",
+          "base": "parim",
+          "parts": [
+            {
+              "text": "parim",
+              "meaning": "best",
+              "label": ["super"],
+              "note": "irregular: hea, parem, parim"
+            }
+          ]
+        },
+        {
+          "text": "kuu",
+          "base": "kuu",
+          "parts": [
+            {
+              "text": "kuu",
+              "meaning": "month"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "superlative-im"],
+      "notes": [
+        {
+          "pattern": "superlative-im",
+          "text": "suur-im = biggest: -im or -em is a short form of kõige + -m (suurim = kõige suurem, parim = best; recognise only)."
+        }
+      ]
+    },
+    {
+      "id": "u09-l04-s04",
+      "et": "Minu arvates on suvi parim aastaaeg.",
+      "en": "In my opinion summer is the best season.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "arvates",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think"
+            },
+            {
+              "text": "tes",
+              "meaning": "(by): minu arvates = in my opinion",
+              "label": ["des"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suvi",
+          "base": "suvi",
+          "parts": [
+            {
+              "text": "suvi",
+              "meaning": "summer"
+            }
+          ]
+        },
+        {
+          "text": "parim",
+          "base": "parim",
+          "parts": [
+            {
+              "text": "parim",
+              "meaning": "best",
+              "label": ["super"],
+              "note": "irregular: hea, parem, parim"
+            }
+          ]
+        },
+        {
+          "text": "aastaaeg",
+          "base": "aastaaeg",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "aeg",
+              "meaning": "time"
+            }
+          ],
+          "note": "season"
+        }
+      ],
+      "patterns": ["olema", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s05",
+      "et": "Minu arvates on kevad parim aastaaeg.",
+      "en": "In my opinion spring is the best season.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "arvates",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think"
+            },
+            {
+              "text": "tes",
+              "meaning": "(by): minu arvates = in my opinion",
+              "label": ["des"]
+            }
+          ],
+          "phrase": "minu arvates"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kevad",
+          "base": "kevad",
+          "parts": [
+            {
+              "text": "kevad",
+              "meaning": "spring"
+            }
+          ]
+        },
+        {
+          "text": "parim",
+          "base": "parim",
+          "parts": [
+            {
+              "text": "parim",
+              "meaning": "best",
+              "label": ["super"],
+              "note": "irregular: hea, parem, parim"
+            }
+          ]
+        },
+        {
+          "text": "aastaaeg",
+          "base": "aastaaeg",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "aeg",
+              "meaning": "time"
+            }
+          ],
+          "note": "season"
+        }
+      ],
+      "patterns": ["olema", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s06",
+      "et": "Talv on kõige külmem aastaaeg.",
+      "en": "Winter is the coldest season.",
+      "words": [
+        {
+          "text": "Talv",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "Talv",
+              "meaning": "winter"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "külmem",
+          "base": "külmem",
+          "parts": [
+            {
+              "text": "külmem",
+              "meaning": "colder",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "aastaaeg",
+          "base": "aastaaeg",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "aeg",
+              "meaning": "time"
+            }
+          ],
+          "note": "season"
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u09-l04-s07",
+      "et": "Juunis on aasta pikimad päevad.",
+      "en": "In June there are the longest days of the year.",
+      "words": [
+        {
+          "text": "Juunis",
+          "base": "juuni",
+          "parts": [
+            {
+              "text": "Juuni",
+              "meaning": "June"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pikimad",
+          "base": "pikim",
+          "parts": [
+            {
+              "text": "pik",
+              "meaning": "long"
+            },
+            {
+              "text": "ima",
+              "meaning": "-est",
+              "label": ["super"]
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "päevad",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "dates", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s08",
+      "et": "Juuni lõpus on aasta pikim päev.",
+      "en": "The longest day of the year is at the end of June.",
+      "words": [
+        {
+          "text": "Juuni",
+          "base": "juuni",
+          "parts": [
+            {
+              "text": "Juuni",
+              "meaning": "June's, of June",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lõpus",
+          "base": "lõpp",
+          "parts": [
+            {
+              "text": "lõpu",
+              "meaning": "end"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pikim",
+          "base": "pikim",
+          "parts": [
+            {
+              "text": "pik",
+              "meaning": "long"
+            },
+            {
+              "text": "im",
+              "meaning": "-est",
+              "label": ["super"]
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s09",
+      "et": "Aasta pikimal päeval ei lähe öösel pimedaks.",
+      "en": "On the longest day of the year it doesn't get dark at night.",
+      "words": [
+        {
+          "text": "Aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "Aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pikimal",
+          "base": "pikim",
+          "parts": [
+            {
+              "text": "pik",
+              "meaning": "long"
+            },
+            {
+              "text": "ima",
+              "meaning": "-est",
+              "label": ["super"]
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "päeval",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "lähe",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "label": ["neg"],
+              "note": "from minema"
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "pimedaks",
+          "base": "pime",
+          "parts": [
+            {
+              "text": "pimeda",
+              "meaning": "dark"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "neg-verb", "time-l", "ks-become", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s10",
+      "et": "Detsembris on aasta lühimad päevad.",
+      "en": "In December there are the shortest days of the year.",
+      "words": [
+        {
+          "text": "Detsembris",
+          "base": "detsember",
+          "parts": [
+            {
+              "text": "Detsembri",
+              "meaning": "December"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lühimad",
+          "base": "lühim",
+          "parts": [
+            {
+              "text": "lüh",
+              "meaning": "short"
+            },
+            {
+              "text": "ima",
+              "meaning": "-est",
+              "label": ["super"]
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "päevad",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "dates", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s11",
+      "et": "Aasta lühim päev on detsembris.",
+      "en": "The shortest day of the year is in December.",
+      "words": [
+        {
+          "text": "Aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "Aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lühim",
+          "base": "lühim",
+          "parts": [
+            {
+              "text": "lüh",
+              "meaning": "short"
+            },
+            {
+              "text": "im",
+              "meaning": "-est",
+              "label": ["super"]
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "detsembris",
+          "base": "detsember",
+          "parts": [
+            {
+              "text": "detsembri",
+              "meaning": "December"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "dates", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s12",
+      "et": "Lühimal päeval läheb pimedaks juba kell neli.",
+      "en": "On the shortest day it gets dark already at four.",
+      "words": [
+        {
+          "text": "Lühimal",
+          "base": "lühim",
+          "parts": [
+            {
+              "text": "Lüh",
+              "meaning": "short"
+            },
+            {
+              "text": "ima",
+              "meaning": "-est",
+              "label": ["super"]
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "päeval",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "läheb",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pimedaks",
+          "base": "pime",
+          "parts": [
+            {
+              "text": "pimeda",
+              "meaning": "dark"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "neli",
+          "base": "neli",
+          "parts": [
+            {
+              "text": "neli",
+              "meaning": "four"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "present",
+        "case-where",
+        "numbers",
+        "clock",
+        "time-l",
+        "ks-become",
+        "superlative-im"
+      ]
+    },
+    {
+      "id": "u09-l04-s13",
+      "et": "Detsember on aasta pimedaim kuu.",
+      "en": "December is the darkest month of the year.",
+      "words": [
+        {
+          "text": "Detsember",
+          "base": "detsember",
+          "parts": [
+            {
+              "text": "Detsember",
+              "meaning": "December"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pimedaim",
+          "base": "pimedaim",
+          "parts": [
+            {
+              "text": "pimeda",
+              "meaning": "dark"
+            },
+            {
+              "text": "im",
+              "meaning": "-est",
+              "label": ["super"]
+            }
+          ]
+        },
+        {
+          "text": "kuu",
+          "base": "kuu",
+          "parts": [
+            {
+              "text": "kuu",
+              "meaning": "month"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s14",
+      "et": "Pimedaim aeg on novembris ja detsembris.",
+      "en": "The darkest time is in November and December.",
+      "words": [
+        {
+          "text": "Pimedaim",
+          "base": "pimedaim",
+          "parts": [
+            {
+              "text": "Pimeda",
+              "meaning": "dark"
+            },
+            {
+              "text": "im",
+              "meaning": "-est",
+              "label": ["super"]
+            }
+          ]
+        },
+        {
+          "text": "aeg",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aeg",
+              "meaning": "time"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "novembris",
+          "base": "november",
+          "parts": [
+            {
+              "text": "novembri",
+              "meaning": "November"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "detsembris",
+          "base": "detsember",
+          "parts": [
+            {
+              "text": "detsembri",
+              "meaning": "December"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "dates", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s15",
+      "et": "Aasta pimedaimal ajal on mul alati uni.",
+      "en": "In the darkest time of the year I'm always sleepy.",
+      "words": [
+        {
+          "text": "Aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "Aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pimedaimal",
+          "base": "pimedaim",
+          "parts": [
+            {
+              "text": "pimeda",
+              "meaning": "dark"
+            },
+            {
+              "text": "ima",
+              "meaning": "-est",
+              "label": ["super"]
+            },
+            {
+              "text": "l",
+              "meaning": "at, in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "uni",
+          "base": "uni",
+          "parts": [
+            {
+              "text": "uni",
+              "meaning": "sleep"
+            }
+          ],
+          "note": "Mul on uni = I'm sleepy"
+        }
+      ],
+      "patterns": ["olema", "mul-on", "experiencer", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s16",
+      "et": "Täna on sama soe kui eile.",
+      "en": "Today it's as warm as yesterday.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sama",
+          "base": "sama",
+          "parts": [
+            {
+              "text": "sama",
+              "meaning": "same"
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "than"
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison-equal"]
+    },
+    {
+      "id": "u09-l04-s17",
+      "et": "See oli selle aasta suurim torm.",
+      "en": "That was the biggest storm of the year.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "suurim",
+          "base": "suurim",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "im",
+              "meaning": "-est",
+              "label": ["super"]
+            }
+          ]
+        },
+        {
+          "text": "torm",
+          "base": "torm",
+          "parts": [
+            {
+              "text": "torm",
+              "meaning": "storm"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "demonstratives", "past", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s18",
+      "et": "Eesti suurim järv on Peipsi järv.",
+      "en": "Estonia's biggest lake is Lake Peipus.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "suurim",
+          "base": "suurim",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "im",
+              "meaning": "-est",
+              "label": ["super"]
+            }
+          ]
+        },
+        {
+          "text": "järv",
+          "base": "järv",
+          "parts": [
+            {
+              "text": "järv",
+              "meaning": "lake"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Peipsi",
+          "base": "Peipsi",
+          "name": true,
+          "parts": [
+            {
+              "text": "Peipsi",
+              "meaning": "Peipus",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "järv",
+          "base": "järv",
+          "parts": [
+            {
+              "text": "järv",
+              "meaning": "lake"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s19",
+      "et": "Järv on suvel soe, aga meri on jahedam.",
+      "en": "The lake is warm in summer, but the sea is cooler.",
+      "words": [
+        {
+          "text": "Järv",
+          "base": "järv",
+          "parts": [
+            {
+              "text": "Järv",
+              "meaning": "lake"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suvel",
+          "base": "suvi",
+          "parts": [
+            {
+              "text": "suve",
+              "meaning": "summer"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "meri",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "meri",
+              "meaning": "sea"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jahedam",
+          "base": "jahedam",
+          "parts": [
+            {
+              "text": "jahedam",
+              "meaning": "cooler",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "time-l", "comparison"]
+    },
+    {
+      "id": "u09-l04-s20",
+      "et": "Hommikul on jahedam kui päeval.",
+      "en": "It's cooler in the morning than in the daytime.",
+      "words": [
+        {
+          "text": "Hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "Hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jahedam",
+          "base": "jahedam",
+          "parts": [
+            {
+              "text": "jahedam",
+              "meaning": "cooler",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "than"
+            }
+          ]
+        },
+        {
+          "text": "päeval",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "time-l", "comparison"]
+    },
+    {
+      "id": "u09-l04-s21",
+      "et": "Eestis ei ole väga kõrgeid mägesid.",
+      "en": "There are no very high mountains in Estonia.",
+      "words": [
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "kõrgeid",
+          "base": "kõrge",
+          "parts": [
+            {
+              "text": "kõrge",
+              "meaning": "high"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "mägesid",
+          "base": "mägi",
+          "parts": [
+            {
+              "text": "mäge",
+              "meaning": "mountain"
+            },
+            {
+              "text": "sid",
+              "meaning": "(plural, object)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "case-where", "part-neg", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l04-s22",
+      "et": "Mägedes on ilm külmem kui linnas.",
+      "en": "In the mountains the weather is colder than in town.",
+      "words": [
+        {
+          "text": "Mägedes",
+          "base": "mägi",
+          "parts": [
+            {
+              "text": "Mäge",
+              "meaning": "mountain"
+            },
+            {
+              "text": "des",
+              "meaning": "in (plural)",
+              "label": ["pl", "in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilm",
+              "meaning": "weather"
+            }
+          ]
+        },
+        {
+          "text": "külmem",
+          "base": "külmem",
+          "parts": [
+            {
+              "text": "külmem",
+              "meaning": "colder",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "than"
+            }
+          ]
+        },
+        {
+          "text": "linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "comparison", "plural-cases"]
+    },
+    {
+      "id": "u09-l04-s23",
+      "et": "Otepää on talvel parim koht suusatamiseks.",
+      "en": "In winter Otepää is the best place for skiing.",
+      "words": [
+        {
+          "text": "Otepää",
+          "base": "Otepää",
+          "name": true,
+          "parts": [
+            {
+              "text": "Otepää",
+              "meaning": "Otepää"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "parim",
+          "base": "parim",
+          "parts": [
+            {
+              "text": "parim",
+              "meaning": "best",
+              "label": ["super"],
+              "note": "irregular: hea, parem, parim"
+            }
+          ]
+        },
+        {
+          "text": "koht",
+          "base": "koht",
+          "parts": [
+            {
+              "text": "koht",
+              "meaning": "place"
+            }
+          ]
+        },
+        {
+          "text": "suusatamiseks",
+          "base": "suusatamine",
+          "parts": [
+            {
+              "text": "suusata",
+              "meaning": "ski"
+            },
+            {
+              "text": "mise",
+              "meaning": "-ing"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "time-l", "mine-noun", "ks-for", "superlative-im"]
+    },
+    {
+      "id": "u09-l04-s24",
+      "et": "Milline aastaaeg teile kõige rohkem meeldib?",
+      "en": "Which season do you like best?",
+      "words": [
+        {
+          "text": "Milline",
+          "base": "milline",
+          "parts": [
+            {
+              "text": "Milline",
+              "meaning": "which, what kind"
+            }
+          ]
+        },
+        {
+          "text": "aastaaeg",
+          "base": "aastaaeg",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "aeg",
+              "meaning": "time"
+            }
+          ],
+          "note": "season"
+        },
+        {
+          "text": "teile",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you"
+            },
+            {
+              "text": "le",
+              "meaning": "to (plural)",
+              "label": ["all", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "meeldib",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "present", "case-motion", "meeldima", "q-cases", "comparison"]
+    }
+  ]
+}
