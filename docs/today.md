@@ -47,8 +47,10 @@ count and the install offer (`docs/offline.md`). While a new version installs, S
   new card (a Recall card's field keeps it), so a grade tapped low on a long card plainly moves on.
 - **A pattern link** on the card opens the pattern in a panel over it (`docs/patterns.md`); closing
   it returns to the card as it was.
-- **Undo**: for `UNDO_SECONDS` = 5 after each grade, a bar over the tabs says the grade with
-  **Undo** (on a desk also `u`, or Ctrl/Cmd+Z when no field has text of its own to undo). It puts
+- **Undo**: for `UNDO_SECONDS` = 5 after each grade, the top row, beside "Card N of M", says the
+  grade with **Undo** (on a desk also `u`, or Ctrl/Cmd+Z when no field has text of its own to
+  undo; not while the pattern panel is open). It sits where the page goes after a grade, never over
+  the card's buttons, and the row keeps its height when it goes, so nothing moves under a tap. It puts
   the last card back, showing its answer and without replaying its sound, with the sentence's
   schedule (due, box, lapses), the day's counts and so the streak exactly as before the grade
   (`today/undo.ts`: a snapshot of what one grade changes). Only the last grade; from the summary
@@ -132,7 +134,8 @@ goes to the one before: the session's card, Progress, Patterns, Settings, Help. 
 step back, so Back can be pressed again; moving between Help's topics is not a step. A screen
 opened directly has nothing before it and goes to the screen above it (a pattern page to Patterns,
 a unit to Progress, Sounds to Help, the others to Learn). Learn left mid-session is remembered as
-the card (`#/today/card`). The home-screen app has no browser Back, so this is the way back.
+the card (`#/today/card`), but only while a card is on screen: from the summary the session is
+over, and Back goes to Learn. The home-screen app has no browser Back, so this is the way back.
 
 ## Settings
 
@@ -165,7 +168,8 @@ and stays on the device, `docs/card.md`.)
 **Reset progress** opens a confirmation in the page (no browser dialog): "Erase all progress?",
 with a danger button and "Keep my progress" focused. Confirming wipes the schedules, the history
 (and so the streak) and flags on this device and keeps the settings
-(`resetProgress`). It is stored with `replaceProgress`, which does not merge the old copy back in
+(`resetProgress`), and forgets an unfinished session, whose cards came from the progress wiped.
+It is stored with `replaceProgress`, which does not merge the old copy back in
 the way a save does. Known edge: a later sync merges the other device's copy in, which brings its
 progress back; reset on every device, or this one then the other.
 
