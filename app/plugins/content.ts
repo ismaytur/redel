@@ -52,7 +52,7 @@ export function contentModules(contentDir: string): Plugin {
           patterns,
           [...units.values()].flatMap((u) => u.ladders),
         );
-        const sentences = order.map((s) => [s.id, s.recognitionOnly ? 1 : 0]);
+        const sentences = order.map((s) => [s.id, s.stopsAtListen ? 1 : 0]);
         const loaders = [...units.keys()]
           .map((n) => `${String(n)}: () => import("${UNIT}${String(n)}")`)
           .join(",\n");

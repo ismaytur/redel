@@ -10,7 +10,7 @@ const ids = (n: number) =>
     unit: 1,
     ladder: 1,
     position: i + 1,
-    recognitionOnly: false,
+    stopsAtListen: false,
   }));
 const at = (y: number, m: number, d: number, h = 9) => new Date(y, m - 1, d, h, 0);
 

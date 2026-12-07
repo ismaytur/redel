@@ -20,7 +20,7 @@ const sentences: CurriculumSentence[] = Array.from({ length: 12 }, (_, i) => ({
   unit: 1,
   ladder: 1,
   position: i + 1,
-  recognitionOnly: false,
+  stopsAtListen: false,
 }));
 
 describe("recording study", () => {

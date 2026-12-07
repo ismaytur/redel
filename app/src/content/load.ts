@@ -1,9 +1,5 @@
-import {
-  inCurriculumOrder,
-  isRecognitionOnly,
-  type CurriculumSentence,
-  type PatternKind,
-} from "../srs/today.ts";
+import { inCurriculumOrder, type CurriculumSentence } from "../srs/today.ts";
+import { isRecallEligible } from "./recall.ts";
 import { LadderFile, PatternsFile, SENTENCE_ID, type Pattern, type Sentence } from "./schema.ts";
 
 /** The checked content, ready for the app: sentences by id, their curriculum order, the patterns. */
@@ -31,7 +27,6 @@ export function buildCurriculum(
       ? []
       : PatternsFile.parse(patternsFile).patterns.map((p) => [p.id, p]),
   );
-  const kind = (id: string): PatternKind => patterns.get(id)?.kind ?? "P";
   const sentences = new Map<string, Sentence>();
   const order: CurriculumSentence[] = [];
   for (const file of ladderFiles) {
@@ -40,7 +35,7 @@ export function buildCurriculum(
       order.push({
         id: sentence.id,
         ...placeOf(sentence.id),
-        recognitionOnly: isRecognitionOnly(sentence.patterns.map(kind)),
+        stopsAtListen: !isRecallEligible(sentence, patterns),
       });
     }
   }

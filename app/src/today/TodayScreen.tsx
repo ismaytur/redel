@@ -111,7 +111,12 @@ export function TodayScreen(props: TodayScreenProps) {
     const now = clock();
     const seconds = Math.min(MAX_CARD_SECONDS, Math.max(0, (now.getTime() - run.shownAt) / 1000));
     change((p) =>
-      recordTime(recordAnswer(p, card.sentenceId, answer, now, device), device, now, seconds),
+      recordTime(
+        recordAnswer(p, card.sentenceId, answer, now, device, card.mode),
+        device,
+        now,
+        seconds,
+      ),
     );
     const queue = afterAnswer(run.queue, answer);
     const tally: Tally = {
