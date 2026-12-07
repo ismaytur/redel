@@ -64,6 +64,20 @@ class Course:
         return str(self.content.units[index].data["id"])
 
 
+def _trim(token: str) -> str:
+    """The token without the punctuation around it."""
+    while token and _is_separator(token[0]):
+        token = token[1:]
+    while token and _is_separator(token[-1]):
+        token = token[:-1]
+    return token
+
+
+def _spelling_hint(word: str, morph: Morph) -> str:
+    hints = morph.suggestions(word)
+    return f"; the speller suggests {', '.join(hints)}" if hints else ""
+
+
 def _claimed(word: dict[str, Any]) -> Features:
     return frozenset(label for part in word["parts"] for label in part.get("label", []))
 
@@ -280,6 +294,23 @@ def length(s: Placed) -> Iterator[Problem]:
         )
 
 
+def alternatives(s: Placed, morph: Morph) -> Iterator[Problem]:
+    """Every form of an alt is one Vabamorf knows, or a name the sentence itself has."""
+    names = {w["text"] for w in s.data["words"] if w.get("name")}
+    for alt in s.data.get("alt", []):
+        tokens = [t for t in (_trim(raw) for raw in alt.split()) if t]
+        if not tokens:
+            yield s.problem(f'has the alt "{alt}", which has no words', "vabamorf-unknown")
+        for token in tokens:
+            if token not in names and not morph.readings(token):
+                yield s.problem(
+                    f'is in the alt "{alt}" and is not a word form Vabamorf knows'
+                    f"{_spelling_hint(token, morph)}",
+                    "vabamorf-unknown",
+                    token,
+                )
+
+
 def _readings_text(readings: list[Reading]) -> str:
     shown = dict.fromkeys(
         f"{describe(f)} ({r.form or 'no form'})" for r in readings for f in r.features
@@ -306,8 +337,7 @@ def vabamorf(s: Placed, morph: Morph) -> Iterator[Problem]:
         else:
             readings = list(morph.readings(wtext))
             if not readings:
-                hints = morph.suggestions(wtext)
-                hint = f"; the speller suggests {', '.join(hints)}" if hints else ""
+                hint = _spelling_hint(wtext, morph)
                 name_hint = (
                     ' (if it is a name, mark it "name": true)' if wtext[:1].isupper() else ""
                 )
@@ -543,6 +573,7 @@ def check(content: Content, morph: Morph) -> list[Problem]:
         problems.extend(audio(s, course))
         problems.extend(length(s))
         problems.extend(vabamorf(s, morph))
+        problems.extend(alternatives(s, morph))
         problems.extend(phrases(s, course))
         problems.extend(later_anchors(s, course, anchors))
         problems.extend(untagged_patterns(s, course))

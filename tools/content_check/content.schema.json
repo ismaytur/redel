@@ -234,6 +234,12 @@
                 "additionalProperties": false
               }
             },
+            "alt": {
+              "description": "Other right wordings Recall accepts; no audio.",
+              "minItems": 1,
+              "type": "array",
+              "items": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" }
+            },
             "patterns": {
               "type": "array",
               "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },

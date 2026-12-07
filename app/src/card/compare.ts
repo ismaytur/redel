@@ -28,8 +28,8 @@ export interface DiacriticSlip {
 }
 
 export interface Comparison {
-  /** exact: the same letters; diacritics: only dotted letters typed without their dots. */
-  status: "exact" | "diacritics" | "different";
+  /** exact: the same letters; also: another right wording; diacritics: only dots left out. */
+  status: "exact" | "also" | "diacritics" | "different";
   /** The answer, case and punctuation ignored: each letter ok, wrong or missing from the typed. */
   expected: Cell[];
   /** What was typed, the same way: each letter ok, wrong or extra. */
@@ -45,6 +45,27 @@ export function normalise(text: string): string {
     .replace(/[^\p{L}\p{N}\s]/gu, "")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+/** Short and long forms of a pronoun that say the same thing. */
+const PRONOUNS = new Map([
+  ["ma", "mina"],
+  ["sa", "sina"],
+  ["ta", "tema"],
+  ["me", "meie"],
+  ["te", "teie"],
+  ["nad", "nemad"],
+  ["mu", "minu"],
+  ["su", "sinu"],
+]);
+
+/** The words in any order, each pronoun in its long form: equal for equal wordings. */
+function wording(text: string): string {
+  return normalise(text)
+    .split(" ")
+    .map((word) => PRONOUNS.get(word) ?? word)
+    .sort()
+    .join(" ");
 }
 
 type Edit =
@@ -100,8 +121,15 @@ function edits(expected: readonly string[], typed: readonly string[]): Edit[] {
 
 const isDiacritic = (char: string): char is DiacriticLetter => char in DIACRITICS;
 
-/** Compares the typed text with the answer letter by letter, ignoring case and punctuation. */
-export function compareAnswer(answer: string, typedText: string): Comparison {
+/**
+ * Compares the typed text with the answer letter by letter, ignoring case and punctuation. The
+ * answer or an `alt` in another word order or with the other pronoun form is also right.
+ */
+export function compareAnswer(
+  answer: string,
+  typedText: string,
+  alts: readonly string[] = [],
+): Comparison {
   const wanted = normalise(answer);
   const given = normalise(typedText);
   const expected: Cell[] = [];
@@ -145,7 +173,14 @@ export function compareAnswer(answer: string, typedText: string): Comparison {
     }
     if ("expected" in edit && edit.expected === " ") wordIndex++;
   }
-  const status = !anyEdit ? "exact" : onlyDotsMissing ? "diacritics" : "different";
+  const said = wording(given);
+  const status = !anyEdit
+    ? "exact"
+    : [answer, ...alts].some((right) => wording(right) === said)
+      ? "also"
+      : onlyDotsMissing
+        ? "diacritics"
+        : "different";
   return { status, expected, typed, slips };
 }
 
