@@ -92,6 +92,10 @@ export function Intro({ homeScreen, newPerDay, onClose }: IntroProps) {
   );
 }
 
+/** "15 new ones", "1 new one", "no new ones": the day's new sentences in words. */
+export const newSentences = (count: number): string =>
+  count === 0 ? "no new ones" : count === 1 ? "1 new one" : `${String(count)} new ones`;
+
 interface Screen {
   title: string;
   body: ComponentChildren;
@@ -108,7 +112,8 @@ const SCREENS: Record<IntroStep, (newPerDay: number) => Screen> = {
         </p>
         <p>
           The Home Screen app keeps its own progress, apart from this browser&apos;s. Add it before
-          you start, so all your progress is in one place.
+          you start, so all your progress is in one place. Already started here? Export in Settings,
+          then Import in the Home Screen app.
         </p>
       </>
     ),
@@ -151,12 +156,12 @@ const SCREENS: Record<IntroStep, (newPerDay: number) => Screen> = {
       <>
         <p>
           Press <strong>Start</strong> on Today. Sentences due for review come first, then{" "}
-          {newPerDay} new ones. At first that takes about {dayMinutes(newPerDay)} minutes.
+          {newSentences(newPerDay)}. At first that takes about {dayMinutes(newPerDay)} minutes.
         </p>
         <p>
           After each sentence, say how it went. <strong>Again</strong> brings it back soon,{" "}
-          <strong>Good</strong> in a few days, <strong>Easy</strong> later still. Be honest: the
-          grades decide when you see a sentence again.
+          <strong>Good</strong> moves it further off, <strong>Easy</strong> further still. Be
+          honest: the grades decide when you see a sentence again.
         </p>
       </>
     ),

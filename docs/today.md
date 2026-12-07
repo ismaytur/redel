@@ -38,8 +38,9 @@ tests set the day.
 
 ## Settings
 
-A link under the heading opens Help (`docs/help.md`). Each setting is saved as soon as it is valid, through the progress store (`changeSetting`, then
-`saveProgress`), and merges between devices by its own change time.
+A link under the heading opens Help (`docs/help.md`). Each setting is saved as soon as it is
+valid, through the progress store (`changeSetting`, then `saveProgress`), and merges between
+devices by its own change time.
 
 | Setting | Values | Default |
 |---|---|---|
