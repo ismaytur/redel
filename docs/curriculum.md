@@ -1,6 +1,6 @@
 # The curriculum map
 
-The plan for every sentence from zero to the B1 exam: 12 units, 123 ladders, 2,550 sentences,
+The plan for every sentence from zero to the B1 exam: 12 units, 141 ladders, 3,034 sentences,
 about 2,500 words and 95 grammar patterns in teaching order. Content is written from this map in
 four batches (units 1-3, 4-6, 7-9, 10-12) that can be written at the same time and still fit
 together, because each batch knows exactly what the units before it taught (sections 4, 5 and 7).
@@ -84,13 +84,13 @@ Topics are the handbook's B1 topic blocks (section 4.2).
 | 4 | Vaba aeg: free time | Free time and entertainment: ask about plans and hobbies, tell about free-time events | S1, W1, W2, L3 | 13 | 282 | 220 |
 | 5 | Ostud ja teenused: shopping and services | Shopping and prices; services: shops, goods, prices, opening hours; phoning a service | R1, S2, L1 | 16 | 373 | 230 |
 | 6 | Toit: food and drink | Food and drink: places to eat, ordering, asking about a dish, recipes | S1, R3, L1 | 17 | 385 | 230 |
-| 7 | Tervis: health | Feeling and health: say you feel unwell, describe symptoms, see a doctor, healthy living | W2, R4, L4, S2 | 8 | 158 | 210 |
-| 8 | Reisimine: travel and transport | Travel, transport, sights; asking the way: plan trips, use transport, tell a travel story | S1, S2, L1, L2 | 9 | 178 | 220 |
-| 9 | Ilm ja loodus: weather and nature | Environment, places, nature, weather: seasons, forecasts, your region's nature | L1, R3, R4 | 8 | 158 | 210 |
+| 7 | Tervis: health | Feeling and health: say you feel unwell, describe symptoms, see a doctor, healthy living | W2, R4, L4, S2 | 14 | 318 | 210 |
+| 8 | Reisimine: travel and transport | Travel, transport, sights; asking the way: plan trips, use transport, tell a travel story | S1, S2, L1, L2 | 15 | 342 | 220 |
+| 9 | Ilm ja loodus: weather and nature | Environment, places, nature, weather: seasons, forecasts, your region's nature | L1, R3, R4 | 14 | 318 | 210 |
 | 10 | Kool ja keeled: education and languages | Education; culture and languages, learning languages: your schooling, courses, describing people | L3, S2, W2 | 8 | 158 | 200 |
 | 11 | Eesti ja ühiskond: Estonia and society | Culture; people in society: Estonian history, holidays, culture, news, organisations | R2, R3, L2 | 8 | 158 | 200 |
 | 12 | Plaanid ja kogemused: plans and experiences | The B1 general scale: describe experiences, events, dreams and goals, and give reasons for opinions and plans | W2, S1 | 8 | 156 | 160 |
-| | **Total** | | | **123** | **2,550** | **2,500** |
+| | **Total** | | | **141** | **3,034** | **2,500** |
 
 ## 3. How grammar is sequenced
 
@@ -491,14 +491,20 @@ introduction.
 
 | Ladder | Title | Adds | Patterns | Sentences |
 |---|---|---|---|---|
-| u07-l01 | Mul on halb | `Mul on külm/palav/halb/paha/igav`; `Kuidas on tervis?` | | 20 |
-| u07-l02 | Mul valutab pea | Body parts; `Mul valutab…`, `Mis teil valutab?`; fever, cough | | 20 |
-| u07-l03 | Ma ei tohi suitsetada | `tohin, ei tohi, ei pea` against `pean`; `arsti juurde/juures/juurest` | modals | 20 |
-| u07-l04 | Tuleb juua palju vett | `tuleb` + da-inf; advice with `peaksid` and `Sul on vaja…` | tuleb | 20 |
-| u07-l05 | Kuidas sa end tunned? | `ise, end/ennast, enda, endale`; the *Tervislik elu* questions | reflexive | 20 |
-| u07-l06 | Arsti juures ja sanatooriumis | Booking by phone, the doctor's instructions (`Võtke tablett kolm korda päevas`); the *Sanatoorium* card | | 20 |
-| u07-l07 | Ma jään täna koju | `jäin haigeks, sain terveks`, `temast sai arst`; the absence notice; `Kui ma olen haige, siis…` | ks-become | 20 |
-| u07-l08 | Tervislik elu (story) | A model answer to the *Tervislik elu* task | | 18 |
+| u07-l01 | Mul on halb | `Mul on külm/palav/halb/paha/igav`; `Kuidas on tervis?` | | 22 |
+| u07-l02 | Mul valutab pea | Body parts; `Mul valutab…`, `Mis teil valutab?`; fever, cough | | 22 |
+| u07-l03 | Ma ei tohi suitsetada | `tohin, ei tohi, ei pea` against `pean`; `arsti juurde/juures/juurest` | modals | 22 |
+| u07-l04 | Tuleb juua palju vett | `tuleb` + da-inf; advice with `peaksid` and `Sul on vaja…` | tuleb | 22 |
+| u07-l05 | Kuidas sa end tunned? | `ise, end/ennast, enda, endale`; the *Tervislik elu* questions | reflexive | 22 |
+| u07-l06 | Arsti juures ja sanatooriumis | Booking by phone, the doctor's instructions (`Võtke tablett kolm korda päevas`); the *Sanatoorium* card | | 22 |
+| u07-l07 | Ma jään täna koju | `jäin haigeks, sain terveks`, `temast sai arst`; the absence notice; `Kui ma olen haige, siis…` | ks-become | 22 |
+| u07-l08 | Rind, kõht ja kopsud | Step ladder: the body inside and out (`rind, kops, magu, aju, lihas, närv, huul, põsk, kulm, küüs, varvas, küünarnukk, ranne, puus, habe`) | | 24 |
+| u07-l09 | Köha, nohu ja kurguvalu | Step ladder: symptoms (`aevastama, sügelema, oksendama, iiveldus, pearinglus, põletik, viirus, nakkav, kähe, paistes, higi`; `peavalu, kõhuvalu`) | | 24 |
+| u07-l10 | Haiglas | Step ladder: in hospital (`patsient, palat, operatsioon, opereerima, kirurg, röntgen, ooteruum, saatekiri, termomeeter, side, kips, kark, ratastool, meditsiin`) | | 24 |
+| u07-l11 | Apteegis | Step ladder: at the pharmacy (`apteeker, valuvaigisti, siirup, tilk, salv, kapsel, annus, pakend, kõrvaltoime, infoleht, vaktsiin, vaktsineerima, antibiootikum, allergiline`; `retsept` as prescription) | | 24 |
+| u07-l12 | Terviserajal | Step ladder: exercise, from the *Uued terviserajad* and *tervisejooks* texts (`terviserada, tervisejooks, jooksja, kepikõnd, venitama, soojendus, vorm, pulss, kalor, rasv, jalutuskäik, samm, higistama, treening`) | | 24 |
+| u07-l13 | Tuju ja meeleolu | Step ladder: mood, sleep and rest (`tuju, meeleolu, närviline, vihane, üksildane, nutma, unetus, väsimus, pinge, rahustama, lõdvestuma`) | | 24 |
+| u07-l14 | Tervislik elu (story) | A model answer to the *Tervislik elu* task | | 20 |
 
 ### Unit 8. Reisimine: travel and transport
 
@@ -527,15 +533,21 @@ introduction.
 
 | Ladder | Title | Adds | Patterns | Sentences |
 |---|---|---|---|---|
-| u08-l01 | Kuidas ma saan raudteejaama? | Directions with the imperative (`minge otse, keerake paremale`); `-ni` for place (`ristmikuni`); `teine tänav vasakul` | | 20 |
-| u08-l02 | Buss väljub kümne minuti pärast | Timetables; `pärast, jooksul, nädal aega, 20 minutiga` | time-phrases | 20 |
-| u08-l03 | Millega sa sõidad? | `lennukiga, laevaga, praamiga`; `millega? millise bussiga?`; `Millega sõitis Tõnu suvilasse?` | | 20 |
-| u08-l04 | Kas sa oled Saaremaal käinud? | Perfect against past (`olen käinud / käisin eelmisel suvel`); `Saaremaal` against `Pärnus` | perfect, place-names | 22 |
-| u08-l05 | Neljaks päevaks mere äärde | `-ks` for duration; `mere äärde/ääres`; packing; `Ma unustasin passi koju` | | 20 |
-| u08-l06 | Pileteid saab osta internetist | `saab` + da-inf; `Uue laevaga saab Saaremaale 20 minutiga`; announcements with `-takse` (`reisijaid palutakse…`) | saab-da, imp-present | 20 |
-| u08-l07 | Hotellis | Booking and checking in (`kahekohaline tuba hommikusöögiga`, `Kas teil on vabu tube?`) | | 20 |
-| u08-l08 | Reisibüroos | The *Reisibüroo* card as question-answer pairs; the *Reisimine* questions | | 18 |
-| u08-l09 | Minu reis (story) | A trip told in the past and the perfect | | 18 |
+| u08-l01 | Kuidas ma saan raudteejaama? | Directions with the imperative (`minge otse, keerake paremale`); `-ni` for place (`ristmikuni`); `teine tänav vasakul` | | 22 |
+| u08-l02 | Buss väljub kümne minuti pärast | Timetables; `pärast, jooksul, nädal aega, 20 minutiga` | time-phrases | 22 |
+| u08-l03 | Millega sa sõidad? | `lennukiga, laevaga, praamiga`; `millega? millise bussiga?`; `Millega sõitis Tõnu suvilasse?` | | 22 |
+| u08-l04 | Kas sa oled Saaremaal käinud? | Perfect against past (`olen käinud / käisin eelmisel suvel`); `Saaremaal` against `Pärnus` | perfect, place-names | 24 |
+| u08-l05 | Neljaks päevaks mere äärde | `-ks` for duration; `mere äärde/ääres`; packing; `Ma unustasin passi koju` | | 22 |
+| u08-l06 | Pileteid saab osta internetist | `saab` + da-inf; `Uue laevaga saab Saaremaale 20 minutiga`; announcements with `-takse` (`reisijaid palutakse…`) | saab-da, imp-present | 22 |
+| u08-l07 | Hotellis | Booking and checking in (`kahekohaline tuba hommikusöögiga`, `Kas teil on vabu tube?`) | | 22 |
+| u08-l08 | Reisibüroos | The *Reisibüroo* card as question-answer pairs; the *Reisimine* questions | | 22 |
+| u08-l09 | Perroonil ja vagunis | Step ladder: trains and buses (`perroon, vagun, piletiautomaat, ühistransport, trollibuss, liin, konduktor, piletihind, väljapääs, sissepääs, ootesaal, ümberistumine`) | | 24 |
+| u08-l10 | Lennujaamas | Step ladder: at the airport (`lennupilet, pardakaart, käsipagas, lennufirma, piloot, stjuardess, turvakontroll, toll, väljalend, hilinemine`) | | 24 |
+| u08-l11 | Autoga teel | Step ladder: driving (`tankla, rehv, mootor, kiirus, kiiruspiirang, trahv, turvavöö, rool, rendiauto, rentima, kiirtee, ümbersõit, teetöö, tõkkepuu`) | | 24 |
+| u08-l12 | Vanalinnas | Step ladder: sights in town (`raekoda, plats, linnus, kindlus, tuletorn, purskkaev, kuju, suveniir, turismiinfo`) | | 24 |
+| u08-l13 | Matkal | Step ladder: hiking and cycling (`matkarada, magamiskott, lõke, telkima, kompass, taskulamp, ratas, rattamatk, laenutama, kanuu, paat`) | | 24 |
+| u08-l14 | Laeval ja rannas | Step ladder: by boat and on the beach (`reisilaev, kajut, kapten, merehaige, laine, suplema, päevitama, sukelduma, sügav, kallas, vetelpäästja, ujumispüksid`) | | 24 |
+| u08-l15 | Minu reis (story) | A trip told in the past and the perfect | | 20 |
 
 ### Unit 9. Ilm ja loodus: weather and nature
 
@@ -561,14 +573,20 @@ introduction.
 
 | Ladder | Title | Adds | Patterns | Sentences |
 |---|---|---|---|---|
-| u09-l01 | Täna sajab vihma | Weather verbs with no "it" (`sajab vihma, on külm, puhub tuul`); `talvel, suvel` | | 20 |
-| u09-l02 | Homme hakkab sadama | Present + time word; `hakkama` + ma-inf; `järgmisel nädalal` | future | 20 |
-| u09-l03 | Läheb külmemaks | `-ks` become with comparatives (`läheb soojemaks`); `miinus viis kraadi` | | 20 |
-| u09-l04 | Kõige soojem kuu | `soojim, parim, suurim`; `sama soe kui eile` | superlative-im | 20 |
-| u09-l05 | Metsas ja soos | Landscape, plants, animals; `käin seenel/marjul`; the *jõhvikas* phrasing; `Kellest sai pere lemmik?` | | 20 |
-| u09-l06 | Ilmateade | Forecast language (`oodatakse vihma`), ranges (`kaks kuni viis kraadi sooja`) | | 20 |
-| u09-l07 | Loodust tuleb hoida | Environment: sorting rubbish, saving energy; `keegi ei tohi…`, `kõik peaksid…` | | 20 |
-| u09-l08 | Talvepealinn Otepää (story) | A reading-task-4-style text about a season and a place | | 18 |
+| u09-l01 | Täna sajab vihma | Weather verbs with no "it" (`sajab vihma, on külm, puhub tuul`); `talvel, suvel` | | 22 |
+| u09-l02 | Homme hakkab sadama | Present + time word; `hakkama` + ma-inf; `järgmisel nädalal` | future | 22 |
+| u09-l03 | Läheb külmemaks | `-ks` become with comparatives (`läheb soojemaks`); `miinus viis kraadi` | | 22 |
+| u09-l04 | Kõige soojem kuu | `soojim, parim, suurim`; `sama soe kui eile` | superlative-im | 22 |
+| u09-l05 | Metsas ja soos | Landscape, plants, animals; `käin seenel/marjul`; the *jõhvikas* phrasing; `Kellest sai pere lemmik?` | | 22 |
+| u09-l06 | Ilmateade | Forecast language (`oodatakse vihma`), ranges (`kaks kuni viis kraadi sooja`) | | 22 |
+| u09-l07 | Loodust tuleb hoida | Environment: sorting rubbish, saving energy; `keegi ei tohi…`, `kõik peaksid…` | | 22 |
+| u09-l08 | Vikerkaar ja äike | Step ladder: weather events (`vikerkaar, välk, müristama, sulama, külmuma, tuisk, hoovihm, uduvihm, lumesadu, üleujutus, põud, kuumus, kuumalaine`) | | 24 |
+| u09-l09 | Lumememm ja sääsed | Step ladder: winter and summer outdoors (`lumememm, lumepall, jääpurikas, päikesepiste, sääsk, puuk, kärbes, liblikas, grillima`) | | 24 |
+| u09-l10 | Maal ja talus | Step ladder: the farm (`lammas, siga, kits, kukk, part, hani, hein, heinamaa, rukis, nisu, põllumees, traktor, lüpsma`) | | 24 |
+| u09-l11 | Metsloomad ja linnud | Step ladder: wild animals and birds (`ilves, hirv, metssiga, kotkas, kajakas, tuvi, vares, kägu, ööbik, pääsuke, konn, madu, hiir, sipelgas, ämblik`) | | 24 |
+| u09-l12 | Aias ja pargis | Step ladder: garden and park (`roos, tulp, põõsas, hekk, pärn, vaher, kadakas, pihlakas, sammal, muld, istutama, kastma, niitma, rohima`) | | 24 |
+| u09-l13 | Prügi ja energia | Step ladder: rubbish and energy (`prügikast, kompost, biojäätmed, taaskasutus, taaskasutama, reostus, saastama, kliimamuutus, keskkonnasõbralik, raiskama, päikesepaneel, tuulik, kütus, elektriauto`) | | 24 |
+| u09-l14 | Talvepealinn Otepää (story) | A reading-task-4-style text about a season and a place | | 20 |
 
 ### Unit 10. Kool ja keeled: education and languages
 
@@ -672,12 +690,12 @@ introduction.
 
 | Unit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 8 | 9 | 8 | 8 | 8 | 8 | 123 |
-| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 158 | 178 | 158 | 158 | 158 | 156 | 2,550 |
+| Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 14 | 15 | 14 | 8 | 8 | 8 | 141 |
+| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 318 | 342 | 318 | 158 | 158 | 156 | 3,034 |
 | New words | 200 | 210 | 210 | 220 | 230 | 230 | 210 | 220 | 210 | 200 | 200 | 160 | 2,500 |
 | Patterns | 22 | 11 | 11 | 11 | 9 | 5 | 4 | 5 | 2 | 5 | 5 | 5 | 95 |
 
-Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 494, 640; 10-12: 472, 560.
+Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 978, 640; 10-12: 472, 560.
 
 ## 7. Rules for the four content batches
 
