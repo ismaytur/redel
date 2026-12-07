@@ -130,7 +130,7 @@ Patterns whose page has a diagram (the app draws these by name):
 | 6 | `genitive-pron` | My, your | `minu/mu, sinu/su, tema, meie, teie, nende` before the noun: `minu ema`. | u01-l01 | P |
 | 7 | `genitive` | The genitive | The second dictionary form: means "of" before a noun (`venna nimi` = brother's name) and is the stem the case endings join (`linn → linna-s`). | u01-l02 | P |
 | 8 | `compounds` | Compound words | Two words make one; the first gives the kind: `vana-ema` = grandmother, `nädala-vahetus` = weekend. | u01-l02 | P |
-| 9 | `conj-basic` | And, but, or, also | `ja` and, `aga` but, `või` or, `ka` also (after the word it adds to). | u01-l02 | P |
+| 9 | `conj-basic` | And, but, or, also | `ja` and, `aga` but, `või` or, `ka` also (next to the word it adds to, usually before it). | u01-l02 | P |
 | 10 | `present` | Present tense | Stem + `-n, -d, -b, -me, -te, -vad` (`ela-n … ela-vad`); learn each verb by its ma-form (`lähen`, `räägin`). | u01-l03 | P |
 | 11 | `case-where` | In, at | Where? On the genitive stem: `-s` in (`linna-s`), `-l` at, on (`töö-l`, `maa-l`). | u01-l03 | P |
 | 12 | `case-motion` | From, to | On the genitive stem: `-st` out of and `-sse` into (`linna-st, linna-sse`); `-lt` off, from and `-le` to, onto (`töö-lt, töö-le`); `-le` also to a person (`sulle`). | u01-l04 | P |
