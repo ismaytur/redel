@@ -20,9 +20,11 @@ test fails when they differ.
 
 ## Content a unit at a time
 
-The build makes a small index (the sentences' order and the patterns) and one chunk per unit
-(`app/plugins/content.ts`). Today's screen needs only the index; Start loads the day's units;
-Patterns and Progress load all of them.
+The build makes a small index (the sentences' order, the patterns, and the unit and ladder
+titles) and one chunk per unit: its ladders and each sentence's new words, worked out once over
+the whole course (`app/plugins/content.ts`). Today's screen, its story offer included, needs only
+the index; Start loads the day's units; a story loads its unit; Patterns and Progress load all of
+them.
 
 ## The files of a build
 
@@ -61,8 +63,8 @@ is there. It goes on during a session and on other screens. It never holds up st
 
 **Updates apply by themselves.** The app looks for a new build when it opens and each time it comes
 back to the screen. A new one installs beside the running one (copying the unchanged `assets/*`
-from the old cache), and the app switches to it and reloads as soon as no session or summary is on
-screen. While one is installing, Start says "Updating…", for at most 10 seconds
+from the old cache), and the app switches to it and reloads as soon as no session, summary or
+story page is on screen. While one is installing, Start says "Updating…", for at most 10 seconds
 (`UPDATE_WAIT_MS`); a learner who starts after that studies on the old version, and the switch
 waits for the session to end. On switching, the old version's files and the audio no sentence uses
 are removed, and only the new audio downloads.

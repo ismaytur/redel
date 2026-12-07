@@ -31,6 +31,8 @@ content to B1 ships inside it.
   missing ä/õ/ö/ü marked).
 - Speak: record yourself saying a sentence, hear yourself, then the voice. Nothing is stored.
 - Patterns: every pattern with its explanation and its sentences; search in Estonian and English.
+- Each card names its unit and ladder and marks what is new in a sentence. Each story ladder,
+  once its sentences are met, can be read and heard as one text (ungraded).
 - Progress: sentences learned per unit, patterns met, words known, streak.
 - Flag a sentence that looks wrong; the flags are kept in progress for a later fix.
 

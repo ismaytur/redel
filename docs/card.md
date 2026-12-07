@@ -10,6 +10,8 @@ is given a sentence and a mode, and reports an answer.
 <SentenceCard
   sentence={sentence}        // content/schema.ts's Sentence
   mode={card.mode}           // "read" | "listen" | "recall", from the scheduler
+  heading={<CardHeading />}  // optional: shown at the top (Today: unit and ladder)
+  marked={[0, 2]}            // optional: words to mark as new, by index
   schedule={schedules[id]}   // for the intervals on the buttons; undefined for a new sentence
   patterns={patternsById}    // optional: titles for the pattern note's link
   onGrade={(grade) => ...}   // "again" | "good" | "easy"
@@ -29,6 +31,13 @@ is given a sentence and a mode, and reports an answer.
   and tests can listen without a speaker. `speed` (1 or 0.75) is the speed of sound that plays by
   itself; it takes the stored `audioSpeed` setting.
 - `patternHref` says where a pattern's page is; the default is `#/patterns/<id>`.
+- `heading` is what the host puts above the card. Today puts the unit and ladder there,
+  "Unit 6 · Toit · Restoranis", and on a new ladder's first new sentence the ladder's title as a
+  small heading under "New ladder" (`docs/today.md`).
+- `marked` are the words new in the course (`docs/today.md` says which). Each is tinted and
+  underlined with a solid line (other words have a dotted one), and named "<word>, new" to a
+  screen reader; the hint under the sentence adds "New is marked." Today passes them for a new
+  sentence only, never for a review.
 
 ## The three modes
 
