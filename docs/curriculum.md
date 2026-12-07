@@ -196,7 +196,7 @@ content refers to them.
 | 77 | `saab-da` | One can | `saab` + da-inf with no person = it is possible: `Pileteid saab osta internetist`. | u08-l06 | P |
 | 78 | `imp-present` | Is done (now) | Impersonal present `-takse/-dakse/-akse`, no doer: `Pileteid müü-akse kassas`, `Siin räägi-takse inglise keelt`. | u08-l06 | R |
 | 79 | `future` | Will | No future tense: present + time word (`Homme lähen ma…`), or `hakkama` + ma-inf (`Homme hakkab sadama`). | u09-l02 | P |
-| 80 | `superlative-im` | -est, short form | `-im` / `-em` superlative: `parim` best, `suurim`, `soojim` (= `kõige soojem`). | u09-l04 | R |
+| 80 | `superlative-im` | -est, short form | `-im` / `-em` superlative: `parim` best, `suurim`, `pikim` (= `kõige pikem`). | u09-l04 | R |
 | 81 | `da-subject` | It is hard to … | `On raske/lihtne/tähtis` + da-inf: `Eesti keelt on raske õppida`. | u10-l02 | P |
 | 82 | `relative` | Who, which | `kes`, `mis`, `kus` join a describing clause: `Mul on sõber, kes elab Tartus`; `linn, kus ma elan`. | u10-l03 | P |
 | 83 | `relative-cases` | Whom, which (in cases) | `kes`/`mis` decline in the clause; the common forms are `mida`, `mille`, `kellega`: `raamat, mida ma loen`, `inimene, kellega ma räägin`. | u10-l04 | P |
@@ -578,7 +578,7 @@ introduction.
 | u09-l01 | Täna sajab vihma | Weather verbs with no "it" (`sajab vihma, on külm, puhub tuul`); `talvel, suvel` | | 22 |
 | u09-l02 | Homme hakkab sadama | Present + time word; `hakkama` + ma-inf; `järgmisel nädalal` | future | 22 |
 | u09-l03 | Läheb külmemaks | `-ks` become with comparatives (`läheb soojemaks`); `miinus viis kraadi` | | 22 |
-| u09-l04 | Kõige soojem kuu | `soojim, parim, suurim`; `sama soe kui eile` | superlative-im | 22 |
+| u09-l04 | Kõige soojem kuu | `parim, suurim, pikim, lühim, pimedaim`; `sama soe kui eile` | superlative-im | 22 |
 | u09-l05 | Metsas ja soos | Landscape, plants, animals; `käin seenel/marjul`; the *jõhvikas* phrasing; `Kellest sai pere lemmik?` | | 22 |
 | u09-l06 | Ilmateade | Forecast language (`oodatakse vihma`), ranges (`kaks kuni viis kraadi sooja`) | | 22 |
 | u09-l07 | Loodust tuleb hoida | Environment: sorting rubbish, saving energy; `keegi ei tohi…`, `kõik peaksid…` | | 22 |
