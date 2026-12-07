@@ -132,7 +132,7 @@ Patterns whose page has a diagram (the app draws these by name):
 | 7 | `genitive` | The genitive | The second dictionary form: means "of" before a noun (`venna nimi` = brother's name) and is the stem the case endings join (`linn → linna-s`). | u01-l02 | P |
 | 8 | `compounds` | Compound words | Two words make one; the first gives the kind: `vana-ema` = grandmother, `nädala-vahetus` = weekend. | u01-l02 | P |
 | 9 | `conj-basic` | And, but, or, also | `ja` and, `aga` but, `või` or, `ka` also (next to the word it adds to, usually before it). | u01-l02 | P |
-| 10 | `present` | Present tense | Stem + `-n, -d, -b, -me, -te, -vad` (`ela-n … ela-vad`); learn each verb by its ma-form (`lähen`, `räägin`). | u01-l03 | P |
+| 10 | `present` | Present tense | Stem + `-n, -d, -b, -me, -te, -vad` (`ela-n … ela-vad`); learn each verb by its 'I' form (`ma lähen`, `ma räägin`). | u01-l03 | P |
 | 11 | `case-where` | In, at | Where? On the genitive stem: `-s` in (`linna-s`), `-l` at, on (`töö-l`, `maa-l`). | u01-l03 | P |
 | 12 | `case-motion` | From, to | On the genitive stem: `-st` out of and `-sse` into (`linna-st, linna-sse`); `-lt` off, from and `-le` to, onto (`töö-lt, töö-le`); `-le` also to a person (`sulle`). | u01-l04 | P |
 | 13 | `neg-verb` | Not | `ei` + the bare stem, the same for every person: `ma ei ela`, `nad ei ela`. | u01-l05 | P |
@@ -270,7 +270,7 @@ introduction.
 | u01-l02 | See on minu ema | Family words; `Mis su ema nimi on? Venna nimi on…`; `vanaema`; `ja, aga, ka` | genitive, compounds, conj-basic | 18 |
 | u01-l03 | Kus sa elad? | Lesson 2: present endings with `elama, töötama`; `Tallinnas, kodus, linnas`; `tööl, maal` | present, case-where | 20 |
 | u01-l04 | Kust sa pärit oled? | `-st` (`pärit Soomest`, `tulen töölt`), `-sse/-le` (`lähen Tartusse, lähen tööle`); `kust/kuhu`; `lähen`, `tulen`; `Minu emakeel on…` | case-motion | 20 |
-| u01-l05 | Ma räägin natuke eesti keelt | Verbs by their ma-form (`teen, tean, tahan, räägin, õpin`); `ei` + stem; languages as objects; `Ma ei saa aru. Mis see sõna tähendab?` | neg-verb, part-object | 20 |
+| u01-l05 | Ma räägin natuke eesti keelt | Verbs by their 'I' form (`teen, tean, tahan, räägin, õpin`); `ei` + stem; languages as objects; `Ma ei saa aru. Mis see sõna tähendab?` | neg-verb, part-object | 20 |
 | u01-l06 | Mul on vend | `mul/sul/tal/meil/teil/neil on`; `Mul ei ole venda/autot`; `Mul on koer` | mul-on, part-neg | 20 |
 | u01-l07 | Mul on kaks last | Lesson 3: numbers to 2027; `kaks venda, kolm last, viis eurot, viiskümmend senti`; `mitu?`; age (`Ma olen kolmkümmend viis aastat vana`); phone numbers | numbers, part-number | 20 |
 | u01-l08 | Mis kell on? | Clock times with `pool/veerand`; `hommikul, õhtul`; `Hommikul lähen ma tööle`; the two card questions; `kella üheksast kella viieni` | clock, time-l, ni, word-order | 20 |

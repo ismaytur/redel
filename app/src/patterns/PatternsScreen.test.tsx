@@ -128,7 +128,9 @@ describe("Pattern page", () => {
   it("shows the explanation and every sentence that uses the pattern", () => {
     open("#/patterns/olema");
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("To be");
-    expect(screen.getByText("olen, oled").tagName).toBe("CODE");
+    expect(
+      screen.getByText((_, el) => el?.tagName === "CODE" && el.textContent === "olen, oled"),
+    ).toBeTruthy();
     const sentences = screen.getAllByRole("listitem").map((li) => li.textContent);
     expect(sentences).toHaveLength(3);
     expect(sentences[0]).toContain("Ma olen kodus.");

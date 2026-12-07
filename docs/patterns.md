@@ -36,7 +36,8 @@ uses. An unknown id says so and links back.
 A pattern's longer explanation, `details` in its entry (`docs/content.md`), drawn by `Details.tsx`
 in order:
 
-- **Paragraphs**, with `backticks` as Estonian code.
+- **Paragraphs**, with `backticks` as Estonian code. A word in backticks, like a table form, never
+  breaks across lines, so `-le` stays whole (`Rich.tsx`).
 - **Tables**: a header row, then rows whose first cell is the row's label. A cell is English text,
   one Estonian form, or forms read together (`ei ole`). A form's endings are marked: `linna-s` shows
   `linna` and a bold `-s`. A wide table scrolls inside its box, never the page.

@@ -257,3 +257,9 @@
 .show-all {
   margin-top: var(--space-3);
 }
+
+/* A form never breaks at its hyphen: `-le` stays whole. */
+.et-word,
+.gform {
+  white-space: nowrap;
+}

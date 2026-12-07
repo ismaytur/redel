@@ -5,6 +5,7 @@ import { buildCurriculum } from "../content/load";
 import type { Pattern } from "../content/schema";
 import { appStorage } from "../testing";
 import { glanceUnits } from "./glance";
+import { Rich } from "./Rich";
 import { FIRST_SENTENCES } from "./PatternsScreen";
 
 const now = new Date(2027, 2, 1, 9, 0);
@@ -119,7 +120,9 @@ describe("A pattern page's sentences", () => {
 describe("A pattern page's details", () => {
   it("shows paragraphs, a table with its endings marked, and examples from the course", () => {
     open("#/patterns/case-where");
-    expect(screen.getByText("linna-s").tagName).toBe("CODE");
+    expect(
+      screen.getByText((_, el) => el?.tagName === "CODE" && el.textContent === "linna-s"),
+    ).toBeTruthy();
     const table = screen.getByRole("table", { name: "Where?" });
     const cells = within(table).getAllByRole("cell");
     expect(cells.at(0)?.textContent).toBe("linna-s");
@@ -173,5 +176,17 @@ describe("Grammar at a glance", () => {
     open("#/grammar");
     const nav = screen.getByRole("navigation", { name: "Main" });
     expect(within(nav).getByRole("link", { current: "page" }).textContent).toBe("Patterns");
+  });
+});
+
+describe("Estonian in an explanation", () => {
+  it("keeps each backticked word on one line, so an ending never breaks at its hyphen", () => {
+    const { container } = render(<Rich text="Say `Mul ei ole auto-t` or `-le`." />);
+    const codes = [...container.querySelectorAll("code")];
+    expect(codes.map((c) => c.textContent)).toEqual(["Mul ei ole auto-t", "-le"]);
+    expect(codes.map((c) => [...c.querySelectorAll(".et-word")].map((w) => w.textContent))).toEqual(
+      [["Mul", "ei", "ole", "auto-t"], ["-le"]],
+    );
+    expect(container.textContent).toBe("Say Mul ei ole auto-t or -le.");
   });
 });

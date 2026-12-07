@@ -256,7 +256,7 @@
       "ladder": "u01-l01",
       "details": [
         {
-          "text": "A yes/no question starts with `kas` and keeps the order of the statement: `Mart on väike.` → `Kas Mart on väike?` In speech `kas` is often left out and the voice rises instead."
+          "text": "A yes/no question starts with `kas` and keeps the order of the statement: `Mart on väike.` → `Kas Mart on väike?` In speech `kas` is often left out and the verb comes first: `Tuled sa?`"
         },
         {
           "text": "A question with a question word needs no `kas`:"
@@ -568,7 +568,7 @@
     {
       "id": "present",
       "title": "Present tense",
-      "explanation": "Stem + `-n, -d, -b, -me, -te, -vad` (`ela-n … ela-vad`); learn each verb by its ma-form (`lähen`, `räägin`).",
+      "explanation": "Stem + `-n, -d, -b, -me, -te, -vad` (`ela-n … ela-vad`); learn each verb by its 'I' form (`ma lähen`, `ma räägin`).",
       "kind": "P",
       "ladder": "u01-l03",
       "details": [
@@ -1254,7 +1254,7 @@
                 ]
               ],
               [
-                "time",
+                "a child",
                 [
                   {
                     "et": "mul",
@@ -1267,8 +1267,8 @@
                     "label": ["3sg"]
                   },
                   {
-                    "et": "aeg",
-                    "base": "aeg"
+                    "et": "laps",
+                    "base": "laps"
                   }
                 ],
                 [
@@ -1288,8 +1288,8 @@
                     "label": ["neg"]
                   },
                   {
-                    "et": "aega",
-                    "base": "aeg",
+                    "et": "last",
+                    "base": "laps",
                     "label": ["part"]
                   }
                 ]
@@ -1334,7 +1334,7 @@
           }
         },
         {
-          "text": "It holds for every verb: `Ma näen kella` → `Ma ei näe kella`."
+          "text": "With other verbs, too, the object after `ei` is partitive: `Ma ei näe kella`."
         },
         {
           "examples": ["u01-l06-s02", "u01-l06-s09", "u01-l06-s15"]
@@ -2997,7 +2997,7 @@
           "text": "The da-infinitive is the verb's second dictionary form. It follows verbs of wanting, being able and knowing how: `tahan minna` (I want to go), `oskan lugeda` (I can read), `saan aidata` (I can help), `võin tulla` (I may come)."
         },
         {
-          "text": "Its ending is `-da`, `-ta` or `-a`, and the stem may change, so learn it with the verb:"
+          "text": "Its ending varies (`lugeda`, `aidata`, `teha`, `minna`) and the stem may change, so learn it with the verb:"
         },
         {
           "table": {
@@ -4594,7 +4594,7 @@
       "ladder": "u05-l04",
       "details": [
         {
-          "text": "The comparative is the genitive stem + `-m`: `odav → odava → odava-m` (cheaper). In short words a final `-a` becomes `-e`: `soe → sooja → soojem`. 'Than' is `kui`: `See jope on odavam kui see mantel.`"
+          "text": "The comparative is the genitive stem + `-m`: `odav → odava → odava-m` (cheaper). When the genitive has two syllables, its final `-a` becomes `-e`: `soe → sooja → soojem`, `halb → halva → halvem`. 'Than' is `kui`: `See jope on odavam kui see mantel.`"
         },
         {
           "table": {
@@ -4752,7 +4752,7 @@
       "ladder": "u05-l05",
       "details": [
         {
-          "text": "The conditional puts `-ks-` between the stem and the person ending: `taha-ksi-n` (I would like). It makes a request polite:"
+          "text": "The conditional puts `-ksi-` between the stem and the person ending: `taha-ksi-n` (I would like); for he and she it is just `-ks`: `ta tahaks`. It makes a request polite:"
         },
         {
           "table": {
@@ -5887,7 +5887,7 @@
           "text": "`pärast` after a genitive is 'in, from now': `kümne minuti pärast`. Before a partitive, as in unit 3, it is 'after': `pärast tööd`. `jooksul` (within, during) also follows a genitive."
         },
         {
-          "text": "How long something lasts is the plain form + `aega`: `nädal aega`, `tund aega`. How long it takes is `-ga`: `Praamiga saab Hiiumaale tunniga.`"
+          "text": "How long something lasts is the plain form + `aega`: `nädal aega`, `tund aega`. How long it takes is `-ga`: `Rongiga jõuan ma Tartusse kahe tunniga.`"
         },
         {
           "examples": ["u08-l02-s01", "u08-l02-s10", "u08-l02-s13"]
@@ -6005,10 +6005,9 @@
         },
         {
           "table": {
-            "head": ["", "where?", "to", "from"],
+            "head": ["where?", "to", "from"],
             "rows": [
               [
-                "Tartu",
                 {
                   "et": "Tartu-s",
                   "base": "Tartu",
@@ -6029,7 +6028,6 @@
                 }
               ],
               [
-                "Saaremaa",
                 {
                   "et": "Saaremaa-l",
                   "base": "Saaremaa",
@@ -6050,7 +6048,6 @@
                 }
               ],
               [
-                "Otepää",
                 {
                   "et": "Otepää-l",
                   "base": "Otepää",
@@ -6166,7 +6163,7 @@
           }
         },
         {
-          "text": "Its ending is `-takse`, `-dakse` or `-akse`, the same for every person. The object keeps its case: `Pileteid müüakse.`"
+          "text": "Its ending is `-takse`, `-dakse` or `-akse`, and it has no person. The object keeps its case: `Pileteid müüakse.`"
         },
         {
           "examples": ["u08-l06-s05", "u08-l06-s10", "u08-l06-s21"]
