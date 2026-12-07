@@ -1,0 +1,2276 @@
+{
+  "id": "u12-l03",
+  "sentences": [
+    {
+      "id": "u12-l03-s01",
+      "et": "Ma oleksin tahtnud tulla, aga ma olin haige.",
+      "en": "I would have liked to come, but I was ill.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tahtnud",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taht",
+              "meaning": "want"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "tulla",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tull",
+              "meaning": "come"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "da-inf", "pluperfect", "cond-past"],
+      "notes": [
+        {
+          "pattern": "cond-past",
+          "text": "oleksin tulnud = would have come: oleksin, oleksid, oleks … + the -nud form says what would have happened but didn't (recognise only)."
+        },
+        {
+          "text": "-pluperfect"
+        }
+      ]
+    },
+    {
+      "id": "u12-l03-s02",
+      "et": "Ma oleksin tulnud, aga ma olin haige.",
+      "en": "I would have come, but I was ill.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tulnud",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "pluperfect", "cond-past"],
+      "notes": [
+        {
+          "text": "-pluperfect"
+        }
+      ]
+    },
+    {
+      "id": "u12-l03-s03",
+      "et": "Ma oleksin tulnud, aga mul ei olnud aega.",
+      "en": "I would have come, but I didn't have time.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tulnud",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "mul-on", "part-neg", "cond-past"]
+    },
+    {
+      "id": "u12-l03-s04",
+      "et": "Me oleksime tulnud, aga meil ei olnud aega.",
+      "en": "We would have come, but we didn't have time.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "oleksime",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksime",
+              "meaning": "we would",
+              "label": ["cond", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "tulnud",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "meil",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mei",
+              "meaning": "we, us"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "olnud",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "mul-on", "part-neg", "cond-past"]
+    },
+    {
+      "id": "u12-l03-s05",
+      "et": "Me oleksime veel jäänud, aga pidime koju minema.",
+      "en": "We would have stayed longer, but we had to go home.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "oleksime",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksime",
+              "meaning": "we would",
+              "label": ["cond", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "veel",
+          "base": "veel",
+          "parts": [
+            {
+              "text": "veel",
+              "meaning": "yet, still"
+            }
+          ]
+        },
+        {
+          "text": "jäänud",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "stay"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "pidime",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pid",
+              "meaning": "have to"
+            },
+            {
+              "text": "ime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        },
+        {
+          "text": "minema",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-basic",
+        "short-illative",
+        "ma-inf",
+        "past",
+        "cond-past"
+      ]
+    },
+    {
+      "id": "u12-l03-s06",
+      "et": "Ta oleks ka jäänud, aga ta pidi koju minema.",
+      "en": "He would have stayed too, but he had to go home.",
+      "words": [
+        {
+          "text": "Ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "oleks",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "jäänud",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "stay"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "pidi",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pid",
+              "meaning": "have to"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        },
+        {
+          "text": "minema",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-basic",
+        "short-illative",
+        "ma-inf",
+        "past",
+        "cond-past"
+      ]
+    },
+    {
+      "id": "u12-l03-s07",
+      "et": "Kui ma oleksin teadnud, oleksin ma varem tulnud.",
+      "en": "If I had known, I would have come earlier.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "teadnud",
+          "base": "teadma",
+          "parts": [
+            {
+              "text": "tead",
+              "meaning": "know"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "varem",
+          "base": "varem",
+          "parts": [
+            {
+              "text": "varem",
+              "meaning": "earlier"
+            }
+          ]
+        },
+        {
+          "text": "tulnud",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-kui", "cond-if", "cond-past"]
+    },
+    {
+      "id": "u12-l03-s08",
+      "et": "Kui sa oleksid helistanud, oleksin ma sind aidanud.",
+      "en": "If you had called, I would have helped you.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oleksid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksid",
+              "meaning": "you would",
+              "label": ["cond", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "helistanud",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "helista",
+              "meaning": "call"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "aidanud",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aida",
+              "meaning": "help"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "part-object",
+        "pron-cases",
+        "conj-kui",
+        "cond-if",
+        "cond-past"
+      ]
+    },
+    {
+      "id": "u12-l03-s09",
+      "et": "Ma kahetsen, et ma ei õppinud koolis rohkem keeli.",
+      "en": "I regret that I didn't learn more languages at school.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kahetsen",
+          "base": "kahetsema",
+          "parts": [
+            {
+              "text": "kahetse",
+              "meaning": "regret"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "õppinud",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "learn"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "keeli",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-where",
+        "part-neg",
+        "plural",
+        "part-plural",
+        "neg-past",
+        "conj-et",
+        "part-amount"
+      ]
+    },
+    {
+      "id": "u12-l03-s10",
+      "et": "Ma kahetsen, et ma ei tulnud eile sinu sünnipäevale.",
+      "en": "I'm sorry I didn't come to your birthday yesterday.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kahetsen",
+          "base": "kahetsema",
+          "parts": [
+            {
+              "text": "kahetse",
+              "meaning": "regret"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tulnud",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sünnipäevale",
+          "base": "sünnipäev",
+          "parts": [
+            {
+              "text": "sünnipäeva",
+              "meaning": "birthday"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "present", "case-motion", "neg-past", "conj-et"]
+    },
+    {
+      "id": "u12-l03-s11",
+      "et": "Ära kahetse, see oli õige otsus.",
+      "en": "Don't regret it, it was the right decision.",
+      "words": [
+        {
+          "text": "Ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "Ära",
+              "meaning": "don't",
+              "label": ["neg", "imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "kahetse",
+          "base": "kahetsema",
+          "parts": [
+            {
+              "text": "kahetse",
+              "meaning": "regret",
+              "label": ["imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õige",
+          "base": "õige",
+          "parts": [
+            {
+              "text": "õige",
+              "meaning": "right, correct"
+            }
+          ]
+        },
+        {
+          "text": "otsus",
+          "base": "otsus",
+          "parts": [
+            {
+              "text": "otsus",
+              "meaning": "decision"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "neg-verb", "past", "imperative"]
+    },
+    {
+      "id": "u12-l03-s12",
+      "et": "Vabandust, ma oleksin pidanud sulle helistama.",
+      "en": "Sorry, I should have called you.",
+      "words": [
+        {
+          "text": "Vabandust",
+          "base": "vabandust",
+          "parts": [
+            {
+              "text": "Vabandust",
+              "meaning": "sorry, excuse me"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pidanud",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pida",
+              "meaning": "have to"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "sulle",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "helistama",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "helista",
+              "meaning": "call"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion", "ma-inf", "pron-cases", "cond-past"]
+    },
+    {
+      "id": "u12-l03-s13",
+      "et": "Ma vabandan, et jäin koosolekule hiljaks.",
+      "en": "I apologise for being late for the meeting.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "vabandan",
+          "base": "vabandama",
+          "parts": [
+            {
+              "text": "vabanda",
+              "meaning": "apologise"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "jäin",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jä",
+              "meaning": "stay, remain"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "koosolekule",
+          "base": "koosolek",
+          "parts": [
+            {
+              "text": "koosoleku",
+              "meaning": "meeting"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "hiljaks",
+          "base": "hiljaks",
+          "parts": [
+            {
+              "text": "hiljaks",
+              "meaning": "late (jääma hiljaks = be late)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "past", "conj-et"]
+    },
+    {
+      "id": "u12-l03-s14",
+      "et": "Toomas vabandas, et ta ei vastanud minu kirjale.",
+      "en": "Toomas apologised that he hadn't answered my letter.",
+      "words": [
+        {
+          "text": "Toomas",
+          "base": "Toomas",
+          "name": true,
+          "parts": [
+            {
+              "text": "Toomas",
+              "meaning": "Toomas"
+            }
+          ]
+        },
+        {
+          "text": "vabandas",
+          "base": "vabandama",
+          "parts": [
+            {
+              "text": "vabanda",
+              "meaning": "apologise"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "vastanud",
+          "base": "vastama",
+          "parts": [
+            {
+              "text": "vasta",
+              "meaning": "answer"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kirjale",
+          "base": "kiri",
+          "parts": [
+            {
+              "text": "kirja",
+              "meaning": "letter"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "genitive-pron", "case-motion", "past", "neg-past", "conj-et"]
+    },
+    {
+      "id": "u12-l03-s15",
+      "et": "Ma olin pettunud, sest kontsert jäi ära.",
+      "en": "I was disappointed because the concert was cancelled.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pettunud",
+          "base": "pettunud",
+          "parts": [
+            {
+              "text": "pettunud",
+              "meaning": "disappointed"
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "kontsert",
+          "base": "kontsert",
+          "parts": [
+            {
+              "text": "kontsert",
+              "meaning": "concert"
+            }
+          ]
+        },
+        {
+          "text": "jäi",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jä",
+              "meaning": "stay, remain"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "up, away (all of it)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "particle-verbs", "sest", "past"]
+    },
+    {
+      "id": "u12-l03-s16",
+      "et": "Lapsed olid pettunud, et me ei läinud loomaaeda.",
+      "en": "The children were disappointed that we didn't go to the zoo.",
+      "words": [
+        {
+          "text": "Lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "pettunud",
+          "base": "pettunud",
+          "parts": [
+            {
+              "text": "pettunud",
+              "meaning": "disappointed"
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "läinud",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läinud",
+              "meaning": "gone (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of minema"
+            }
+          ]
+        },
+        {
+          "text": "loomaaeda",
+          "base": "loomaaed",
+          "parts": [
+            {
+              "text": "loomaaeda",
+              "meaning": "zoo",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "short-illative", "plural", "conj-et", "pluperfect"],
+      "notes": [
+        {
+          "text": "-pluperfect +neg-past"
+        }
+      ]
+    },
+    {
+      "id": "u12-l03-s17",
+      "et": "See oli juhus, et me kohtusime rongis.",
+      "en": "It was chance that we met on the train.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "juhus",
+          "base": "juhus",
+          "parts": [
+            {
+              "text": "juhus",
+              "meaning": "chance, coincidence"
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kohtusime",
+          "base": "kohtuma",
+          "parts": [
+            {
+              "text": "kohtu",
+              "meaning": "meet"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "rongis",
+          "base": "rong",
+          "parts": [
+            {
+              "text": "rongi",
+              "meaning": "train"
+            },
+            {
+              "text": "s",
+              "meaning": "on, in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "past", "conj-et"]
+    },
+    {
+      "id": "u12-l03-s18",
+      "et": "Mis juhus! Ka sina oled siin.",
+      "en": "What a coincidence! You're here too.",
+      "words": [
+        {
+          "text": "Mis",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mis",
+              "meaning": "what"
+            }
+          ]
+        },
+        {
+          "text": "juhus",
+          "base": "juhus",
+          "parts": [
+            {
+              "text": "juhus",
+              "meaning": "chance, coincidence"
+            }
+          ]
+        },
+        {
+          "text": "Ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "Ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "sina",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sina",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "siin",
+          "base": "siin",
+          "parts": [
+            {
+              "text": "siin",
+              "meaning": "here"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "place-adverbs"]
+    },
+    {
+      "id": "u12-l03-s19",
+      "et": "Ilma sinuta oleksin ma eksamil läbi kukkunud.",
+      "en": "Without you I would have failed the exam.",
+      "words": [
+        {
+          "text": "Ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "Ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "sinuta",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "you"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "eksamil",
+          "base": "eksam",
+          "parts": [
+            {
+              "text": "eksami",
+              "meaning": "exam"
+            },
+            {
+              "text": "l",
+              "meaning": "at, in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "läbi",
+          "base": "läbi",
+          "parts": [
+            {
+              "text": "läbi",
+              "meaning": "done, cooked through"
+            }
+          ]
+        },
+        {
+          "text": "kukkunud",
+          "base": "kukkuma",
+          "parts": [
+            {
+              "text": "kukku",
+              "meaning": "fall"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "pron-cases", "ta", "cond-past"]
+    },
+    {
+      "id": "u12-l03-s20",
+      "et": "Ma oleksin parema hinde saanud, kui ma oleksin rohkem õppinud.",
+      "en": "I would have got a better grade if I had studied more.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "parema",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parema",
+              "meaning": "better",
+              "label": ["comp", "gen"],
+              "note": "irregular: the genitive of parem"
+            }
+          ]
+        },
+        {
+          "text": "hinde",
+          "base": "hinne",
+          "parts": [
+            {
+              "text": "hinde",
+              "meaning": "grade (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "saanud",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "õppinud",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "learn"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "conj-kui",
+        "total-object",
+        "comparison",
+        "cond-if",
+        "cond-past"
+      ]
+    },
+    {
+      "id": "u12-l03-s21",
+      "et": "Ma oleksin pidanud vihmavarju kaasa võtma.",
+      "en": "I should have taken an umbrella with me.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pidanud",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pida",
+              "meaning": "have to"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "vihmavarju",
+          "base": "vihmavari",
+          "parts": [
+            {
+              "text": "vihmavarju",
+              "meaning": "umbrella (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kaasa",
+          "base": "kaasa",
+          "parts": [
+            {
+              "text": "kaasa",
+              "meaning": "along (with someone)"
+            }
+          ]
+        },
+        {
+          "text": "võtma",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võt",
+              "meaning": "take"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "ma-inf", "total-object", "cond-past"]
+    },
+    {
+      "id": "u12-l03-s22",
+      "et": "Õnneks ei juhtunud meiega midagi hullu.",
+      "en": "Luckily nothing bad happened.",
+      "words": [
+        {
+          "text": "Õnneks",
+          "base": "õnn",
+          "parts": [
+            {
+              "text": "Õnne",
+              "meaning": "luck"
+            },
+            {
+              "text": "ks",
+              "meaning": "to",
+              "label": ["tr"]
+            }
+          ],
+          "note": "õnneks = luckily"
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "juhtunud",
+          "base": "juhtuma",
+          "parts": [
+            {
+              "text": "juhtu",
+              "meaning": "happen"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "meiega",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "us"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["pl", "kom"]
+            }
+          ]
+        },
+        {
+          "text": "midagi",
+          "base": "miski",
+          "parts": [
+            {
+              "text": "midagi",
+              "meaning": "something, anything",
+              "label": ["part"],
+              "note": "partitive of miski"
+            }
+          ]
+        },
+        {
+          "text": "hullu",
+          "base": "hull",
+          "parts": [
+            {
+              "text": "hullu",
+              "meaning": "bad, crazy",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["part-neg", "ga", "pron-cases", "neg-past", "indefinite", "ks-for"]
+    }
+  ]
+}
