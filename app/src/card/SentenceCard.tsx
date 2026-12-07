@@ -1,3 +1,4 @@
+import type { ComponentChildren } from "preact";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { Pattern, Sentence, Word } from "../content/schema.ts";
 import type { Grade, Mode, Schedule } from "../srs/schedule.ts";
@@ -25,6 +26,10 @@ export interface SentenceCardProps {
   schedule?: Schedule | undefined;
   /** On the sentence's first day its pattern is called new; defaults to "it has no schedule". */
   firstDay?: boolean | undefined;
+  /** Shown at the top of the card: where the sentence sits in the course. */
+  heading?: ComponentChildren;
+  /** Words to mark as new, by index into the sentence's words. */
+  marked?: readonly number[] | undefined;
   /** Pattern titles for the note that introduces a pattern. */
   patterns?: ReadonlyMap<string, Pick<Pattern, "title">> | undefined;
   /** Where a pattern's page is; defaults to #/patterns/<id>. */
@@ -188,6 +193,7 @@ function Card(props: SentenceCardProps) {
   }, []);
 
   const word = openWord === undefined ? undefined : sentence.words[openWord];
+  const marked = new Set(props.marked);
   const soundVisible = mode !== "recall" || revealed;
   const message = soundVisible ? (url === undefined ? NO_AUDIO : soundNote) : undefined;
   const sound = soundVisible && (
@@ -237,6 +243,7 @@ function Card(props: SentenceCardProps) {
 
   return (
     <article class="card" data-mode={mode} aria-label={`${MODE_LABEL[mode]} card`}>
+      {props.heading}
       <p class="card-mode">{MODE_LABEL[mode]}</p>
 
       {mode === "recall" && (
@@ -307,7 +314,12 @@ function Card(props: SentenceCardProps) {
                 <button
                   key={index}
                   type="button"
-                  class="word"
+                  class={marked.has(piece.index) ? "word word--new" : "word"}
+                  aria-label={
+                    marked.has(piece.index)
+                      ? `${sentence.words[piece.index]?.text ?? ""}, new`
+                      : undefined
+                  }
                   aria-expanded={openWord === piece.index}
                   onClick={() => {
                     setOpenWord(openWord === piece.index ? undefined : piece.index);
@@ -325,7 +337,14 @@ function Card(props: SentenceCardProps) {
           )}
           {comparison && <Differences comparison={comparison} answer={sentence.et} />}
           {sound}
-          {word ? <WordParts word={word} /> : <p class="card-hint">Tap a word to see its parts.</p>}
+          {word ? (
+            <WordParts word={word} />
+          ) : (
+            <p class="card-hint">
+              Tap a word to see its parts.
+              {marked.size > 0 && " New is marked."}
+            </p>
+          )}
           <Notes
             sentence={sentence}
             firstDay={props.firstDay ?? schedule === undefined}

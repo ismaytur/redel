@@ -68,6 +68,28 @@ export function ProgressScreen({ progress, curriculum, clock }: ProgressScreenPr
         )}
       </section>
 
+      {stats.stories.length > 0 && (
+        <section aria-labelledby="stories-h">
+          <h2 id="stories-h">Stories</h2>
+          <ul class="stories">
+            {stats.stories.map((s) => (
+              <li key={s.ladder.id}>
+                <span class="unit-name">Unit {s.ladder.unit}</span>
+                {s.met === s.total ? (
+                  <a href={`#/story/${s.ladder.id}`} lang="et">
+                    {s.ladder.title}
+                  </a>
+                ) : (
+                  <span class="story-locked">
+                    <span lang="et">{s.ladder.title}</span>: {s.met} of {s.total} sentences met
+                  </span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section aria-labelledby="weeks-h">
         <h2 id="weeks-h">Minutes per week</h2>
         <ul class="units">

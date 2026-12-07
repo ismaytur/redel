@@ -27,6 +27,8 @@ Both come from the scheduler's own boxes (`app/src/srs/rules.ts`), so they move 
 - **Minutes per week**: the last 8 rolling 7-day windows, the newest ending today, in whole
   minutes (study seconds of all devices added, then rounded). Rolling windows avoid a choice of
   week start; a day belongs to exactly one window.
+- **Stories**: each unit's story ladder by its title, a link to its story page
+  (`docs/today.md`) once every sentence of it is met, until then "N of M sentences met".
 - **Flagged sentences**: each flagged sentence once (its latest flag), newest first, with its
   Estonian, English and note. A flag whose sentence has left the content shows without text.
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { splitSentence } from "./words.ts";
+import { splitSentence, wordsWithPunctuation } from "./words.ts";
 
 const word = (text: string) => ({ text, base: text, parts: [{ text, meaning: "x" }] });
 
@@ -38,5 +38,27 @@ describe("splitSentence", () => {
   it("a word that is not in the sentence still shows, spaced, and nothing is lost", () => {
     const pieces = splitSentence("Ma elan.", [word("Ma"), word("xx"), word("yy")]);
     expect(pieces.filter((p) => p.kind === "word")).toHaveLength(3);
+  });
+});
+
+describe("words with their punctuation", () => {
+  const sentence = (et: string, ...texts: string[]) =>
+    wordsWithPunctuation(splitSentence(et, texts.map(word)));
+
+  it("joins a word to the punctuation after it, keeping the space as a gap", () => {
+    expect(sentence("Hea mõte! Millal?", "Hea", "mõte", "Millal")).toEqual([
+      { kind: "word", index: 0, after: "" },
+      { kind: "gap", text: " " },
+      { kind: "word", index: 1, after: "!" },
+      { kind: "gap", text: " " },
+      { kind: "word", index: 2, after: "?" },
+    ]);
+  });
+
+  it("leaves punctuation before the first word as a gap", () => {
+    expect(sentence("„Tere“", "Tere")).toEqual([
+      { kind: "gap", text: "„" },
+      { kind: "word", index: 0, after: "“" },
+    ]);
   });
 });

@@ -1,4 +1,5 @@
 import type { Curriculum } from "../content/load";
+import { storyProgress, type StoryProgress } from "../content/outline";
 import { dayTotals } from "../progress/record";
 import type { Progress } from "../progress/schema";
 import { streak } from "../progress/streak";
@@ -43,6 +44,8 @@ export interface ProgressStats {
   /** Rolling 7-day windows, the newest (ending today) first. */
   weeks: WeekMinutes[];
   flagged: FlaggedSentence[];
+  /** Each unit's story, with how many of its sentences are met. */
+  stories: StoryProgress[];
 }
 
 /** Weeks of study time shown. */
@@ -122,5 +125,10 @@ export function progressStats(
     streak: streak(progress, today),
     weeks: weeklyMinutes(progress, today),
     flagged: flaggedSentences(progress, curriculum),
+    stories: storyProgress(
+      curriculum.order,
+      curriculum.ladders,
+      (id) => progress.schedules[id] !== undefined,
+    ),
   };
 }

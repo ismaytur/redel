@@ -4,7 +4,7 @@ import { App } from "../App";
 import { loadProgress, saveProgress } from "../progress/store";
 import { changeSetting, recordAnswer } from "../progress/record";
 import { emptyProgress } from "../progress/schema";
-import { fixtureCurriculum, appStorage } from "../testing";
+import { appStorage, fixtureCurriculum, ladderCurriculum } from "../testing";
 
 let storage = appStorage();
 let now = new Date(2027, 2, 1, 9, 0);
@@ -188,5 +188,99 @@ describe("the exam task", () => {
     fireEvent.click(screen.getByRole("button", { name: /Good/ }));
     expect(screen.getByRole("heading", { name: "Done for now" })).toBeTruthy();
     expect(screen.queryByRole("link", { name: "Open Exam" })).toBeNull();
+  });
+});
+
+describe("the card's place in the course, and what is new", () => {
+  const openLadders = () =>
+    render(<App storage={storage} clock={clock} content={ladderCurriculum()} />);
+  const start = () => {
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+  };
+  const good = () => {
+    fireEvent.click(screen.getByRole("button", { name: /Good/ }));
+  };
+  const ladderHeading = () => screen.queryByRole("heading", { level: 2, name: /New ladder/ });
+
+  it("heads each card with its unit and ladder", () => {
+    openLadders();
+    start();
+    expect(screen.getByText("Unit 1 · Tere · Tervitused")).toBeTruthy();
+    for (let i = 0; i < 3; i++) good();
+    expect(screen.getByText("Unit 1 · Tere · Hommik")).toBeTruthy();
+  });
+
+  it("shows a new ladder's title on its first new sentence only", () => {
+    openLadders();
+    start();
+    expect(ladderHeading()?.textContent).toBe("New ladderTervitused");
+    good();
+    expect(ladderHeading()).toBeNull();
+    good();
+    good();
+    expect(ladderHeading()?.textContent).toBe("New ladderHommik");
+  });
+
+  it("shows no ladder heading when the first sentence comes back as a review", () => {
+    saveProgress(storage, recordAnswer(emptyProgress(), "u01-l01-s01", "good", now, "phone"), now);
+    now = new Date(2027, 2, 2, 9, 0);
+    openLadders();
+    start();
+    expect(screen.getByText("Unit 1 · Tere · Tervitused")).toBeTruthy();
+    expect(screen.getByRole("article", { name: "Read card" })).toBeTruthy();
+    expect(ladderHeading()).toBeNull();
+  });
+
+  it("marks the word new in the course on a new sentence", () => {
+    openLadders();
+    start();
+    expect(screen.getByRole("button", { name: "Tere, new" }).classList).toContain("word--new");
+    expect(screen.getByRole("button", { name: "Mari" }).classList).not.toContain("word--new");
+    good();
+    // "Tere" is known now, and a name is not a word to learn.
+    expect(document.querySelectorAll(".word--new")).toHaveLength(0);
+    good();
+    expect(screen.getByRole("button", { name: "hommikust, new" })).toBeTruthy();
+  });
+
+  it("marks nothing on a review", () => {
+    saveProgress(storage, recordAnswer(emptyProgress(), "u01-l01-s01", "good", now, "phone"), now);
+    now = new Date(2027, 2, 2, 9, 0);
+    openLadders();
+    start();
+    expect(screen.getByRole("button", { name: "Tere" })).toBeTruthy();
+    expect(document.querySelectorAll(".word--new")).toHaveLength(0);
+  });
+});
+
+describe("the story offer", () => {
+  const story = ["u01-l02-s01", "u01-l02-s02", "u01-l02-s03"];
+  const meet = (ids: string[]) => {
+    let p = emptyProgress();
+    for (const id of ids) p = recordAnswer(p, id, "good", now, "phone");
+    saveProgress(storage, p, now);
+  };
+  const offer = () => screen.queryByRole("link", { name: "Read and listen to the whole story" });
+
+  it("is made once every sentence of a story has been met", () => {
+    meet(story);
+    render(<App storage={storage} clock={clock} content={ladderCurriculum()} />);
+    expect(offer()?.getAttribute("href")).toBe("#/story/u01-l02");
+    expect(screen.getByText(/^Unit 1:/).textContent).toBe("Unit 1: Hommik");
+  });
+
+  it("is not made while a sentence of the story is still unmet", () => {
+    meet(story.slice(0, 2));
+    render(<App storage={storage} clock={clock} content={ladderCurriculum()} />);
+    expect(offer()).toBeNull();
+  });
+
+  it("is made in the summary of the session that met the last sentence", () => {
+    meet(["u01-l01-s01", "u01-l01-s02", "u01-l01-s03", ...story.slice(0, 2)]);
+    render(<App storage={storage} clock={clock} content={ladderCurriculum()} />);
+    fireEvent.click(screen.getByRole("button", { name: "Start" }));
+    fireEvent.click(screen.getByRole("button", { name: /Good/ }));
+    expect(screen.getByRole("heading", { name: "Done for now" })).toBeTruthy();
+    expect(offer()).toBeTruthy();
   });
 });
