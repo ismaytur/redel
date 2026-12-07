@@ -288,9 +288,24 @@
               "label": ["gen"]
             }
           ]
+        },
+        {
+          "text": "tänavale",
+          "base": "tänav",
+          "parts": [
+            {
+              "text": "tänava",
+              "meaning": "street"
+            },
+            {
+              "text": "le",
+              "meaning": "onto, to",
+              "label": ["all"]
+            }
+          ]
         }
       ],
-      "patterns": ["present", "postpositions", "plural"]
+      "patterns": ["present", "case-motion", "postpositions", "plural"]
     },
     {
       "id": "u09-l09-s05",
