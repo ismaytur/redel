@@ -1,0 +1,2351 @@
+{
+  "id": "u11-l01",
+  "sentences": [
+    {
+      "id": "u11-l01-s01",
+      "et": "Eestis elab umbes 1,3 miljonit inimest.",
+      "en": "About 1.3 million people live in Estonia.",
+      "words": [
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "1",
+          "base": "1",
+          "parts": [
+            {
+              "text": "1",
+              "meaning": "1 (üks)"
+            }
+          ]
+        },
+        {
+          "text": "3",
+          "base": "3",
+          "parts": [
+            {
+              "text": "3",
+              "meaning": ".3 (1,3 = 1.3, read üks koma kolm)"
+            }
+          ]
+        },
+        {
+          "text": "miljonit",
+          "base": "miljon",
+          "parts": [
+            {
+              "text": "miljoni",
+              "meaning": "million"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "inimest",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object"]
+    },
+    {
+      "id": "u11-l01-s02",
+      "et": "Eestis on umbes 1,3 miljonit elanikku.",
+      "en": "Estonia has about 1.3 million inhabitants.",
+      "words": [
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "1",
+          "base": "1",
+          "parts": [
+            {
+              "text": "1",
+              "meaning": "1 (üks)"
+            }
+          ]
+        },
+        {
+          "text": "3",
+          "base": "3",
+          "parts": [
+            {
+              "text": "3",
+              "meaning": ".3 (1,3 = 1.3, read üks koma kolm)"
+            }
+          ]
+        },
+        {
+          "text": "miljonit",
+          "base": "miljon",
+          "parts": [
+            {
+              "text": "miljoni",
+              "meaning": "million"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "elanikku",
+          "base": "elanik",
+          "parts": [
+            {
+              "text": "elanikku",
+              "meaning": "inhabitant",
+              "label": ["part"],
+              "note": "after a number"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object"]
+    },
+    {
+      "id": "u11-l01-s03",
+      "et": "Tallinnas on umbes 450 tuhat elanikku.",
+      "en": "Tallinn has about 450 thousand inhabitants.",
+      "words": [
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "450",
+          "base": "450",
+          "parts": [
+            {
+              "text": "450",
+              "meaning": "450 (nelisada viiskümmend)"
+            }
+          ]
+        },
+        {
+          "text": "tuhat",
+          "base": "tuhat",
+          "parts": [
+            {
+              "text": "tuhat",
+              "meaning": "thousand"
+            }
+          ]
+        },
+        {
+          "text": "elanikku",
+          "base": "elanik",
+          "parts": [
+            {
+              "text": "elanikku",
+              "meaning": "inhabitant",
+              "label": ["part"],
+              "note": "after a number"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u11-l01-s04",
+      "et": "Tallinn on Eesti pealinn ja kõige suurem linn.",
+      "en": "Tallinn is Estonia's capital and its biggest town.",
+      "words": [
+        {
+          "text": "Tallinn",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinn",
+              "meaning": "Tallinn"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pealinn",
+          "base": "pealinn",
+          "parts": [
+            {
+              "text": "pealinn",
+              "meaning": "capital"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "suurem",
+          "base": "suurem",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "linn",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linn",
+              "meaning": "town, city"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "comparison"]
+    },
+    {
+      "id": "u11-l01-s05",
+      "et": "Eesti lipp on sinine, must ja valge.",
+      "en": "The Estonian flag is blue, black and white.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lipp",
+          "base": "lipp",
+          "parts": [
+            {
+              "text": "lipp",
+              "meaning": "flag"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sinine",
+          "base": "sinine",
+          "parts": [
+            {
+              "text": "sinine",
+              "meaning": "blue"
+            }
+          ]
+        },
+        {
+          "text": "must",
+          "base": "must",
+          "parts": [
+            {
+              "text": "must",
+              "meaning": "black",
+              "note": "must also means dirty"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "valge",
+          "base": "valge",
+          "parts": [
+            {
+              "text": "valge",
+              "meaning": "white"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u11-l01-s06",
+      "et": "Eestlased on väike rahvas, aga neil on oma keel ja kultuur.",
+      "en": "Estonians are a small nation, but they have their own language and culture.",
+      "words": [
+        {
+          "text": "Eestlased",
+          "base": "eestlane",
+          "parts": [
+            {
+              "text": "Eestlase",
+              "meaning": "Estonian (person)"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "rahvas",
+          "base": "rahvas",
+          "parts": [
+            {
+              "text": "rahvas",
+              "meaning": "people, nation"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "neil",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "nei",
+              "meaning": "they, them"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "keel",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kultuur",
+          "base": "kultuur",
+          "parts": [
+            {
+              "text": "kultuur",
+              "meaning": "culture"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on", "plural", "oma", "person-words"]
+    },
+    {
+      "id": "u11-l01-s07",
+      "et": "Eestis on viisteist maakonda ja igal maakonnal on oma linnad.",
+      "en": "Estonia has fifteen counties, and every county has its own towns.",
+      "words": [
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "viisteist",
+          "base": "viisteist",
+          "parts": [
+            {
+              "text": "viisteist",
+              "meaning": "fifteen"
+            }
+          ]
+        },
+        {
+          "text": "maakonda",
+          "base": "maakond",
+          "parts": [
+            {
+              "text": "maakonda",
+              "meaning": "county",
+              "label": ["part"],
+              "note": "after a number"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "maakonnal",
+          "base": "maakond",
+          "parts": [
+            {
+              "text": "maakonna",
+              "meaning": "county"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "linnad",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town, city"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "numbers", "part-number", "plural", "oma"]
+    },
+    {
+      "id": "u11-l01-s08",
+      "et": "Igas maakonnas on linnad ja vallad.",
+      "en": "Every county has towns and rural municipalities.",
+      "words": [
+        {
+          "text": "Igas",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "maakonnas",
+          "base": "maakond",
+          "parts": [
+            {
+              "text": "maakonna",
+              "meaning": "county"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "linnad",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town, city"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vallad",
+          "base": "vald",
+          "parts": [
+            {
+              "text": "valla",
+              "meaning": "rural municipality"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u11-l01-s09",
+      "et": "Tõnu suvila asub Saaremaal ühes väikeses vallas.",
+      "en": "Tõnu's summer house is in a small rural municipality on Saaremaa.",
+      "words": [
+        {
+          "text": "Tõnu",
+          "base": "Tõnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tõnu",
+              "meaning": "Tõnu's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "suvila",
+          "base": "suvila",
+          "parts": [
+            {
+              "text": "suvila",
+              "meaning": "summer house"
+            }
+          ]
+        },
+        {
+          "text": "asub",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Saaremaal",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ühes",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "ühe",
+              "meaning": "one"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "väikeses",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väikese",
+              "meaning": "small"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vallas",
+          "base": "vald",
+          "parts": [
+            {
+              "text": "valla",
+              "meaning": "rural municipality"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "place-names"]
+    },
+    {
+      "id": "u11-l01-s10",
+      "et": "Igal linnal ja vallal on oma valitsus.",
+      "en": "Every town and rural municipality has its own government.",
+      "words": [
+        {
+          "text": "Igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "linnal",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town, city"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vallal",
+          "base": "vald",
+          "parts": [
+            {
+              "text": "valla",
+              "meaning": "rural municipality"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "valitsus",
+          "base": "valitsus",
+          "parts": [
+            {
+              "text": "valitsus",
+              "meaning": "government"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "oma"]
+    },
+    {
+      "id": "u11-l01-s11",
+      "et": "Tallinna linnavalitsus ehitab uusi teid ja parke.",
+      "en": "Tallinn's town government builds new roads and parks.",
+      "words": [
+        {
+          "text": "Tallinna",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "linnavalitsus",
+          "base": "linnavalitsus",
+          "parts": [
+            {
+              "text": "linnavalitsus",
+              "meaning": "town government"
+            }
+          ]
+        },
+        {
+          "text": "ehitab",
+          "base": "ehitama",
+          "parts": [
+            {
+              "text": "ehita",
+              "meaning": "build"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "uusi",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "teid",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "road"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "parke",
+          "base": "park",
+          "parts": [
+            {
+              "text": "park",
+              "meaning": "park"
+            },
+            {
+              "text": "e",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u11-l01-s12",
+      "et": "Eesti president elab ja töötab Tallinnas.",
+      "en": "The Estonian president lives and works in Tallinn.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "president",
+          "base": "president",
+          "parts": [
+            {
+              "text": "president",
+              "meaning": "president"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where"]
+    },
+    {
+      "id": "u11-l01-s13",
+      "et": "Eesti valitsus töötab Toompeal, presidendi kõrval.",
+      "en": "The Estonian government works on Toompea, next to the president.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "valitsus",
+          "base": "valitsus",
+          "parts": [
+            {
+              "text": "valitsus",
+              "meaning": "government"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Toompeal",
+          "base": "Toompea",
+          "name": true,
+          "parts": [
+            {
+              "text": "Toompea",
+              "meaning": "Toompea (hill in Tallinn)"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "presidendi",
+          "base": "president",
+          "parts": [
+            {
+              "text": "presidendi",
+              "meaning": "president's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõrval",
+          "base": "kõrval",
+          "parts": [
+            {
+              "text": "kõrval",
+              "meaning": "next to"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "postpositions", "place-names"]
+    },
+    {
+      "id": "u11-l01-s14",
+      "et": "Igal Eesti kodanikul on Eesti pass.",
+      "en": "Every Estonian citizen has an Estonian passport.",
+      "words": [
+        {
+          "text": "Igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kodanikul",
+          "base": "kodanik",
+          "parts": [
+            {
+              "text": "kodaniku",
+              "meaning": "citizen"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pass",
+          "base": "pass",
+          "parts": [
+            {
+              "text": "pass",
+              "meaning": "passport"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u11-l01-s15",
+      "et": "Kodakondsuse jaoks tuleb sooritada eesti keele eksam.",
+      "en": "For citizenship you have to pass an Estonian language exam.",
+      "words": [
+        {
+          "text": "Kodakondsuse",
+          "base": "kodakondsus",
+          "parts": [
+            {
+              "text": "Kodakondsuse",
+              "meaning": "citizenship",
+              "label": ["gen"]
+            }
+          ],
+          "note": "genitive before jaoks"
+        },
+        {
+          "text": "jaoks",
+          "base": "jaoks",
+          "parts": [
+            {
+              "text": "jaoks",
+              "meaning": "for"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "sooritada",
+          "base": "sooritama",
+          "parts": [
+            {
+              "text": "soorita",
+              "meaning": "take, pass (an exam)"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "keele",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "eksam",
+          "base": "eksam",
+          "parts": [
+            {
+              "text": "eksam",
+              "meaning": "exam"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "postpositions", "tuleb"]
+    },
+    {
+      "id": "u11-l01-s16",
+      "et": "Kas teil on Eesti kodakondsus või mõne teise riigi kodakondsus?",
+      "en": "Do you have Estonian citizenship or the citizenship of another country?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teil",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you (plural, polite)"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kodakondsus",
+          "base": "kodakondsus",
+          "parts": [
+            {
+              "text": "kodakondsus",
+              "meaning": "citizenship"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "mõne",
+          "base": "mõni",
+          "parts": [
+            {
+              "text": "mõne",
+              "meaning": "some",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "teise",
+          "base": "teine",
+          "parts": [
+            {
+              "text": "teise",
+              "meaning": "other, another",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "riigi",
+          "base": "riik",
+          "parts": [
+            {
+              "text": "riigi",
+              "meaning": "state's, country's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kodakondsus",
+          "base": "kodakondsus",
+          "parts": [
+            {
+              "text": "kodakondsus",
+              "meaning": "citizenship"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "conj-basic", "mul-on", "ordinals"]
+    },
+    {
+      "id": "u11-l01-s17",
+      "et": "Kõigil inimestel on Eestis samad õigused.",
+      "en": "All people in Estonia have the same rights.",
+      "words": [
+        {
+          "text": "Kõigil",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "Kõigi",
+              "meaning": "all, everyone"
+            },
+            {
+              "text": "l",
+              "meaning": "on, (have)",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "inimestel",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "samad",
+          "base": "sama",
+          "parts": [
+            {
+              "text": "sama",
+              "meaning": "same"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "õigused",
+          "base": "õigus",
+          "parts": [
+            {
+              "text": "õiguse",
+              "meaning": "right"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "case-where",
+        "plural",
+        "comparison-equal",
+        "indefinite",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u11-l01-s18",
+      "et": "Eesti on demokraatia, kus inimesed valivad ise oma valitsuse.",
+      "en": "Estonia is a democracy where people choose their own government.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "demokraatia",
+          "base": "demokraatia",
+          "parts": [
+            {
+              "text": "demokraatia",
+              "meaning": "democracy"
+            }
+          ]
+        },
+        {
+          "text": "kus",
+          "base": "kus",
+          "parts": [
+            {
+              "text": "kus",
+              "meaning": "where"
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "valivad",
+          "base": "valima",
+          "parts": [
+            {
+              "text": "vali",
+              "meaning": "choose"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "ise",
+          "base": "ise",
+          "parts": [
+            {
+              "text": "ise",
+              "meaning": "self, oneself"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "valitsuse",
+          "base": "valitsus",
+          "parts": [
+            {
+              "text": "valitsuse",
+              "meaning": "government",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "plural", "oma", "reflexive"]
+    },
+    {
+      "id": "u11-l01-s19",
+      "et": "Igal kodanikul on õigused, aga ka kohustused.",
+      "en": "Every citizen has rights, but also duties.",
+      "words": [
+        {
+          "text": "Igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kodanikul",
+          "base": "kodanik",
+          "parts": [
+            {
+              "text": "kodaniku",
+              "meaning": "citizen"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "õigused",
+          "base": "õigus",
+          "parts": [
+            {
+              "text": "õiguse",
+              "meaning": "right"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "kohustused",
+          "base": "kohustus",
+          "parts": [
+            {
+              "text": "kohustuse",
+              "meaning": "duty"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u11-l01-s20",
+      "et": "Maksude maksmine on iga elaniku kohustus.",
+      "en": "Paying taxes is every inhabitant's duty.",
+      "words": [
+        {
+          "text": "Maksude",
+          "base": "maks",
+          "parts": [
+            {
+              "text": "Maksu",
+              "meaning": "tax"
+            },
+            {
+              "text": "de",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "maksmine",
+          "base": "maksmine",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "pay"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "elaniku",
+          "base": "elanik",
+          "parts": [
+            {
+              "text": "elaniku",
+              "meaning": "inhabitant",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kohustus",
+          "base": "kohustus",
+          "parts": [
+            {
+              "text": "kohustus",
+              "meaning": "duty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mine-noun", "plural-cases"]
+    },
+    {
+      "id": "u11-l01-s21",
+      "et": "Seadus ütleb, et maksude maksmine on kõigi kohustus.",
+      "en": "The law says that paying taxes is everyone's duty.",
+      "words": [
+        {
+          "text": "Seadus",
+          "base": "seadus",
+          "parts": [
+            {
+              "text": "Seadus",
+              "meaning": "law"
+            }
+          ]
+        },
+        {
+          "text": "ütleb",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "maksude",
+          "base": "maks",
+          "parts": [
+            {
+              "text": "maksu",
+              "meaning": "tax"
+            },
+            {
+              "text": "de",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "maksmine",
+          "base": "maksmine",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "pay"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõigi",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõigi",
+              "meaning": "all, everyone",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "kohustus",
+          "base": "kohustus",
+          "parts": [
+            {
+              "text": "kohustus",
+              "meaning": "duty"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "mine-noun", "conj-et", "indefinite", "plural-cases"]
+    },
+    {
+      "id": "u11-l01-s22",
+      "et": "Seadus keelab suitsetada bussipeatuses ja mänguväljakul.",
+      "en": "The law forbids smoking at bus stops and playgrounds.",
+      "words": [
+        {
+          "text": "Seadus",
+          "base": "seadus",
+          "parts": [
+            {
+              "text": "Seadus",
+              "meaning": "law"
+            }
+          ]
+        },
+        {
+          "text": "keelab",
+          "base": "keelama",
+          "parts": [
+            {
+              "text": "keela",
+              "meaning": "forbid"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suitsetada",
+          "base": "suitsetama",
+          "parts": [
+            {
+              "text": "suitseta",
+              "meaning": "smoke"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "bussipeatuses",
+          "base": "bussipeatus",
+          "parts": [
+            {
+              "text": "bussipeatuse",
+              "meaning": "bus stop"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mänguväljakul",
+          "base": "mänguväljak",
+          "parts": [
+            {
+              "text": "mänguväljaku",
+              "meaning": "playground"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "case-where", "da-inf"]
+    },
+    {
+      "id": "u11-l01-s23",
+      "et": "Politsei ja kiirabi telefoninumber on 112.",
+      "en": "The phone number for the police and the ambulance is 112.",
+      "words": [
+        {
+          "text": "Politsei",
+          "base": "politsei",
+          "parts": [
+            {
+              "text": "Politsei",
+              "meaning": "police"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kiirabi",
+          "base": "kiirabi",
+          "parts": [
+            {
+              "text": "kiir",
+              "meaning": "quick"
+            },
+            {
+              "text": "abi",
+              "meaning": "help"
+            }
+          ],
+          "note": "kiirabi = ambulance"
+        },
+        {
+          "text": "telefoninumber",
+          "base": "telefoninumber",
+          "parts": [
+            {
+              "text": "telefoninumber",
+              "meaning": "phone number"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "112",
+          "base": "112",
+          "parts": [
+            {
+              "text": "112",
+              "meaning": "112 (üks üks kaks)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic"]
+    },
+    {
+      "id": "u11-l01-s24",
+      "et": "Eesti ühiskond on viimase kolmekümne aasta jooksul palju muutunud.",
+      "en": "Estonian society has changed a lot in the last thirty years.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ühiskond",
+          "base": "ühiskond",
+          "parts": [
+            {
+              "text": "ühiskond",
+              "meaning": "society"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "viimase",
+          "base": "viimane",
+          "parts": [
+            {
+              "text": "viimase",
+              "meaning": "last",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kolmekümne",
+          "base": "kolmkümmend",
+          "parts": [
+            {
+              "text": "kolmekümne",
+              "meaning": "thirty",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jooksul",
+          "base": "jooksul",
+          "parts": [
+            {
+              "text": "jooksul",
+              "meaning": "within"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "muutunud",
+          "base": "muutuma",
+          "parts": [
+            {
+              "text": "muutu",
+              "meaning": "change"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "perfect"]
+    }
+  ]
+}

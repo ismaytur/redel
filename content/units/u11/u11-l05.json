@@ -1,0 +1,2356 @@
+{
+  "id": "u11-l05",
+  "sentences": [
+    {
+      "id": "u11-l05-s01",
+      "et": "Jaanipäev on Eestis alati 24. juunil.",
+      "en": "Midsummer Day in Estonia is always on 24 June.",
+      "words": [
+        {
+          "text": "Jaanipäev",
+          "base": "jaanipäev",
+          "parts": [
+            {
+              "text": "Jaanipäev",
+              "meaning": "Midsummer Day"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "24",
+          "base": "24",
+          "parts": [
+            {
+              "text": "24",
+              "meaning": "24th (written 24.)",
+              "note": "24. juunil = on the 24th of June"
+            }
+          ]
+        },
+        {
+          "text": "juunil",
+          "base": "juuni",
+          "parts": [
+            {
+              "text": "juuni",
+              "meaning": "June"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u11-l05-s02",
+      "et": "Jaanipäev on eestlaste jaoks väga tähtis püha.",
+      "en": "Midsummer is a very important holiday for Estonians.",
+      "words": [
+        {
+          "text": "Jaanipäev",
+          "base": "jaanipäev",
+          "parts": [
+            {
+              "text": "Jaanipäev",
+              "meaning": "Midsummer Day"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "eestlaste",
+          "base": "eestlane",
+          "parts": [
+            {
+              "text": "eestlas",
+              "meaning": "Estonian"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "jaoks",
+          "base": "jaoks",
+          "parts": [
+            {
+              "text": "jaoks",
+              "meaning": "for"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "tähtis",
+          "base": "tähtis",
+          "parts": [
+            {
+              "text": "tähtis",
+              "meaning": "important"
+            }
+          ]
+        },
+        {
+          "text": "püha",
+          "base": "püha",
+          "parts": [
+            {
+              "text": "püha",
+              "meaning": "holiday"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions", "person-words", "plural-cases"]
+    },
+    {
+      "id": "u11-l05-s03",
+      "et": "Noored hüppavad üle jaanitule, see on vana komme.",
+      "en": "Young people jump over the Midsummer bonfire; it's an old custom.",
+      "words": [
+        {
+          "text": "Noored",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "Noore",
+              "meaning": "young"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "hüppavad",
+          "base": "hüppama",
+          "parts": [
+            {
+              "text": "hüppa",
+              "meaning": "jump"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "üle",
+          "base": "üle",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over, across"
+            }
+          ]
+        },
+        {
+          "text": "jaanitule",
+          "base": "jaanituli",
+          "parts": [
+            {
+              "text": "jaanitule",
+              "meaning": "Midsummer bonfire",
+              "label": ["gen"]
+            }
+          ],
+          "note": "genitive + ääres = by"
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "komme",
+          "base": "komme",
+          "parts": [
+            {
+              "text": "komme",
+              "meaning": "custom"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "plural"]
+    },
+    {
+      "id": "u11-l05-s04",
+      "et": "Jõulude ajal on kodus kuusk ja küünlad.",
+      "en": "At Christmas there's a fir tree and candles at home.",
+      "words": [
+        {
+          "text": "Jõulude",
+          "base": "jõulud",
+          "parts": [
+            {
+              "text": "Jõulu",
+              "meaning": "Christmas"
+            },
+            {
+              "text": "de",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kuusk",
+          "base": "kuusk",
+          "parts": [
+            {
+              "text": "kuusk",
+              "meaning": "spruce"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "küünlad",
+          "base": "küünal",
+          "parts": [
+            {
+              "text": "küünla",
+              "meaning": "candle"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "plural-cases"]
+    },
+    {
+      "id": "u11-l05-s05",
+      "et": "Jõululaupäeva õhtul käivad paljud inimesed kirikus.",
+      "en": "On Christmas Eve many people go to church.",
+      "words": [
+        {
+          "text": "Jõululaupäeva",
+          "base": "jõululaupäev",
+          "parts": [
+            {
+              "text": "Jõululaupäeva",
+              "meaning": "Christmas Eve's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "käivad",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (regularly)"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "paljud",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "many"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kirikus",
+          "base": "kirik",
+          "parts": [
+            {
+              "text": "kiriku",
+              "meaning": "church"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "time-l", "plural"]
+    },
+    {
+      "id": "u11-l05-s06",
+      "et": "Jõulude ajal süüakse verivorsti ja hapukapsast.",
+      "en": "At Christmas people eat blood sausage and sauerkraut.",
+      "words": [
+        {
+          "text": "Jõulude",
+          "base": "jõulud",
+          "parts": [
+            {
+              "text": "Jõulu",
+              "meaning": "Christmas"
+            },
+            {
+              "text": "de",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "süüakse",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "süü",
+              "meaning": "eat"
+            },
+            {
+              "text": "akse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "verivorsti",
+          "base": "verivorst",
+          "parts": [
+            {
+              "text": "verivorsti",
+              "meaning": "blood sausage",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hapukapsast",
+          "base": "hapukapsas",
+          "parts": [
+            {
+              "text": "hapukapsas",
+              "meaning": "sauerkraut"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "case-where", "part-object", "plural-cases", "imp-present"]
+    },
+    {
+      "id": "u11-l05-s07",
+      "et": "Meie pere traditsioon on teha jõuludeks ise hapukapsast.",
+      "en": "Our family tradition is to make our own sauerkraut for Christmas.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "pere",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            }
+          ]
+        },
+        {
+          "text": "traditsioon",
+          "base": "traditsioon",
+          "parts": [
+            {
+              "text": "traditsioon",
+              "meaning": "tradition"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "teha",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teha",
+              "meaning": "do",
+              "label": ["da"],
+              "note": "irregular: the da-form of tegema"
+            }
+          ]
+        },
+        {
+          "text": "jõuludeks",
+          "base": "jõulud",
+          "parts": [
+            {
+              "text": "jõulu",
+              "meaning": "Christmas"
+            },
+            {
+              "text": "deks",
+              "meaning": "for",
+              "label": ["pl", "tr"]
+            }
+          ]
+        },
+        {
+          "text": "ise",
+          "base": "ise",
+          "parts": [
+            {
+              "text": "ise",
+              "meaning": "self, oneself"
+            }
+          ]
+        },
+        {
+          "text": "hapukapsast",
+          "base": "hapukapsas",
+          "parts": [
+            {
+              "text": "hapukapsas",
+              "meaning": "sauerkraut"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "genitive-pron",
+        "part-object",
+        "da-inf",
+        "ks-for",
+        "plural-cases",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "u11-l05-s08",
+      "et": "Jõulude ajal annavad paljud inimesed raha heategevuseks.",
+      "en": "At Christmas many people give money to charity.",
+      "words": [
+        {
+          "text": "Jõulude",
+          "base": "jõulud",
+          "parts": [
+            {
+              "text": "Jõulu",
+              "meaning": "Christmas"
+            },
+            {
+              "text": "de",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "annavad",
+          "base": "andma",
+          "parts": [
+            {
+              "text": "anna",
+              "meaning": "give"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "paljud",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "many"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "heategevuseks",
+          "base": "heategevus",
+          "parts": [
+            {
+              "text": "heategevuse",
+              "meaning": "charity"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "plural", "ks-for", "plural-cases"]
+    },
+    {
+      "id": "u11-l05-s09",
+      "et": "Häid jõule ja head uut aastat!",
+      "en": "Merry Christmas and a happy New Year!",
+      "words": [
+        {
+          "text": "Häid",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "Häid",
+              "meaning": "good",
+              "label": ["pl", "part"],
+              "note": "irregular"
+            }
+          ],
+          "phrase": "häid jõule"
+        },
+        {
+          "text": "jõule",
+          "base": "jõulud",
+          "parts": [
+            {
+              "text": "jõule",
+              "meaning": "Christmas (a wish)",
+              "label": ["part", "pl"],
+              "note": "irregular: the plural partitive of jõulud"
+            }
+          ],
+          "phrase": "häid jõule"
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head uut aastat"
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head uut aastat"
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head uut aastat"
+        }
+      ],
+      "patterns": ["conj-basic"]
+    },
+    {
+      "id": "u11-l05-s10",
+      "et": "Uue aasta öösel on linnas ilutulestik.",
+      "en": "On New Year's night there are fireworks in town.",
+      "words": [
+        {
+          "text": "Uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "Uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ilutulestik",
+          "base": "ilutulestik",
+          "parts": [
+            {
+              "text": "ilutulestik",
+              "meaning": "fireworks"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u11-l05-s11",
+      "et": "Kell kaksteist öösel algab ilutulestik ja kõik ütlevad: \"Head uut aastat!\"",
+      "en": "At twelve at night the fireworks begin and everybody says: \"Happy New Year!\"",
+      "words": [
+        {
+          "text": "Kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "Kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kaksteist",
+          "base": "kaksteist",
+          "parts": [
+            {
+              "text": "kaksteist",
+              "meaning": "twelve"
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "algab",
+          "base": "algama",
+          "parts": [
+            {
+              "text": "alga",
+              "meaning": "begin"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ilutulestik",
+          "base": "ilutulestik",
+          "parts": [
+            {
+              "text": "ilutulestik",
+              "meaning": "fireworks"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "ütlevad",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "Head",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "Hea",
+              "meaning": "good"
+            },
+            {
+              "text": "d",
+              "meaning": "(a wish)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head uut aastat"
+        },
+        {
+          "text": "uut",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uu",
+              "meaning": "new"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head uut aastat"
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ],
+          "phrase": "head uut aastat"
+        }
+      ],
+      "patterns": ["conj-basic", "present", "numbers", "clock", "indefinite"]
+    },
+    {
+      "id": "u11-l05-s12",
+      "et": "Eesti Vabariigi aastapäev on 24. veebruaril.",
+      "en": "Estonia's Independence Day is on 24 February.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "Vabariigi",
+          "base": "vabariik",
+          "parts": [
+            {
+              "text": "Vabariigi",
+              "meaning": "of the republic",
+              "label": ["gen"]
+            }
+          ],
+          "note": "Vabariigi aastapäev = Independence Day"
+        },
+        {
+          "text": "aastapäev",
+          "base": "aastapäev",
+          "parts": [
+            {
+              "text": "aastapäev",
+              "meaning": "anniversary"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "24",
+          "base": "24",
+          "parts": [
+            {
+              "text": "24",
+              "meaning": "24th (written 24.)",
+              "note": "24. juunil = on the 24th of June"
+            }
+          ]
+        },
+        {
+          "text": "veebruaril",
+          "base": "veebruar",
+          "parts": [
+            {
+              "text": "veebruari",
+              "meaning": "February"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u11-l05-s13",
+      "et": "Vabariigi aastapäeval on igal majal Eesti lipp.",
+      "en": "On Independence Day every house has an Estonian flag.",
+      "words": [
+        {
+          "text": "Vabariigi",
+          "base": "vabariik",
+          "parts": [
+            {
+              "text": "Vabariigi",
+              "meaning": "of the republic",
+              "label": ["gen"]
+            }
+          ],
+          "note": "Vabariigi aastapäev = Independence Day"
+        },
+        {
+          "text": "aastapäeval",
+          "base": "aastapäev",
+          "parts": [
+            {
+              "text": "aastapäeva",
+              "meaning": "anniversary"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "majal",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lipp",
+          "base": "lipp",
+          "parts": [
+            {
+              "text": "lipp",
+              "meaning": "flag"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u11-l05-s14",
+      "et": "Vabariigi aastapäeval on õhtul presidendi vastuvõtt.",
+      "en": "On the evening of Independence Day there is the president's reception.",
+      "words": [
+        {
+          "text": "Vabariigi",
+          "base": "vabariik",
+          "parts": [
+            {
+              "text": "Vabariigi",
+              "meaning": "of the republic",
+              "label": ["gen"]
+            }
+          ],
+          "note": "Vabariigi aastapäev = Independence Day"
+        },
+        {
+          "text": "aastapäeval",
+          "base": "aastapäev",
+          "parts": [
+            {
+              "text": "aastapäeva",
+              "meaning": "anniversary"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "presidendi",
+          "base": "president",
+          "parts": [
+            {
+              "text": "presidendi",
+              "meaning": "president's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vastuvõtt",
+          "base": "vastuvõtt",
+          "parts": [
+            {
+              "text": "vastu",
+              "meaning": "towards"
+            },
+            {
+              "text": "võtt",
+              "meaning": "taking"
+            }
+          ],
+          "note": "vastuvõtt = appointment, reception"
+        }
+      ],
+      "patterns": ["olema", "case-where", "time-l"]
+    },
+    {
+      "id": "u11-l05-s15",
+      "et": "Lihavõtted on kevadel ja lapsed värvivad siis mune.",
+      "en": "Easter is in spring, and children colour eggs then.",
+      "words": [
+        {
+          "text": "Lihavõtted",
+          "base": "lihavõtted",
+          "parts": [
+            {
+              "text": "Lihavõtte",
+              "meaning": "Easter"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kevadel",
+          "base": "kevad",
+          "parts": [
+            {
+              "text": "kevade",
+              "meaning": "spring"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "värvivad",
+          "base": "värvima",
+          "parts": [
+            {
+              "text": "värvi",
+              "meaning": "colour, paint"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "mune",
+          "base": "muna",
+          "parts": [
+            {
+              "text": "mun",
+              "meaning": "egg"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u11-l05-s16",
+      "et": "Lihavõtete ajal on paljudel inimestel pikk nädalavahetus.",
+      "en": "At Easter many people have a long weekend.",
+      "words": [
+        {
+          "text": "Lihavõtete",
+          "base": "lihavõtted",
+          "parts": [
+            {
+              "text": "Lihavõte",
+              "meaning": "Easter"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "paljudel",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "many"
+            },
+            {
+              "text": "del",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimestel",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimes",
+              "meaning": "person"
+            },
+            {
+              "text": "tel",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "nädalavahetus",
+          "base": "nädalavahetus",
+          "parts": [
+            {
+              "text": "nädalavahetus",
+              "meaning": "weekend"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "case-where", "plural-cases"]
+    },
+    {
+      "id": "u11-l05-s17",
+      "et": "Uue aasta öösel ilutulestikku vaadata on vana komme.",
+      "en": "Watching fireworks on New Year's night is an old custom.",
+      "words": [
+        {
+          "text": "Uue",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "Uue",
+              "meaning": "new",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "ilutulestikku",
+          "base": "ilutulestik",
+          "parts": [
+            {
+              "text": "ilutulestikku",
+              "meaning": "fireworks (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vaadata",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaada",
+              "meaning": "watch, look"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "komme",
+          "base": "komme",
+          "parts": [
+            {
+              "text": "komme",
+              "meaning": "custom"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "da-inf", "da-subject"]
+    },
+    {
+      "id": "u11-l05-s18",
+      "et": "Laulupeol osalevad koorid kõigist Eesti maakondadest.",
+      "en": "Choirs from all of Estonia's counties take part in the song festival.",
+      "words": [
+        {
+          "text": "Laulupeol",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "Laulupeo",
+              "meaning": "song festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "osalevad",
+          "base": "osalema",
+          "parts": [
+            {
+              "text": "osale",
+              "meaning": "take part"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "koorid",
+          "base": "koor",
+          "parts": [
+            {
+              "text": "koori",
+              "meaning": "choir"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kõigist",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõigi",
+              "meaning": "all"
+            },
+            {
+              "text": "st",
+              "meaning": "from (plural)",
+              "label": ["el", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "maakondadest",
+          "base": "maakond",
+          "parts": [
+            {
+              "text": "maakonda",
+              "meaning": "county"
+            },
+            {
+              "text": "dest",
+              "meaning": "from (plural)",
+              "label": ["el", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "case-motion", "plural", "indefinite", "plural-cases"]
+    },
+    {
+      "id": "u11-l05-s19",
+      "et": "Laulupeo laval laulavad koos tuhanded inimesed.",
+      "en": "Thousands of people sing together on the song festival stage.",
+      "words": [
+        {
+          "text": "Laulupeo",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "Laulupeo",
+              "meaning": "song festival's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "laval",
+          "base": "lava",
+          "parts": [
+            {
+              "text": "lava",
+              "meaning": "stage"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "laulavad",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laula",
+              "meaning": "sing"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "koos",
+          "base": "koos",
+          "parts": [
+            {
+              "text": "koos",
+              "meaning": "together"
+            }
+          ]
+        },
+        {
+          "text": "tuhanded",
+          "base": "tuhat",
+          "parts": [
+            {
+              "text": "tuhande",
+              "meaning": "thousand"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "plural"]
+    },
+    {
+      "id": "u11-l05-s20",
+      "et": "Laulupeol lauldakse uusi laule ja vanu rahvalaule.",
+      "en": "At the song festival new songs and old folk songs are sung.",
+      "words": [
+        {
+          "text": "Laulupeol",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "Laulupeo",
+              "meaning": "song festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "lauldakse",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "sing"
+            },
+            {
+              "text": "dakse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "uusi",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uus",
+              "meaning": "new"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "laule",
+          "base": "laul",
+          "parts": [
+            {
+              "text": "laul",
+              "meaning": "song"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vanu",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "van",
+              "meaning": "old"
+            },
+            {
+              "text": "u",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "rahvalaule",
+          "base": "rahvalaul",
+          "parts": [
+            {
+              "text": "rahvalaul",
+              "meaning": "folk song"
+            },
+            {
+              "text": "e",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "imp-present"
+      ]
+    },
+    {
+      "id": "u11-l05-s21",
+      "et": "Laulupeo lõpus laulavad kõik koos Eesti hümni.",
+      "en": "At the end of the song festival everybody sings the Estonian anthem together.",
+      "words": [
+        {
+          "text": "Laulupeo",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "Laulupeo",
+              "meaning": "song festival's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lõpus",
+          "base": "lõpp",
+          "parts": [
+            {
+              "text": "lõpu",
+              "meaning": "end"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "laulavad",
+          "base": "laulma",
+          "parts": [
+            {
+              "text": "laula",
+              "meaning": "sing"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "koos",
+          "base": "koos",
+          "parts": [
+            {
+              "text": "koos",
+              "meaning": "together"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hümni",
+          "base": "hümn",
+          "parts": [
+            {
+              "text": "hümni",
+              "meaning": "anthem",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "indefinite"]
+    },
+    {
+      "id": "u11-l05-s22",
+      "et": "Laulupidu on Eesti kõige tähtsam traditsioon.",
+      "en": "The song festival is Estonia's most important tradition.",
+      "words": [
+        {
+          "text": "Laulupidu",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "Laulupidu",
+              "meaning": "song festival"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "tähtsam",
+          "base": "tähtsam",
+          "parts": [
+            {
+              "text": "tähtsa",
+              "meaning": "important"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "traditsioon",
+          "base": "traditsioon",
+          "parts": [
+            {
+              "text": "traditsioon",
+              "meaning": "tradition"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "comparison"]
+    },
+    {
+      "id": "u11-l05-s23",
+      "et": "Paljud inimesed kannavad laulupeol ilusaid rahvariideid.",
+      "en": "Many people wear beautiful folk costumes at the song festival.",
+      "words": [
+        {
+          "text": "Paljud",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "Palju",
+              "meaning": "many"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "inimesed",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kannavad",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kanna",
+              "meaning": "wear"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "laulupeol",
+          "base": "laulupidu",
+          "parts": [
+            {
+              "text": "laulupeo",
+              "meaning": "song festival"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ilusaid",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "rahvariideid",
+          "base": "rahvariie",
+          "parts": [
+            {
+              "text": "rahvariide",
+              "meaning": "folk costume"
+            },
+            {
+              "text": "id",
+              "meaning": "(object) (plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u11-l05-s24",
+      "et": "Igal maakonnal on oma rahvariided ja oma laulud.",
+      "en": "Every county has its own folk costumes and its own songs.",
+      "words": [
+        {
+          "text": "Igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "maakonnal",
+          "base": "maakond",
+          "parts": [
+            {
+              "text": "maakonna",
+              "meaning": "county"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "rahvariided",
+          "base": "rahvariie",
+          "parts": [
+            {
+              "text": "rahvariide",
+              "meaning": "folk costume"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "laulud",
+          "base": "laul",
+          "parts": [
+            {
+              "text": "laulu",
+              "meaning": "song"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "oma"]
+    }
+  ]
+}

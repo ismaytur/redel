@@ -1,0 +1,2240 @@
+{
+  "id": "u11-l03",
+  "sentences": [
+    {
+      "id": "u11-l03-s01",
+      "et": "See maja on ehitatud 1913. aastal.",
+      "en": "This house was built in 1913.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "maja",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ehitatud",
+          "base": "ehitama",
+          "parts": [
+            {
+              "text": "ehita",
+              "meaning": "build"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: built)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "1913",
+          "base": "1913",
+          "parts": [
+            {
+              "text": "1913",
+              "meaning": "1913th (written 1913.)",
+              "note": "1913. aastal = in the year 1913"
+            }
+          ]
+        },
+        {
+          "text": "aastal",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "l",
+              "meaning": "in (a year)",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "tud-passive"],
+      "notes": [
+        {
+          "pattern": "tud-passive",
+          "text": "on ehita-tud = has been built: on or oli + the -tud/-dud form says something has been or had been done; the -tud form also describes a noun (kodus tehtud leib = home-made bread) (recognise only)."
+        }
+      ]
+    },
+    {
+      "id": "u11-l03-s02",
+      "et": "See väike maja on ehitatud puust.",
+      "en": "This small house is built of wood.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "maja",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ehitatud",
+          "base": "ehitama",
+          "parts": [
+            {
+              "text": "ehita",
+              "meaning": "build"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: built)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "puust",
+          "base": "puu",
+          "parts": [
+            {
+              "text": "puu",
+              "meaning": "tree"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s03",
+      "et": "See väike maja on ehitatud kivist.",
+      "en": "This small house is built of stone.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "maja",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ehitatud",
+          "base": "ehitama",
+          "parts": [
+            {
+              "text": "ehita",
+              "meaning": "build"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: built)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "kivist",
+          "base": "kivi",
+          "parts": [
+            {
+              "text": "kivi",
+              "meaning": "stone"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s04",
+      "et": "See vana kirik on ehitatud kivist.",
+      "en": "This old church is built of stone.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "kirik",
+          "base": "kirik",
+          "parts": [
+            {
+              "text": "kirik",
+              "meaning": "church"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ehitatud",
+          "base": "ehitama",
+          "parts": [
+            {
+              "text": "ehita",
+              "meaning": "build"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: built)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "kivist",
+          "base": "kivi",
+          "parts": [
+            {
+              "text": "kivi",
+              "meaning": "stone"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s05",
+      "et": "See vana kirik oli eile terve päeva suletud.",
+      "en": "This old church was closed all day yesterday.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "kirik",
+          "base": "kirik",
+          "parts": [
+            {
+              "text": "kirik",
+              "meaning": "church"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "terve",
+          "base": "terve",
+          "parts": [
+            {
+              "text": "terve",
+              "meaning": "whole",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "päeva",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "suletud",
+          "base": "sulgema",
+          "parts": [
+            {
+              "text": "sule",
+              "meaning": "close"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: closed)",
+              "label": ["tud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "past", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s06",
+      "et": "Kahjuks oli muuseum eelmisel esmaspäeval suletud.",
+      "en": "Unfortunately the museum was closed last Monday.",
+      "words": [
+        {
+          "text": "Kahjuks",
+          "base": "kahjuks",
+          "parts": [
+            {
+              "text": "Kahjuks",
+              "meaning": "unfortunately"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "muuseum",
+          "base": "muuseum",
+          "parts": [
+            {
+              "text": "muuseum",
+              "meaning": "museum"
+            }
+          ]
+        },
+        {
+          "text": "eelmisel",
+          "base": "eelmine",
+          "parts": [
+            {
+              "text": "eelmise",
+              "meaning": "last, previous"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "esmaspäeval",
+          "base": "esmaspäev",
+          "parts": [
+            {
+              "text": "esmaspäeva",
+              "meaning": "Monday"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "suletud",
+          "base": "sulgema",
+          "parts": [
+            {
+              "text": "sule",
+              "meaning": "close"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: closed)",
+              "label": ["tud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "time-l", "past", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s07",
+      "et": "Kahjuks on muuseum täna suletud, sest seal on remont.",
+      "en": "Unfortunately the museum is closed today because it is being renovated.",
+      "words": [
+        {
+          "text": "Kahjuks",
+          "base": "kahjuks",
+          "parts": [
+            {
+              "text": "Kahjuks",
+              "meaning": "unfortunately"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "muuseum",
+          "base": "muuseum",
+          "parts": [
+            {
+              "text": "muuseum",
+              "meaning": "museum"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "suletud",
+          "base": "sulgema",
+          "parts": [
+            {
+              "text": "sule",
+              "meaning": "close"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: closed)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "remont",
+          "base": "remont",
+          "parts": [
+            {
+              "text": "remont",
+              "meaning": "repair, renovation"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "place-adverbs", "sest", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s08",
+      "et": "Politsei kohustus on hoida ühiskonnas korda.",
+      "en": "The police's duty is to keep order in society.",
+      "words": [
+        {
+          "text": "Politsei",
+          "base": "politsei",
+          "parts": [
+            {
+              "text": "Politsei",
+              "meaning": "police"
+            }
+          ]
+        },
+        {
+          "text": "kohustus",
+          "base": "kohustus",
+          "parts": [
+            {
+              "text": "kohustus",
+              "meaning": "duty"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hoida",
+          "base": "hoidma",
+          "parts": [
+            {
+              "text": "hoid",
+              "meaning": "keep, look after"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ühiskonnas",
+          "base": "ühiskond",
+          "parts": [
+            {
+              "text": "ühiskonna",
+              "meaning": "society"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "order",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "da-inf"]
+    },
+    {
+      "id": "u11-l03-s09",
+      "et": "See raamat on trükitud Tartus, aga kirjastus asub Tallinnas.",
+      "en": "This book was printed in Tartu, but the publisher is in Tallinn.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "raamat",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamat",
+              "meaning": "book"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "trükitud",
+          "base": "trükkima",
+          "parts": [
+            {
+              "text": "trüki",
+              "meaning": "print"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: printed)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "kirjastus",
+          "base": "kirjastus",
+          "parts": [
+            {
+              "text": "kirjastus",
+              "meaning": "publisher, publishing house"
+            }
+          ]
+        },
+        {
+          "text": "asub",
+          "base": "asuma",
+          "parts": [
+            {
+              "text": "asu",
+              "meaning": "be located"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "case-where", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s10",
+      "et": "Pargis on koerad lubatud, aga jalgrattad on keelatud.",
+      "en": "In the park dogs are allowed, but bicycles are forbidden.",
+      "words": [
+        {
+          "text": "Pargis",
+          "base": "park",
+          "parts": [
+            {
+              "text": "Pargi",
+              "meaning": "park"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "koerad",
+          "base": "koer",
+          "parts": [
+            {
+              "text": "koera",
+              "meaning": "dog"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lubatud",
+          "base": "lubama",
+          "parts": [
+            {
+              "text": "luba",
+              "meaning": "allow"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: allowed)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "jalgrattad",
+          "base": "jalgratas",
+          "parts": [
+            {
+              "text": "jalgratta",
+              "meaning": "bicycle"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "keelatud",
+          "base": "keelama",
+          "parts": [
+            {
+              "text": "keela",
+              "meaning": "forbid"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: forbidden)",
+              "label": ["tud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "case-where", "plural", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s11",
+      "et": "Tema luule on ilmunud väikeses Tartu kirjastuses.",
+      "en": "Their poetry has come out with a small Tartu publisher.",
+      "words": [
+        {
+          "text": "Tema",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Tema",
+              "meaning": "his, her",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "luule",
+          "base": "luule",
+          "parts": [
+            {
+              "text": "luule",
+              "meaning": "poetry"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilmunud",
+          "base": "ilmuma",
+          "parts": [
+            {
+              "text": "ilmu",
+              "meaning": "come out, appear"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "väikeses",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väikese",
+              "meaning": "small"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Tartu",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kirjastuses",
+          "base": "kirjastus",
+          "parts": [
+            {
+              "text": "kirjastuse",
+              "meaning": "publisher"
+            },
+            {
+              "text": "s",
+              "meaning": "at, by",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "perfect"]
+    },
+    {
+      "id": "u11-l03-s12",
+      "et": "Etenduse piletid olid juba nädal aega varem müüdud.",
+      "en": "The tickets for the performance had been sold a week earlier.",
+      "words": [
+        {
+          "text": "Etenduse",
+          "base": "etendus",
+          "parts": [
+            {
+              "text": "Etenduse",
+              "meaning": "performance's, for the performance",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "piletid",
+          "base": "pilet",
+          "parts": [
+            {
+              "text": "pileti",
+              "meaning": "ticket"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "nädal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädal",
+              "meaning": "week"
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "varem",
+          "base": "varem",
+          "parts": [
+            {
+              "text": "varem",
+              "meaning": "earlier"
+            }
+          ]
+        },
+        {
+          "text": "müüdud",
+          "base": "müüma",
+          "parts": [
+            {
+              "text": "müü",
+              "meaning": "sell"
+            },
+            {
+              "text": "dud",
+              "meaning": "(done: sold)",
+              "label": ["tud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "plural", "past", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s13",
+      "et": "Etendus on mõeldud lastele ja vanematele.",
+      "en": "The performance is meant for children and parents.",
+      "words": [
+        {
+          "text": "Etendus",
+          "base": "etendus",
+          "parts": [
+            {
+              "text": "Etendus",
+              "meaning": "performance"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mõeldud",
+          "base": "mõtlema",
+          "parts": [
+            {
+              "text": "mõel",
+              "meaning": "think, mean"
+            },
+            {
+              "text": "dud",
+              "meaning": "(done: meant)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "lastele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vanematele",
+          "base": "vanem",
+          "parts": [
+            {
+              "text": "vanema",
+              "meaning": "parent"
+            },
+            {
+              "text": "tele",
+              "meaning": "to (plural)",
+              "label": ["all", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "plural-cases", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s14",
+      "et": "See näidend on kirjutatud sada aastat tagasi.",
+      "en": "This play was written a hundred years ago.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "näidend",
+          "base": "näidend",
+          "parts": [
+            {
+              "text": "näidend",
+              "meaning": "play"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kirjutatud",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: written)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "sada",
+          "base": "sada",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "hundred"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "part-number", "particle-verbs", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s15",
+      "et": "See näidend on tõlgitud mitmesse keelde.",
+      "en": "This play has been translated into several languages.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "näidend",
+          "base": "näidend",
+          "parts": [
+            {
+              "text": "näidend",
+              "meaning": "play"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tõlgitud",
+          "base": "tõlkima",
+          "parts": [
+            {
+              "text": "tõlgi",
+              "meaning": "translate"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: translated)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "mitmesse",
+          "base": "mitu",
+          "parts": [
+            {
+              "text": "mitme",
+              "meaning": "several"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "keelde",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keel",
+              "meaning": "language"
+            },
+            {
+              "text": "de",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "numbers", "short-illative", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s16",
+      "et": "Selle raamatu on kirjutanud kuulus Eesti kirjanik.",
+      "en": "This book was written by a famous Estonian writer.",
+      "words": [
+        {
+          "text": "Selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "raamatu",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamatu",
+              "meaning": "book (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kirjutanud",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "kuulus",
+          "base": "kuulus",
+          "parts": [
+            {
+              "text": "kuulus",
+              "meaning": "famous"
+            }
+          ]
+        },
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kirjanik",
+          "base": "kirjanik",
+          "parts": [
+            {
+              "text": "kirjanik",
+              "meaning": "writer"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "demonstratives", "total-object", "perfect"]
+    },
+    {
+      "id": "u11-l03-s17",
+      "et": "Selle hoone on projekteerinud kuulus arhitekt.",
+      "en": "A famous architect designed this building.",
+      "words": [
+        {
+          "text": "Selle",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this, that",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hoone",
+          "base": "hoone",
+          "parts": [
+            {
+              "text": "hoone",
+              "meaning": "building"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "projekteerinud",
+          "base": "projekteerima",
+          "parts": [
+            {
+              "text": "projekteeri",
+              "meaning": "design (a building)"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "kuulus",
+          "base": "kuulus",
+          "parts": [
+            {
+              "text": "kuulus",
+              "meaning": "famous"
+            }
+          ]
+        },
+        {
+          "text": "arhitekt",
+          "base": "arhitekt",
+          "parts": [
+            {
+              "text": "arhitekt",
+              "meaning": "architect"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "demonstratives", "perfect"]
+    },
+    {
+      "id": "u11-l03-s18",
+      "et": "Vanalinna maja on 2010. aastal parandatud.",
+      "en": "The house in the old town was repaired in 2010.",
+      "words": [
+        {
+          "text": "Vanalinna",
+          "base": "vanalinn",
+          "parts": [
+            {
+              "text": "Vanalinna",
+              "meaning": "old town",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "maja",
+          "base": "maja",
+          "parts": [
+            {
+              "text": "maja",
+              "meaning": "house"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "2010",
+          "base": "2010",
+          "parts": [
+            {
+              "text": "2010",
+              "meaning": "2010th (written 2010.)",
+              "note": "2010. aastal = in the year 2010"
+            }
+          ]
+        },
+        {
+          "text": "aastal",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "l",
+              "meaning": "in (a year)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "parandatud",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "repair"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: repaired)",
+              "label": ["tud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s19",
+      "et": "Kas muuseumis on lubatud pilte teha?",
+      "en": "Is it allowed to take pictures in the museum?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "muuseumis",
+          "base": "muuseum",
+          "parts": [
+            {
+              "text": "muuseumi",
+              "meaning": "museum"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lubatud",
+          "base": "lubama",
+          "parts": [
+            {
+              "text": "luba",
+              "meaning": "allow"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: allowed)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "pilte",
+          "base": "pilt",
+          "parts": [
+            {
+              "text": "pilt",
+              "meaning": "picture"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "teha",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teha",
+              "meaning": "do",
+              "label": ["da"],
+              "note": "irregular: the da-form of tegema"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "questions",
+        "case-where",
+        "part-object",
+        "plural",
+        "da-inf",
+        "part-plural",
+        "tud-passive"
+      ]
+    },
+    {
+      "id": "u11-l03-s20",
+      "et": "See loss on ehitatud 18. sajandil.",
+      "en": "This palace was built in the 18th century.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "loss",
+          "base": "loss",
+          "parts": [
+            {
+              "text": "loss",
+              "meaning": "palace, castle"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ehitatud",
+          "base": "ehitama",
+          "parts": [
+            {
+              "text": "ehita",
+              "meaning": "build"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: built)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "18",
+          "base": "18",
+          "parts": [
+            {
+              "text": "18",
+              "meaning": "18th (written 18.)",
+              "note": "18. sajandil = in the 18th century"
+            }
+          ]
+        },
+        {
+          "text": "sajandil",
+          "base": "sajand",
+          "parts": [
+            {
+              "text": "sajandi",
+              "meaning": "century"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s21",
+      "et": "Kuulajate saadetud sõnumeid loetakse raadios igal hommikul.",
+      "en": "Messages sent by listeners are read on the radio every morning.",
+      "words": [
+        {
+          "text": "Kuulajate",
+          "base": "kuulaja",
+          "parts": [
+            {
+              "text": "Kuulaja",
+              "meaning": "listener"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "saadetud",
+          "base": "saatma",
+          "parts": [
+            {
+              "text": "saade",
+              "meaning": "send"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: sent)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "sõnumeid",
+          "base": "sõnum",
+          "parts": [
+            {
+              "text": "sõnume",
+              "meaning": "message"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "loetakse",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "loe",
+              "meaning": "read"
+            },
+            {
+              "text": "takse",
+              "meaning": "(people, no one named)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "raadios",
+          "base": "raadio",
+          "parts": [
+            {
+              "text": "raadio",
+              "meaning": "radio"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "case-where",
+        "part-object",
+        "time-l",
+        "plural",
+        "part-plural",
+        "plural-cases",
+        "imp-present",
+        "tud-passive"
+      ]
+    },
+    {
+      "id": "u11-l03-s22",
+      "et": "Küla pidu on korraldatud vabatahtlike abiga.",
+      "en": "The village party was organised with the help of volunteers.",
+      "words": [
+        {
+          "text": "Küla",
+          "base": "küla",
+          "parts": [
+            {
+              "text": "Küla",
+              "meaning": "village"
+            }
+          ]
+        },
+        {
+          "text": "pidu",
+          "base": "pidu",
+          "parts": [
+            {
+              "text": "pidu",
+              "meaning": "party"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "korraldatud",
+          "base": "korraldama",
+          "parts": [
+            {
+              "text": "korralda",
+              "meaning": "organise"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: organised)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "vabatahtlike",
+          "base": "vabatahtlik",
+          "parts": [
+            {
+              "text": "vabatahtlik",
+              "meaning": "volunteer"
+            },
+            {
+              "text": "e",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "abiga",
+          "base": "abi",
+          "parts": [
+            {
+              "text": "abi",
+              "meaning": "help"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "ga", "plural-cases", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s23",
+      "et": "Selles pargis ei ole lubatud koeraga jalutada.",
+      "en": "Walking a dog is not allowed in this park.",
+      "words": [
+        {
+          "text": "Selles",
+          "base": "see",
+          "parts": [
+            {
+              "text": "Selle",
+              "meaning": "this"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "pargis",
+          "base": "park",
+          "parts": [
+            {
+              "text": "pargi",
+              "meaning": "park"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "lubatud",
+          "base": "lubama",
+          "parts": [
+            {
+              "text": "luba",
+              "meaning": "allow"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: allowed)",
+              "label": ["tud"]
+            }
+          ]
+        },
+        {
+          "text": "koeraga",
+          "base": "koer",
+          "parts": [
+            {
+              "text": "koera",
+              "meaning": "dog"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "jalutada",
+          "base": "jalutama",
+          "parts": [
+            {
+              "text": "jaluta",
+              "meaning": "walk (for pleasure)"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "case-where", "demonstratives", "ga", "da-inf", "tud-passive"]
+    },
+    {
+      "id": "u11-l03-s24",
+      "et": "Teatris on pildistamine etenduse ajal keelatud.",
+      "en": "Taking photos during the performance is forbidden in the theatre.",
+      "words": [
+        {
+          "text": "Teatris",
+          "base": "teater",
+          "parts": [
+            {
+              "text": "Teatri",
+              "meaning": "theatre"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pildistamine",
+          "base": "pildistamine",
+          "parts": [
+            {
+              "text": "pildista",
+              "meaning": "take photos"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "etenduse",
+          "base": "etendus",
+          "parts": [
+            {
+              "text": "etenduse",
+              "meaning": "performance's, for the performance",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "keelatud",
+          "base": "keelama",
+          "parts": [
+            {
+              "text": "keela",
+              "meaning": "forbid"
+            },
+            {
+              "text": "tud",
+              "meaning": "(done: forbidden)",
+              "label": ["tud"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "mine-noun", "tud-passive"]
+    }
+  ]
+}
