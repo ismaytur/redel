@@ -1,0 +1,1925 @@
+{
+  "id": "u09-l02",
+  "sentences": [
+    {
+      "id": "u09-l02-s01",
+      "et": "Täna sajab Tallinnas jälle vihma.",
+      "en": "It's raining in Tallinn again today.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "sajab",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "saja",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where"]
+    },
+    {
+      "id": "u09-l02-s02",
+      "et": "Homme sajab Tallinnas jälle vihma.",
+      "en": "Tomorrow it will rain in Tallinn again.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "sajab",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "saja",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "future"],
+      "notes": [
+        {
+          "pattern": "future",
+          "text": "Homme hakkab sadama = It will rain tomorrow: Estonian has no future tense; use the present with a time word, or hakkama + the ma-form."
+        }
+      ]
+    },
+    {
+      "id": "u09-l02-s03",
+      "et": "Homme hakkab Tallinnas jälle vihma sadama.",
+      "en": "Tomorrow it's going to rain in Tallinn again.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sadama",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ma-inf", "future"]
+    },
+    {
+      "id": "u09-l02-s04",
+      "et": "Homme hakkab Tallinnas jälle lund sadama.",
+      "en": "Tomorrow it's going to snow in Tallinn again.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinnas",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "lund",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lund",
+              "meaning": "snow",
+              "label": ["part"],
+              "note": "irregular: the partitive of lumi"
+            }
+          ]
+        },
+        {
+          "text": "sadama",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ma-inf", "future"]
+    },
+    {
+      "id": "u09-l02-s05",
+      "et": "Homme hakkab Tartus jälle lund sadama.",
+      "en": "Tomorrow it's going to snow in Tartu again.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "lund",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lund",
+              "meaning": "snow",
+              "label": ["part"],
+              "note": "irregular: the partitive of lumi"
+            }
+          ]
+        },
+        {
+          "text": "sadama",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ma-inf", "future"]
+    },
+    {
+      "id": "u09-l02-s06",
+      "et": "Õhtul hakkab Tartus jälle lund sadama.",
+      "en": "In the evening it's going to snow in Tartu again.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "lund",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lund",
+              "meaning": "snow",
+              "label": ["part"],
+              "note": "irregular: the partitive of lumi"
+            }
+          ]
+        },
+        {
+          "text": "sadama",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "time-l", "ma-inf", "future"]
+    },
+    {
+      "id": "u09-l02-s07",
+      "et": "Õhtul hakkab Tartus tugev tuul puhuma.",
+      "en": "In the evening a strong wind will start blowing in Tartu.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "puhuma",
+          "base": "puhuma",
+          "parts": [
+            {
+              "text": "puhu",
+              "meaning": "blow"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "time-l", "ma-inf", "future"]
+    },
+    {
+      "id": "u09-l02-s08",
+      "et": "Öösel hakkab tugev tuul puhuma.",
+      "en": "At night a strong wind will start blowing.",
+      "words": [
+        {
+          "text": "Öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "Öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "puhuma",
+          "base": "puhuma",
+          "parts": [
+            {
+              "text": "puhu",
+              "meaning": "blow"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "ma-inf", "future"]
+    },
+    {
+      "id": "u09-l02-s09",
+      "et": "Järgmisel nädalal on ilm soojem.",
+      "en": "Next week the weather will be warmer.",
+      "words": [
+        {
+          "text": "Järgmisel",
+          "base": "järgmine",
+          "parts": [
+            {
+              "text": "Järgmise",
+              "meaning": "next"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "nädalal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilm",
+              "meaning": "weather"
+            }
+          ]
+        },
+        {
+          "text": "soojem",
+          "base": "soojem",
+          "parts": [
+            {
+              "text": "soojem",
+              "meaning": "warmer",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "time-l", "comparison", "future"]
+    },
+    {
+      "id": "u09-l02-s10",
+      "et": "Järgmisel nädalal tuleb soe ja päikeseline ilm.",
+      "en": "Next week warm and sunny weather is coming.",
+      "words": [
+        {
+          "text": "Järgmisel",
+          "base": "järgmine",
+          "parts": [
+            {
+              "text": "Järgmise",
+              "meaning": "next"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "nädalal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "päikeseline",
+          "base": "päikeseline",
+          "parts": [
+            {
+              "text": "päikese",
+              "meaning": "sun"
+            },
+            {
+              "text": "line",
+              "meaning": "-y, having"
+            }
+          ]
+        },
+        {
+          "text": "ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilm",
+              "meaning": "weather"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "time-l", "future"]
+    },
+    {
+      "id": "u09-l02-s11",
+      "et": "Homme on taevas hall ja pilvine.",
+      "en": "Tomorrow the sky will be grey and cloudy.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "taevas",
+          "base": "taevas",
+          "parts": [
+            {
+              "text": "taevas",
+              "meaning": "sky"
+            }
+          ]
+        },
+        {
+          "text": "hall",
+          "base": "hall",
+          "parts": [
+            {
+              "text": "hall",
+              "meaning": "grey"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "pilvine",
+          "base": "pilvine",
+          "parts": [
+            {
+              "text": "pilv",
+              "meaning": "cloud"
+            },
+            {
+              "text": "ine",
+              "meaning": "-y"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "future"]
+    },
+    {
+      "id": "u09-l02-s12",
+      "et": "Homme hommikul on udu, sõitke aeglaselt.",
+      "en": "Tomorrow morning there will be fog, drive slowly.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "udu",
+          "base": "udu",
+          "parts": [
+            {
+              "text": "udu",
+              "meaning": "fog"
+            }
+          ]
+        },
+        {
+          "text": "sõitke",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "drive, ride"
+            },
+            {
+              "text": "ke",
+              "meaning": "you (all, polite)",
+              "label": ["2pl", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "aeglaselt",
+          "base": "aeglaselt",
+          "parts": [
+            {
+              "text": "aeglaselt",
+              "meaning": "slowly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "time-l", "adverbs", "imperative", "future"]
+    },
+    {
+      "id": "u09-l02-s13",
+      "et": "Õhtul tuleb äike, ära mine ujuma.",
+      "en": "A thunderstorm is coming in the evening, don't go swimming.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "äike",
+          "base": "äike",
+          "parts": [
+            {
+              "text": "äike",
+              "meaning": "thunderstorm"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "don't",
+              "label": ["neg", "imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "mine",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go",
+              "label": ["2sg", "imp"],
+              "note": "irregular: from minema"
+            }
+          ]
+        },
+        {
+          "text": "ujuma",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "neg-verb", "time-l", "ma-inf", "imperative", "future"]
+    },
+    {
+      "id": "u09-l02-s14",
+      "et": "Homme tuleb torm, tuul on väga tugev.",
+      "en": "A storm is coming tomorrow, the wind will be very strong.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "torm",
+          "base": "torm",
+          "parts": [
+            {
+              "text": "torm",
+              "meaning": "storm"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "future"]
+    },
+    {
+      "id": "u09-l02-s15",
+      "et": "Õhtul tulevad pilved ja hakkab sadama.",
+      "en": "In the evening clouds will come and it will start raining.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tulevad",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "pilved",
+          "base": "pilv",
+          "parts": [
+            {
+              "text": "pilve",
+              "meaning": "cloud"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sadama",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "time-l", "plural", "ma-inf", "future"]
+    },
+    {
+      "id": "u09-l02-s16",
+      "et": "Ma arvan, et homme hakkab sadama.",
+      "en": "I think it's going to rain tomorrow.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "arvan",
+          "base": "arvama",
+          "parts": [
+            {
+              "text": "arva",
+              "meaning": "think (have an opinion)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sadama",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "ma-inf", "conj-et", "future"]
+    },
+    {
+      "id": "u09-l02-s17",
+      "et": "Kas homme hakkab vihma sadama?",
+      "en": "Is it going to rain tomorrow?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sadama",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "present", "ma-inf", "future"]
+    },
+    {
+      "id": "u09-l02-s18",
+      "et": "Kui homme on ilus ilm, lähen ma metsa.",
+      "en": "If the weather is nice tomorrow, I'll go to the forest.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilm",
+              "meaning": "weather"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "metsa",
+          "base": "mets",
+          "parts": [
+            {
+              "text": "metsa",
+              "meaning": "into the forest",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "short-illative", "conj-kui", "future"]
+    },
+    {
+      "id": "u09-l02-s19",
+      "et": "Kui homme sajab vihma, jään ma koju.",
+      "en": "If it rains tomorrow, I'll stay at home.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "sajab",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "saja",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "jään",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "stay"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "short-illative", "conj-kui", "future"]
+    },
+    {
+      "id": "u09-l02-s20",
+      "et": "Homme paistab päike ja tuleb soe päev.",
+      "en": "Tomorrow the sun will shine and it will be a warm day.",
+      "words": [
+        {
+          "text": "Homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "Homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "paistab",
+          "base": "paistma",
+          "parts": [
+            {
+              "text": "paista",
+              "meaning": "shine"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "päike",
+          "base": "päike",
+          "parts": [
+            {
+              "text": "päike",
+              "meaning": "sun"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "future"]
+    },
+    {
+      "id": "u09-l02-s21",
+      "et": "Nädalavahetusel on ilus ja päikeseline ilm.",
+      "en": "At the weekend the weather will be nice and sunny.",
+      "words": [
+        {
+          "text": "Nädalavahetusel",
+          "base": "nädalavahetus",
+          "parts": [
+            {
+              "text": "Nädalavahetuse",
+              "meaning": "weekend"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "päikeseline",
+          "base": "päikeseline",
+          "parts": [
+            {
+              "text": "päikese",
+              "meaning": "sun"
+            },
+            {
+              "text": "line",
+              "meaning": "-y, having"
+            }
+          ]
+        },
+        {
+          "text": "ilm",
+          "base": "ilm",
+          "parts": [
+            {
+              "text": "ilm",
+              "meaning": "weather"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "time-l", "future"]
+    },
+    {
+      "id": "u09-l02-s22",
+      "et": "Täna on taevas pilvine, homme on selge.",
+      "en": "Today the sky is cloudy, tomorrow it will be clear.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "taevas",
+          "base": "taevas",
+          "parts": [
+            {
+              "text": "taevas",
+              "meaning": "sky"
+            }
+          ]
+        },
+        {
+          "text": "pilvine",
+          "base": "pilvine",
+          "parts": [
+            {
+              "text": "pilv",
+              "meaning": "cloud"
+            },
+            {
+              "text": "ine",
+              "meaning": "-y"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "selge",
+          "base": "selge",
+          "parts": [
+            {
+              "text": "selge",
+              "meaning": "clear"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "future"]
+    },
+    {
+      "id": "u09-l02-s23",
+      "et": "Järgmisel nädalal tuleb Eestisse esimene lumi.",
+      "en": "Next week the first snow will come to Estonia.",
+      "words": [
+        {
+          "text": "Järgmisel",
+          "base": "järgmine",
+          "parts": [
+            {
+              "text": "Järgmise",
+              "meaning": "next"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "nädalal",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "l",
+              "meaning": "in, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Eestisse",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "esimene",
+          "base": "esimene",
+          "parts": [
+            {
+              "text": "esimene",
+              "meaning": "first"
+            }
+          ]
+        },
+        {
+          "text": "lumi",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lumi",
+              "meaning": "snow"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "time-l", "ordinals", "future"]
+    }
+  ]
+}
