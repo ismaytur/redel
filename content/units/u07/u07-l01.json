@@ -1,0 +1,1974 @@
+{
+  "id": "u07-l01",
+  "sentences": [
+    {
+      "id": "u07-l01-s01",
+      "et": "Mul on täna hommikul halb.",
+      "en": "I feel unwell this morning.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "time-l", "experiencer"]
+    },
+    {
+      "id": "u07-l01-s02",
+      "et": "Mul on täna hommikul paha.",
+      "en": "I feel sick this morning.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "paha",
+          "base": "paha",
+          "parts": [
+            {
+              "text": "paha",
+              "meaning": "sick, nauseous"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "time-l", "experiencer"]
+    },
+    {
+      "id": "u07-l01-s03",
+      "et": "Mul on paha, ma ei taha süüa.",
+      "en": "I feel sick, I don't want to eat.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "paha",
+          "base": "paha",
+          "parts": [
+            {
+              "text": "paha",
+              "meaning": "sick, nauseous"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "taha",
+          "base": "taha",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "behind (to)"
+            }
+          ]
+        },
+        {
+          "text": "süüa",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "süüa",
+              "meaning": "to eat",
+              "label": ["da"],
+              "note": "irregular: the da-form of sööma"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "mul-on", "da-inf", "experiencer"]
+    },
+    {
+      "id": "u07-l01-s04",
+      "et": "Ma sõin liiga palju kooki, nüüd on mul paha.",
+      "en": "I ate too much cake, now I feel sick.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sõin",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "sõ",
+              "meaning": "eat"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "kooki",
+          "base": "kook",
+          "parts": [
+            {
+              "text": "kooki",
+              "meaning": "cake",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "nüüd",
+          "base": "nüüd",
+          "parts": [
+            {
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "paha",
+          "base": "paha",
+          "parts": [
+            {
+              "text": "paha",
+              "meaning": "sick, nauseous"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "mul-on", "past", "part-amount", "experiencer"]
+    },
+    {
+      "id": "u07-l01-s05",
+      "et": "Mul on palav, tee palun aken lahti.",
+      "en": "I'm hot, please open the window.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palav",
+          "base": "palav",
+          "parts": [
+            {
+              "text": "palav",
+              "meaning": "hot"
+            }
+          ]
+        },
+        {
+          "text": "tee",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make (!)",
+              "label": ["2sg", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "palun",
+          "base": "paluma",
+          "parts": [
+            {
+              "text": "palu",
+              "meaning": "ask"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ],
+          "note": "palun = please (literally: I ask)"
+        },
+        {
+          "text": "aken",
+          "base": "aken",
+          "parts": [
+            {
+              "text": "aken",
+              "meaning": "window (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "lahti",
+          "base": "lahti",
+          "parts": [
+            {
+              "text": "lahti",
+              "meaning": "open"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "mul-on", "total-object", "imperative", "experiencer"]
+    },
+    {
+      "id": "u07-l01-s06",
+      "et": "Toas on palav, aga mul on külm.",
+      "en": "It's hot in the room, but I'm cold.",
+      "words": [
+        {
+          "text": "Toas",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "Toa",
+              "meaning": "room"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palav",
+          "base": "palav",
+          "parts": [
+            {
+              "text": "palav",
+              "meaning": "hot"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "mul-on", "experiencer"]
+    },
+    {
+      "id": "u07-l01-s07",
+      "et": "Kas sul on külm või palav?",
+      "en": "Are you cold or hot?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "palav",
+          "base": "palav",
+          "parts": [
+            {
+              "text": "palav",
+              "meaning": "hot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "conj-basic", "mul-on", "experiencer"]
+    },
+    {
+      "id": "u07-l01-s08",
+      "et": "Ma olen täna haige ja jään koju.",
+      "en": "I'm ill today and I'm staying at home.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jään",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "stay"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "short-illative"]
+    },
+    {
+      "id": "u07-l01-s09",
+      "et": "Minu poeg on haige, tal on halb.",
+      "en": "My son is ill, he feels unwell.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "poeg",
+          "base": "poeg",
+          "parts": [
+            {
+              "text": "poeg",
+              "meaning": "son"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "mul-on", "experiencer"]
+    },
+    {
+      "id": "u07-l01-s10",
+      "et": "Ei, ma ei ole haige, ma olen terve.",
+      "en": "No, I'm not ill, I'm healthy.",
+      "words": [
+        {
+          "text": "Ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "Ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "terve",
+          "base": "terve",
+          "parts": [
+            {
+              "text": "terve",
+              "meaning": "healthy, well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "ei-ole"]
+    },
+    {
+      "id": "u07-l01-s11",
+      "et": "Laps on jälle terve ja käib koolis.",
+      "en": "The child is well again and goes to school.",
+      "words": [
+        {
+          "text": "Laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jälle",
+          "base": "jälle",
+          "parts": [
+            {
+              "text": "jälle",
+              "meaning": "again"
+            }
+          ]
+        },
+        {
+          "text": "terve",
+          "base": "terve",
+          "parts": [
+            {
+              "text": "terve",
+              "meaning": "healthy, well"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "käib",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "case-where"]
+    },
+    {
+      "id": "u07-l01-s12",
+      "et": "Kuidas on sinu ema tervis?",
+      "en": "How is your mother's health?",
+      "words": [
+        {
+          "text": "Kuidas",
+          "base": "kuidas",
+          "parts": [
+            {
+              "text": "Kuidas",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            }
+          ]
+        },
+        {
+          "text": "tervis",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervis",
+              "meaning": "health"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "genitive-pron"]
+    },
+    {
+      "id": "u07-l01-s13",
+      "et": "Aitäh, tervis on hea, kõik on hästi.",
+      "en": "Thanks, my health is good, everything is fine.",
+      "words": [
+        {
+          "text": "Aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "Aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        },
+        {
+          "text": "tervis",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervis",
+              "meaning": "health"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "indefinite"]
+    },
+    {
+      "id": "u07-l01-s14",
+      "et": "Vanaema tervis ei ole hea.",
+      "en": "Grandmother's health isn't good.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "tervis",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervis",
+              "meaning": "health"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "compounds"]
+    },
+    {
+      "id": "u07-l01-s15",
+      "et": "Mul on täna halb enesetunne.",
+      "en": "I don't feel well today.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        },
+        {
+          "text": "enesetunne",
+          "base": "enesetunne",
+          "parts": [
+            {
+              "text": "enese",
+              "meaning": "self's"
+            },
+            {
+              "text": "tunne",
+              "meaning": "feeling"
+            }
+          ],
+          "note": "how you feel"
+        }
+      ],
+      "patterns": ["olema", "mul-on"]
+    },
+    {
+      "id": "u07-l01-s16",
+      "et": "Kuidas teie enesetunne täna on?",
+      "en": "How are you feeling today?",
+      "words": [
+        {
+          "text": "Kuidas",
+          "base": "kuidas",
+          "parts": [
+            {
+              "text": "Kuidas",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "teie",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "teie",
+              "meaning": "your (plural, polite)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "enesetunne",
+          "base": "enesetunne",
+          "parts": [
+            {
+              "text": "enese",
+              "meaning": "self's"
+            },
+            {
+              "text": "tunne",
+              "meaning": "feeling"
+            }
+          ],
+          "note": "how you feel"
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "genitive-pron"]
+    },
+    {
+      "id": "u07-l01-s17",
+      "et": "Mu enesetunne on juba parem, aitäh.",
+      "en": "I'm already feeling better, thanks.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "enesetunne",
+          "base": "enesetunne",
+          "parts": [
+            {
+              "text": "enese",
+              "meaning": "self's"
+            },
+            {
+              "text": "tunne",
+              "meaning": "feeling"
+            }
+          ],
+          "note": "how you feel"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "parem",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parem",
+              "meaning": "better",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "aitäh",
+          "base": "aitäh",
+          "parts": [
+            {
+              "text": "aitäh",
+              "meaning": "thank you"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "comparison"]
+    },
+    {
+      "id": "u07-l01-s18",
+      "et": "Ma olen täna väga väsinud ja nõrk.",
+      "en": "I'm very tired and weak today.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "väsinud",
+          "base": "väsinud",
+          "parts": [
+            {
+              "text": "väsinud",
+              "meaning": "tired"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nõrk",
+          "base": "nõrk",
+          "parts": [
+            {
+              "text": "nõrk",
+              "meaning": "weak"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic"]
+    },
+    {
+      "id": "u07-l01-s19",
+      "et": "Haige laps on nõrk ja väsinud.",
+      "en": "The sick child is weak and tired.",
+      "words": [
+        {
+          "text": "Haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "Haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "nõrk",
+          "base": "nõrk",
+          "parts": [
+            {
+              "text": "nõrk",
+              "meaning": "weak"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "väsinud",
+          "base": "väsinud",
+          "parts": [
+            {
+              "text": "väsinud",
+              "meaning": "tired"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic"]
+    },
+    {
+      "id": "u07-l01-s20",
+      "et": "Ma olin eile nõrk, aga täna on parem.",
+      "en": "I was weak yesterday, but today it's better.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "nõrk",
+          "base": "nõrk",
+          "parts": [
+            {
+              "text": "nõrk",
+              "meaning": "weak"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "parem",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parem",
+              "meaning": "better",
+              "label": ["comp"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "past", "comparison"]
+    },
+    {
+      "id": "u07-l01-s21",
+      "et": "Minu vend on noor, terve ja tugev.",
+      "en": "My brother is young, healthy and strong.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vend",
+          "base": "vend",
+          "parts": [
+            {
+              "text": "vend",
+              "meaning": "brother"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "noor",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noor",
+              "meaning": "young"
+            }
+          ]
+        },
+        {
+          "text": "terve",
+          "base": "terve",
+          "parts": [
+            {
+              "text": "terve",
+              "meaning": "healthy, well"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic"]
+    },
+    {
+      "id": "u07-l01-s22",
+      "et": "Liisa teeb palju sporti ja on tugev.",
+      "en": "Liisa does a lot of sport and is strong.",
+      "words": [
+        {
+          "text": "Liisa",
+          "base": "Liisa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Liisa",
+              "meaning": "Liisa"
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "sporti",
+          "base": "sport",
+          "parts": [
+            {
+              "text": "sporti",
+              "meaning": "sport",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "part-amount"]
+    },
+    {
+      "id": "u07-l01-s23",
+      "et": "Mul on uni, ma lähen magama.",
+      "en": "I'm sleepy, I'm going to bed.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "uni",
+          "base": "uni",
+          "parts": [
+            {
+              "text": "uni",
+              "meaning": "sleep"
+            }
+          ],
+          "note": "Mul on uni = I'm sleepy"
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "magama",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "mul-on", "ma-inf", "experiencer"]
+    },
+    {
+      "id": "u07-l01-s24",
+      "et": "Mul on uni, sest öö oli lühike.",
+      "en": "I'm sleepy because the night was short.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "uni",
+          "base": "uni",
+          "parts": [
+            {
+              "text": "uni",
+              "meaning": "sleep"
+            }
+          ],
+          "note": "Mul on uni = I'm sleepy"
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "öö",
+          "base": "öö",
+          "parts": [
+            {
+              "text": "öö",
+              "meaning": "night"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lühike",
+          "base": "lühike",
+          "parts": [
+            {
+              "text": "lühike",
+              "meaning": "short"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "sest", "past", "experiencer"]
+    }
+  ]
+}
