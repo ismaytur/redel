@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "preact/hooks";
+import { useCallback, useEffect, useRef, useState } from "preact/hooks";
 import { backFor, CARD_HASH, nextTrail } from "./back";
 import { content as bundledContent } from "./content/bundled";
 import type { Curriculum } from "./content/load";
@@ -31,6 +31,7 @@ import {
 } from "./screens";
 import { StoryScreen } from "./story/StoryScreen";
 import { SettingsScreen } from "./settings/SettingsScreen";
+import { saveSession } from "./today/stored-session";
 import { TodayScreen } from "./today/TodayScreen";
 import { useProgress, type Clock } from "./useProgress";
 
@@ -65,13 +66,14 @@ export function App({
   const back = backFor(trail);
   const unit = progressUnitFromHash(hash);
   const [inSession, setInSession] = useState(false);
-  const inSessionRef = useRef(inSession);
-  useEffect(() => {
-    inSessionRef.current = inSession;
-  }, [inSession]);
+  // A card on screen when the learner leaves: Back returns to it.
+  const onCardRef = useRef(false);
+  const setOnCard = useCallback((onCard: boolean) => {
+    onCardRef.current = onCard;
+  }, []);
   useEffect(() => {
     const onHash = () => {
-      setTrail((was) => nextTrail(was, location.hash, inSessionRef.current));
+      setTrail((was) => nextTrail(was, location.hash, onCardRef.current));
       setHash(location.hash);
       scrollTo(0, 0);
     };
@@ -129,6 +131,7 @@ export function App({
             restore={handle.restore}
             resume={hash === CARD_HASH}
             onSession={setInSession}
+            onCard={setOnCard}
             updating={updating}
             aside={
               <>
@@ -159,7 +162,11 @@ export function App({
             progress={handle.progress}
             clock={clock}
             change={handle.change}
-            reset={handle.reset}
+            reset={() => {
+              // An unfinished session would hold cards from the progress just wiped.
+              saveSession(storage, undefined);
+              handle.reset();
+            }}
             storage={storage}
             save={save}
             back={back}

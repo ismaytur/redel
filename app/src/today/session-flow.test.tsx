@@ -9,7 +9,7 @@ import { LISTEN_FROM_BOX } from "../srs/rules";
 import { appStorage } from "../testing";
 import { UNDO_SECONDS } from "./TodayScreen";
 
-/** Three sentences with sound; the first brings in the pattern "To be" with a note. */
+/** Three sentences with sound, each with a note on the pattern "To be". */
 const curriculum = buildCurriculum(
   {
     patterns: [
@@ -29,7 +29,7 @@ const curriculum = buildCurriculum(
           .map((text) => ({ text, base: text.toLowerCase(), parts: [{ text, meaning: text }] })),
         patterns: ["olema"],
         audio: `u01-l01-s0${String(i + 1)}.mp3`,
-        ...(i === 0 ? { notes: [{ pattern: "olema", text: "olen = I am." }] } : {}),
+        notes: [{ pattern: "olema", text: "olen = I am." }],
       })),
     },
   ],
@@ -90,6 +90,19 @@ describe("a pattern opened from a card", () => {
     expect(screen.getByRole("article", { name: "Read card" })).toBeTruthy();
     expect(plays).toHaveBeenCalledTimes(1);
     expect(document.activeElement).toBe(link);
+  });
+
+  it("keeps the focus inside: Tab from the last goes to Close, Shift+Tab from Close to the last", async () => {
+    await start();
+    fireEvent.click(screen.getByRole("link", { name: /New pattern: To be/ }));
+    const close = button("Close");
+    const last = screen.getByRole("link", { name: /full pattern page/ });
+    expect(document.activeElement).toBe(close);
+    last.focus();
+    fireEvent.keyDown(last, { key: "Tab" });
+    expect(document.activeElement).toBe(close);
+    fireEvent.keyDown(close, { key: "Tab", shiftKey: true });
+    expect(document.activeElement).toBe(last);
   });
 
   it("closes with Close, and no grade is taken while it is open", async () => {
@@ -197,6 +210,28 @@ describe("a session left before it is finished", () => {
   });
 });
 
+describe("a session and the rest of the app", () => {
+  it("is forgotten when progress is reset", async () => {
+    await start();
+    fireEvent.click(button(/Good/));
+    await go("#/settings");
+    fireEvent.click(button("Reset progress…"));
+    fireEvent.click(button("Yes, erase everything"));
+    await go("#/today");
+    expect(screen.queryByRole("button", { name: /^Continue/ })).toBeNull();
+    expect(button("Start")).toBeTruthy();
+  });
+
+  it("once finished, a page opened from the summary goes back to Learn, not to a card", async () => {
+    await start();
+    fireEvent.click(button("End session"));
+    await go("#/help");
+    expect(screen.getByRole("link", { name: "Back to Learn" }).getAttribute("href")).toBe(
+      "#/today",
+    );
+  });
+});
+
 describe("each new card", () => {
   it("starts at the top with the focus on it, and says which card of how many", async () => {
     await start();
@@ -229,6 +264,28 @@ describe("Undo", () => {
     fireEvent.click(button(/Undo/));
     expect(Object.keys(stored().schedules)).toEqual(["u01-l01-s01"]);
     expect(screen.queryByRole("button", { name: /Undo/ })).toBeNull();
+  });
+
+  it("sits at the top, in the Card N of M row, never over the card's grade buttons", async () => {
+    await start();
+    fireEvent.click(button(/Good/));
+    const undo = button(/Undo/);
+    const row = undo.closest(".today-top");
+    expect(row?.textContent).toContain("Card 2 of 3");
+    const card = screen.getByRole("article", { name: "Read card" });
+    expect(
+      row && row.compareDocumentPosition(card) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+  });
+
+  it("keeps its keys still while the pattern panel is open", async () => {
+    await start();
+    fireEvent.click(button(/Good/));
+    fireEvent.click(screen.getByRole("link", { name: /New pattern: To be/ }));
+    fireEvent.keyDown(window, { key: "u" });
+    expect(screen.getByRole("dialog")).toBeTruthy();
+    expect(screen.getByText("Card 2 of 3")).toBeTruthy();
+    expect(Object.keys(stored().schedules)).toEqual(["u01-l01-s01"]);
   });
 
   it("goes after about five seconds", async () => {

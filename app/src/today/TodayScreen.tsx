@@ -48,6 +48,8 @@ export interface TodayScreenProps {
   aside?: ComponentChildren;
   /** Told while a session or its summary is on screen: the app must not reload then. */
   onSession?: (inSession: boolean) => void;
+  /** Told while a card is on screen: leaving then is leaving the card, which Back returns to. */
+  onCard?: (onCard: boolean) => void;
   /** A new version is on its way: Start waits for it. */
   updating?: boolean;
   /** Opens today's unfinished session straight on its card, as Back from a pattern page does. */
@@ -123,6 +125,14 @@ export function TodayScreen(props: TodayScreenProps) {
       onSession?.(false);
     };
   }, [onSession, inSession]);
+  const { onCard } = props;
+  const cardShown = run.step === "cards";
+  useLayoutEffect(() => {
+    onCard?.(cardShown);
+    return () => {
+      onCard?.(false);
+    };
+  }, [onCard, cardShown]);
 
   // The unfinished session is kept as it goes; a finished one is forgotten.
   useEffect(() => {
@@ -197,6 +207,11 @@ export function TodayScreen(props: TodayScreenProps) {
     setUndo(undefined);
   };
   const undoRef = useRef(undoLast);
+  // The pattern panel pauses Undo's keys, as it does the card's.
+  const panelOpen = useRef(false);
+  useEffect(() => {
+    panelOpen.current = pattern !== undefined;
+  }, [pattern]);
   useEffect(() => {
     undoRef.current = undoLast;
   });
@@ -206,7 +221,7 @@ export function TodayScreen(props: TodayScreenProps) {
       setUndo(undefined);
     }, UNDO_SECONDS * 1000);
     const onKey = (event: KeyboardEvent) => {
-      if (!isUndoKey(event)) return;
+      if (panelOpen.current || !isUndoKey(event)) return;
       event.preventDefault();
       undoRef.current();
     };
@@ -217,12 +232,21 @@ export function TodayScreen(props: TodayScreenProps) {
     };
   }, [undo]);
 
-  const undoBar = undo && (
-    <div class="undo" role="status">
-      <span>{GRADE_NAME[undo.answer]}.</span>
-      <button type="button" class="button" onClick={undoLast}>
-        Undo <kbd>u</kbd>
-      </button>
+  // At the top, where the page goes after a grade, never over the card's buttons; its row keeps
+  // its height, so nothing moves when Undo goes.
+  const top = (label?: ComponentChildren) => (
+    <div class="today-top">
+      <p class="today-progress" aria-live="polite">
+        {label}
+      </p>
+      {undo && (
+        <span class="undo" role="status">
+          {GRADE_NAME[undo.answer]}.{" "}
+          <button type="button" class="button" onClick={undoLast}>
+            Undo <kbd>u</kbd>
+          </button>
+        </span>
+      )}
     </div>
   );
 
@@ -245,7 +269,8 @@ export function TodayScreen(props: TodayScreenProps) {
 
   if (run.step === "summary") {
     return (
-      <>
+      <div class="today">
+        {top()}
         <Summary
           tally={run.tally}
           story={offerFor(progress, curriculum)}
@@ -257,8 +282,7 @@ export function TodayScreen(props: TodayScreenProps) {
             setRun({ step: "home" });
           }}
         />
-        {undoBar}
-      </>
+      </div>
     );
   }
 
@@ -295,9 +319,7 @@ export function TodayScreen(props: TodayScreenProps) {
   return (
     <>
       <div class="today" ref={cardsRef} inert={pattern !== undefined}>
-        <p class="today-progress" aria-live="polite">
-          Card {done + 1} of {done + run.queue.length}
-        </p>
+        {top(`Card ${String(done + 1)} of ${String(done + run.queue.length)}`)}
         <SentenceCard
           key={done}
           sentence={sentence}
@@ -345,7 +367,6 @@ export function TodayScreen(props: TodayScreenProps) {
           }}
         />
       )}
-      {undoBar}
     </>
   );
 }
