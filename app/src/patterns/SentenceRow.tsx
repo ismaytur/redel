@@ -1,6 +1,6 @@
 import { useState } from "preact/hooks";
 import { contentAudioUrl, type AudioPlayer } from "../card/audio";
-import { defaultPlayer, WordParts } from "../card/SentenceCard";
+import { defaultPlayer, keyFormsOf, WordParts } from "../card/SentenceCard";
 import { splitSentence } from "../card/words";
 import type { KeyForms, Pattern, Sentence } from "../content/schema";
 
@@ -46,7 +46,7 @@ export function SentenceRow({ sentence, patterns, forms, player }: SentenceRowPr
       {word && (
         <WordParts
           word={word}
-          forms={forms?.get(word.base)}
+          forms={keyFormsOf(forms, word)}
           tags={sentence.patterns}
           patterns={patterns}
         />

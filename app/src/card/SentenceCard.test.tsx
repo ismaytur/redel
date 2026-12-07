@@ -125,6 +125,31 @@ describe("Read", () => {
     );
   });
 
+  it("shows a word's own key forms where its base has two senses", () => {
+    const forms = new Map<string, KeyForms>([
+      ["kool", ["kool", "kooli", "kooli"]],
+      ["kool koolis", ["kool", "koola", "koola"]],
+    ]);
+    show("read", { forms });
+    fireEvent.click(screen.getByText("koolis", { selector: "button" }));
+    expect(screen.getByRole("region", { name: "Parts of koolis" }).textContent).toContain(
+      "Key forms: kool, koola, koola",
+    );
+  });
+
+  it("links a part in a fixed phrase only to a pattern the sentence uses", () => {
+    const phrase: Sentence = {
+      ...sentence,
+      words: sentence.words.map((w) => (w.text === "koolis" ? { ...w, phrase: "koolis" } : w)),
+    };
+    show("read", { sentence: { ...phrase, patterns: ["present"] } });
+    fireEvent.click(screen.getByText("koolis", { selector: "button" }));
+    expect(screen.queryByRole("link", { name: /^in \(inessive\)/ })).toBeNull();
+    expect(screen.getByRole("region", { name: "Parts of koolis" }).textContent).toContain(
+      "-s = in (inessive)",
+    );
+  });
+
   it("links each labelled part to the pattern page that explains it", () => {
     show("read", { patternHref: (id) => `#/p/${id}` });
     fireEvent.click(screen.getByText("koolis", { selector: "button" }));

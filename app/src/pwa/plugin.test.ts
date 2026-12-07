@@ -116,7 +116,14 @@ describe("the content modules", () => {
     const bases = new Set(
       first.ladders.flatMap((l) => l.sentences.flatMap((s) => s.words.map((w) => w.base))),
     );
-    expect(Object.keys(first.forms).every((base) => bases.has(base))).toBe(true);
+    expect(Object.keys(first.forms).every((key) => bases.has(key.split(" ")[0] ?? ""))).toBe(true);
+  });
+
+  it("carries a word's own key forms with its unit", () => {
+    const food = UnitChunk.parse(
+      JSON.parse(load("virtual:redel-unit/unit-6").slice("export default ".length, -1)),
+    );
+    expect(food.forms["koor koorega"]).toEqual(["koor", "koore", "koort"]);
   });
 
   it("marks the word carrying a pattern even where its ending is common later on", () => {

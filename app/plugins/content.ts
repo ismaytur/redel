@@ -117,13 +117,16 @@ export function contentModules(contentDir: string): Plugin {
           return words ? [[s.id, words]] : [];
         }),
       );
-      // Only the forms of this unit's bases, so a chunk carries no other unit's words.
+      // Only the forms of this unit's words (a word's own, `koor koorega`, and its base's), so
+      // a chunk carries no other unit's.
       const forms = Object.fromEntries(
         sentences.flatMap((s) =>
-          s.words.flatMap((w) => {
-            const found = curriculum.forms.get(w.base);
-            return found ? [[w.base, found]] : [];
-          }),
+          s.words.flatMap((w) =>
+            [w.base, `${w.base} ${w.text.toLowerCase()}`].flatMap((key) => {
+              const found = curriculum.forms.get(key);
+              return found ? [[key, found]] : [];
+            }),
+          ),
         ),
       );
       return `export default ${JSON.stringify({ ladders: unit.ladders, marks, forms })};`;

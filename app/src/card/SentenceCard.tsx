@@ -343,7 +343,7 @@ function Card(props: SentenceCardProps) {
           {word ? (
             <WordParts
               word={word}
-              forms={props.forms?.get(word.base)}
+              forms={keyFormsOf(props.forms, word)}
               tags={sentence.patterns}
               patterns={props.patterns}
               patternHref={props.patternHref}
@@ -446,6 +446,14 @@ function Card(props: SentenceCardProps) {
 
 const patternLink = (id: string) => `#/patterns/${id}`;
 
+/** A word's key forms: its own, for a base with two senses (`koor koorega`), else its base's. */
+export function keyFormsOf(
+  forms: ReadonlyMap<string, KeyForms> | undefined,
+  word: Word,
+): KeyForms | undefined {
+  return forms?.get(`${word.base} ${word.text.toLowerCase()}`) ?? forms?.get(word.base);
+}
+
 export interface WordPartsProps {
   word: Word;
   /** Its base's key forms, when it has them. */
@@ -481,7 +489,13 @@ export function WordParts({ word, forms, tags = [], patterns, patternHref }: Wor
       )}
       <ul>
         {word.parts.map((part, index) => {
-          const pattern = partPattern(part.label, tags);
+          const found = partPattern(part.label, tags);
+          // In a fixed phrase the grammar may not be taught yet: link only a pattern the
+          // sentence uses.
+          const pattern =
+            word.phrase !== undefined && found !== undefined && !tags.includes(found)
+              ? undefined
+              : found;
           const title = pattern === undefined ? undefined : patterns?.get(pattern)?.title;
           return (
             <li key={index}>

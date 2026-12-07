@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "preact/hooks";
 import { contentAudioUrl, type AudioPlayer, type AudioUrl } from "../card/audio";
-import { defaultPlayer, WordParts } from "../card/SentenceCard";
+import { defaultPlayer, keyFormsOf, WordParts } from "../card/SentenceCard";
 import { errorName } from "../card/speak";
 import { splitSentence, wordsWithPunctuation } from "../card/words";
 import type { Curriculum } from "../content/load";
@@ -262,7 +262,7 @@ function StoryText(props: StoryScreenProps & { sentences: readonly Sentence[] })
             {openWord && group.includes(open.sentence) && (
               <WordParts
                 word={openWord}
-                forms={props.curriculum.forms.get(openWord.base)}
+                forms={keyFormsOf(props.curriculum.forms, openWord)}
                 tags={sentences[open.sentence]?.patterns}
                 patterns={props.curriculum.patterns}
               />
