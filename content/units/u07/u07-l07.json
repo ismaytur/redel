@@ -1,0 +1,1960 @@
+{
+  "id": "u07-l07",
+  "sentences": [
+    {
+      "id": "u07-l07-s01",
+      "et": "Ma olen haige ja jään täna koju.",
+      "en": "I'm ill and I'm staying at home today.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "jään",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "stay"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "short-illative"]
+    },
+    {
+      "id": "u07-l07-s02",
+      "et": "Ma jäin eile haigeks ja olen kodus.",
+      "en": "I fell ill yesterday and I'm at home.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "jäin",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jä",
+              "meaning": "stay, remain"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "haigeks",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "case-where", "past", "ks-become"],
+      "notes": [
+        {
+          "pattern": "ks-become",
+          "text": "haige-ks = ill (become): jääma, saama or minema + -ks means become (jäin haigeks = I fell ill, sain terveks = I got well); saama + -st: temast sai arst = he became a doctor."
+        }
+      ]
+    },
+    {
+      "id": "u07-l07-s03",
+      "et": "Mari jäi eile haigeks, tal on gripp.",
+      "en": "Mari fell ill yesterday, she has the flu.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "jäi",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jä",
+              "meaning": "stay, remain"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "haigeks",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "gripp",
+          "base": "gripp",
+          "parts": [
+            {
+              "text": "gripp",
+              "meaning": "flu"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "past", "ks-become"]
+    },
+    {
+      "id": "u07-l07-s04",
+      "et": "Mari sai juba eile terveks.",
+      "en": "Mari got well already yesterday.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "sai",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "terveks",
+          "base": "terve",
+          "parts": [
+            {
+              "text": "terve",
+              "meaning": "well, healthy"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["past", "ks-become"]
+    },
+    {
+      "id": "u07-l07-s05",
+      "et": "Ma sain eile terveks ja lähen tööle.",
+      "en": "I got well yesterday and I'm going to work.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "sain",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "terveks",
+          "base": "terve",
+          "parts": [
+            {
+              "text": "terve",
+              "meaning": "well, healthy"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "tööle",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-motion", "past", "ks-become"]
+    },
+    {
+      "id": "u07-l07-s06",
+      "et": "Saa terveks, Mari, ma helistan homme!",
+      "en": "Get well, Mari, I'll call tomorrow!",
+      "words": [
+        {
+          "text": "Saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "Saa",
+              "meaning": "get, become (!)",
+              "label": ["2sg", "imp"]
+            }
+          ],
+          "phrase": "saa terveks"
+        },
+        {
+          "text": "terveks",
+          "base": "terve",
+          "parts": [
+            {
+              "text": "terve",
+              "meaning": "well, healthy"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ],
+          "phrase": "saa terveks"
+        },
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "helistan",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "helista",
+              "meaning": "call, phone"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present"]
+    },
+    {
+      "id": "u07-l07-s07",
+      "et": "Minu õest sai hea arst.",
+      "en": "My sister became a good doctor.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õest",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õe",
+              "meaning": "sister"
+            },
+            {
+              "text": "st",
+              "meaning": "from, out of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "sai",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "arst",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "arst",
+              "meaning": "doctor"
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "case-motion", "past", "ks-become"]
+    },
+    {
+      "id": "u07-l07-s08",
+      "et": "Sinu supp läks juba külmaks.",
+      "en": "Your soup has already gone cold.",
+      "words": [
+        {
+          "text": "Sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "Sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "supp",
+          "base": "supp",
+          "parts": [
+            {
+              "text": "supp",
+              "meaning": "soup"
+            }
+          ]
+        },
+        {
+          "text": "läks",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läks",
+              "meaning": "went",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of minema"
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "külmaks",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külma",
+              "meaning": "cold"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "past", "ks-become"]
+    },
+    {
+      "id": "u07-l07-s09",
+      "et": "Ma pean täna varem töölt lahkuma.",
+      "en": "I have to leave work early today.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "pean",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "varem",
+          "base": "varem",
+          "parts": [
+            {
+              "text": "varem",
+              "meaning": "earlier"
+            }
+          ]
+        },
+        {
+          "text": "töölt",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "lahkuma",
+          "base": "lahkuma",
+          "parts": [
+            {
+              "text": "lahku",
+              "meaning": "leave"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "ma-inf"]
+    },
+    {
+      "id": "u07-l07-s10",
+      "et": "Mu laps jäi koolis haigeks.",
+      "en": "My child fell ill at school.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "jäi",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jä",
+              "meaning": "stay, remain"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "haigeks",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "case-where", "past", "ks-become"]
+    },
+    {
+      "id": "u07-l07-s11",
+      "et": "Ma lähen töölt ära kell kaksteist.",
+      "en": "I'm leaving work at twelve.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lähen",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "töölt",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "lt",
+              "meaning": "from",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "away"
+            }
+          ]
+        },
+        {
+          "text": "kell",
+          "base": "kell",
+          "parts": [
+            {
+              "text": "kell",
+              "meaning": "clock, o'clock"
+            }
+          ]
+        },
+        {
+          "text": "kaksteist",
+          "base": "kaksteist",
+          "parts": [
+            {
+              "text": "kaksteist",
+              "meaning": "twelve"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "numbers", "clock", "particle-verbs"]
+    },
+    {
+      "id": "u07-l07-s12",
+      "et": "Mind asendab täna kolleeg Anna.",
+      "en": "My colleague Anna is standing in for me today.",
+      "words": [
+        {
+          "text": "Mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "asendab",
+          "base": "asendama",
+          "parts": [
+            {
+              "text": "asenda",
+              "meaning": "stand in for"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "kolleeg",
+          "base": "kolleeg",
+          "parts": [
+            {
+              "text": "kolleeg",
+              "meaning": "colleague"
+            }
+          ]
+        },
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u07-l07-s13",
+      "et": "Kes sind homme tööl asendab?",
+      "en": "Who is standing in for you at work tomorrow?",
+      "words": [
+        {
+          "text": "Kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "Kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "sind",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "tööl",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "asendab",
+          "base": "asendama",
+          "parts": [
+            {
+              "text": "asenda",
+              "meaning": "stand in for"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["questions", "present", "case-where", "part-object", "pron-cases"]
+    },
+    {
+      "id": "u07-l07-s14",
+      "et": "Anna asendab mind kaks päeva.",
+      "en": "Anna is standing in for me for two days.",
+      "words": [
+        {
+          "text": "Anna",
+          "base": "Anna",
+          "name": true,
+          "parts": [
+            {
+              "text": "Anna",
+              "meaning": "Anna"
+            }
+          ]
+        },
+        {
+          "text": "asendab",
+          "base": "asendama",
+          "parts": [
+            {
+              "text": "asenda",
+              "meaning": "stand in for"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "päeva",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "numbers", "part-number", "pron-cases"]
+    },
+    {
+      "id": "u07-l07-s15",
+      "et": "Kui on küsimusi, helistage mulle.",
+      "en": "If there are questions, call me.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "küsimusi",
+          "base": "küsimus",
+          "parts": [
+            {
+              "text": "küsimus",
+              "meaning": "question"
+            },
+            {
+              "text": "i",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "helistage",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "helista",
+              "meaning": "call"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "pron-cases",
+        "imperative"
+      ]
+    },
+    {
+      "id": "u07-l07-s16",
+      "et": "Kui ma olen haige, siis ma jään koju.",
+      "en": "When I'm ill, I stay at home.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "jään",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "stay"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "short-illative"]
+    },
+    {
+      "id": "u07-l07-s17",
+      "et": "Kui laps on haige, siis ema jääb temaga koju.",
+      "en": "When the child is ill, the mother stays at home with him.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "ema",
+              "meaning": "mother"
+            }
+          ]
+        },
+        {
+          "text": "jääb",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "stay"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "temaga",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "tema",
+              "meaning": "him, her"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "short-illative", "ga", "pron-cases"]
+    },
+    {
+      "id": "u07-l07-s18",
+      "et": "Eile õhtul juhtus meie tänaval õnnetus.",
+      "en": "Yesterday evening there was an accident on our street.",
+      "words": [
+        {
+          "text": "Eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "Eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "juhtus",
+          "base": "juhtuma",
+          "parts": [
+            {
+              "text": "juhtu",
+              "meaning": "happen"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "tänaval",
+          "base": "tänav",
+          "parts": [
+            {
+              "text": "tänava",
+              "meaning": "street"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "õnnetus",
+          "base": "õnnetus",
+          "parts": [
+            {
+              "text": "õnnetus",
+              "meaning": "accident"
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "case-where", "time-l", "past"]
+    },
+    {
+      "id": "u07-l07-s19",
+      "et": "Vanaema kukkus eile kodus trepil.",
+      "en": "Grandmother fell on the stairs at home yesterday.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "kukkus",
+          "base": "kukkuma",
+          "parts": [
+            {
+              "text": "kukku",
+              "meaning": "fall"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "trepil",
+          "base": "trepp",
+          "parts": [
+            {
+              "text": "trepi",
+              "meaning": "stairs"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "case-where", "past"]
+    },
+    {
+      "id": "u07-l07-s20",
+      "et": "Ta murdis jala ja on nüüd haiglas.",
+      "en": "She broke her leg and is in hospital now.",
+      "words": [
+        {
+          "text": "Ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "murdis",
+          "base": "murdma",
+          "parts": [
+            {
+              "text": "murd",
+              "meaning": "break"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "jala",
+          "base": "jalg",
+          "parts": [
+            {
+              "text": "jala",
+              "meaning": "leg (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "nüüd",
+          "base": "nüüd",
+          "parts": [
+            {
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "haiglas",
+          "base": "haigla",
+          "parts": [
+            {
+              "text": "haigla",
+              "meaning": "hospital"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "case-where", "past", "total-object"]
+    },
+    {
+      "id": "u07-l07-s21",
+      "et": "Mu naaber helistas kohe kiirabile.",
+      "en": "My neighbour called the ambulance at once.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "naaber",
+          "base": "naaber",
+          "parts": [
+            {
+              "text": "naaber",
+              "meaning": "neighbour"
+            }
+          ]
+        },
+        {
+          "text": "helistas",
+          "base": "helistama",
+          "parts": [
+            {
+              "text": "helista",
+              "meaning": "call"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        },
+        {
+          "text": "kiirabile",
+          "base": "kiirabi",
+          "parts": [
+            {
+              "text": "kiir",
+              "meaning": "quick"
+            },
+            {
+              "text": "abi",
+              "meaning": "help"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "case-motion", "past"]
+    },
+    {
+      "id": "u07-l07-s22",
+      "et": "Kiirabi viis vanaema kiiresti haiglasse.",
+      "en": "The ambulance quickly took grandmother to hospital.",
+      "words": [
+        {
+          "text": "Kiirabi",
+          "base": "kiirabi",
+          "parts": [
+            {
+              "text": "Kiir",
+              "meaning": "quick"
+            },
+            {
+              "text": "abi",
+              "meaning": "help"
+            }
+          ],
+          "note": "kiirabi = ambulance"
+        },
+        {
+          "text": "viis",
+          "base": "viima",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "took (somewhere)",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of viima"
+            }
+          ]
+        },
+        {
+          "text": "vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        },
+        {
+          "text": "haiglasse",
+          "base": "haigla",
+          "parts": [
+            {
+              "text": "haigla",
+              "meaning": "hospital"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "case-motion", "adverbs", "past"]
+    },
+    {
+      "id": "u07-l07-s23",
+      "et": "Lapsel on põlves haav, pane plaaster peale!",
+      "en": "The child has a cut on his knee, put a plaster on!",
+      "words": [
+        {
+          "text": "Lapsel",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "põlves",
+          "base": "põlv",
+          "parts": [
+            {
+              "text": "põlve",
+              "meaning": "knee"
+            },
+            {
+              "text": "s",
+              "meaning": "in, on",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "haav",
+          "base": "haav",
+          "parts": [
+            {
+              "text": "haav",
+              "meaning": "wound, cut"
+            }
+          ]
+        },
+        {
+          "text": "pane",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "plaaster",
+          "base": "plaaster",
+          "parts": [
+            {
+              "text": "plaaster",
+              "meaning": "plaster (whole object)"
+            }
+          ]
+        },
+        {
+          "text": "peale",
+          "base": "peale",
+          "parts": [
+            {
+              "text": "peale",
+              "meaning": "onto"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "total-object", "imperative"]
+    },
+    {
+      "id": "u07-l07-s24",
+      "et": "Väike haav paraneb tavaliselt kiiresti.",
+      "en": "A small cut usually heals quickly.",
+      "words": [
+        {
+          "text": "Väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "Väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "haav",
+          "base": "haav",
+          "parts": [
+            {
+              "text": "haav",
+              "meaning": "wound, cut"
+            }
+          ]
+        },
+        {
+          "text": "paraneb",
+          "base": "paranema",
+          "parts": [
+            {
+              "text": "parane",
+              "meaning": "heal, get better"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "tavaliselt",
+          "base": "tavaliselt",
+          "parts": [
+            {
+              "text": "tavaliselt",
+              "meaning": "usually"
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "adverbs"]
+    }
+  ]
+}
