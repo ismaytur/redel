@@ -224,7 +224,7 @@
             },
             {
               "text": "t",
-              "meaning": "(after enne)",
+              "meaning": "(after pärast)",
               "label": ["part"]
             }
           ]
@@ -1687,8 +1687,8 @@
     },
     {
       "id": "u12-l10-s17",
-      "et": "Naaber võitis lotoga ja Mari on natuke kade.",
-      "en": "The neighbour won the lottery and Mari is a bit envious.",
+      "et": "Naaber võitis lotoga raha ja Mari on natuke kade.",
+      "en": "The neighbour won money in the lottery and Mari is a bit envious.",
       "words": [
         {
           "text": "Naaber",
@@ -1727,6 +1727,17 @@
               "text": "ga",
               "meaning": "in (with)",
               "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money",
+              "label": ["part"]
             }
           ]
         },
@@ -1784,7 +1795,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "ga", "past"],
+      "patterns": ["olema", "conj-basic", "part-object", "ga", "past"],
       "audio": "8d91fc4727c41a82.mp3"
     },
     {

@@ -1515,8 +1515,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -1575,7 +1575,7 @@
             },
             {
               "text": "s",
-              "meaning": "(past)",
+              "meaning": "he, she, it (past)",
               "label": ["past", "3sg"]
             }
           ]
@@ -2169,7 +2169,7 @@
           "parts": [
             {
               "text": "tagasi",
-              "meaning": "back"
+              "meaning": "ago"
             }
           ]
         }
@@ -2181,7 +2181,6 @@
         "numbers",
         "part-number",
         "plural",
-        "particle-verbs",
         "past"
       ],
       "audio": "b329d6a306d63d0c.mp3"
@@ -2366,8 +2365,7 @@
             {
               "text": "suure",
               "meaning": "big",
-              "label": ["gen"],
-              "note": "before -ga the adjective takes this form"
+              "label": ["gen"]
             }
           ]
         },

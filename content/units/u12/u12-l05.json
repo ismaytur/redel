@@ -510,7 +510,7 @@
     {
       "id": "u12-l05-s06",
       "et": "Õhtul muusikat kuulates rahunen ma kiiresti.",
-      "en": "Listening to music, I calm down quickly.",
+      "en": "Listening to music in the evening, I calm down quickly.",
       "words": [
         {
           "text": "Õhtul",
@@ -712,8 +712,8 @@
     },
     {
       "id": "u12-l05-s08",
-      "et": "Vanu pilte vaadates tuleb mulle meelde mu noorus.",
-      "en": "Looking at old pictures, I remember my youth.",
+      "et": "Vanu pilte vaadates mõtlen ma oma noorusele.",
+      "en": "Looking at old pictures, I think about my youth.",
       "words": [
         {
           "text": "Vanu",
@@ -761,82 +761,64 @@
           ]
         },
         {
-          "text": "tuleb",
-          "base": "tulema",
+          "text": "mõtlen",
+          "base": "mõtlema",
           "parts": [
             {
-              "text": "tule",
-              "meaning": "come"
+              "text": "mõtle",
+              "meaning": "think"
             },
             {
-              "text": "b",
-              "meaning": "he, she, it",
-              "label": ["3sg"]
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
             }
           ]
         },
         {
-          "text": "mulle",
+          "text": "ma",
           "base": "mina",
           "parts": [
             {
-              "text": "mu",
-              "meaning": "I, me"
-            },
-            {
-              "text": "lle",
-              "meaning": "to",
-              "label": ["all"]
+              "text": "ma",
+              "meaning": "I"
             }
           ]
         },
         {
-          "text": "meelde",
-          "base": "meel",
+          "text": "oma",
+          "base": "oma",
           "parts": [
             {
-              "text": "meel",
-              "meaning": "mind"
-            },
-            {
-              "text": "de",
-              "meaning": "into",
-              "label": ["ill"]
-            }
-          ],
-          "note": "meelde jätma = remember (keep in mind)"
-        },
-        {
-          "text": "mu",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "mu",
-              "meaning": "my",
-              "label": ["gen"]
+              "text": "oma",
+              "meaning": "own"
             }
           ]
         },
         {
-          "text": "noorus",
+          "text": "noorusele",
           "base": "noorus",
           "parts": [
             {
-              "text": "noorus",
+              "text": "nooruse",
               "meaning": "youth"
+            },
+            {
+              "text": "le",
+              "meaning": "about",
+              "label": ["all"]
             }
           ]
         }
       ],
       "patterns": [
-        "genitive-pron",
+        "pronouns",
         "present",
         "case-motion",
         "part-object",
-        "short-illative",
         "plural",
+        "oma",
         "part-plural",
-        "pron-cases",
         "des"
       ],
       "audio": "a6cd1db398c3df6e.mp3"
@@ -961,11 +943,11 @@
           "parts": [
             {
               "text": "randa",
-              "meaning": "to the beach",
-              "label": ["ill"],
-              "note": "short form of into"
+              "meaning": "beach",
+              "label": ["part"]
             }
-          ]
+          ],
+          "note": "mööda + partitive = along"
         },
         {
           "text": "jalutades",
@@ -1042,7 +1024,7 @@
         "pronouns",
         "present",
         "case-motion",
-        "short-illative",
+        "part-object",
         "oma",
         "plural-cases",
         "des"
@@ -1051,8 +1033,8 @@
     },
     {
       "id": "u12-l05-s11",
-      "et": "Vanade sõpradega rääkides tulevad meelde ilusad mälestused.",
-      "en": "Talking with old friends, beautiful memories come back.",
+      "et": "Vanade sõpradega kohtudes räägime me oma ilusatest mälestustest.",
+      "en": "Meeting old friends, we talk about our beautiful memories.",
       "words": [
         {
           "text": "Vanade",
@@ -1090,12 +1072,12 @@
           ]
         },
         {
-          "text": "rääkides",
-          "base": "rääkima",
+          "text": "kohtudes",
+          "base": "kohtuma",
           "parts": [
             {
-              "text": "rääki",
-              "meaning": "talk"
+              "text": "kohtu",
+              "meaning": "meet"
             },
             {
               "text": "des",
@@ -1105,38 +1087,43 @@
           ]
         },
         {
-          "text": "tulevad",
-          "base": "tulema",
+          "text": "räägime",
+          "base": "rääkima",
           "parts": [
             {
-              "text": "tule",
-              "meaning": "come"
+              "text": "räägi",
+              "meaning": "talk"
             },
             {
-              "text": "vad",
-              "meaning": "they",
-              "label": ["3pl"]
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
             }
           ]
         },
         {
-          "text": "meelde",
-          "base": "meel",
+          "text": "me",
+          "base": "mina",
           "parts": [
             {
-              "text": "meel",
-              "meaning": "mind"
-            },
-            {
-              "text": "de",
-              "meaning": "into",
-              "label": ["ill"]
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
             }
-          ],
-          "note": "meelde jätma = remember (keep in mind)"
+          ]
         },
         {
-          "text": "ilusad",
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "ilusatest",
           "base": "ilus",
           "parts": [
             {
@@ -1144,29 +1131,48 @@
               "meaning": "beautiful"
             },
             {
-              "text": "d",
+              "text": "te",
               "meaning": "(plural)",
               "label": ["pl"]
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
             }
           ]
         },
         {
-          "text": "mälestused",
+          "text": "mälestustest",
           "base": "mälestus",
           "parts": [
             {
-              "text": "mälestuse",
+              "text": "mälestus",
               "meaning": "memory"
             },
             {
-              "text": "d",
+              "text": "te",
               "meaning": "(plural)",
               "label": ["pl"]
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
             }
           ]
         }
       ],
-      "patterns": ["present", "short-illative", "plural", "ga", "plural-cases", "des"],
+      "patterns": [
+        "pronouns",
+        "present",
+        "case-motion",
+        "oma",
+        "ga",
+        "st-about",
+        "plural-cases",
+        "des"
+      ],
       "audio": "2221b4adc1f69926.mp3"
     },
     {
@@ -1275,7 +1281,7 @@
               "label": ["kom"]
             }
           ],
-          "note": "kohanema + -ga = adapt to"
+          "note": "harjuma + -ga = get used to"
         }
       ],
       "patterns": ["present", "case-where", "ga", "tuleb", "des"],
@@ -1988,7 +1994,8 @@
           "parts": [
             {
               "text": "ta",
-              "meaning": "he, she"
+              "meaning": "him, her (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -2030,7 +2037,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "part-object", "past", "indefinite", "mata"],
+      "patterns": ["genitive-pron", "part-object", "past", "total-object", "indefinite", "mata"],
       "audio": "315fc8ef8368d5cc.mp3"
     },
     {
@@ -2492,7 +2499,7 @@
           "note": "leinas olema = to be in mourning"
         }
       ],
-      "patterns": ["olema", "case-where", "case-motion", "indefinite", "pluperfect", "des"],
+      "patterns": ["olema", "case-where", "case-motion", "past", "neg-past", "indefinite", "des"],
       "audio": "381f3ddabf323d49.mp3"
     }
   ]

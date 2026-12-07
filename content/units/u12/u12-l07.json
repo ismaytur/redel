@@ -3,8 +3,8 @@
   "sentences": [
     {
       "id": "u12-l07-s01",
-      "et": "Tere, Jüri! Kuidas sa elad? Mina elan hästi.",
-      "en": "Hi, Jüri! How are you? I'm fine.",
+      "et": "Tere, Jüri! Kuidas sa elad? Ma igatsen sind väga.",
+      "en": "Hi, Jüri! How are you? I miss you a lot.",
       "words": [
         {
           "text": "Tere",
@@ -63,22 +63,22 @@
           ]
         },
         {
-          "text": "Mina",
+          "text": "Ma",
           "base": "mina",
           "parts": [
             {
-              "text": "Mina",
+              "text": "Ma",
               "meaning": "I"
             }
           ]
         },
         {
-          "text": "elan",
-          "base": "elama",
+          "text": "igatsen",
+          "base": "igatsema",
           "parts": [
             {
-              "text": "ela",
-              "meaning": "live"
+              "text": "igatse",
+              "meaning": "miss, long for"
             },
             {
               "text": "n",
@@ -88,17 +88,29 @@
           ]
         },
         {
-          "text": "hästi",
-          "base": "hästi",
+          "text": "sind",
+          "base": "sina",
           "parts": [
             {
-              "text": "hästi",
-              "meaning": "well"
+              "text": "sind",
+              "meaning": "you",
+              "label": ["part"],
+              "note": "partitive of sina"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "letter"],
+      "patterns": ["pronouns", "present", "part-object", "pron-cases", "letter"],
       "notes": [
         {
           "pattern": "letter",
@@ -785,8 +797,8 @@
     },
     {
       "id": "u12-l07-s09",
-      "et": "Mari saadab sulle ka tervitusi, ta igatseb sind.",
-      "en": "Mari sends you greetings too, she misses you.",
+      "et": "Mari saadab sulle ka palju tervitusi.",
+      "en": "Mari sends you lots of greetings too.",
       "words": [
         {
           "text": "Mari",
@@ -840,6 +852,16 @@
           ]
         },
         {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
           "text": "tervitusi",
           "base": "tervitus",
           "parts": [
@@ -853,47 +875,9 @@
               "label": ["part", "pl"]
             }
           ]
-        },
-        {
-          "text": "ta",
-          "base": "tema",
-          "parts": [
-            {
-              "text": "ta",
-              "meaning": "he, she"
-            }
-          ]
-        },
-        {
-          "text": "igatseb",
-          "base": "igatsema",
-          "parts": [
-            {
-              "text": "igatse",
-              "meaning": "miss"
-            },
-            {
-              "text": "b",
-              "meaning": "she",
-              "label": ["3sg"]
-            }
-          ]
-        },
-        {
-          "text": "sind",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "sind",
-              "meaning": "you",
-              "label": ["part"],
-              "note": "partitive of sina"
-            }
-          ]
         }
       ],
       "patterns": [
-        "pronouns",
         "conj-basic",
         "present",
         "case-motion",
@@ -1378,7 +1362,7 @@
           "parts": [
             {
               "text": "Kallis",
-              "meaning": "expensive"
+              "meaning": "dear"
             }
           ]
         },

@@ -271,7 +271,6 @@
         "case-motion",
         "part-object",
         "numbers",
-        "part-number",
         "person-words",
         "pron-cases",
         "past",
@@ -523,7 +522,7 @@
             },
             {
               "text": "s",
-              "meaning": "(past)",
+              "meaning": "he, she, it (past)",
               "label": ["past", "3sg"]
             }
           ]
@@ -1810,7 +1809,7 @@
             },
             {
               "text": "d",
-              "meaning": "(plural, whole object)",
+              "meaning": "(plural)",
               "label": ["pl"]
             }
           ]
@@ -1869,7 +1868,7 @@
             },
             {
               "text": "d",
-              "meaning": "(plural, whole object)",
+              "meaning": "(plural)",
               "label": ["pl"]
             }
           ]
@@ -2406,7 +2405,8 @@
           "parts": [
             {
               "text": "ta",
-              "meaning": "he, she"
+              "meaning": "him, her (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -2466,7 +2466,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "sest", "past"],
+      "patterns": ["pronouns", "genitive-pron", "sest", "past", "total-object"],
       "audio": "89f1543a6c316775.mp3"
     },
     {

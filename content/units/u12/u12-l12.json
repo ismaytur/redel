@@ -12,8 +12,7 @@
           "parts": [
             {
               "text": "Aasta",
-              "meaning": "year's, of the year",
-              "label": ["gen"]
+              "meaning": "year"
             }
           ]
         },
@@ -23,7 +22,7 @@
           "parts": [
             {
               "text": "tagasi",
-              "meaning": "back"
+              "meaning": "ago"
             }
           ]
         },
@@ -59,8 +58,7 @@
             {
               "text": "suure",
               "meaning": "big",
-              "label": ["gen"],
-              "note": "before -ga the adjective takes this form"
+              "label": ["gen"]
             }
           ]
         },
@@ -135,7 +133,6 @@
         "conj-basic",
         "case-motion",
         "short-illative",
-        "particle-verbs",
         "past",
         "total-object"
       ],
@@ -1004,7 +1001,7 @@
             },
             {
               "text": "d",
-              "meaning": "(plural, whole object)",
+              "meaning": "(plural)",
               "label": ["pl"]
             }
           ]
@@ -1144,8 +1141,9 @@
           "parts": [
             {
               "text": "ühte",
-              "meaning": "one",
-              "label": ["part"]
+              "meaning": "into one, a",
+              "label": ["ill"],
+              "note": "short form of into"
             }
           ]
         },
@@ -1225,8 +1223,8 @@
         "olema",
         "case-where",
         "case-motion",
-        "part-object",
         "numbers",
+        "short-illative",
         "past"
       ],
       "audio": "968eb35b09a2d390.mp3"
@@ -1518,8 +1516,8 @@
             },
             {
               "text": "id",
-              "meaning": "you (past)",
-              "label": ["past", "2sg"]
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
             }
           ]
         },
@@ -2047,7 +2045,7 @@
             },
             {
               "text": "t",
-              "meaning": "(the time: partitive)",
+              "meaning": "(object)",
               "label": ["part"]
             }
           ]
@@ -2062,7 +2060,7 @@
             },
             {
               "text": "t",
-              "meaning": "(after a number)",
+              "meaning": "(object)",
               "label": ["part"]
             }
           ]
@@ -2636,8 +2634,7 @@
           "parts": [
             {
               "text": "maja",
-              "meaning": "house",
-              "label": ["gen"]
+              "meaning": "house"
             }
           ]
         },
@@ -2743,7 +2740,7 @@
             },
             {
               "text": "t",
-              "meaning": "(after a number)",
+              "meaning": "(object, after ei)",
               "label": ["part"]
             }
           ]

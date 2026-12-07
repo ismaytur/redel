@@ -433,8 +433,8 @@
     },
     {
       "id": "u12-l03-s05",
-      "et": "Me oleksime veel jäänud, aga pidime koju minema.",
-      "en": "We would have stayed longer, but we had to go home.",
+      "et": "Me oleksime matusele tulnud, aga meil ei olnud aega.",
+      "en": "We would have come to the funeral, but we had no time.",
       "words": [
         {
           "text": "Me",
@@ -463,22 +463,27 @@
           ]
         },
         {
-          "text": "veel",
-          "base": "veel",
+          "text": "matusele",
+          "base": "matus",
           "parts": [
             {
-              "text": "veel",
-              "meaning": "yet, still"
+              "text": "matuse",
+              "meaning": "funeral"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
             }
           ]
         },
         {
-          "text": "jäänud",
-          "base": "jääma",
+          "text": "tulnud",
+          "base": "tulema",
           "parts": [
             {
-              "text": "jää",
-              "meaning": "stay"
+              "text": "tul",
+              "meaning": "come"
             },
             {
               "text": "nud",
@@ -498,44 +503,53 @@
           ]
         },
         {
-          "text": "pidime",
-          "base": "pidama",
+          "text": "meil",
+          "base": "mina",
           "parts": [
             {
-              "text": "pid",
-              "meaning": "have to"
+              "text": "mei",
+              "meaning": "we, us"
             },
             {
-              "text": "ime",
-              "meaning": "we (past)",
-              "label": ["past", "1pl"]
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
             }
           ]
         },
         {
-          "text": "koju",
-          "base": "kodu",
+          "text": "ei",
+          "base": "ei",
           "parts": [
             {
-              "text": "koju",
-              "meaning": "to home",
-              "label": ["ill"],
-              "note": "irregular: kodu, koju"
+              "text": "ei",
+              "meaning": "not"
             }
           ]
         },
         {
-          "text": "minema",
-          "base": "minema",
+          "text": "olnud",
+          "base": "olema",
           "parts": [
             {
-              "text": "mine",
-              "meaning": "go"
+              "text": "ol",
+              "meaning": "be"
             },
             {
-              "text": "ma",
-              "meaning": "to",
-              "label": ["ma"]
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
             }
           ]
         }
@@ -544,9 +558,9 @@
         "pronouns",
         "olema",
         "conj-basic",
-        "short-illative",
-        "ma-inf",
-        "past",
+        "case-motion",
+        "mul-on",
+        "part-neg",
         "cond-past"
       ],
       "audio": "d53c0ff224c03882.mp3"
@@ -632,7 +646,7 @@
           "parts": [
             {
               "text": "ära",
-              "meaning": "up, away (all of it)"
+              "meaning": "away"
             }
           ]
         },
@@ -781,7 +795,6 @@
         "case-where",
         "case-motion",
         "mine-noun",
-        "pluperfect",
         "cond-past"
       ],
       "audio": "e3189494a64c6f31.mp3"
@@ -1140,7 +1153,8 @@
           "parts": [
             {
               "text": "Ära",
-              "meaning": "up, away (all of it)"
+              "meaning": "don't",
+              "label": ["neg", "imp", "2sg"]
             }
           ]
         },
@@ -1200,7 +1214,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "part-object", "particle-verbs", "imperative", "indefinite"],
+      "patterns": ["olema", "neg-verb", "part-neg", "imperative", "indefinite"],
       "audio": "75002a2e36a2b1e9.mp3"
     },
     {
@@ -1540,9 +1554,10 @@
           "parts": [
             {
               "text": "ära",
-              "meaning": "up, away (all of it)"
+              "meaning": "off"
             }
-          ]
+          ],
+          "note": "ära jääma = be cancelled"
         }
       ],
       "patterns": ["pronouns", "olema", "particle-verbs", "sest", "past"],
@@ -1908,9 +1923,10 @@
           "parts": [
             {
               "text": "läbi",
-              "meaning": "done, cooked through"
+              "meaning": "through"
             }
-          ]
+          ],
+          "note": "läbi kukkuma = fail (an exam)"
         },
         {
           "text": "kukkunud",
@@ -2145,18 +2161,18 @@
           "parts": [
             {
               "text": "läbi",
-              "meaning": "done, cooked through"
+              "meaning": "over, finished"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic", "pluperfect", "cond-past"],
+      "patterns": ["pronouns", "olema", "conj-basic", "cond-past"],
       "audio": "a6606e10bef16c78.mp3"
     },
     {
       "id": "u12-l03-s22",
       "et": "Õnneks ei juhtunud meiega midagi hullu.",
-      "en": "Luckily nothing bad happened.",
+      "en": "Luckily nothing bad happened to us.",
       "words": [
         {
           "text": "Õnneks",
@@ -2473,7 +2489,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "genitive-pron", "part-neg", "conj-et", "pluperfect"],
+      "patterns": ["pronouns", "olema", "genitive-pron", "part-neg", "past", "neg-past", "conj-et"],
       "audio": "57cc13aa718f395b.mp3"
     }
   ]

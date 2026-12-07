@@ -42,7 +42,7 @@
           "parts": [
             {
               "text": "tunne",
-              "meaning": "know (a person)"
+              "meaning": "feel"
             },
             {
               "text": "vad",
@@ -1057,14 +1057,14 @@
         },
         {
           "text": "poole",
-          "base": "poole",
+          "base": "pool",
           "parts": [
             {
               "text": "poole",
-              "meaning": "towards"
+              "meaning": "half",
+              "label": ["gen"]
             }
-          ],
-          "note": "genitive + poole = towards"
+          ]
         },
         {
           "text": "aasta",
@@ -1072,7 +1072,7 @@
           "parts": [
             {
               "text": "aasta",
-              "meaning": "year's, of the year",
+              "meaning": "year",
               "label": ["gen"]
             }
           ]
@@ -1697,10 +1697,10 @@
             {
               "text": "ülikooli",
               "meaning": "university",
-              "label": ["ill"],
-              "note": "short form of into"
+              "label": ["part"]
             }
-          ]
+          ],
+          "note": "pärast + partitive = after"
         },
         {
           "text": "tegi",
@@ -1731,10 +1731,11 @@
           "parts": [
             {
               "text": "aasta",
-              "meaning": "year's, of the year",
+              "meaning": "year",
               "label": ["gen"]
             }
-          ]
+          ],
+          "note": "aasta aega = for a year"
         },
         {
           "text": "aega",
@@ -1759,7 +1760,7 @@
           ]
         }
       ],
-      "patterns": ["part-object", "short-illative", "enne-parast", "past", "total-object"],
+      "patterns": ["part-object", "enne-parast", "past", "total-object"],
       "audio": "c3042407aea2bdd6.mp3"
     },
     {
@@ -1928,8 +1929,8 @@
           "parts": [
             {
               "text": "suve",
-              "meaning": "summer",
-              "label": ["part"]
+              "meaning": "summer's",
+              "label": ["gen"]
             }
           ]
         },
@@ -1945,7 +1946,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "total-object"],
+      "patterns": ["pronouns", "present", "total-object"],
       "audio": "e467b2031dcd367b.mp3"
     },
     {
@@ -2464,7 +2465,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-motion", "neg-verb", "meeldima"],
+      "patterns": ["olema", "case-motion", "neg-verb", "meeldima", "relative"],
       "audio": "bc35ca93760697c6.mp3"
     }
   ]
