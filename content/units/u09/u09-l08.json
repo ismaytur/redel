@@ -1,0 +1,2222 @@
+{
+  "id": "u09-l08",
+  "sentences": [
+    {
+      "id": "u09-l08-s01",
+      "et": "Pärast vihma oli taevas ilus vikerkaar.",
+      "en": "After the rain there was a beautiful rainbow in the sky.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "taevas",
+          "base": "taevas",
+          "parts": [
+            {
+              "text": "taevas",
+              "meaning": "sky"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "vikerkaar",
+          "base": "vikerkaar",
+          "parts": [
+            {
+              "text": "vikerkaar",
+              "meaning": "rainbow"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "enne-parast", "past"]
+    },
+    {
+      "id": "u09-l08-s02",
+      "et": "Vikerkaarel on seitse ilusat värvi.",
+      "en": "A rainbow has seven beautiful colours.",
+      "words": [
+        {
+          "text": "Vikerkaarel",
+          "base": "vikerkaar",
+          "parts": [
+            {
+              "text": "Vikerkaare",
+              "meaning": "rainbow"
+            },
+            {
+              "text": "l",
+              "meaning": "at (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "seitse",
+          "base": "seitse",
+          "parts": [
+            {
+              "text": "seitse",
+              "meaning": "seven"
+            }
+          ]
+        },
+        {
+          "text": "ilusat",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilusa",
+              "meaning": "beautiful"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "värvi",
+          "base": "värv",
+          "parts": [
+            {
+              "text": "värvi",
+              "meaning": "colour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "mul-on", "numbers", "part-number"]
+    },
+    {
+      "id": "u09-l08-s03",
+      "et": "Kui paistab päike ja sajab vihma, tuleb vikerkaar.",
+      "en": "When the sun shines and it rains, a rainbow appears.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "paistab",
+          "base": "paistma",
+          "parts": [
+            {
+              "text": "paista",
+              "meaning": "shine"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "päike",
+          "base": "päike",
+          "parts": [
+            {
+              "text": "päike",
+              "meaning": "sun"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sajab",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "saja",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vikerkaar",
+          "base": "vikerkaar",
+          "parts": [
+            {
+              "text": "vikerkaar",
+              "meaning": "rainbow"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "conj-kui"]
+    },
+    {
+      "id": "u09-l08-s04",
+      "et": "Suvel tuleb Eestis sageli äike.",
+      "en": "In summer there are often thunderstorms in Estonia.",
+      "words": [
+        {
+          "text": "Suvel",
+          "base": "suvi",
+          "parts": [
+            {
+              "text": "Suve",
+              "meaning": "summer"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "sageli",
+          "base": "sageli",
+          "parts": [
+            {
+              "text": "sageli",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "äike",
+          "base": "äike",
+          "parts": [
+            {
+              "text": "äike",
+              "meaning": "thunderstorm"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "time-l"]
+    },
+    {
+      "id": "u09-l08-s05",
+      "et": "Äikese ajal on taevas palju välku.",
+      "en": "During a thunderstorm there is a lot of lightning in the sky.",
+      "words": [
+        {
+          "text": "Äikese",
+          "base": "äike",
+          "parts": [
+            {
+              "text": "Äikese",
+              "meaning": "thunderstorm",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "taevas",
+          "base": "taevas",
+          "parts": [
+            {
+              "text": "taevas",
+              "meaning": "sky"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "välku",
+          "base": "välk",
+          "parts": [
+            {
+              "text": "välku",
+              "meaning": "lightning",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-amount"]
+    },
+    {
+      "id": "u09-l08-s06",
+      "et": "Välk on ohtlik, ära seisa puu all.",
+      "en": "Lightning is dangerous, don't stand under a tree.",
+      "words": [
+        {
+          "text": "Välk",
+          "base": "välk",
+          "parts": [
+            {
+              "text": "Välk",
+              "meaning": "lightning"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ohtlik",
+          "base": "ohtlik",
+          "parts": [
+            {
+              "text": "ohtlik",
+              "meaning": "dangerous"
+            }
+          ]
+        },
+        {
+          "text": "ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "ära",
+              "meaning": "don't",
+              "label": ["neg", "imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "seisa",
+          "base": "seisma",
+          "parts": [
+            {
+              "text": "seisa",
+              "meaning": "stand",
+              "label": ["2sg", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "puu",
+          "base": "puu",
+          "parts": [
+            {
+              "text": "puu",
+              "meaning": "tree",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "all",
+          "base": "all",
+          "parts": [
+            {
+              "text": "all",
+              "meaning": "under"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "neg-verb", "postpositions", "imperative"]
+    },
+    {
+      "id": "u09-l08-s07",
+      "et": "Kaugel müristab, varsti tuleb äike.",
+      "en": "It's thundering in the distance, a storm is coming soon.",
+      "words": [
+        {
+          "text": "Kaugel",
+          "base": "kaugel",
+          "parts": [
+            {
+              "text": "Kaugel",
+              "meaning": "far"
+            }
+          ]
+        },
+        {
+          "text": "müristab",
+          "base": "müristama",
+          "parts": [
+            {
+              "text": "mürista",
+              "meaning": "thunder"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "varsti",
+          "base": "varsti",
+          "parts": [
+            {
+              "text": "varsti",
+              "meaning": "soon"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "äike",
+          "base": "äike",
+          "parts": [
+            {
+              "text": "äike",
+              "meaning": "thunderstorm"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present"]
+    },
+    {
+      "id": "u09-l08-s08",
+      "et": "Kõigepealt tuleb välk, siis müristab.",
+      "en": "First comes the lightning, then the thunder.",
+      "words": [
+        {
+          "text": "Kõigepealt",
+          "base": "kõigepealt",
+          "parts": [
+            {
+              "text": "Kõigepealt",
+              "meaning": "first"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "välk",
+          "base": "välk",
+          "parts": [
+            {
+              "text": "välk",
+              "meaning": "lightning"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "müristab",
+          "base": "müristama",
+          "parts": [
+            {
+              "text": "mürista",
+              "meaning": "thunder"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present"]
+    },
+    {
+      "id": "u09-l08-s09",
+      "et": "Äikese ajal müristab ja tuleb hoovihm.",
+      "en": "During a thunderstorm it thunders and there's a downpour.",
+      "words": [
+        {
+          "text": "Äikese",
+          "base": "äike",
+          "parts": [
+            {
+              "text": "Äikese",
+              "meaning": "thunderstorm",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "müristab",
+          "base": "müristama",
+          "parts": [
+            {
+              "text": "mürista",
+              "meaning": "thunder"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hoovihm",
+          "base": "hoovihm",
+          "parts": [
+            {
+              "text": "hoo",
+              "meaning": "gust"
+            },
+            {
+              "text": "vihm",
+              "meaning": "rain"
+            }
+          ],
+          "note": "downpour"
+        }
+      ],
+      "patterns": ["conj-basic", "present"]
+    },
+    {
+      "id": "u09-l08-s10",
+      "et": "Rahe ja hoovihm tulevad sageli koos äikesega.",
+      "en": "Hail and downpours often come with a thunderstorm.",
+      "words": [
+        {
+          "text": "Rahe",
+          "base": "rahe",
+          "parts": [
+            {
+              "text": "Rahe",
+              "meaning": "hail"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hoovihm",
+          "base": "hoovihm",
+          "parts": [
+            {
+              "text": "hoo",
+              "meaning": "gust"
+            },
+            {
+              "text": "vihm",
+              "meaning": "rain"
+            }
+          ],
+          "note": "downpour"
+        },
+        {
+          "text": "tulevad",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "sageli",
+          "base": "sageli",
+          "parts": [
+            {
+              "text": "sageli",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "koos",
+          "base": "koos",
+          "parts": [
+            {
+              "text": "koos",
+              "meaning": "together"
+            }
+          ]
+        },
+        {
+          "text": "äikesega",
+          "base": "äike",
+          "parts": [
+            {
+              "text": "äikese",
+              "meaning": "thunderstorm"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "ga"]
+    },
+    {
+      "id": "u09-l08-s11",
+      "et": "Pärast rahet olid aias lilled katki.",
+      "en": "After the hail the flowers in the garden were broken.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "rahet",
+          "base": "rahe",
+          "parts": [
+            {
+              "text": "rahe",
+              "meaning": "hail"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "olid",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "id",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "aias",
+          "base": "aed",
+          "parts": [
+            {
+              "text": "aia",
+              "meaning": "garden"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "lilled",
+          "base": "lill",
+          "parts": [
+            {
+              "text": "lille",
+              "meaning": "flower"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "plural", "enne-parast", "past"]
+    },
+    {
+      "id": "u09-l08-s12",
+      "et": "Eile sadas Tartus suurt rahet.",
+      "en": "Yesterday large hail fell in Tartu.",
+      "words": [
+        {
+          "text": "Eile",
+          "base": "eile",
+          "parts": [
+            {
+              "text": "Eile",
+              "meaning": "yesterday"
+            }
+          ]
+        },
+        {
+          "text": "sadas",
+          "base": "sadama",
+          "parts": [
+            {
+              "text": "sada",
+              "meaning": "fall (rain, snow)"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "suurt",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "rahet",
+          "base": "rahe",
+          "parts": [
+            {
+              "text": "rahe",
+              "meaning": "hail"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "past"]
+    },
+    {
+      "id": "u09-l08-s13",
+      "et": "Sügisel on sageli udu ja uduvihm.",
+      "en": "In autumn there is often fog and drizzle.",
+      "words": [
+        {
+          "text": "Sügisel",
+          "base": "sügis",
+          "parts": [
+            {
+              "text": "Sügise",
+              "meaning": "autumn"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sageli",
+          "base": "sageli",
+          "parts": [
+            {
+              "text": "sageli",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "udu",
+          "base": "udu",
+          "parts": [
+            {
+              "text": "udu",
+              "meaning": "fog"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "uduvihm",
+          "base": "uduvihm",
+          "parts": [
+            {
+              "text": "udu",
+              "meaning": "fog"
+            },
+            {
+              "text": "vihm",
+              "meaning": "rain"
+            }
+          ],
+          "note": "drizzle"
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "time-l"]
+    },
+    {
+      "id": "u09-l08-s14",
+      "et": "Novembris on sageli uduvihm või lörts.",
+      "en": "In November there is often drizzle or sleet.",
+      "words": [
+        {
+          "text": "Novembris",
+          "base": "november",
+          "parts": [
+            {
+              "text": "Novembri",
+              "meaning": "November"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sageli",
+          "base": "sageli",
+          "parts": [
+            {
+              "text": "sageli",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "uduvihm",
+          "base": "uduvihm",
+          "parts": [
+            {
+              "text": "udu",
+              "meaning": "fog"
+            },
+            {
+              "text": "vihm",
+              "meaning": "rain"
+            }
+          ],
+          "note": "drizzle"
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "lörts",
+          "base": "lörts",
+          "parts": [
+            {
+              "text": "lörts",
+              "meaning": "sleet"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "dates"]
+    },
+    {
+      "id": "u09-l08-s15",
+      "et": "Talvel on mõnikord tuisk ja tugev tuul.",
+      "en": "In winter there is sometimes a blizzard and a strong wind.",
+      "words": [
+        {
+          "text": "Talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "Talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mõnikord",
+          "base": "mõnikord",
+          "parts": [
+            {
+              "text": "mõnikord",
+              "meaning": "sometimes"
+            }
+          ]
+        },
+        {
+          "text": "tuisk",
+          "base": "tuisk",
+          "parts": [
+            {
+              "text": "tuisk",
+              "meaning": "blizzard"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "time-l"]
+    },
+    {
+      "id": "u09-l08-s16",
+      "et": "Öösel oli suur lumesadu ja tuisk.",
+      "en": "At night there was heavy snowfall and a blizzard.",
+      "words": [
+        {
+          "text": "Öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "Öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "lumesadu",
+          "base": "lumesadu",
+          "parts": [
+            {
+              "text": "lume",
+              "meaning": "snow"
+            },
+            {
+              "text": "sadu",
+              "meaning": "fall"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tuisk",
+          "base": "tuisk",
+          "parts": [
+            {
+              "text": "tuisk",
+              "meaning": "blizzard"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "past"]
+    },
+    {
+      "id": "u09-l08-s17",
+      "et": "Tuisu ja lumesaju ajal ei saa autoga sõita.",
+      "en": "You can't drive during a blizzard and snowfall.",
+      "words": [
+        {
+          "text": "Tuisu",
+          "base": "tuisk",
+          "parts": [
+            {
+              "text": "Tuisu",
+              "meaning": "blizzard",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lumesaju",
+          "base": "lumesadu",
+          "parts": [
+            {
+              "text": "lumesaju",
+              "meaning": "snowfall",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "autoga",
+          "base": "auto",
+          "parts": [
+            {
+              "text": "auto",
+              "meaning": "car"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "sõita",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "travel, go"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "neg-verb", "ga", "da-inf"]
+    },
+    {
+      "id": "u09-l08-s18",
+      "et": "Märtsis hakkab lumi kiiresti sulama.",
+      "en": "In March the snow starts to melt quickly.",
+      "words": [
+        {
+          "text": "Märtsis",
+          "base": "märts",
+          "parts": [
+            {
+              "text": "Märtsi",
+              "meaning": "March"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lumi",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lumi",
+              "meaning": "snow"
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        },
+        {
+          "text": "sulama",
+          "base": "sulama",
+          "parts": [
+            {
+              "text": "sula",
+              "meaning": "melt"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ma-inf", "adverbs", "dates"]
+    },
+    {
+      "id": "u09-l08-s19",
+      "et": "Kui lumi sulab, on jõgedes palju vett.",
+      "en": "When the snow melts, there is a lot of water in the rivers.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "lumi",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lumi",
+              "meaning": "snow"
+            }
+          ]
+        },
+        {
+          "text": "sulab",
+          "base": "sulama",
+          "parts": [
+            {
+              "text": "sula",
+              "meaning": "melt"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "jõgedes",
+          "base": "jõgi",
+          "parts": [
+            {
+              "text": "jõge",
+              "meaning": "river"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "conj-kui", "part-amount", "plural-cases"]
+    },
+    {
+      "id": "u09-l08-s20",
+      "et": "Kui lumi sulab kiiresti, tuleb jõel üleujutus.",
+      "en": "When the snow melts quickly, the river floods.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "lumi",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lumi",
+              "meaning": "snow"
+            }
+          ]
+        },
+        {
+          "text": "sulab",
+          "base": "sulama",
+          "parts": [
+            {
+              "text": "sula",
+              "meaning": "melt"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "jõel",
+          "base": "jõgi",
+          "parts": [
+            {
+              "text": "jõe",
+              "meaning": "river"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "üleujutus",
+          "base": "üleujutus",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over"
+            },
+            {
+              "text": "ujutus",
+              "meaning": "flooding"
+            }
+          ],
+          "note": "flood"
+        }
+      ],
+      "patterns": ["present", "case-where", "adverbs", "conj-kui"]
+    },
+    {
+      "id": "u09-l08-s21",
+      "et": "Detsembris hakkab järv tavaliselt külmuma.",
+      "en": "In December the lake usually starts to freeze.",
+      "words": [
+        {
+          "text": "Detsembris",
+          "base": "detsember",
+          "parts": [
+            {
+              "text": "Detsembri",
+              "meaning": "December"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "hakkab",
+          "base": "hakkama",
+          "parts": [
+            {
+              "text": "hakka",
+              "meaning": "start"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "järv",
+          "base": "järv",
+          "parts": [
+            {
+              "text": "järv",
+              "meaning": "lake"
+            }
+          ]
+        },
+        {
+          "text": "tavaliselt",
+          "base": "tavaliselt",
+          "parts": [
+            {
+              "text": "tavaliselt",
+              "meaning": "usually"
+            }
+          ]
+        },
+        {
+          "text": "külmuma",
+          "base": "külmuma",
+          "parts": [
+            {
+              "text": "külmu",
+              "meaning": "freeze"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "ma-inf", "adverbs", "dates"]
+    },
+    {
+      "id": "u09-l08-s22",
+      "et": "Talvel jõgi külmub, aga meri ei külmu.",
+      "en": "In winter the river freezes, but the sea doesn't freeze.",
+      "words": [
+        {
+          "text": "Talvel",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "Talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "jõgi",
+          "base": "jõgi",
+          "parts": [
+            {
+              "text": "jõgi",
+              "meaning": "river"
+            }
+          ]
+        },
+        {
+          "text": "külmub",
+          "base": "külmuma",
+          "parts": [
+            {
+              "text": "külmu",
+              "meaning": "freeze"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "meri",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "meri",
+              "meaning": "sea"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "külmu",
+          "base": "külmuma",
+          "parts": [
+            {
+              "text": "külmu",
+              "meaning": "freeze",
+              "label": ["neg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "neg-verb", "time-l"]
+    },
+    {
+      "id": "u09-l08-s23",
+      "et": "Suvel oli pikk põud, kuu aega ei tulnud vihma.",
+      "en": "In summer there was a long drought, no rain came for a month.",
+      "words": [
+        {
+          "text": "Suvel",
+          "base": "suvi",
+          "parts": [
+            {
+              "text": "Suve",
+              "meaning": "summer"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "põud",
+          "base": "põud",
+          "parts": [
+            {
+              "text": "põud",
+              "meaning": "drought"
+            }
+          ]
+        },
+        {
+          "text": "kuu",
+          "base": "kuu",
+          "parts": [
+            {
+              "text": "kuu",
+              "meaning": "month"
+            }
+          ]
+        },
+        {
+          "text": "aega",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aega",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tulnud",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "nud",
+              "meaning": "(past, after ei)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "vihma",
+          "base": "vihm",
+          "parts": [
+            {
+              "text": "vihma",
+              "meaning": "rain",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-neg", "time-l", "past", "neg-past", "time-phrases"]
+    },
+    {
+      "id": "u09-l08-s24",
+      "et": "Pikk põud ja kuumus on taimedele ohtlikud.",
+      "en": "A long drought and heat are dangerous for plants.",
+      "words": [
+        {
+          "text": "Pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "Pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "põud",
+          "base": "põud",
+          "parts": [
+            {
+              "text": "põud",
+              "meaning": "drought"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kuumus",
+          "base": "kuumus",
+          "parts": [
+            {
+              "text": "kuumus",
+              "meaning": "heat"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "taimedele",
+          "base": "taim",
+          "parts": [
+            {
+              "text": "taime",
+              "meaning": "plant"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ohtlikud",
+          "base": "ohtlik",
+          "parts": [
+            {
+              "text": "ohtliku",
+              "meaning": "dangerous"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "plural", "plural-cases"]
+    },
+    {
+      "id": "u09-l08-s25",
+      "et": "Kuumalaine ajal oli kuumus üle kolmekümne kraadi.",
+      "en": "During the heatwave the heat was over thirty degrees.",
+      "words": [
+        {
+          "text": "Kuumalaine",
+          "base": "kuumalaine",
+          "parts": [
+            {
+              "text": "Kuuma",
+              "meaning": "heat"
+            },
+            {
+              "text": "laine",
+              "meaning": "wave"
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kuumus",
+          "base": "kuumus",
+          "parts": [
+            {
+              "text": "kuumus",
+              "meaning": "heat"
+            }
+          ]
+        },
+        {
+          "text": "üle",
+          "base": "üle",
+          "parts": [
+            {
+              "text": "üle",
+              "meaning": "over, across"
+            }
+          ]
+        },
+        {
+          "text": "kolmekümne",
+          "base": "kolmkümmend",
+          "parts": [
+            {
+              "text": "kolmekümne",
+              "meaning": "thirty",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kraadi",
+          "base": "kraad",
+          "parts": [
+            {
+              "text": "kraadi",
+              "meaning": "degree",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "past"]
+    },
+    {
+      "id": "u09-l08-s26",
+      "et": "Kuumalaine ajal on linnas väga palav.",
+      "en": "During a heatwave it's very hot in town.",
+      "words": [
+        {
+          "text": "Kuumalaine",
+          "base": "kuumalaine",
+          "parts": [
+            {
+              "text": "Kuuma",
+              "meaning": "heat"
+            },
+            {
+              "text": "laine",
+              "meaning": "wave"
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "palav",
+          "base": "palav",
+          "parts": [
+            {
+              "text": "palav",
+              "meaning": "hot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    }
+  ]
+}
