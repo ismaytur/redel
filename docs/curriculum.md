@@ -27,9 +27,10 @@ lessons 1-3 in `docs/reference/early-lessons/`, which become the start of unit 1
   `kui` and, for recognition, the impersonal (8-12).
 - **Ladders.** A ladder is 15-25 sentences. Two kinds:
   - **Step ladder** (the default): each sentence brings one new thing (i+1): a word, ending,
-    person or tense. A step ladder that introduces a pattern (section 4) is a chain: each sentence
-    changes one thing from the one before, so the new ending or tense is the only difference.
-    Other step ladders may be themed sets (room by room, person by person).
+    person or tense. A step ladder that introduces a pattern (section 4) is a chain where the
+    pattern comes in: for its first 5-10 sentences each sentence changes one thing from the one
+    before, so the new ending or tense is the only difference; after that it may continue as a
+    themed set. Other step ladders may be themed sets (room by room, person by person).
   - **Story ladder** (the last ladder of each unit): the sentences make one short connected text,
     shaped like an exam text or an exam answer; each sentence still brings at most one new word or
     form, and nothing else new.
@@ -358,9 +359,9 @@ introduction.
 - Free time: vaba, hobi, huvi, sport, jalgpall, korvpall, võrkpall, trenn, jõusaal, ujula, veekeskus, kino, film, teater, kontsert, muuseum, näitus, muusika, laul, pill, kitarr, klaver, mäng, pidu, sünnipäev, külaline, pilet
 - Verbs: ujuma, jooksma, suusatama, uisutama, tantsima, laulma, mängima, pildistama, joonistama, jalutama, kutsuma, kohtuma, veetma, huvitama, armastama, mõtlema, arvama, sobima, uskuma, tundma, juhtuma, toimuma, tunduma, mäletama, unustama, sündima
 - People: sõbranna, tuttav, koos, üksi, kaasa
-- Describing: lõbus, tore, naljakas, põnev, tasuta, õnnelik, kurb, rõõmus
+- Describing: lõbus, tore, naljakas, põnev, õnnelik, kurb, rõõmus
 - Time: eile, eelmine, möödunud, järgmine, viimati
-- Plans: mõte, nõus, kahjuks, õnneks, võib-olla, kindlasti, kahju, meel
+- Plans: mõte, nõus, kahjuks, võib-olla, kindlasti, kahju, meel
 - Little words: kokku, isegi, tõesti, eriti
 - More: kalastama, käsitöö, koor, orkester, rühm, võistlus, võitma, mängija, meeskond, staadion, esinema, festival, seriaal, male, lauamäng, lõõgastuma, nautima, leppima, huviring, lemmik, populaarne, õues, seltskond, üritus, kava
 
@@ -440,7 +441,7 @@ introduction.
 - Food: toit, söök, jook, sai, juust, vorst, liha, kala, kana, muna, jogurt, puder, supp, salat, kartul, riis, pasta, sool, suhkur, pipar, mesi, moos, kook, tort, šokolaad
 - Fruit and vegetables: köögivili, puuvili, pirn, banaan, apelsin, maasikas, mari, tomat, kurk, porgand, kapsas, sibul
 - Drinks: mahl, õlu, vein
-- Eating out: restoran, kohvik, söökla, menüü, kelner, arve, piknik, grill, paluma
+- Eating out: restoran, kohvik, söökla, menüü, kelner, arve, piknik, grill, paluma, tasuta
 - Taste: maitsma, maitsev, magus, hapu, soolane, värske, kuum, näljane, janu, kõht, tühi, täis, ilma, taimetoitlane
 - Cooking: keetma, praadima, küpsetama, segama, lisama, retsept, lusikas, kahvel, nuga, taldrik, tass, klaas, kauss, pott, pann, külmkapp, kink
 - More food: jahu, õli, kohupiim, pannkook, võileib, pirukas, kotlet, praad, kaste, magustoit, jäätis, komm, küpsis, kakao, pähkel, viinamari, sidrun, paprika, pakkuma, valmis, läbi, maitse, portsjon
@@ -651,7 +652,7 @@ introduction.
 **Anchor words**
 - Plans: plaan, plaanima, kavatsema, otsustama, unistus, unistama, soov, eesmärk, tulevik, minevik, võimalus, valik, otsus, karjäär, pension, säästma, maailm
 - Experiences: kogemus, elamus, mälestus, sündmus, õnnestuma, muutma, muutus, edu, pulm, abielluma
-- Feelings: õnn, rõõm, üllatus, üllatunud, uhke, rahul, pettunud, hirm, kartma, lootma, igatsema, kahetsema
+- Feelings: õnn, õnneks, rõõm, üllatus, üllatunud, uhke, rahul, pettunud, hirm, kartma, lootma, igatsema, kahetsema
 - Opinions: arvamus, soovitama, ilmselt, lõpuks
 - Letters: postkaart, kutse, õnnitlema, tervitama, tervitus
 - Life: armastus, armuma, vanus, noorus, lapsepõlv, juhus, risk, julge, julgema, saavutama, vabandama, tänama, kiitma, vaidlema, nõustuma, põhjus, põhjendama, loodetavasti, kindel, eeskuju, nõu, sõprus, lapselaps, suurepärane, imeline, kohutav, lubadus
