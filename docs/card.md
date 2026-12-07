@@ -50,7 +50,8 @@ is given a sentence and a mode, and reports an answer.
 | **Recall** | The English; a field to type the Estonian, or say it aloud and Show answer (Enter on the empty field); Hold to speak | The Estonian, the letter-by-letter comparison, your recording if you made one, then the sound (once), grade buttons |
 
 - **Tapping a word** opens its parts under the sentence: its key forms ("Key forms: kool, kooli,
-  kooli"; a verb's "käima, käia, käin"), or the base (`kool`) for a word that has none (an
+  kooli"; a verb's "käima, käia, käin"; a word's own where its base has two senses, `koorega`:
+  "koor, koore, koort"), or the base (`kool`) for a word that has none (an
   adverb, a pronoun, a name: `docs/content.md`); each part with its meaning (`kooli = school`,
   `-s = in (inessive)`), a part's note (irregular), and whether the word is a name or sits in a
   fixed phrase. Tapping again closes it. Words are real buttons (44px).
@@ -60,7 +61,9 @@ is given a sentence and a mode, and reports an answer.
   and person; of the patterns that explain that label, the one the sentence is tagged with, else
   the most general (`-t` partitive: The partitive object; in a sentence tagged with Partitive
   after numbers, that page). A case with the plural goes to Partitive plural or Plural cases
-  first. A stem with no label has no link. The table is `partPattern.ts`.
+  first. A word in a fixed phrase links only to a pattern its sentence is tagged with, since the
+  phrase may come before its grammar is taught (`tere hommiku-st`). A stem with no label has no
+  link. The table is `partPattern.ts`.
 - **A pattern's first sentence** carries its note under the sentence, with a link to the pattern.
   The link says "New pattern" on the sentence's first day and "Pattern" after. Other notes show
   as they are.

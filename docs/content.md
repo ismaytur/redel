@@ -145,14 +145,17 @@ verb's ma-infinitive, da-infinitive and I-form (`rääkima, rääkida, räägin`
 - A base has key forms when a word of the course has it and Vabamorf reads that word, with that
   base, only as a verb, or only as a noun, adjective or numeral (a numeral may also read as a
   pronoun: `üks`, `teine`). Adverbs, pronouns and words that also read as one (`siin`, `kõik`,
-  `mina`) have none. Names have none. A noun-like base is synthesised as a numeral first, then a
+  `mina`) have none. Names and numbers in digits (`1990`, `9-17`) have none. A noun-like base is synthesised as a numeral first, then a
   noun, then an adjective (`viis` is five, `seadus` is law).
 - `overrides` are written by hand, for a base the synthesiser gives two answers for (`kool`:
   `koola` or `kooli`, from two words spelled `kool`; `muuseum`: `muuseumi` or `muuseumit`) or none
   (a plural-only noun, `jõulud`). Pick the forms the course means and uses. A plural-only noun's
   override gives its plural forms. An override with no forms hides them, with a `note` saying why
   (`ära`, `kogu` = whole, which doesn't change). A base used in two senses (`koor`: choir `koori`,
-  cream `koore`) has one entry: the sense the course uses most, with a note naming the other.
+  cream `koore`) gives the sense the course uses most as its `forms`, and the other sense's words
+  their own under `words`, by the word as written (lowercase): `"words": { "koorega": ["koor",
+  "koore", "koort"] }`. The task writes these to `forms` as `"koor koorega"`, and the app shows a
+  word's own forms before its base's.
 
 ## How a meaning reads
 
@@ -269,7 +272,8 @@ What Vabamorf reads, which writers need to know:
   answers or none for, with no override (it names the answers: add an override); an override form
   that isn't that form of the base to Vabamorf (read so, or made so by the synthesiser), an
   override that says what the synthesiser gives anyway, an override with no forms and no note,
-  and an override for a base no word has.
+  an override for a base no word has, and a word's own forms (`words`) that name no word of the
+  course with that base or aren't forms of it.
 - **Pattern details**: a table form Vabamorf doesn't know, whose base isn't one of its lemmas,
   whose labels fit none of its readings (every marked label of the reading must be claimed), or
   whose hyphens don't sit at Vabamorf's ending (a form with no hyphen claims no cut); a table
