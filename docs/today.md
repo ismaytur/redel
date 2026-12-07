@@ -48,14 +48,21 @@ tests set the day.
 Worked out at build time from the whole course in curriculum order (`content/marks.ts`), with no
 field in the content. In a sentence, a word is marked as new when:
 
-- its base (lower-cased) appears for the first time in the course; names are never new words; or
+- its base (lower-cased) appears for the first time in the course; names are never new words,
+  and a base twice in one sentence is marked once; or
 - the sentence brings in a pattern (it carries the pattern's note) and the word carries it: its
   labels (`sg`, `nom`, `pres` aside) are a combination no earlier word outside a fixed phrase had
   (`linna-s` for In, at; `käi-sin` for the past). Failing that, the word has the pattern's sign:
-  the label or base of that sentence found, from there on, in at least half the sentences tagged
-  with the pattern, at least half of whose sentences are tagged with it (`sest` for Because,
-  `ära` for Finished: ära). A pattern that is a construction or a word order has no sign, and
-  only its new bases are marked.
+  - a label of that sentence found in at least 60% of the pattern's sentences in its own ladder,
+    where, from there on, a sentence with the label is at least 2.5 times likelier than any to be
+    tagged with the pattern (`gen` for the genitive, `el` for About, `tr` for Become: endings
+    common later in the course); every such label counts;
+  - failing a label, the base that fits best of those found, from there on, in at least half the
+    sentences tagged with the pattern, at least half of whose sentences are tagged with it (`sest`
+    for Because, `ära` for Finished: ära).
+
+Of the 90 sentences that bring in patterns, three mark no carrier: Question words in cases, Who,
+which and I don't know where…, whose words differ from sentence to sentence.
 
 About half the sentences have a mark; a chain sentence that only changes a known form has none.
 
@@ -64,11 +71,13 @@ About half the sentences have a mark; a chain sentence that only changes a known
 `#/story/<ladder>` (`app/src/story/`), reached from Today's offer and from Progress, unit by
 unit. It shows the story's unit and title and all its sentences as one text: every word is a
 button that opens its parts right after its sentence, and a word keeps the punctuation after it on
-its line. **Show English** puts each sentence's English under it; it is hidden until asked.
+its line. In the running text a word is as wide as its letters, with an invisible 44px box around
+it as its target. **Show English** puts each sentence's English under it; it is hidden until asked.
 
 **Play** plays the sentences' own sound files back to back at the audio speed setting, marking
 the sentence playing; **Pause** stops it, **Resume** plays that sentence again from its start,
-**From the start** begins again at the first. A sentence without a file is skipped. Keys: space
+**From the start** begins again at the first, and the sentence playing is kept on screen. A
+sentence without a file is skipped. Keys: space
 plays and pauses, r starts over (a focused button keeps its own keys). Leaving the page stops the
 sound. The back link returns to the tab it came from, Today or Progress.
 
