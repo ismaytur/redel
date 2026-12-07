@@ -1052,7 +1052,7 @@
           ]
         }
       ],
-      "patterns": ["present", "numbers", "ga", "da-inf", "enne-parast", "total-object"],
+      "patterns": ["present", "numbers", "ga", "da-inf", "enne-parast", "total-object", "saab-da"],
       "audio": "03640670726519b1.mp3"
     },
     {
@@ -1958,8 +1958,8 @@
     },
     {
       "id": "u10-l09-s19",
-      "et": "Perearst Kask on ka doktor, ta uurib ülikoolis haigusi.",
-      "en": "The family doctor Kask also has a doctorate, he researches illnesses at the university.",
+      "et": "Perearst Kask on doktor, ta uurib ülikoolis haigusi.",
+      "en": "The family doctor Kask has a doctorate and researches illnesses at the university.",
       "words": [
         {
           "text": "Perearst",
@@ -1995,16 +1995,6 @@
               "meaning": "is",
               "label": ["3sg"],
               "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "ka",
-          "base": "ka",
-          "parts": [
-            {
-              "text": "ka",
-              "meaning": "also, too"
             }
           ]
         },
@@ -2077,14 +2067,13 @@
       "patterns": [
         "pronouns",
         "olema",
-        "conj-basic",
         "present",
         "case-where",
         "part-object",
         "plural",
         "part-plural"
       ],
-      "audio": "2021a10af7eeb2b0.mp3"
+      "audio": "00e9be0c724a6576.mp3"
     },
     {
       "id": "u10-l09-s20",
