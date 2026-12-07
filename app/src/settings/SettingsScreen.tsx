@@ -35,6 +35,9 @@ export function SettingsScreen(props: SettingsScreenProps) {
         ← Today
       </a>
       <h1>Settings</h1>
+      <a class="settings-back" href="#/help">
+        Help: how Redel works
+      </a>
 
       <div class="field">
         <label for="new-per-day">New sentences per day</label>

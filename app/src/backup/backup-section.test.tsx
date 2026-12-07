@@ -5,12 +5,12 @@ import { changeSetting, recordAnswer } from "../progress/record";
 import { emptyProgress, type Progress } from "../progress/schema";
 import { PROGRESS_KEY, loadProgress, saveProgress } from "../progress/store";
 import { exportProgress } from "../progress/sync";
-import { fixtureCurriculum, memoryStorage } from "../testing";
+import { fixtureCurriculum, appStorage } from "../testing";
 import { BACKUP_KEY, loadBackup } from "./backup";
 import type { SaveFile } from "./saveFile";
 
 const now = new Date(2027, 2, 20, 9, 0);
-let storage = memoryStorage();
+let storage = appStorage();
 const stored = () => loadProgress(storage, now).progress;
 
 const here = recordAnswer(emptyProgress(), "u01-l01-s01", "good", new Date(2027, 2, 10), "desk");
@@ -39,7 +39,7 @@ const click = (name: string) => fireEvent.click(screen.getByRole("button", { nam
 const merged = () => screen.findByRole("status");
 
 beforeEach(() => {
-  storage = memoryStorage();
+  storage = appStorage();
   saveProgress(storage, here, now);
 });
 afterEach(() => {

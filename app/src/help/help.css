@@ -1,0 +1,157 @@
+/* The intro and Help: short text, small drawings in the token colours. */
+.intro,
+.help {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.intro h1,
+.help h1 {
+  margin: 0;
+}
+
+.intro h1:focus {
+  outline: none;
+}
+
+.intro p,
+.help p {
+  margin: 0;
+}
+
+.intro-count {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.intro-example {
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.intro-list,
+.help ul {
+  margin: 0;
+  padding-left: var(--space-4);
+}
+
+.intro-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.picture {
+  display: block;
+  width: 100%;
+  max-width: 24rem;
+  height: auto;
+}
+
+.picture-line {
+  stroke: var(--muted);
+  stroke-width: 3;
+  stroke-linecap: round;
+  fill: none;
+}
+
+.picture-box {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.picture-text {
+  fill: var(--text);
+  font: 15px var(--font);
+}
+
+.picture-small {
+  fill: var(--muted);
+  font: 12px var(--font);
+}
+
+.picture-new,
+.picture-strong {
+  fill: var(--accent);
+  font-weight: 700;
+}
+
+.picture-middle {
+  text-anchor: middle;
+}
+
+.help-back {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: var(--touch);
+  color: var(--accent);
+}
+
+.help-contents {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.help-contents a {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch);
+  color: var(--accent);
+}
+
+.help .button {
+  align-self: flex-start;
+}
+
+.help-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+
+.help-section h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.help-grades {
+  margin: 0;
+}
+
+.help-grades dt {
+  font-weight: 600;
+}
+
+.help-grades dd {
+  margin: 0 0 var(--space-2);
+}
+
+.help-keys {
+  border-collapse: collapse;
+}
+
+.help-keys th,
+.help-keys td {
+  padding: var(--space-1) var(--space-2) var(--space-1) 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.help-keys th {
+  white-space: nowrap;
+  font-weight: normal;
+}
+
+.help-contents a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

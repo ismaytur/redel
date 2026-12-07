@@ -4,9 +4,9 @@ import { App } from "../App";
 import { loadProgress, saveProgress } from "../progress/store";
 import { changeSetting, recordAnswer } from "../progress/record";
 import { emptyProgress } from "../progress/schema";
-import { fixtureCurriculum, memoryStorage } from "../testing";
+import { fixtureCurriculum, appStorage } from "../testing";
 
-let storage = memoryStorage();
+let storage = appStorage();
 let now = new Date(2027, 2, 1, 9, 0);
 const clock = () => now;
 
@@ -15,7 +15,7 @@ const open = (count: number) =>
 const stored = () => loadProgress(storage, now).progress;
 
 beforeEach(() => {
-  storage = memoryStorage();
+  storage = appStorage();
   now = new Date(2027, 2, 1, 9, 0);
   location.hash = "";
 });

@@ -1,8 +1,12 @@
 import { cleanup, render, screen, within } from "@testing-library/preact";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { App } from "./App";
+import { INTRO_SEEN_KEY } from "./help/first-run";
 import { SCREENS, screenFromHash } from "./screens";
 
+beforeEach(() => {
+  localStorage.setItem(INTRO_SEEN_KEY, "1");
+});
 afterEach(() => {
   cleanup();
   location.hash = "";

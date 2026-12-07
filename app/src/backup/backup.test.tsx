@@ -4,7 +4,7 @@ import { App } from "../App";
 import { recordAnswer } from "../progress/record";
 import { emptyProgress } from "../progress/schema";
 import { saveProgress } from "../progress/store";
-import { fixtureCurriculum, memoryStorage } from "../testing";
+import { fixtureCurriculum, appStorage } from "../testing";
 import { BACKUP_KEY, backupDue, loadBackup } from "./backup";
 import type { SaveFile } from "./saveFile";
 
@@ -29,21 +29,21 @@ describe("when a backup is due", () => {
   });
 
   it("forgets a stored record it cannot read", () => {
-    const storage = memoryStorage();
+    const storage = appStorage();
     storage.setItem(BACKUP_KEY, '{"exportedOn": 3}');
     expect(loadBackup(storage)).toEqual({});
   });
 });
 
 describe("the reminder on Today", () => {
-  let storage = memoryStorage();
+  let storage = appStorage();
   const now = new Date(2027, 2, 20, 9, 0);
   const open = (save: SaveFile) =>
     render(<App storage={storage} clock={() => now} content={fixtureCurriculum(3)} save={save} />);
   const reminder = () => screen.queryByRole("complementary", { name: "Backup" });
 
   beforeEach(() => {
-    storage = memoryStorage();
+    storage = appStorage();
     saveProgress(storage, studied, first);
   });
   afterEach(cleanup);

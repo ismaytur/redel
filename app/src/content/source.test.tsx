@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/preact";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { App } from "../App";
-import { memoryStorage } from "../testing";
+import { appStorage } from "../testing";
 import { contentSource } from "./source";
 
 afterEach(() => {
@@ -41,7 +41,7 @@ function twoUnits() {
 describe("content loaded a unit at a time", () => {
   it("opens Today without loading any unit, and Start loads only the day's", async () => {
     const { loaders, source } = twoUnits();
-    const storage = memoryStorage();
+    const storage = appStorage();
     render(<App storage={storage} content={source} />);
     expect(screen.getByText("2 new")).toBeTruthy();
     expect(loaders[1]).not.toHaveBeenCalled();
@@ -80,7 +80,7 @@ describe("content loaded a unit at a time", () => {
     const { loaders, source } = twoUnits();
     loaders[2].mockImplementationOnce(() => Promise.reject(new Error("offline")));
     location.hash = "#/progress";
-    render(<App storage={memoryStorage()} content={source} />);
+    render(<App storage={appStorage()} content={source} />);
     expect(await screen.findByText(/could not be loaded/)).toBeTruthy();
     location.hash = "#/today";
     fireEvent.click(await screen.findByRole("button", { name: "Start" }));
@@ -90,7 +90,7 @@ describe("content loaded a unit at a time", () => {
 
   it("shows Progress once every unit is there", async () => {
     location.hash = "#/progress";
-    render(<App storage={memoryStorage()} content={twoUnits().source} />);
+    render(<App storage={appStorage()} content={twoUnits().source} />);
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Progress");
     expect(await screen.findByText("Unit 2")).toBeTruthy();
   });
@@ -100,7 +100,7 @@ describe("content loaded a unit at a time", () => {
     const source = contentSource(undefined, [["u01-l01-s01", 0]], {
       1: () => Promise.reject(new Error("offline")),
     });
-    render(<App storage={memoryStorage()} content={source} />);
+    render(<App storage={appStorage()} content={source} />);
     expect(await screen.findByText(/could not be loaded/)).toBeTruthy();
   });
 });

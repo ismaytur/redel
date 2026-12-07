@@ -5,7 +5,7 @@ import type { AudioPlayer } from "../card/audio";
 import { recordAnswer } from "../progress/record";
 import { emptyProgress } from "../progress/schema";
 import { saveProgress } from "../progress/store";
-import { memoryStorage } from "../testing";
+import { appStorage } from "../testing";
 import { patternsCurriculum } from "./fixture";
 import { isLearned, summarisePatterns } from "./learned";
 
@@ -18,7 +18,7 @@ function learn(id: string, times: number) {
   return p;
 }
 
-const open = (hash: string, storage = memoryStorage()) => {
+const open = (hash: string, storage = appStorage()) => {
   location.hash = hash;
   return render(<App storage={storage} clock={() => now} content={patternsCurriculum} />);
 };
@@ -46,7 +46,7 @@ describe("learned sentences", () => {
 
 describe("Patterns list", () => {
   it("shows each pattern in curriculum order with how many of its sentences are learned", () => {
-    const storage = memoryStorage();
+    const storage = appStorage();
     saveProgress(storage, learn("u01-l01-s01", 2), now);
     open("#/patterns", storage);
     const links = screen.getAllByRole("link").filter((a) => a.classList.contains("plink"));

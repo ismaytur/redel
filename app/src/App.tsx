@@ -7,6 +7,9 @@ import type { KeyValueStorage } from "./progress/store";
 import { deviceId } from "./progress/store";
 import { BackupReminder } from "./backup/BackupReminder";
 import { saveFile, type SaveFile } from "./backup/saveFile";
+import { HelpScreen, helpTopicFromHash } from "./help/HelpScreen";
+import { Intro } from "./help/Intro";
+import { hasSeenIntro, markIntroSeen, needsHomeScreen } from "./help/first-run";
 import { InstallHint } from "./pwa/InstallHint";
 import { OfflineStatus } from "./pwa/OfflineStatus";
 import { useDownload } from "./pwa/useDownload";
@@ -62,6 +65,26 @@ export function App({
   const updating = useUpdate(update, inSession);
   const downloaded = useDownload(download);
   const [device] = useState(() => deviceId(storage, () => crypto.randomUUID()));
+  // Shown once on a device, over whatever screen opened; Help opens it again.
+  const [intro, setIntro] = useState(() => !hasSeenIntro(storage));
+
+  if (intro) {
+    return (
+      <div class="shell">
+        <main class="screen">
+          <Intro
+            homeScreen={needsHomeScreen(install)}
+            newPerDay={handle.progress.settings.newPerDay.value}
+            onClose={() => {
+              markIntroSeen(storage);
+              setIntro(false);
+              scrollTo(0, 0);
+            }}
+          />
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div class="shell">
@@ -106,6 +129,15 @@ export function App({
             save={save}
           />
         )}
+        {screen === "help" && (
+          <HelpScreen
+            topic={helpTopicFromHash(hash)}
+            onIntro={() => {
+              setIntro(true);
+              scrollTo(0, 0);
+            }}
+          />
+        )}
         {screen === "progress" && (
           <AllContent title="Progress" source={source} handle={loaded}>
             <ProgressScreen
@@ -131,7 +163,9 @@ export function App({
             key={s.id}
             href={`#/${s.id}`}
             aria-current={
-              s.id === screen || (s.id === "today" && screen === "settings") ? "page" : undefined
+              s.id === screen || (s.id === "today" && (screen === "settings" || screen === "help"))
+                ? "page"
+                : undefined
             }
             class="tab"
           >

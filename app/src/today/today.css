@@ -19,6 +19,11 @@
   margin: 0;
 }
 
+.today-links {
+  display: flex;
+  gap: var(--space-1);
+}
+
 .today-settings {
   display: inline-flex;
   align-items: center;
