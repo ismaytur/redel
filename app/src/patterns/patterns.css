@@ -75,6 +75,31 @@
   margin: 0;
 }
 
+.not-yet h3 {
+  margin: var(--space-3) 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.not-yet ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.not-yet a {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch);
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.not-yet a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .back {
   display: inline-flex;
   align-items: center;
@@ -149,12 +174,6 @@
 .show-all:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
-}
-
-.glance-english {
-  margin: calc(-1 * var(--space-1)) 0 var(--space-2);
-  color: var(--muted);
-  font-size: 0.9rem;
 }
 
 .glance-rule {

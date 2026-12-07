@@ -244,3 +244,21 @@ def test_the_command_line_runs_generate_and_prune(
     assert "5 generated" in capsys.readouterr().out
     assert main(["prune", str(root)]) == 0
     assert "removed 0" in capsys.readouterr().out
+
+
+def test_sounds_words_get_audio_in_their_pairs_voice_and_are_not_pruned(
+    server: FakeSpeech, root: Path
+) -> None:
+    items = [
+        {"et": "linna", "en": "town", "base": "linn", "phrase": {"et": "lähen linna", "en": "x"}},
+        {"et": "uks", "en": "door", "base": "uks"},
+    ]
+    pair = {"id": "snd-01", "voice": "indrek", "items": items}
+    data = {"groups": [{"id": "u", "title": "ü", "intro": "ü", "pairs": [pair]}]}
+    (root / "sounds.json").write_text(json.dumps(data), encoding="utf-8")
+    generate(root, client(server), say=lambda _: None)
+    saved = json.loads((root / "sounds.json").read_text(encoding="utf-8"))
+    names = [i["audio"] for i in saved["groups"][0]["pairs"][0]["items"]]
+    assert names == [Clip("lähen linna", "indrek").name, Clip("uks", "indrek").name]
+    assert prune(root) == []
+    assert all((root / "audio" / name).is_file() for name in names)

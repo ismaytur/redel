@@ -2,16 +2,17 @@ import type { ComponentChildren } from "preact";
 import { useLayoutEffect, useState } from "preact/hooks";
 import { SentenceCard } from "../card/SentenceCard";
 import type { Curriculum } from "../content/load";
+import { cardPlace, storyToOffer, type LadderInfo, type Place } from "../content/outline";
 import { unitOf } from "../content/source";
 import { LOAD_FAILED, type ContentHandle } from "../content/useContent";
 import { dayTotals, flagSentence, recordAnswer, recordTime } from "../progress/record";
 import type { Progress } from "../progress/schema";
 import { streak } from "../progress/streak";
 import { localDate } from "../srs/days";
-import type { Grade } from "../srs/schedule";
+import { isFirstDay, type Grade } from "../srs/schedule";
 import { afterAnswer, type Card } from "../srs/today";
 import type { Clock } from "../useProgress";
-import { buildSession, type EmptyReason, type Session } from "./session";
+import { buildSession, tomorrowCards, type EmptyReason, type Session } from "./session";
 import "./today.css";
 
 /** A card left open for long (a phone put down) counts as at most this much study time. */
@@ -52,6 +53,7 @@ const EMPTY_TEXT: Record<EmptyReason, string> = {
 };
 
 const minutes = (seconds: number) => Math.round(seconds / 60);
+const plural = (count: number, word: string) => (count === 1 ? word : `${word}s`);
 
 /** Today: the streak and counts, Start, then the session's cards, the summary. */
 export function TodayScreen(props: TodayScreenProps) {
@@ -95,7 +97,9 @@ export function TodayScreen(props: TodayScreenProps) {
     return (
       <Summary
         tally={run.tally}
+        story={offerFor(progress, curriculum)}
         streakDays={streak(progress, localDate(clock()))}
+        tomorrow={tomorrowCards(progress, curriculum.order, clock())}
         onDone={() => {
           setRun({ step: "home" });
         }}
@@ -111,7 +115,12 @@ export function TodayScreen(props: TodayScreenProps) {
     const now = clock();
     const seconds = Math.min(MAX_CARD_SECONDS, Math.max(0, (now.getTime() - run.shownAt) / 1000));
     change((p) =>
-      recordTime(recordAnswer(p, card.sentenceId, answer, now, device), device, now, seconds),
+      recordTime(
+        recordAnswer(p, card.sentenceId, answer, now, device, card.mode),
+        device,
+        now,
+        seconds,
+      ),
     );
     const queue = afterAnswer(run.queue, answer);
     const tally: Tally = {
@@ -127,12 +136,20 @@ export function TodayScreen(props: TodayScreenProps) {
   return (
     <div class="today">
       <p class="today-progress" aria-live="polite">
-        {run.queue.length} {run.queue.length === 1 ? "card" : "cards"} left
+        {run.queue.length} {plural(run.queue.length, "card")} left
       </p>
       <SentenceCard
         sentence={sentence}
         mode={card.mode}
+        heading={
+          <CardHeading
+            place={cardPlace(card.sentenceId, curriculum.order, curriculum.ladders)}
+            isNew={card.isNew}
+          />
+        }
+        marked={card.isNew ? curriculum.marks.get(card.sentenceId) : undefined}
         schedule={progress.schedules[card.sentenceId]}
+        firstDay={isFirstDay(progress.schedules[card.sentenceId], localDate(clock()))}
         patterns={curriculum.patterns}
         speed={progress.settings.audioSpeed.value}
         onGrade={onGrade}
@@ -153,8 +170,43 @@ export function TodayScreen(props: TodayScreenProps) {
   );
 }
 
+/** Unit and ladder over the card; on a new ladder's first sentence, its title as a heading. */
+function CardHeading({ place, isNew }: { place: Place; isNew: boolean }) {
+  return (
+    <>
+      <p class="card-place">{place.line}</p>
+      {isNew && place.ladderStart !== undefined && (
+        <h2 class="card-ladder" lang="et">
+          <span class="card-ladder-label" lang="en">
+            New ladder
+          </span>
+          {place.ladderStart}
+        </h2>
+      )}
+    </>
+  );
+}
+
+/** The latest story whose sentences are all met, offered to be read and heard as one text. */
+function StoryOffer({ story }: { story: LadderInfo | undefined }) {
+  if (!story) return null;
+  return (
+    <p class="today-story">
+      <a class="button" href={`#/story/${story.id}`}>
+        Read and listen to the whole story
+      </a>
+      <span class="today-story-title">
+        Unit {story.unit}: <span lang="et">{story.title}</span>
+      </span>
+    </p>
+  );
+}
+
+const offerFor = (progress: Progress, curriculum: Curriculum) =>
+  storyToOffer(curriculum.order, curriculum.ladders, (id) => progress.schedules[id] !== undefined);
+
 function Home(props: TodayScreenProps & { onStart: () => void; session: Session }) {
-  const { progress, clock, session, onStart } = props;
+  const { progress, curriculum, clock, session, onStart } = props;
   const today = localDate(clock());
   const totals = dayTotals(progress, today);
   const days = streak(progress, today);
@@ -172,19 +224,20 @@ function Home(props: TodayScreenProps & { onStart: () => void; session: Session 
         </div>
       </header>
       <p class="today-streak">
-        <strong>{days}</strong> {days === 1 ? "day" : "days"} in a row
+        <strong>{days}</strong> {plural(days, "day")} in a row
       </p>
-      <ul class="today-counts" aria-label="Done today">
-        <li>
-          <strong>{totals.reviews}</strong> reviews
-        </li>
-        <li>
-          <strong>{totals.new}</strong> new
-        </li>
-        <li>
-          <strong>{minutes(totals.seconds)}</strong> min
-        </li>
-      </ul>
+      <section class="today-done">
+        <h2 id="today-done">Done today</h2>
+        <ul class="today-counts" aria-labelledby="today-done">
+          <li>
+            <strong>{totals.reviews + totals.new}</strong>{" "}
+            {plural(totals.reviews + totals.new, "card")}
+          </li>
+          <li>
+            <strong>{minutes(totals.seconds)}</strong> min
+          </li>
+        </ul>
+      </section>
       {session.empty ? (
         <p class="empty" role="status">
           {EMPTY_TEXT[session.empty]}
@@ -207,6 +260,7 @@ function Home(props: TodayScreenProps & { onStart: () => void; session: Session 
           )}
         </>
       )}
+      <StoryOffer story={offerFor(progress, curriculum)} />
       {props.aside}
     </div>
   );
@@ -219,14 +273,20 @@ function planText(session: Session): string {
   return parts.join(", ");
 }
 
-function Summary(props: { tally: Tally; streakDays: number; onDone: () => void }) {
-  const { tally, streakDays, onDone } = props;
+function Summary(props: {
+  tally: Tally;
+  story: LadderInfo | undefined;
+  streakDays: number;
+  tomorrow: number;
+  onDone: () => void;
+}) {
+  const { tally, story, streakDays, tomorrow, onDone } = props;
   return (
     <div class="today">
       <h1>Done for now</h1>
       <ul class="today-counts" aria-label="This session">
         <li>
-          <strong>{tally.reviews}</strong> reviews
+          <strong>{tally.reviews}</strong> {plural(tally.reviews, "review")}
         </li>
         <li>
           <strong>{tally.fresh}</strong> new
@@ -242,11 +302,17 @@ function Summary(props: { tally: Tally; streakDays: number; onDone: () => void }
         </p>
       )}
       <p class="today-streak">
-        <strong>{streakDays}</strong> {streakDays === 1 ? "day" : "days"} in a row
+        <strong>{streakDays}</strong> {plural(streakDays, "day")} in a row
       </p>
+      {tomorrow > 0 && (
+        <p>
+          Tomorrow: about {tomorrow} {plural(tomorrow, "card")}
+        </p>
+      )}
       <button type="button" class="button button--primary" onClick={onDone}>
         Back to Today
       </button>
+      <StoryOffer story={story} />
     </div>
   );
 }

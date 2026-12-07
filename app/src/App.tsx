@@ -9,17 +9,26 @@ import { BackupReminder } from "./backup/BackupReminder";
 import { saveFile, type SaveFile } from "./backup/saveFile";
 import { HelpScreen, helpTopicFromHash } from "./help/HelpScreen";
 import { Intro } from "./help/Intro";
+import { SoundsPage } from "./help/SoundsPage";
 import { hasSeenIntro, markIntroSeen, needsHomeScreen } from "./help/first-run";
 import { InstallHint } from "./pwa/InstallHint";
 import { OfflineStatus } from "./pwa/OfflineStatus";
 import { useDownload } from "./pwa/useDownload";
 import { useUpdate } from "./pwa/useUpdate";
 import type { DownloadWatch, InstallOffer, UpdateWatch } from "./pwa/offers";
-import { bundledUnitTitles, type UnitTitle } from "./content/units";
 import { GrammarScreen } from "./patterns/GrammarScreen";
 import { PatternsScreen } from "./patterns/PatternsScreen";
 import { ProgressScreen } from "./progress-view/ProgressScreen";
-import { SCREENS, patternIdFromHash, screenFromHash, type ScreenId } from "./screens";
+import { UnitScreen } from "./progress-view/UnitScreen";
+import {
+  SCREENS,
+  patternIdFromHash,
+  progressUnitFromHash,
+  screenFromHash,
+  storyIdFromHash,
+  type ScreenId,
+} from "./screens";
+import { StoryScreen } from "./story/StoryScreen";
 import { SettingsScreen } from "./settings/SettingsScreen";
 import { TodayScreen } from "./today/TodayScreen";
 import { useProgress, type Clock } from "./useProgress";
@@ -35,11 +44,10 @@ export interface AppProps {
   download?: DownloadWatch | undefined;
   /** Hands the learner a file; the browser's download or share by default. */
   save?: SaveFile;
-  /** The units' titles; the bundled content's by default. */
-  units?: readonly UnitTitle[];
 }
 
 const systemClock: Clock = () => new Date();
+const BACK_TO_TODAY = { href: "#/today", label: "Today" };
 
 export function App({
   storage = localStorage,
@@ -49,12 +57,16 @@ export function App({
   update,
   download,
   save = saveFile,
-  units = bundledUnitTitles,
 }: AppProps) {
   const [hash, setHash] = useState(location.hash);
   const screen: ScreenId = screenFromHash(hash);
+  // A story goes back to the page it was opened from: Today or a unit on Progress.
+  const [fromHash, setFromHash] = useState(() => (screen === "story" ? "" : location.hash));
+  const from = screenFromHash(fromHash);
+  const unit = progressUnitFromHash(hash);
   useEffect(() => {
     const onHash = () => {
+      if (screenFromHash(location.hash) !== "story") setFromHash(location.hash);
       setHash(location.hash);
       scrollTo(0, 0);
     };
@@ -67,7 +79,8 @@ export function App({
   const loaded = useContent(source);
   const handle = useProgress(storage, clock);
   const [inSession, setInSession] = useState(false);
-  const updating = useUpdate(update, inSession);
+  // A story being read holds a new version back, as a session does.
+  const updating = useUpdate(update, inSession || screen === "story");
   const downloaded = useDownload(download);
   const [device] = useState(() => deviceId(storage, () => crypto.randomUUID()));
   // Shown once on a device, over whatever screen opened; Help opens it again.
@@ -118,10 +131,20 @@ export function App({
                   clock={clock}
                   save={save}
                 />
-                <OfflineStatus download={downloaded} />
+                <OfflineStatus download={downloaded} storage={storage} />
                 <InstallHint offer={install} storage={storage} />
               </>
             }
+          />
+        )}
+        {screen === "story" && (
+          <StoryScreen
+            ladderId={storyIdFromHash(hash) ?? ""}
+            curriculum={loaded.curriculum}
+            need={loaded.need}
+            loadFailed={loaded.failed}
+            speed={handle.progress.settings.audioSpeed.value}
+            back={from === "progress" ? { href: fromHash, label: "Progress" } : BACK_TO_TODAY}
           />
         )}
         {screen === "settings" && (
@@ -134,7 +157,8 @@ export function App({
             save={save}
           />
         )}
-        {screen === "help" && (
+        {screen === "help" && helpTopicFromHash(hash) === "sounds" && <SoundsPage />}
+        {screen === "help" && helpTopicFromHash(hash) !== "sounds" && (
           <HelpScreen
             topic={helpTopicFromHash(hash)}
             onIntro={() => {
@@ -145,11 +169,15 @@ export function App({
         )}
         {screen === "progress" && (
           <AllContent title="Progress" source={source} handle={loaded}>
-            <ProgressScreen
-              progress={handle.progress}
-              curriculum={loaded.curriculum}
-              clock={clock}
-            />
+            {unit === undefined ? (
+              <ProgressScreen
+                progress={handle.progress}
+                curriculum={loaded.curriculum}
+                clock={clock}
+              />
+            ) : (
+              <UnitScreen unit={unit} progress={handle.progress} curriculum={loaded.curriculum} />
+            )}
           </AllContent>
         )}
         {screen === "patterns" && (
@@ -162,7 +190,10 @@ export function App({
           </AllContent>
         )}
         {screen === "grammar" && (
-          <GrammarScreen patterns={loaded.curriculum.patterns} units={units} />
+          <GrammarScreen
+            patterns={loaded.curriculum.patterns}
+            ladders={loaded.curriculum.ladders}
+          />
         )}
       </main>
       <nav class="tabs" aria-label="Main">
@@ -173,7 +204,8 @@ export function App({
             aria-current={
               s.id === screen ||
               (s.id === "today" && (screen === "settings" || screen === "help")) ||
-              (s.id === "patterns" && screen === "grammar")
+              (s.id === "patterns" && screen === "grammar") ||
+              (s.id === from && screen === "story")
                 ? "page"
                 : undefined
             }

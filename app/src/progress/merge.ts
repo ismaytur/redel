@@ -21,7 +21,8 @@ function laterSchedule(a: Schedule, b: Schedule): Schedule {
     cmp(a.lastReviewed, b.lastReviewed) ||
     cmp(a.box, b.box) ||
     cmp(a.due, b.due) ||
-    cmp(a.lapses, b.lapses);
+    cmp(a.lapses, b.lapses) ||
+    cmp(a.introduced ?? "", b.introduced ?? "");
   return order >= 0 ? a : b;
 }
 

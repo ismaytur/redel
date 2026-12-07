@@ -1,7 +1,10 @@
+import { unitTitleOf, type LadderInfo } from "../content/outline";
 import type { Pattern } from "../content/schema";
-import type { UnitTitle } from "../content/units";
 
-export interface GlanceUnit extends UnitTitle {
+export interface GlanceUnit {
+  unit: number;
+  /** The unit's Estonian title, when the outline has it. */
+  title: string | undefined;
   /** Its patterns in teaching order. */
   patterns: Pattern[];
 }
@@ -18,7 +21,7 @@ export function inTeachingOrder(patterns: Iterable<Pattern>): Pattern[] {
 /** The units in order, each with the patterns it introduces; units with none are left out. */
 export function glanceUnits(
   patterns: Iterable<Pattern>,
-  units: readonly UnitTitle[],
+  ladders: ReadonlyMap<string, LadderInfo>,
 ): GlanceUnit[] {
   const byUnit = new Map<number, Pattern[]>();
   for (const pattern of inTeachingOrder(patterns)) {
@@ -28,11 +31,8 @@ export function glanceUnits(
   return [...byUnit.keys()]
     .sort((a, b) => a - b)
     .map((unit) => ({
-      ...(units.find((u) => u.unit === unit) ?? {
-        unit,
-        title: `Unit ${String(unit)}`,
-        english: "",
-      }),
+      unit,
+      title: unitTitleOf(ladders, unit),
       patterns: byUnit.get(unit) ?? [],
     }));
 }

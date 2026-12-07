@@ -3,7 +3,6 @@ import { afterEach, describe, expect, it } from "vitest";
 import { App } from "../App";
 import { buildCurriculum } from "../content/load";
 import type { Pattern } from "../content/schema";
-import { readUnitTitles } from "../content/units";
 import { appStorage } from "../testing";
 import { glanceUnits } from "./glance";
 import { FIRST_SENTENCES } from "./PatternsScreen";
@@ -33,10 +32,17 @@ const sentence = (n: number, patterns: string[]) => {
   };
 };
 
-const UNITS = readUnitTitles([
-  [1, "Mina ja minu pere", "me and my family"],
-  [2, "Kodu ja kodukoht", "home and hometown"],
-]);
+/** A unit file with the given title and ladders, each one sentence long. */
+const unitFile = (n: number, title: string, ladders: string[]) => ({
+  id: `u${String(n).padStart(2, "0")}`,
+  title,
+  english: title,
+  wordTarget: 10,
+  length: { min: 1, max: 7 },
+  phrases: [],
+  anchors: [],
+  ladders: ladders.map((id) => ({ id, title: id, kind: "step", sentences: 1 })),
+});
 
 /** One pattern with 25 sentences and details; patterns listed out of teaching order. */
 const curriculum = buildCurriculum(
@@ -75,13 +81,15 @@ const curriculum = buildCurriculum(
       sentences: Array.from({ length: 25 }, (_, i) => sentence(i + 1, ["case-where"])),
     },
   ],
+  [
+    unitFile(1, "Mina ja minu pere", ["u01-l01", "u01-l03"]),
+    unitFile(2, "Kodu ja kodukoht", ["u02-l02", "u02-l06"]),
+  ],
 );
 
 const open = (hash: string) => {
   location.hash = hash;
-  return render(
-    <App storage={appStorage()} clock={() => now} content={curriculum} units={UNITS} />,
-  );
+  return render(<App storage={appStorage()} clock={() => now} content={curriculum} />);
 };
 
 afterEach(() => {
@@ -129,19 +137,18 @@ describe("A pattern page's details", () => {
 
 describe("Grammar at a glance", () => {
   it("groups the patterns by unit, in teaching order", () => {
-    const glance = glanceUnits(curriculum.patterns.values(), UNITS);
+    const glance = glanceUnits(curriculum.patterns.values(), curriculum.ladders);
     expect(glance.map((u) => [u.unit, u.title, u.patterns.map((p) => p.id)])).toEqual([
       [1, "Mina ja minu pere", ["case-where", "present"]],
       [2, "Kodu ja kodukoht", ["existential", "plural"]],
     ]);
   });
 
-  it("lists each unit with its titles and links each pattern with its rule", () => {
+  it("lists each unit with its title and links each pattern with its rule", () => {
     open("#/grammar");
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Grammar at a glance");
     const units = screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent);
     expect(units).toEqual(["Unit 1 · Mina ja minu pere", "Unit 2 · Kodu ja kodukoht"]);
-    expect(screen.getByText("me and my family").tagName).toBe("P");
     const links = screen.getAllByRole("link").filter((a) => a.classList.contains("plink"));
     expect(links.map((a) => a.getAttribute("href"))).toEqual([
       "#/patterns/case-where",

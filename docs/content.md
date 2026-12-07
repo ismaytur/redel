@@ -13,6 +13,7 @@ content/
   patterns.json            every grammar pattern (written from the curriculum)
   units/u01/unit.json      the unit's plan (written from the curriculum)
   units/u01/u01-l01.json   one ladder: its sentences
+  sounds.json              the Sounds page's words (docs/help.md)
   audio/                   one file per sentence (written by the audio generator, docs/audio.md)
 ```
 
@@ -118,7 +119,7 @@ and `max` words per sentence), `phrases` (the unit's fixed phrases), `anchors` (
   `["Minu nimi on Mari."]`. Word order and short or long pronouns are accepted without it
   (`docs/card.md`). No parts and no audio.
 - `patterns`: every pattern the sentence uses (an empty list if none). A sentence that uses any R
-  pattern is never asked in Recall.
+  pattern is never asked in Recall, nor is one of more than 7 words.
 - `notes`: a note with `pattern` introduces that pattern; it sits on the pattern's first sentence
   only. A note without `pattern` is free (a second meaning, say).
 - `audio`: the file's name in `content/audio/`, written by the audio generator.
@@ -203,6 +204,8 @@ What Vabamorf reads, which writers need to know:
   lemma, like `palun`, stands for its lemmas); an anchor Vabamorf doesn't know; a sentence outside
   its unit's length band; a ladder more than 2 sentences off its target; a unit whose last ladder
   isn't its one story ladder; `patterns.json` or a unit file that differs from the curriculum.
+- **Sounds**: a word on the Sounds page that isn't a form of its base, or breaks another rule
+  there (`docs/help.md`).
 - **Audio**: a sentence with no audio file, or one not in `content/audio/`.
 - **Pattern details**: a table form Vabamorf doesn't know, whose base isn't one of its lemmas,
   whose labels fit none of its readings (every marked label of the reading must be claimed), or

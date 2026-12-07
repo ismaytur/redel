@@ -179,14 +179,14 @@ describe("updating", () => {
 });
 
 describe("the offline download", () => {
-  const open = async () => {
+  const open = async (storage = appStorage()) => {
     const active = new FakeWorker();
     const container = Object.assign(new EventTarget(), {
       ready: Promise.resolve({ active }),
       startMessages: () => undefined,
     });
     const download = downloadWatch(container as unknown as ServiceWorkerContainer);
-    render(<App storage={appStorage()} content={fixtureCurriculum(3)} download={download} />);
+    render(<App storage={storage} content={fixtureCurriculum(3)} download={download} />);
     await act(() => Promise.resolve());
     const hear = (done: number, state: string) =>
       act(() => {
@@ -232,7 +232,7 @@ describe("the offline download", () => {
     expect(active.messages).toHaveLength(2);
   });
 
-  it("shows quietly how far it is, and nothing once all is saved", async () => {
+  it("shows quietly how far it is, and the line goes once all is saved", async () => {
     const { hear } = await open();
     await hear(4, "working");
     expect(line()?.textContent).toContain("4 of 10");
@@ -240,5 +240,17 @@ describe("the offline download", () => {
     expect(line()?.textContent).toContain("paused");
     await hear(10, "done");
     expect(line()).toBeNull();
+  });
+
+  it("says only once that the whole course is saved", async () => {
+    const storage = appStorage();
+    const said = () => screen.queryByText("The whole course is saved for offline use");
+    const first = await open(storage);
+    await first.hear(10, "done");
+    expect(said()).toBeTruthy();
+    cleanup();
+    const again = await open(storage);
+    await again.hear(10, "done");
+    expect(said()).toBeNull();
   });
 });

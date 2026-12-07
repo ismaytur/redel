@@ -116,11 +116,11 @@ description = "Writes the content format's JSON Schema (from app/src/content/sch
 run = "node app/src/content/write-schema.ts"
 
 [tasks.audio]
-description = "Generates the missing audio (TartuNLP) for every sentence, and writes each sentence's audio field"
+description = "Generates the missing audio (TartuNLP) for every sentence and Sounds word, and writes each audio field"
 env = { PYTHONPATH = "tools" }
 run = [
   "uv run --project tools --locked python -m audio generate content",
-  "pnpm exec prettier --log-level warn --no-error-on-unmatched-pattern --write content/units/*/u*-l*.json",
+  "pnpm exec prettier --log-level warn --no-error-on-unmatched-pattern --write content/units/*/u*-l*.json content/sounds.json",
 ]
 
 [tasks."audio:prune"]

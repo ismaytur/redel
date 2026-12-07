@@ -10,6 +10,8 @@ is given a sentence and a mode, and reports an answer.
 <SentenceCard
   sentence={sentence}        // content/schema.ts's Sentence
   mode={card.mode}           // "read" | "listen" | "recall", from the scheduler
+  heading={<CardHeading />}  // optional: shown at the top (Today: unit and ladder)
+  marked={[0, 2]}            // optional: words to mark as new, by index
   schedule={schedules[id]}   // for the intervals on the buttons; undefined for a new sentence
   patterns={patternsById}    // optional: titles for the pattern note's link
   onGrade={(grade) => ...}   // "again" | "good" | "easy"
@@ -19,8 +21,9 @@ is given a sentence and a mode, and reports an answer.
 
 - Give each card a `key` of its own (sentence and mode); the card also keys itself, so a new
   sentence or mode always starts fresh (nothing open, nothing typed).
-- **The card never changes the mode.** The scheduler holds that a sentence with a recognise-only
-  (R) pattern never reaches Recall (`docs/progress.md`); the card shows what it is given.
+- **The card never changes the mode.** The scheduler holds which sentences stop at Listen
+  (over 7 words, or with a recognise-only pattern; `docs/progress.md`); the card shows what it is
+  given.
 - `recorder` (default: the browser's microphone) is the same kind of interface for Speak.
 - `onGrade` and `onFlag` are the only outputs. Saving progress (`recordAnswer`, `flagSentence`)
   and moving to the next card are the host's.
@@ -29,6 +32,13 @@ is given a sentence and a mode, and reports an answer.
   and tests can listen without a speaker. `speed` (1 or 0.75) is the speed of sound that plays by
   itself; it takes the stored `audioSpeed` setting.
 - `patternHref` says where a pattern's page is; the default is `#/patterns/<id>`.
+- `heading` is what the host puts above the card. Today puts the unit and ladder there,
+  "Unit 6 · Toit · Restoranis", and on a new ladder's first new sentence the ladder's title as a
+  small heading under "New ladder" (`docs/today.md`).
+- `marked` are the words new in the course (`docs/today.md` says which). Each is tinted and
+  underlined with a solid line (other words have a dotted one), and named "<word>, new" to a
+  screen reader; the hint under the sentence adds "New is marked." Today passes them for a new
+  sentence only, never for a review.
 
 ## The three modes
 
@@ -42,7 +52,8 @@ is given a sentence and a mode, and reports an answer.
   meaning (`kooli = school`, `-s = in`), a part's note (irregular), and whether the word is a name
   or sits in a fixed phrase. Tapping again closes it. Words are real buttons (44px).
 - **A pattern's first sentence** carries its note under the sentence, with a link to the pattern.
-  Other notes show as they are.
+  The link says "New pattern" on the sentence's first day and "Pattern" after. Other notes show
+  as they are.
 - **Read's sound** plays once when the card opens, unless "Play sound by itself" is off. The
   choice is kept on the device (`redel.autoplay` in localStorage, checked with Zod), because the
   phone may be on silent while the desk is not. Listen always plays; Recall plays after the answer
@@ -107,11 +118,16 @@ gap and an extra; with a doubled letter the edit lands on the later one). The re
   wrong letter.
 
 **Also correct.** Before saying "Not quite", the typed words are held against the sentence and
-each of its `alt` wordings (`docs/content.md`): the same words, in any order, where a short and a
-long pronoun count as the same (ma/mina, sa/sina, ta/tema, me/meie, te/teie, nad/nemad, mu/minu,
-su/sinu). Then the card says "Also correct.", shows the course's wording instead of the letters,
-and outlines Good. The letters must be right: a dotted letter typed plain is forgiven only against
-the sentence in its own wording.
+each of its `alt` wordings (`docs/content.md`): the same words, in any order within each clause,
+where a short and a long pronoun count as the same (ma/mina, sa/sina, ta/tema, me/meie, te/teie,
+nad/nemad, mu/minu, su/sinu). Clauses end at `. ! ? ,` in the course wording (not at an ordinal's
+full stop, `21. detsembril`, or a decimal comma, `1,4`), so words cannot move across a comma or
+between the sentences of one card. Then the card says "Also correct.", shows the course's wording
+instead of the letters, and outlines Good.
+
+Marks left out are forgiven in the sentence reworded this way too: it is `diacritics`, the slips
+are named, and the "Answer" line is what was typed with the marks put back. An `alt` needs its
+letters right.
 
 ## Keys (desktop)
 

@@ -658,5 +658,79 @@
     },
     "required": ["id", "sentences"],
     "additionalProperties": false
+  },
+  "sounds": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "groups": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+            "title": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            "intro": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+            "pairs": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": { "type": "string", "pattern": "^snd-\\d{2}$" },
+                  "voice": {
+                    "type": "string",
+                    "enum": ["mari", "kalev", "liivika", "indrek"],
+                    "description": "One voice for the pair; picked so the contrast is clear."
+                  },
+                  "items": {
+                    "minItems": 2,
+                    "maxItems": 3,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "et": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+                        "en": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+                        "base": {
+                          "type": "string",
+                          "pattern": "^\\S(?:.*\\S)?$",
+                          "description": "Its Vabamorf lemma."
+                        },
+                        "phrase": {
+                          "description": "Words around it, where the spelling alone does not say how long it is.",
+                          "type": "object",
+                          "properties": {
+                            "et": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" },
+                            "en": { "type": "string", "pattern": "^\\S(?:.*\\S)?$" }
+                          },
+                          "required": ["et", "en"],
+                          "additionalProperties": false
+                        },
+                        "audio": {
+                          "description": "The file in content/audio/; written by the audio generator.",
+                          "type": "string",
+                          "pattern": "^\\S(?:.*\\S)?$"
+                        }
+                      },
+                      "required": ["et", "en", "base"],
+                      "additionalProperties": false
+                    },
+                    "description": "Words that differ in one sound."
+                  }
+                },
+                "required": ["id", "voice", "items"],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": ["id", "title", "intro", "pairs"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["groups"],
+    "additionalProperties": false
   }
 }

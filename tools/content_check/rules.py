@@ -284,6 +284,44 @@ def audio(s: Placed, course: Course) -> Iterator[Problem]:
         yield s.problem(f'has the audio file "{name}", which is not in content/audio/', "audio")
 
 
+def sounds(content: Content, morph: Morph) -> Iterator[Problem]:
+    """The Sounds page: real words, spoken in different ways within a pair, with their audio."""
+    if content.sounds is None:
+        return
+    file = content.name(content.sounds.path)
+    audio_dir = (content.root / "audio").resolve()
+    seen: set[str] = set()
+    for pair in (p for group in content.sounds.data["groups"] for p in group["pairs"]):
+
+        def problem(message: str, word: str = "", pair_id: str = pair["id"]) -> Problem:
+            return Problem(file, pair_id, word, message, "sounds")
+
+        if pair["id"] in seen:
+            yield problem("repeats the id")
+        seen.add(pair["id"])
+        spoken = [item.get("phrase", item)["et"] for item in pair["items"]]
+        if len(set(spoken)) != len(spoken):
+            yield problem("says the same text twice, so there is no contrast to hear")
+        for item in pair["items"]:
+            word = item["et"]
+            if item["base"] not in {r.lemma for r in morph.readings(word)}:
+                yield problem(f'is not a form of "{item["base"]}" that Vabamorf knows', word)
+            if "phrase" in item:
+                tokens = [_trim(t) for t in item["phrase"]["et"].split()]
+                if word not in tokens:
+                    yield problem("is not in its phrase", word)
+                for token in tokens:
+                    if not morph.readings(token):
+                        yield problem(
+                            f"is not a word Vabamorf knows{_spelling_hint(token, morph)}", token
+                        )
+            name = item.get("audio")
+            if name is None:
+                yield problem("has no audio file", word)
+            elif not (audio_dir / name).is_file():
+                yield problem(f'has the audio file "{name}", which is not in content/audio/', word)
+
+
 def length(s: Placed) -> Iterator[Problem]:
     band = s.unit.data["length"]
     count = len(s.data["words"])
@@ -580,4 +618,5 @@ def check(content: Content, morph: Morph) -> list[Problem]:
         problems.extend(phrases(s, course))
         problems.extend(later_anchors(s, course, anchors))
         problems.extend(untagged_patterns(s, course))
+    problems.extend(sounds(content, morph))
     return problems

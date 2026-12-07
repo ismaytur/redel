@@ -6,11 +6,17 @@ stored progress (`docs/progress.md`) and writes nothing.
 
 ## The list
 
-`#/patterns`. Patterns in curriculum order (by the ladder that introduces them; within a ladder, the
-order of `patterns.json`), each a 44px link showing "*n* of *m* sentences learned". A sentence
-counts under every pattern it is tagged with (`patterns` in the ladder file). **Learned** means
-the sentence has reached Listen (`LISTEN_FROM_BOX`, `srs/rules.ts`): answered well on more than one
-day. `learned.ts` (`isLearned`, `summarisePatterns`) holds this.
+`#/patterns`, in two groups, each in curriculum order (by the ladder that introduces the pattern;
+within a ladder, the order of `patterns.json`):
+
+- **Met**: patterns with at least one started sentence (as counted on Progress), each a 44px link
+  showing "*n* of *m* sentences learned".
+- **Not yet**: the rest as quiet links, titles only, under the unit that introduces them.
+
+A sentence counts under every pattern it is tagged with (`patterns` in the ladder file).
+**Learned** means the sentence has reached Listen (`LISTEN_FROM_BOX`, `srs/rules.ts`): answered
+well on more than one day. `learned.ts` (`isLearned`, `summarisePatterns`, `notYetByUnit`) holds
+this.
 
 The list starts with a link to Grammar at a glance (below).
 
@@ -39,10 +45,9 @@ in order:
 ## Grammar at a glance
 
 `#/grammar`, linked from the Patterns list and from Help ("The method"). Every pattern in teaching
-order, unit by unit: each unit's heading ("Unit 1 · Mina ja minu pere", its English title under
-it), then its patterns, each a link with its title (and "recognise only" for R) and its one-line rule. It
-needs no unit loaded: the patterns and the unit titles are in the content index (`units`, from
-each `unit.json`). The grouping is `glanceUnits` (`glance.ts`): by the unit of the ladder that
+order, unit by unit: each unit's heading ("Unit 1 · Mina ja minu pere"), then its patterns, each a
+link with its title (and "recognise only" for R) and its one-line rule. It needs no unit loaded:
+the patterns and the unit titles (the outline) are in the content index. The grouping is `glanceUnits` (`glance.ts`): by the unit of the ladder that
 introduces a pattern, in the order of `summarisePatterns`. Patterns stays lit in the navigation.
 
 ## Diagrams
@@ -82,4 +87,5 @@ total), each a `SentenceRow`.
 ## Navigation
 
 `screens.ts` reads `#/patterns/<id>` with `patternIdFromHash`, and `#/grammar` as its own screen;
-`App` keeps the hash and scrolls to the top when it changes. The card's "New pattern" note already links to `#/patterns/<id>`.
+`App` keeps the hash and scrolls to the top when it changes. The card's pattern note already links
+to `#/patterns/<id>`.

@@ -1,5 +1,10 @@
 """Each rule of the content check: the passing fixture, then one break per rule."""
 
+import json
+from collections.abc import Callable
+
+import pytest
+
 from content_check.load import Problem
 
 from .conftest import Fixture, Json
@@ -429,3 +434,48 @@ def test_an_alt_without_words_is_refused(fixture: Fixture) -> None:
     fixture.sentence(3, lambda s: s.update(alt=["..."]))
     [message] = only(fixture, "vabamorf-unknown")
     assert "has no words" in message
+
+
+def _sounds(fixture: Fixture, change: Callable[[Json], None] = lambda _: None) -> None:
+    """A passing sounds file, then one thing changed in its pair."""
+    (fixture.root / "audio" / "a.mp3").write_bytes(b"a")
+    pair = {
+        "id": "snd-01",
+        "voice": "mari",
+        "items": [
+            {"et": "uks", "en": "door", "base": "uks", "audio": "a.mp3"},
+            {"et": "üks", "en": "one", "base": "üks", "audio": "a.mp3"},
+        ],
+    }
+    change(pair)
+    data = {"groups": [{"id": "u", "title": "ü", "intro": "ü", "pairs": [pair]}]}
+    (fixture.root / "sounds.json").write_text(json.dumps(data), encoding="utf-8")
+
+
+def test_a_sounds_pair_of_real_words_with_audio_passes(fixture: Fixture) -> None:
+    _sounds(fixture)
+    assert fixture.problems() == []
+
+
+@pytest.mark.parametrize(
+    ("change", "says"),
+    [
+        ({"base": "kool"}, "Vabamorf"),
+        ({"phrase": {"et": "see maja", "en": "x"}}, "not in its phrase"),
+        ({"phrase": {"et": "uks xqzv", "en": "x"}}, "not a word"),
+        ({"et": "üks", "base": "üks"}, "same text twice"),
+        ({"audio": "gone.mp3"}, "not in content/audio/"),
+        ({"audio": None}, "has no audio file"),
+    ],
+)
+def test_a_broken_sounds_word_is_refused(
+    fixture: Fixture, change: dict[str, str | None], says: str
+) -> None:
+    def apply(pair: Json) -> None:
+        item = pair["items"][0]
+        item.update(change)
+        for key in [k for k, v in item.items() if v is None]:
+            del item[key]
+
+    _sounds(fixture, apply)
+    assert any(says in message for message in only(fixture, "sounds"))

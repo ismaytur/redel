@@ -18,6 +18,8 @@
 
 .figures,
 .units,
+.unit-links,
+.ladders,
 .flagged {
   margin: 0;
   padding: 0;
@@ -72,5 +74,65 @@
 
 .flag-en,
 .flag-note {
+  color: var(--muted);
+}
+
+.where {
+  font-weight: 600;
+}
+
+.where .finish {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+/* A unit: its name over its bar, the whole row a link to its ladders. */
+.unit-links a,
+.ladder-bar {
+  display: grid;
+  grid-template-columns: 1fr 5rem;
+  align-items: center;
+  column-gap: var(--space-2);
+}
+
+.unit-links a {
+  min-height: var(--touch);
+  padding: var(--space-2) 0;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.unit-title {
+  grid-column: 1 / -1;
+}
+
+.ladders li {
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.story-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch);
+  color: var(--accent);
+}
+
+.unit-links a:focus-visible,
+.story-link:focus-visible,
+.progress-view .back:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.progress-view .back {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: var(--touch);
+  color: var(--accent);
+}
+
+.story-locked {
   color: var(--muted);
 }

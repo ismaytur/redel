@@ -187,9 +187,49 @@ export type Pattern = z.infer<typeof Pattern>;
 export const PatternsFile = z.strictObject({ patterns: z.array(Pattern).min(1) });
 export type PatternsFile = z.infer<typeof PatternsFile>;
 
-/** The three file kinds, by the key the generated JSON Schema file uses. */
+export const SOUND_ID = /^snd-\d{2}$/;
+
+/** A word on the Sounds page; with a phrase, the phrase is what is spoken. */
+export const SoundItem = z.strictObject({
+  et: text,
+  en: text,
+  base: text.describe("Its Vabamorf lemma."),
+  phrase: z
+    .strictObject({ et: text, en: text })
+    .optional()
+    .describe("Words around it, where the spelling alone does not say how long it is."),
+  audio: text.optional().describe("The file in content/audio/; written by the audio generator."),
+});
+export type SoundItem = z.infer<typeof SoundItem>;
+
+export const SoundsFile = z.strictObject({
+  groups: z
+    .array(
+      z.strictObject({
+        id: patternId,
+        title: text,
+        intro: text,
+        pairs: z
+          .array(
+            z.strictObject({
+              id: z.string().regex(SOUND_ID),
+              voice: z
+                .enum(["mari", "kalev", "liivika", "indrek"])
+                .describe("One voice for the pair; picked so the contrast is clear."),
+              items: z.array(SoundItem).min(2).max(3).describe("Words that differ in one sound."),
+            }),
+          )
+          .min(1),
+      }),
+    )
+    .min(1),
+});
+export type SoundsFile = z.infer<typeof SoundsFile>;
+
+/** The file kinds, by the key the generated JSON Schema file uses. */
 export const CONTENT_FILES = {
   patterns: PatternsFile,
   unit: UnitFile,
   ladder: LadderFile,
+  sounds: SoundsFile,
 } as const;

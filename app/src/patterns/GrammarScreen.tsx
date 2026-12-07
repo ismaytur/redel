@@ -1,6 +1,7 @@
 import { useMemo } from "preact/hooks";
+import type { LadderInfo } from "../content/outline";
 import type { Pattern } from "../content/schema";
-import type { UnitTitle } from "../content/units";
+import { UnitName } from "../content/UnitName";
 import { glanceUnits } from "./glance";
 import { Rich } from "./Rich";
 import "./patterns.css";
@@ -8,12 +9,13 @@ import "./patterns.css";
 export interface GrammarScreenProps {
   /** The patterns are in the content index, so no unit needs loading. */
   patterns: ReadonlyMap<string, Pattern>;
-  units: readonly UnitTitle[];
+  /** Unit titles, from the outline in the content index. */
+  ladders: ReadonlyMap<string, LadderInfo>;
 }
 
 /** Grammar at a glance: every pattern in teaching order, unit by unit, each with its rule. */
-export function GrammarScreen({ patterns, units }: GrammarScreenProps) {
-  const glance = useMemo(() => glanceUnits(patterns.values(), units), [patterns, units]);
+export function GrammarScreen({ patterns, ladders }: GrammarScreenProps) {
+  const glance = useMemo(() => glanceUnits(patterns.values(), ladders), [patterns, ladders]);
   return (
     <>
       <a class="back" href="#/patterns">
@@ -26,9 +28,8 @@ export function GrammarScreen({ patterns, units }: GrammarScreenProps) {
       {glance.map((unit) => (
         <section key={unit.unit} aria-labelledby={`glance-u${String(unit.unit)}`}>
           <h2 id={`glance-u${String(unit.unit)}`}>
-            Unit {unit.unit} · <span lang="et">{unit.title}</span>
+            <UnitName unit={unit.unit} title={unit.title} />
           </h2>
-          {unit.english && <p class="glance-english">{unit.english}</p>}
           <ol class="plist">
             {unit.patterns.map((pattern) => (
               <li key={pattern.id}>

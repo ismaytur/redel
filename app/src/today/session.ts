@@ -1,6 +1,7 @@
+import { addDays, localDate } from "../srs/days";
 import type { Progress } from "../progress/schema";
 import { todayCards } from "../progress/record";
-import type { Card, CurriculumSentence } from "../srs/today";
+import { planToday, type Card, type CurriculumSentence } from "../srs/today";
 
 /** Why a session has no cards, when it has none. */
 export type EmptyReason = "no-content" | "all-introduced" | "limit-reached";
@@ -25,6 +26,21 @@ export function buildSession(
   const session: Session = { cards, due: cards.length - fresh, fresh };
   if (cards.length > 0) return session;
   return { ...session, empty: emptyReason(progress, sentences) };
+}
+
+/** How many cards tomorrow's session would hold if nothing more were answered today. */
+export function tomorrowCards(
+  progress: Progress,
+  sentences: readonly CurriculumSentence[],
+  now: Date,
+): number {
+  return planToday({
+    sentences,
+    schedules: progress.schedules,
+    today: addDays(localDate(now), 1),
+    newPerDay: progress.settings.newPerDay.value,
+    newStartedToday: 0,
+  }).length;
 }
 
 function emptyReason(progress: Progress, sentences: readonly CurriculumSentence[]): EmptyReason {

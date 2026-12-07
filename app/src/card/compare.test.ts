@@ -248,3 +248,45 @@ describe("equal answers", () => {
     expect(status("Mina olen Mari.", typed, ["Mina näen Marit."])).toBe("different");
   });
 });
+
+describe("reordering", () => {
+  const status = (answer: string, typed: string) => compareAnswer(answer, typed).status;
+
+  it("a word cannot move across a comma", () => {
+    expect(status("Ta elab soos, mitte metsas.", "ta elab metsas mitte soos")).toBe("different");
+  });
+
+  it("words cannot move between the sentences of one card", () => {
+    expect(status("Mari on siin. Jaan on seal!", "Mari on seal Jaan on siin")).toBe("different");
+    expect(status("Kas Mari tuleb? Jaan läheb.", "kas Jaan tuleb Mari läheb")).toBe("different");
+  });
+
+  it("words still move within each clause, however the typed text is punctuated", () => {
+    expect(status("Täna ma töötan, homme ma puhkan.", "ma töötan täna ma puhkan homme")).toBe(
+      "also",
+    );
+  });
+
+  it("an ordinal's full stop and a decimal comma do not end a clause", () => {
+    expect(status("Ma sündisin 21. detsembril.", "21 detsembril ma sündisin")).toBe("also");
+    expect(status("Siin elab 1,4 miljonit.", "1,4 miljonit elab siin")).toBe("also");
+  });
+
+  it("forgives missing marks in a reordered answer and names them", () => {
+    const c = compareAnswer("Täna ma käin tööl.", "mina kain täna tool");
+    expect(c.status).toBe("diacritics");
+    expect(describeSlips(c.slips)).toEqual([
+      'Missing ä (a with two dots) in "käin"',
+      'Missing ö (o with two dots) in "tööl"',
+      'Missing ö (o with two dots) in "tööl"',
+    ]);
+  });
+
+  it("does not forgive missing marks across a comma", () => {
+    expect(status("Ta on tööl, mitte siin.", "ta on siin mitte tool")).toBe("different");
+  });
+
+  it("does not forgive the wrong mark in a reordered answer", () => {
+    expect(status("Täna ma käin.", "ma kõin täna")).toBe("different");
+  });
+});

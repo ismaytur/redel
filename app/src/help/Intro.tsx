@@ -147,6 +147,10 @@ const SCREENS: Record<IntroStep, (newPerDay: number) => Screen> = {
           A new grammar pattern comes with a short note the first time you meet it. Patterns lists
           them all.
         </p>
+        <p>
+          New to <span lang="et">õ, ä, ö, ü</span> and long sounds? Help has a Sounds page to hear
+          them.
+        </p>
       </>
     ),
   }),

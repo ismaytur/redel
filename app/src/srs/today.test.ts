@@ -1,13 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { AGAIN_GAP, MAX_BOX, RECALL_FROM_BOX } from "./rules";
 import type { Schedule } from "./schedule";
-import {
-  afterAnswer,
-  isRecognitionOnly,
-  planToday,
-  type Card,
-  type CurriculumSentence,
-} from "./today";
+import { afterAnswer, planToday, type Card, type CurriculumSentence } from "./today";
 
 const TODAY = "2027-03-10";
 
@@ -15,13 +9,13 @@ const sentence = (
   unit: number,
   ladder: number,
   position: number,
-  recognitionOnly = false,
+  stopsAtListen = false,
 ): CurriculumSentence => ({
   id: `u${String(unit)}-l${String(ladder)}-s${String(position)}`,
   unit,
   ladder,
   position,
-  recognitionOnly,
+  stopsAtListen,
 });
 
 const due = (date: string, box = 1): Schedule => ({
@@ -102,12 +96,6 @@ describe("today's cards", () => {
     const r = sentence(1, 1, 1, true);
     expect(plan([r], { [r.id]: due(TODAY, MAX_BOX) })[0]?.mode).toBe("listen");
   });
-
-  it("any R pattern makes a sentence recognise-only", () => {
-    expect(isRecognitionOnly(["P", "P"])).toBe(false);
-    expect(isRecognitionOnly(["P", "R"])).toBe(true);
-    expect(isRecognitionOnly([])).toBe(false);
-  });
 });
 
 describe("the session queue", () => {
@@ -115,7 +103,7 @@ describe("the session queue", () => {
     sentenceId: id,
     mode,
     isNew: false,
-    recognitionOnly: false,
+    stopsAtListen: false,
   });
   const queue = ["a", "b", "c", "d", "e", "f"].map((id) => card(id));
 
@@ -123,6 +111,11 @@ describe("the session queue", () => {
     const next = afterAnswer(queue, "again");
     expect(ids(next)).toEqual(["b", "c", "d", "a", "e", "f"]);
     expect(next[AGAIN_GAP]).toMatchObject({ sentenceId: "a", mode: "read" });
+  });
+
+  it("Again on a Recall card brings it back in Listen", () => {
+    const next = afterAnswer([card("a", "recall")], "again");
+    expect(next[0]).toMatchObject({ sentenceId: "a", mode: "listen" });
   });
 
   it("Again near the end of the session puts the sentence last", () => {

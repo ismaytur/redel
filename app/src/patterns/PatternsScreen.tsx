@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { AudioPlayer } from "../card/audio";
 import type { Curriculum } from "../content/load";
+import { UnitName } from "../content/UnitName";
 import { Diagram } from "../diagrams/Diagram";
 import type { Progress } from "../progress/schema";
 import { Details } from "./Details";
-import { summarisePatterns } from "./learned";
+import { notYetByUnit, summarisePatterns, type PatternSummary } from "./learned";
 import { Rich } from "./Rich";
 import { buildIndex, search } from "./search";
 import { SentenceRow } from "./SentenceRow";
@@ -134,18 +135,56 @@ function PatternList({ progress, curriculum, player }: PatternsScreenProps) {
       ) : summaries.length === 0 ? (
         <p class="empty">No patterns yet.</p>
       ) : (
-        <ol class="plist">
-          {summaries.map(({ pattern, sentenceIds, learned }) => (
-            <li key={pattern.id}>
-              <a class="plink" href={`#/patterns/${pattern.id}`}>
-                <span class="plink-title">{pattern.title}</span>
-                <span class="plink-count">
-                  {learned} of {plural(sentenceIds.length, "sentence", "sentences")} learned
-                </span>
-              </a>
-            </li>
+        <PatternGroups summaries={summaries} curriculum={curriculum} />
+      )}
+    </>
+  );
+}
+
+/** The patterns met, then the rest, quietly, by unit. */
+function PatternGroups(props: { summaries: PatternSummary[]; curriculum: Curriculum }) {
+  const { summaries, curriculum } = props;
+  const met = summaries.filter((s) => s.met);
+  const notYet = notYetByUnit(summaries, curriculum);
+  return (
+    <>
+      <section aria-labelledby="met-h">
+        <h2 id="met-h">Met</h2>
+        {met.length === 0 ? (
+          <p class="empty">Patterns come here as you meet them.</p>
+        ) : (
+          <ol class="plist">
+            {met.map(({ pattern, sentenceIds, learned }) => (
+              <li key={pattern.id}>
+                <a class="plink" href={`#/patterns/${pattern.id}`}>
+                  <span class="plink-title">{pattern.title}</span>
+                  <span class="plink-count">
+                    {learned} of {plural(sentenceIds.length, "sentence", "sentences")} learned
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        )}
+      </section>
+      {notYet.length > 0 && (
+        <section class="not-yet" aria-labelledby="not-yet-h">
+          <h2 id="not-yet-h">Not yet</h2>
+          {notYet.map(({ unit, title, patterns }) => (
+            <div key={unit}>
+              <h3>
+                <UnitName unit={unit} title={title} />
+              </h3>
+              <ul>
+                {patterns.map((p) => (
+                  <li key={p.id}>
+                    <a href={`#/patterns/${p.id}`}>{p.title}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ol>
+        </section>
       )}
     </>
   );
@@ -186,6 +225,11 @@ function PatternPage({ progress, curriculum, patternId, player }: PatternsScreen
       {pattern.diagram && <Diagram name={pattern.diagram} />}
       {pattern.details && (
         <Details blocks={pattern.details} curriculum={curriculum} player={player} />
+      )}
+      {pattern.id === "sounds" && (
+        <a class="back" href="#/help/sounds">
+          Hear the sounds of Estonian →
+        </a>
       )}
       <h2>
         {plural(sentenceIds.length, "sentence", "sentences")}

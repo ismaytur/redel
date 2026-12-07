@@ -47,7 +47,7 @@ describe("building the curriculum from content files", () => {
         ],
       },
     ]);
-    expect(c.order.map((s) => s.recognitionOnly)).toEqual([false, true]);
+    expect(c.order.map((s) => s.stopsAtListen)).toEqual([false, true]);
   });
 
   it("has no sentences when there are no ladder files yet", () => {
