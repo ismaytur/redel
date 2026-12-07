@@ -108,6 +108,7 @@ function PatternList({ progress, curriculum, player }: PatternsScreenProps) {
                     key={s.id}
                     sentence={s}
                     patterns={curriculum.patterns}
+                    forms={curriculum.forms}
                     player={player}
                   />
                 ))}
@@ -228,6 +229,7 @@ function PatternPage({ progress, curriculum, patternId, player }: PatternsScreen
                 key={id}
                 sentence={sentence}
                 patterns={curriculum.patterns}
+                forms={curriculum.forms}
                 player={player}
               />
             ) : null;

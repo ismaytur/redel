@@ -2,17 +2,19 @@ import { useState } from "preact/hooks";
 import { contentAudioUrl, type AudioPlayer } from "../card/audio";
 import { defaultPlayer, WordParts } from "../card/SentenceCard";
 import { splitSentence } from "../card/words";
-import type { Pattern, Sentence } from "../content/schema";
+import type { KeyForms, Pattern, Sentence } from "../content/schema";
 
 export interface SentenceRowProps {
   sentence: Sentence;
   /** Titles for the pattern links; the links show only when this is given. */
   patterns?: ReadonlyMap<string, Pattern> | undefined;
+  /** Key forms by base, shown with a word's parts. */
+  forms?: ReadonlyMap<string, KeyForms> | undefined;
   player?: AudioPlayer | undefined;
 }
 
 /** A sentence in a list: Estonian (tap a word for its parts), English, sound, its patterns. */
-export function SentenceRow({ sentence, patterns, player }: SentenceRowProps) {
+export function SentenceRow({ sentence, patterns, forms, player }: SentenceRowProps) {
   const [open, setOpen] = useState<number | undefined>(undefined);
   const [failed, setFailed] = useState(false);
   const url = contentAudioUrl(sentence);
@@ -41,7 +43,14 @@ export function SentenceRow({ sentence, patterns, player }: SentenceRowProps) {
       <p class="srow-en" lang="en">
         {sentence.en}
       </p>
-      {word && <WordParts word={word} />}
+      {word && (
+        <WordParts
+          word={word}
+          forms={forms?.get(word.base)}
+          tags={sentence.patterns}
+          patterns={patterns}
+        />
+      )}
       {sentence.notes?.map((note, index) => (
         <p key={index} class="srow-note">
           {note.text}

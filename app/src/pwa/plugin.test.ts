@@ -103,6 +103,22 @@ describe("the content modules", () => {
     expect(newThere).not.toContain("Ma");
   });
 
+  it("gives each unit's chunk the key forms of its own bases only", () => {
+    const chunk = (unit: number) =>
+      UnitChunk.parse(
+        JSON.parse(
+          load(`virtual:redel-unit/unit-${String(unit)}`).slice("export default ".length, -1),
+        ),
+      );
+    const first = chunk(1);
+    expect(first.forms.keel).toEqual(["keel", "keele", "keelt"]);
+    expect(first.forms.elama).toEqual(["elama", "elada", "elan"]);
+    const bases = new Set(
+      first.ladders.flatMap((l) => l.sentences.flatMap((s) => s.words.map((w) => w.base))),
+    );
+    expect(Object.keys(first.forms).every((base) => bases.has(base))).toBe(true);
+  });
+
   it("marks the word carrying a pattern even where its ending is common later on", () => {
     const markedIn = (unit: number, id: string) => {
       const code = load(`virtual:redel-unit/unit-${String(unit)}`);

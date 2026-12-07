@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/preact";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { Sentence } from "../content/schema.ts";
+import type { KeyForms, Sentence } from "../content/schema.ts";
 import type { Mode, Schedule } from "../srs/schedule.ts";
 import type { AudioPlayer } from "./audio.ts";
 import { SentenceCard, type SentenceCardProps } from "./SentenceCard.tsx";
@@ -25,7 +25,7 @@ const sentence: Sentence = {
       base: "kool",
       parts: [
         { text: "kooli", meaning: "school" },
-        { text: "s", meaning: "in", label: ["in"] },
+        { text: "s", meaning: "in (inessive)", label: ["in"] },
       ],
     },
   ],
@@ -104,6 +104,39 @@ describe("Read", () => {
     expect(parts.textContent).toContain("-s = in");
     fireEvent.click(screen.getByText("koolis", { selector: "button" }));
     expect(screen.queryByRole("region", { name: "Parts of koolis" })).toBeNull();
+  });
+
+  it("shows a noun's and a verb's key forms in its parts, in place of the base", () => {
+    const forms = new Map<string, KeyForms>([
+      ["kool", ["kool", "kooli", "kooli"]],
+      ["käima", ["käima", "käia", "käin"]],
+    ]);
+    show("read", { forms });
+    fireEvent.click(screen.getByText("koolis", { selector: "button" }));
+    const noun = screen.getByRole("region", { name: "Parts of koolis" });
+    expect(noun.textContent).toContain("Key forms: kool, kooli, kooli");
+    expect(noun.textContent).not.toContain("base kool");
+    fireEvent.click(screen.getByText("käin", { selector: "button" }));
+    const verb = screen.getByRole("region", { name: "Parts of käin" });
+    expect(verb.textContent).toContain("Key forms: käima, käia, käin");
+    fireEvent.click(screen.getByText("Ma", { selector: "button" }));
+    expect(screen.getByRole("region", { name: "Parts of Ma" }).textContent).not.toContain(
+      "Key forms",
+    );
+  });
+
+  it("links each labelled part to the pattern page that explains it", () => {
+    show("read", { patternHref: (id) => `#/p/${id}` });
+    fireEvent.click(screen.getByText("koolis", { selector: "button" }));
+    const link = screen.getByRole("link", { name: "in (inessive), pattern: In, at" });
+    expect(link.getAttribute("href")).toBe("#/p/case-where");
+    expect(link.textContent).toBe("in (inessive)");
+    // The stem carries no grammar: no link.
+    expect(screen.queryByRole("link", { name: /^school/ })).toBeNull();
+    fireEvent.click(screen.getByText("käin", { selector: "button" }));
+    expect(screen.getByRole("link", { name: "I, pattern: present" }).getAttribute("href")).toBe(
+      "#/p/present",
+    );
   });
 
   it("shows a part's note, a name and a fixed phrase in the parts", () => {

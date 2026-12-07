@@ -26,10 +26,11 @@ const ladder = (unit: number) => {
   };
 };
 
-/** A unit's chunk as the build makes it: its ladders and the words new in each sentence. */
+/** A unit's chunk as the build makes it: its ladders, the words new in each sentence, key forms. */
 const chunk = (unit: number) => ({
   ladders: [ladder(unit)],
   marks: { [`u0${String(unit)}-l01-s01`]: [0] },
+  forms: { tere: ["tere", "tere", "teret"] },
 });
 
 function twoUnits() {
@@ -101,7 +102,7 @@ describe("content loaded a unit at a time", () => {
     expect(await screen.findByText("Unit 2")).toBeTruthy();
   });
 
-  it("has the titles from the start and each unit's marks once it is loaded", async () => {
+  it("has the titles from the start and each unit's marks and forms once it is loaded", async () => {
     const outline = [
       { id: "u02", title: "Kodu", ladders: [{ id: "u02-l01", title: "Minu tuba", kind: "step" }] },
     ];
@@ -119,8 +120,10 @@ describe("content loaded a unit at a time", () => {
       kind: "step",
     });
     expect(source.current().marks.size).toBe(0);
+    expect(source.current().forms.size).toBe(0);
     const loaded = await source.load([2]);
     expect(loaded.marks.get("u02-l01-s01")).toEqual([0]);
+    expect(loaded.forms.get("tere")).toEqual(["tere", "tere", "teret"]);
   });
 
   it("refuses a unit chunk without its marks", async () => {

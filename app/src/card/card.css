@@ -211,6 +211,7 @@ kbd {
 }
 
 .parts-base,
+.parts-forms,
 .parts-extra {
   color: var(--muted);
   font-size: 0.9rem;
@@ -228,6 +229,17 @@ kbd {
 
 .part-text {
   font-weight: 600;
+}
+
+.parts-forms {
+  margin-bottom: var(--space-2) !important;
+}
+
+/* A part's meaning, linked to its pattern: a 44px target with the text's own line. */
+.part-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .notes {

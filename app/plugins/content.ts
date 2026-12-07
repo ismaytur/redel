@@ -57,10 +57,12 @@ export function audioNames(contentDir: string): string[] {
 function readCourse(contentDir: string): { units: Map<number, UnitFiles>; curriculum: Curriculum } {
   const units = readUnits(contentDir);
   const patternsFile = join(contentDir, "patterns.json");
+  const formsFile = join(contentDir, "forms.json");
   const curriculum = buildCurriculum(
     existsSync(patternsFile) ? readJson(patternsFile) : undefined,
     [...units.values()].flatMap((u) => u.ladders),
     [...units.values()].flatMap((u) => (u.plan === undefined ? [] : [u.plan])),
+    existsSync(formsFile) ? readJson(formsFile) : undefined,
   );
   return { units, curriculum };
 }
@@ -89,6 +91,8 @@ export function contentModules(contentDir: string): Plugin {
       // Marks depend on the whole course, so every module watches every content file.
       const patternsFile = join(contentDir, "patterns.json");
       if (existsSync(patternsFile)) this.addWatchFile(patternsFile);
+      const formsFile = join(contentDir, "forms.json");
+      if (existsSync(formsFile)) this.addWatchFile(formsFile);
       for (const unit of units.values()) for (const f of unit.files) this.addWatchFile(f);
       if (id === `\0${INDEX}`) {
         const patterns = existsSync(patternsFile) ? readJson(patternsFile) : undefined;
@@ -106,15 +110,23 @@ export function contentModules(contentDir: string): Plugin {
       }
       const unit = units.get(Number(id.slice(`\0${UNIT}`.length)));
       if (!unit) throw new Error(`no such unit: ${id}`);
+      const sentences = unit.ladders.flatMap((ladder) => LadderFile.parse(ladder).sentences);
       const marks = Object.fromEntries(
-        unit.ladders
-          .flatMap((ladder) => LadderFile.parse(ladder).sentences)
-          .flatMap((s) => {
-            const words = curriculum.marks.get(s.id);
-            return words ? [[s.id, words]] : [];
-          }),
+        sentences.flatMap((s) => {
+          const words = curriculum.marks.get(s.id);
+          return words ? [[s.id, words]] : [];
+        }),
       );
-      return `export default ${JSON.stringify({ ladders: unit.ladders, marks })};`;
+      // Only the forms of this unit's bases, so a chunk carries no other unit's words.
+      const forms = Object.fromEntries(
+        sentences.flatMap((s) =>
+          s.words.flatMap((w) => {
+            const found = curriculum.forms.get(w.base);
+            return found ? [[w.base, found]] : [];
+          }),
+        ),
+      );
+      return `export default ${JSON.stringify({ ladders: unit.ladders, marks, forms })};`;
     },
   };
 }

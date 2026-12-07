@@ -1,6 +1,6 @@
 import type { ComponentChildren } from "preact";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
-import type { Pattern, Sentence, Word } from "../content/schema.ts";
+import type { KeyForms, Pattern, Sentence, Word } from "../content/schema.ts";
 import type { Grade, Mode, Schedule } from "../srs/schedule.ts";
 import {
   contentAudioUrl,
@@ -10,6 +10,7 @@ import {
 } from "./audio.ts";
 import { compareAnswer, describeSlips, type Cell, type Comparison } from "./compare.ts";
 import { GRADES, nextIntervals } from "./interval.ts";
+import { partPattern } from "./partPattern.ts";
 import { loadAutoplay, saveAutoplay } from "./preferences.ts";
 import { browserRecorder, type Recorder } from "./recorder.ts";
 import { errorName } from "./speak.ts";
@@ -34,6 +35,8 @@ export interface SentenceCardProps {
   patterns?: ReadonlyMap<string, Pick<Pattern, "title">> | undefined;
   /** Where a pattern's page is; defaults to #/patterns/<id>. */
   patternHref?: ((id: string) => string) | undefined;
+  /** Key forms by base, shown with a word's parts (content/forms.json). */
+  forms?: ReadonlyMap<string, KeyForms> | undefined;
   /** Where the audio file is; defaults to /audio/<file>. */
   audioUrl?: AudioUrl | undefined;
   /** Plays the sound; defaults to the browser's audio element. */
@@ -338,7 +341,13 @@ function Card(props: SentenceCardProps) {
           {comparison && <Differences comparison={comparison} answer={sentence.et} />}
           {sound}
           {word ? (
-            <WordParts word={word} />
+            <WordParts
+              word={word}
+              forms={props.forms?.get(word.base)}
+              tags={sentence.patterns}
+              patterns={props.patterns}
+              patternHref={props.patternHref}
+            />
           ) : (
             <p class="card-hint">
               Tap a word to see its parts.
@@ -435,9 +444,23 @@ function Card(props: SentenceCardProps) {
   );
 }
 
+const patternLink = (id: string) => `#/patterns/${id}`;
+
+export interface WordPartsProps {
+  word: Word;
+  /** Its base's key forms, when it has them. */
+  forms?: KeyForms | undefined;
+  /** The sentence's patterns: a part links to the one of them that explains it. */
+  tags?: readonly string[] | undefined;
+  /** Pattern titles, for each part's link. */
+  patterns?: ReadonlyMap<string, Pick<Pattern, "title">> | undefined;
+  /** Where a pattern's page is; defaults to #/patterns/<id>. */
+  patternHref?: ((id: string) => string) | undefined;
+}
+
 /** One word's parts under the sentence; also used by the pattern pages. */
-export function WordParts({ word }: { word: Word }) {
-  const showBase = word.base.toLowerCase() !== word.text.toLowerCase();
+export function WordParts({ word, forms, tags = [], patterns, patternHref }: WordPartsProps) {
+  const showBase = forms === undefined && word.base.toLowerCase() !== word.text.toLowerCase();
   return (
     <section class="parts" aria-label={`Parts of ${word.text}`}>
       <p class="parts-title">
@@ -451,17 +474,37 @@ export function WordParts({ word }: { word: Word }) {
           </>
         )}
       </p>
+      {forms !== undefined && (
+        <p class="parts-forms">
+          Key forms: <span lang="et">{forms.join(", ")}</span>
+        </p>
+      )}
       <ul>
-        {word.parts.map((part, index) => (
-          <li key={index}>
-            <span class="part-text" lang="et">
-              {index > 0 ? "-" : ""}
-              {part.text}
-            </span>{" "}
-            = {part.meaning}
-            {part.note !== undefined && <em> ({part.note})</em>}
-          </li>
-        ))}
+        {word.parts.map((part, index) => {
+          const pattern = partPattern(part.label, tags);
+          const title = pattern === undefined ? undefined : patterns?.get(pattern)?.title;
+          return (
+            <li key={index}>
+              <span class="part-text" lang="et">
+                {index > 0 ? "-" : ""}
+                {part.text}
+              </span>{" "}
+              ={" "}
+              {pattern === undefined ? (
+                part.meaning
+              ) : (
+                <a
+                  class="part-link"
+                  href={(patternHref ?? patternLink)(pattern)}
+                  aria-label={`${part.meaning}, pattern: ${title ?? pattern}`}
+                >
+                  {part.meaning}
+                </a>
+              )}
+              {part.note !== undefined && <em> ({part.note})</em>}
+            </li>
+          );
+        })}
       </ul>
       {word.name === true && <p class="parts-extra">A name.</p>}
       {word.phrase !== undefined && (
@@ -487,7 +530,7 @@ function Notes(props: {
       {notes.map((note, index) => (
         <div key={index} class="note">
           {note.pattern !== undefined && (
-            <a href={(props.href ?? ((id) => `#/patterns/${id}`))(note.pattern)}>
+            <a href={(props.href ?? patternLink)(note.pattern)}>
               {props.firstDay ? "New pattern" : "Pattern"}:{" "}
               {props.patterns?.get(note.pattern)?.title ?? note.pattern}
             </a>

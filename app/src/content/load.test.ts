@@ -56,6 +56,14 @@ describe("building the curriculum from content files", () => {
     expect(c.sentences.size).toBe(0);
   });
 
+  it("has each base's key forms from the forms file", () => {
+    const forms = { overrides: {}, forms: { tere: ["tere", "tere", "teret"] } };
+    const c = buildCurriculum(patternsFile, [], [], forms);
+    expect(c.forms.get("tere")).toEqual(["tere", "tere", "teret"]);
+    expect(buildCurriculum(patternsFile, []).forms.size).toBe(0);
+    expect(() => buildCurriculum(patternsFile, [], [], { forms: { tere: ["tere"] } })).toThrow();
+  });
+
   it("refuses a ladder file that is not in the content format", () => {
     expect(() =>
       buildCurriculum(patternsFile, [{ id: "u01-l01", sentences: [{ id: "x" }] }]),

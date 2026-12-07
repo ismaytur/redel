@@ -2,7 +2,15 @@ import { inCurriculumOrder, type CurriculumSentence } from "../srs/today.ts";
 import { newWords } from "./marks.ts";
 import { laddersOf, outlineOf, type LadderInfo } from "./outline.ts";
 import { isRecallEligible } from "./recall.ts";
-import { LadderFile, PatternsFile, SENTENCE_ID, type Pattern, type Sentence } from "./schema.ts";
+import {
+  FormsFile,
+  LadderFile,
+  PatternsFile,
+  SENTENCE_ID,
+  type KeyForms,
+  type Pattern,
+  type Sentence,
+} from "./schema.ts";
 
 /** The checked content, ready for the app: sentences by id, their curriculum order, the patterns. */
 export interface Curriculum {
@@ -14,6 +22,8 @@ export interface Curriculum {
   ladders: ReadonlyMap<string, LadderInfo>;
   /** The words new in each sentence (indexes into its words), worked out from the course order. */
   marks: ReadonlyMap<string, readonly number[]>;
+  /** Each base's key forms (content/forms.json), for the bases of the sentences loaded. */
+  forms: ReadonlyMap<string, KeyForms>;
 }
 
 /** Position of a sentence from its id: `u02-l03-s04` is unit 2, ladder 3, sentence 4. */
@@ -31,6 +41,7 @@ export function buildCurriculum(
   patternsFile: unknown,
   ladderFiles: readonly unknown[],
   unitFiles: readonly unknown[] = [],
+  formsFile?: unknown,
 ): Curriculum {
   const patterns = new Map<string, Pattern>(
     patternsFile === undefined
@@ -57,5 +68,6 @@ export function buildCurriculum(
     patterns,
     ladders: laddersOf(outlineOf(unitFiles)),
     marks,
+    forms: new Map(formsFile === undefined ? [] : Object.entries(FormsFile.parse(formsFile).forms)),
   };
 }

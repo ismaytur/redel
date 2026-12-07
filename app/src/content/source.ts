@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { placeOf, type Curriculum } from "./load";
 import { laddersOf, Outline } from "./outline";
-import { LadderFile, PatternsFile, SENTENCE_ID, type Sentence } from "./schema";
+import { KeyForms, LadderFile, PatternsFile, SENTENCE_ID, type Sentence } from "./schema";
 
 /** The content, loaded a unit at a time; order and patterns are there from the start. */
 export interface ContentSource {
@@ -16,10 +16,14 @@ export interface ContentSource {
 export type UnitLoaders = Readonly<Record<number, () => Promise<{ default: unknown }>>>;
 
 const Index = z.array(z.tuple([z.string().regex(SENTENCE_ID), z.number()]));
-/** A unit's chunk: its ladders, and the words new in each sentence (worked out at build time). */
+/**
+ * A unit's chunk: its ladders, the words new in each sentence (worked out at build time), and the
+ * key forms of its bases.
+ */
 export const UnitChunk = z.strictObject({
   ladders: z.array(LadderFile),
   marks: z.record(z.string().regex(SENTENCE_ID), z.array(z.int().nonnegative())),
+  forms: z.record(z.string(), KeyForms),
 });
 
 export const unitOf = (sentenceId: string): number => placeOf(sentenceId).unit;
@@ -44,13 +48,17 @@ export function contentSource(
     .map(Number)
     .sort((a, b) => a - b);
   const ladders = laddersOf(Outline.parse(outline));
-  const loaded = new Map<number, { sentences: Sentence[]; marks: [string, number[]][] }>();
+  const loaded = new Map<
+    number,
+    { sentences: Sentence[]; marks: [string, number[]][]; forms: [string, KeyForms][] }
+  >();
   let curriculum: Curriculum = {
     order,
     patterns,
     ladders,
     sentences: new Map(),
     marks: new Map(),
+    forms: new Map(),
   };
 
   const loadUnit = async (unit: number) => {
@@ -60,6 +68,7 @@ export function contentSource(
     loaded.set(unit, {
       sentences: chunk.ladders.flatMap((l) => l.sentences),
       marks: Object.entries(chunk.marks),
+      forms: Object.entries(chunk.forms),
     });
     // Rebuilt as each unit arrives, so a loaded unit is always in current(); in unit order,
     // so the order does not depend on which arrived first.
@@ -70,6 +79,7 @@ export function contentSource(
       ladders,
       sentences: new Map(parts.flatMap((p) => p.sentences.map((s) => [s.id, s] as const))),
       marks: new Map(parts.flatMap((p) => p.marks)),
+      forms: new Map(parts.flatMap((p) => p.forms)),
     };
   };
 

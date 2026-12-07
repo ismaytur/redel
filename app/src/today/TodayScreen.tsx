@@ -151,6 +151,7 @@ export function TodayScreen(props: TodayScreenProps) {
         schedule={progress.schedules[card.sentenceId]}
         firstDay={isFirstDay(progress.schedules[card.sentenceId], localDate(clock()))}
         patterns={curriculum.patterns}
+        forms={curriculum.forms}
         speed={progress.settings.audioSpeed.value}
         onGrade={onGrade}
         onFlag={(note) => {
