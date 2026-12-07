@@ -1,0 +1,2305 @@
+{
+  "id": "u07-l08",
+  "sentences": [
+    {
+      "id": "u07-l08-s01",
+      "et": "Inimese kehas on palju luid ja lihaseid.",
+      "en": "There are many bones and muscles in the human body.",
+      "words": [
+        {
+          "text": "Inimese",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "Inimese",
+              "meaning": "person's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kehas",
+          "base": "keha",
+          "parts": [
+            {
+              "text": "keha",
+              "meaning": "body"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "luid",
+          "base": "luu",
+          "parts": [
+            {
+              "text": "lu",
+              "meaning": "bone"
+            },
+            {
+              "text": "id",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lihaseid",
+          "base": "lihas",
+          "parts": [
+            {
+              "text": "lihase",
+              "meaning": "muscle"
+            },
+            {
+              "text": "id",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "existential",
+        "plural",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u07-l08-s02",
+      "et": "Süda ja kopsud on rinnas.",
+      "en": "The heart and lungs are in the chest.",
+      "words": [
+        {
+          "text": "Süda",
+          "base": "süda",
+          "parts": [
+            {
+              "text": "Süda",
+              "meaning": "heart"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kopsud",
+          "base": "kops",
+          "parts": [
+            {
+              "text": "kopsu",
+              "meaning": "lung"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "rinnas",
+          "base": "rind",
+          "parts": [
+            {
+              "text": "rinna",
+              "meaning": "chest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u07-l08-s03",
+      "et": "Inimene hingab nina ja suuga.",
+      "en": "People breathe through the nose and mouth.",
+      "words": [
+        {
+          "text": "Inimene",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "Inimene",
+              "meaning": "person"
+            }
+          ]
+        },
+        {
+          "text": "hingab",
+          "base": "hingama",
+          "parts": [
+            {
+              "text": "hinga",
+              "meaning": "breathe"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "nina",
+          "base": "nina",
+          "parts": [
+            {
+              "text": "nina",
+              "meaning": "nose",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "suuga",
+          "base": "suu",
+          "parts": [
+            {
+              "text": "suu",
+              "meaning": "mouth"
+            },
+            {
+              "text": "ga",
+              "meaning": "with, through",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "ga"]
+    },
+    {
+      "id": "u07-l08-s04",
+      "et": "Kui nina on kinni, hingan ma suuga.",
+      "en": "When my nose is blocked, I breathe through my mouth.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "nina",
+          "base": "nina",
+          "parts": [
+            {
+              "text": "nina",
+              "meaning": "nose"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kinni",
+          "base": "kinni",
+          "parts": [
+            {
+              "text": "kinni",
+              "meaning": "closed"
+            }
+          ]
+        },
+        {
+          "text": "hingan",
+          "base": "hingama",
+          "parts": [
+            {
+              "text": "hinga",
+              "meaning": "breathe"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "suuga",
+          "base": "suu",
+          "parts": [
+            {
+              "text": "suu",
+              "meaning": "mouth"
+            },
+            {
+              "text": "ga",
+              "meaning": "with, through",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "ga"]
+    },
+    {
+      "id": "u07-l08-s05",
+      "et": "Mul valutab rinnas ja ma ei saa hästi hingata.",
+      "en": "I have a pain in my chest and I can't breathe well.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "valutab",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "rinnas",
+          "base": "rind",
+          "parts": [
+            {
+              "text": "rinna",
+              "meaning": "chest"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        },
+        {
+          "text": "hingata",
+          "base": "hingama",
+          "parts": [
+            {
+              "text": "hinga",
+              "meaning": "breathe"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-where",
+        "neg-verb",
+        "da-inf",
+        "experiencer"
+      ]
+    },
+    {
+      "id": "u07-l08-s06",
+      "et": "Suitsetamine on kopsudele väga kahjulik.",
+      "en": "Smoking is very harmful to the lungs.",
+      "words": [
+        {
+          "text": "Suitsetamine",
+          "base": "suitsetamine",
+          "parts": [
+            {
+              "text": "Suitseta",
+              "meaning": "smoke"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kopsudele",
+          "base": "kops",
+          "parts": [
+            {
+              "text": "kopsu",
+              "meaning": "lung"
+            },
+            {
+              "text": "dele",
+              "meaning": "to, for (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "kahjulik",
+          "base": "kahjulik",
+          "parts": [
+            {
+              "text": "kahju",
+              "meaning": "harm"
+            },
+            {
+              "text": "lik",
+              "meaning": "-ful"
+            }
+          ],
+          "note": "kahjulik = harmful"
+        }
+      ],
+      "patterns": ["olema", "case-motion", "mine-noun", "plural-cases"]
+    },
+    {
+      "id": "u07-l08-s07",
+      "et": "Mul on magu haige, ma ei tohi kohvi juua.",
+      "en": "I have a bad stomach, I mustn't drink coffee.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "magu",
+          "base": "magu",
+          "parts": [
+            {
+              "text": "magu",
+              "meaning": "stomach"
+            }
+          ]
+        },
+        {
+          "text": "haige",
+          "base": "haige",
+          "parts": [
+            {
+              "text": "haige",
+              "meaning": "ill, sick"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kohvi",
+          "base": "kohv",
+          "parts": [
+            {
+              "text": "kohvi",
+              "meaning": "coffee",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juua",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "juu",
+              "meaning": "drink"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "neg-verb", "mul-on", "part-neg", "modals"]
+    },
+    {
+      "id": "u07-l08-s08",
+      "et": "Aju töötab ka öösel, kui me magame.",
+      "en": "The brain works at night too, when we sleep.",
+      "words": [
+        {
+          "text": "Aju",
+          "base": "aju",
+          "parts": [
+            {
+              "text": "Aju",
+              "meaning": "brain"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "magame",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present"]
+    },
+    {
+      "id": "u07-l08-s09",
+      "et": "Pärast trenni valutavad kõik lihased.",
+      "en": "After training all my muscles ache.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "trenni",
+          "base": "trenn",
+          "parts": [
+            {
+              "text": "trenni",
+              "meaning": "training (after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "valutavad",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "lihased",
+          "base": "lihas",
+          "parts": [
+            {
+              "text": "lihase",
+              "meaning": "muscle"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "plural", "enne-parast", "indefinite"]
+    },
+    {
+      "id": "u07-l08-s10",
+      "et": "Liiga palju stressi on närvidele halb.",
+      "en": "Too much stress is bad for the nerves.",
+      "words": [
+        {
+          "text": "Liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "Liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "stressi",
+          "base": "stress",
+          "parts": [
+            {
+              "text": "stressi",
+              "meaning": "stress",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "närvidele",
+          "base": "närv",
+          "parts": [
+            {
+              "text": "närvi",
+              "meaning": "nerve"
+            },
+            {
+              "text": "dele",
+              "meaning": "to, for (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "part-amount", "plural-cases"]
+    },
+    {
+      "id": "u07-l08-s11",
+      "et": "Lapsel on punased põsed ja külm nina.",
+      "en": "The child has red cheeks and a cold nose.",
+      "words": [
+        {
+          "text": "Lapsel",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "punased",
+          "base": "punane",
+          "parts": [
+            {
+              "text": "punase",
+              "meaning": "red"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "põsed",
+          "base": "põsk",
+          "parts": [
+            {
+              "text": "põse",
+              "meaning": "cheek"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "külm",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külm",
+              "meaning": "cold"
+            }
+          ]
+        },
+        {
+          "text": "nina",
+          "base": "nina",
+          "parts": [
+            {
+              "text": "nina",
+              "meaning": "nose"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u07-l08-s12",
+      "et": "Tal on ilus nägu ja tumedad kulmud.",
+      "en": "She has a beautiful face and dark eyebrows.",
+      "words": [
+        {
+          "text": "Tal",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ilus",
+          "base": "ilus",
+          "parts": [
+            {
+              "text": "ilus",
+              "meaning": "beautiful"
+            }
+          ]
+        },
+        {
+          "text": "nägu",
+          "base": "nägu",
+          "parts": [
+            {
+              "text": "nägu",
+              "meaning": "face"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "tumedad",
+          "base": "tume",
+          "parts": [
+            {
+              "text": "tumeda",
+              "meaning": "dark"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kulmud",
+          "base": "kulm",
+          "parts": [
+            {
+              "text": "kulmu",
+              "meaning": "eyebrow"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on", "plural"]
+    },
+    {
+      "id": "u07-l08-s13",
+      "et": "Huuled on katki, pane huultele kreemi.",
+      "en": "Your lips are chapped, put some cream on your lips.",
+      "words": [
+        {
+          "text": "Huuled",
+          "base": "huul",
+          "parts": [
+            {
+              "text": "Huule",
+              "meaning": "lip"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        },
+        {
+          "text": "pane",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "huultele",
+          "base": "huul",
+          "parts": [
+            {
+              "text": "huul",
+              "meaning": "lip"
+            },
+            {
+              "text": "tele",
+              "meaning": "onto (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "kreemi",
+          "base": "kreem",
+          "parts": [
+            {
+              "text": "kreemi",
+              "meaning": "cream (some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "part-object", "plural", "imperative", "plural-cases"]
+    },
+    {
+      "id": "u07-l08-s14",
+      "et": "Ma panen igal hommikul näole kreemi.",
+      "en": "I put cream on my face every morning.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "panen",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pane",
+              "meaning": "put"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "igal",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "näole",
+          "base": "nägu",
+          "parts": [
+            {
+              "text": "näo",
+              "meaning": "face"
+            },
+            {
+              "text": "le",
+              "meaning": "onto",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kreemi",
+          "base": "kreem",
+          "parts": [
+            {
+              "text": "kreemi",
+              "meaning": "cream (some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "case-motion", "part-object", "time-l"]
+    },
+    {
+      "id": "u07-l08-s15",
+      "et": "Pane kreemi nahale kolm korda päevas.",
+      "en": "Put the cream on your skin three times a day.",
+      "words": [
+        {
+          "text": "Pane",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "Pane",
+              "meaning": "put",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "kreemi",
+          "base": "kreem",
+          "parts": [
+            {
+              "text": "kreemi",
+              "meaning": "cream (some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "nahale",
+          "base": "nahk",
+          "parts": [
+            {
+              "text": "naha",
+              "meaning": "skin"
+            },
+            {
+              "text": "le",
+              "meaning": "onto",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "päevas",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "päevas = a day (literally: in a day)"
+        }
+      ],
+      "patterns": ["case-where", "case-motion", "part-object", "numbers", "imperative"]
+    },
+    {
+      "id": "u07-l08-s16",
+      "et": "Nahk kaitseb meie keha külma ja haiguste eest.",
+      "en": "Skin protects our body against cold and illness.",
+      "words": [
+        {
+          "text": "Nahk",
+          "base": "nahk",
+          "parts": [
+            {
+              "text": "Nahk",
+              "meaning": "skin"
+            }
+          ]
+        },
+        {
+          "text": "kaitseb",
+          "base": "kaitsma",
+          "parts": [
+            {
+              "text": "kaitse",
+              "meaning": "protect"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "keha",
+          "base": "keha",
+          "parts": [
+            {
+              "text": "keha",
+              "meaning": "body"
+            }
+          ]
+        },
+        {
+          "text": "külma",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külma",
+              "meaning": "cold",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "haiguste",
+          "base": "haigus",
+          "parts": [
+            {
+              "text": "haigus",
+              "meaning": "illness"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "eest",
+          "base": "eest",
+          "parts": [
+            {
+              "text": "eest",
+              "meaning": "against, for"
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "conj-basic", "present", "plural-cases"]
+    },
+    {
+      "id": "u07-l08-s17",
+      "et": "Inimese käel on viis sõrme.",
+      "en": "A person's hand has five fingers.",
+      "words": [
+        {
+          "text": "Inimese",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "Inimese",
+              "meaning": "person's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "käel",
+          "base": "käsi",
+          "parts": [
+            {
+              "text": "käe",
+              "meaning": "hand"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "sõrme",
+          "base": "sõrm",
+          "parts": [
+            {
+              "text": "sõrme",
+              "meaning": "finger",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u07-l08-s18",
+      "et": "Mul on sõrmes haav ja küüs on katki.",
+      "en": "I have a cut on my finger and the nail is broken.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sõrmes",
+          "base": "sõrm",
+          "parts": [
+            {
+              "text": "sõrme",
+              "meaning": "finger"
+            },
+            {
+              "text": "s",
+              "meaning": "in, on",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "haav",
+          "base": "haav",
+          "parts": [
+            {
+              "text": "haav",
+              "meaning": "wound, cut"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "küüs",
+          "base": "küüs",
+          "parts": [
+            {
+              "text": "küüs",
+              "meaning": "nail"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "katki",
+          "base": "katki",
+          "parts": [
+            {
+              "text": "katki",
+              "meaning": "broken"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "mul-on"]
+    },
+    {
+      "id": "u07-l08-s19",
+      "et": "Ma lõikan lapse küüsi kord nädalas.",
+      "en": "I cut the child's nails once a week.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lõikan",
+          "base": "lõikama",
+          "parts": [
+            {
+              "text": "lõika",
+              "meaning": "cut"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "lapse",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "küüsi",
+          "base": "küüs",
+          "parts": [
+            {
+              "text": "küüs",
+              "meaning": "nail"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "kord",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "kord",
+              "meaning": "time (once)"
+            }
+          ]
+        },
+        {
+          "text": "nädalas",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "nädalas = a week (literally: in a week)"
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u07-l08-s20",
+      "et": "Varbad on külmad, mul on vaja sooje sokke.",
+      "en": "My toes are cold, I need warm socks.",
+      "words": [
+        {
+          "text": "Varbad",
+          "base": "varvas",
+          "parts": [
+            {
+              "text": "Varba",
+              "meaning": "toe"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "külmad",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külma",
+              "meaning": "cold"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "sooje",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "sooj",
+              "meaning": "warm"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "sokke",
+          "base": "sokk",
+          "parts": [
+            {
+              "text": "sokk",
+              "meaning": "sock"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "mul-on", "plural", "part-plural", "vaja"]
+    },
+    {
+      "id": "u07-l08-s21",
+      "et": "Ma kukkusin ja nüüd valutavad põlv ja varvas.",
+      "en": "I fell and now my knee and toe hurt.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kukkusin",
+          "base": "kukkuma",
+          "parts": [
+            {
+              "text": "kukku",
+              "meaning": "fall"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "nüüd",
+          "base": "nüüd",
+          "parts": [
+            {
+              "text": "nüüd",
+              "meaning": "now"
+            }
+          ]
+        },
+        {
+          "text": "valutavad",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "põlv",
+          "base": "põlv",
+          "parts": [
+            {
+              "text": "põlv",
+              "meaning": "knee"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "varvas",
+          "base": "varvas",
+          "parts": [
+            {
+              "text": "varvas",
+              "meaning": "toe"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "past", "experiencer"]
+    },
+    {
+      "id": "u07-l08-s22",
+      "et": "Ma mängisin palju tennist ja mul valutab küünarnukk.",
+      "en": "I played a lot of tennis and my elbow hurts.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "mängisin",
+          "base": "mängima",
+          "parts": [
+            {
+              "text": "mängi",
+              "meaning": "play"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "tennist",
+          "base": "tennis",
+          "parts": [
+            {
+              "text": "tennis",
+              "meaning": "tennis"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "valutab",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "küünarnukk",
+          "base": "küünarnukk",
+          "parts": [
+            {
+              "text": "küünar",
+              "meaning": "forearm"
+            },
+            {
+              "text": "nukk",
+              "meaning": "knob"
+            }
+          ],
+          "note": "küünarnukk = elbow"
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "past", "part-amount", "experiencer"]
+    },
+    {
+      "id": "u07-l08-s23",
+      "et": "Ta kukkus ja murdis randme.",
+      "en": "She fell and broke her wrist.",
+      "words": [
+        {
+          "text": "Ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "Ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "kukkus",
+          "base": "kukkuma",
+          "parts": [
+            {
+              "text": "kukku",
+              "meaning": "fall"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "murdis",
+          "base": "murdma",
+          "parts": [
+            {
+              "text": "murd",
+              "meaning": "break"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "randme",
+          "base": "ranne",
+          "parts": [
+            {
+              "text": "randme",
+              "meaning": "wrist (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "past", "total-object"]
+    },
+    {
+      "id": "u07-l08-s24",
+      "et": "Vanaisal valutavad puusad ja põlved.",
+      "en": "Grandfather's hips and knees hurt.",
+      "words": [
+        {
+          "text": "Vanaisal",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "Vanaisa",
+              "meaning": "grandfather"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "valutavad",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "puusad",
+          "base": "puus",
+          "parts": [
+            {
+              "text": "puusa",
+              "meaning": "hip"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "põlved",
+          "base": "põlv",
+          "parts": [
+            {
+              "text": "põlve",
+              "meaning": "knee"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "case-where", "plural", "experiencer"]
+    },
+    {
+      "id": "u07-l08-s25",
+      "et": "Isal on pikk hall habe.",
+      "en": "Father has a long grey beard.",
+      "words": [
+        {
+          "text": "Isal",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "Isa",
+              "meaning": "father"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "hall",
+          "base": "hall",
+          "parts": [
+            {
+              "text": "hall",
+              "meaning": "grey"
+            }
+          ]
+        },
+        {
+          "text": "habe",
+          "base": "habe",
+          "parts": [
+            {
+              "text": "habe",
+              "meaning": "beard"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u07-l08-s26",
+      "et": "Arst võttis mu sõrmest natuke verd.",
+      "en": "The doctor took a little blood from my finger.",
+      "words": [
+        {
+          "text": "Arst",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "Arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "võttis",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võtt",
+              "meaning": "take"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "sõrmest",
+          "base": "sõrm",
+          "parts": [
+            {
+              "text": "sõrme",
+              "meaning": "finger"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "verd",
+          "base": "veri",
+          "parts": [
+            {
+              "text": "verd",
+              "meaning": "blood (some)",
+              "label": ["part"],
+              "note": "irregular: the partitive of veri"
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "case-motion", "past", "part-amount"]
+    }
+  ]
+}

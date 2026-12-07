@@ -1490,8 +1490,8 @@
     },
     {
       "id": "u07-l06-s20",
-      "et": "Mis on hind? Seitse päeva maksab kakssada eurot.",
-      "en": "What's the price? Seven days cost two hundred euros.",
+      "et": "Mis on hind? Seitse päeva maksab sada kakskümmend eurot.",
+      "en": "What's the price? Seven days cost a hundred and twenty euros.",
       "words": [
         {
           "text": "Mis",
@@ -1562,12 +1562,22 @@
           ]
         },
         {
-          "text": "kakssada",
-          "base": "kakssada",
+          "text": "sada",
+          "base": "sada",
           "parts": [
             {
-              "text": "kakssada",
-              "meaning": "two hundred"
+              "text": "sada",
+              "meaning": "hundred"
+            }
+          ]
+        },
+        {
+          "text": "kakskümmend",
+          "base": "kakskümmend",
+          "parts": [
+            {
+              "text": "kakskümmend",
+              "meaning": "twenty"
             }
           ]
         },
@@ -1591,8 +1601,8 @@
     },
     {
       "id": "u07-l06-s21",
-      "et": "Detsembris ja jaanuaris on soodushind sada viiskümmend eurot.",
-      "en": "In December and January the discount price is a hundred and fifty euros.",
+      "et": "Detsembris ja jaanuaris on soodushind sada eurot.",
+      "en": "In December and January the discount price is a hundred euros.",
       "words": [
         {
           "text": "Detsembris",
@@ -1667,16 +1677,6 @@
             {
               "text": "sada",
               "meaning": "hundred"
-            }
-          ]
-        },
-        {
-          "text": "viiskümmend",
-          "base": "viiskümmend",
-          "parts": [
-            {
-              "text": "viiskümmend",
-              "meaning": "fifty"
             }
           ]
         },
