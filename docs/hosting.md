@@ -59,7 +59,7 @@ page, or breaks the free plan's limits (20,000 files, 25 MiB each).
 | --- | --- | --- |
 | everything | `X-Robots-Tag: noindex` | not listed by search engines (`robots.txt` also disallows all) |
 | `/sw.js` (holds the version) | `Cache-Control: no-store` | a new version is seen at once |
-| `/assets/*`, `/audio/*` | `max-age=31536000, immutable` | named by their contents |
+| `/assets/*`, `/audio/*` | `max-age=31536000, immutable` | a changed file gets a new name (audio: from voice, speed and text) |
 
 Everything else has Pages' default, checked with the server on each use. The 404 page makes a
 missing file a 404 instead of the app's page.

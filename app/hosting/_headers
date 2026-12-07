@@ -7,7 +7,7 @@
 /sw.js
   Cache-Control: no-store
 
-# Named by their contents, so a changed file has a new name.
+# A changed file gets a new name (audio: a hash of voice, speed and text).
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 /audio/*
