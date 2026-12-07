@@ -164,6 +164,40 @@ describe("Read", () => {
     );
   });
 
+  it("opens a part's or a note's pattern in place when the host asks, without following the link", () => {
+    const opened: string[] = [];
+    show("read", {
+      onPattern: (id) => {
+        opened.push(id);
+      },
+    });
+    fireEvent.click(screen.getByText("koolis", { selector: "button" }));
+    const part = screen.getByRole("link", { name: "in (inessive), pattern: In, at" });
+    // fireEvent returns false when the default (following the link) was prevented.
+    expect(fireEvent.click(part)).toBe(false);
+    expect(fireEvent.click(screen.getByRole("link", { name: "New pattern: In, at" }))).toBe(false);
+    expect(opened).toEqual(["case-where", "case-where"]);
+  });
+
+  it("opens without its sound when told to be quiet; Replay still plays it", () => {
+    show("listen", { quiet: true });
+    expect(player.played).toEqual([]);
+    fireEvent.click(screen.getByRole("button", { name: /Replay/ }));
+    expect(player.played).toHaveLength(1);
+  });
+
+  it("opens with its text showing when told it was revealed", () => {
+    show("listen", { revealed: true });
+    expect(screen.queryByRole("button", { name: /Show text/ })).toBeNull();
+    expect(screen.getByRole("group", { name: "How did it go?" })).toBeTruthy();
+  });
+
+  it("takes no keys while something is open over it", () => {
+    show("read", { paused: true });
+    fireEvent.keyDown(window, { key: "2" });
+    expect(onGrade).not.toHaveBeenCalled();
+  });
+
   it("shows a part's note, a name and a fixed phrase in the parts", () => {
     const odd: Sentence = {
       ...sentence,

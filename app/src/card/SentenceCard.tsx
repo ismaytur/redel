@@ -45,6 +45,16 @@ export interface SentenceCardProps {
   recorder?: Recorder | undefined;
   /** Speed of the sound that plays by itself; Replay is always 1 and Slow 0.75. */
   speed?: 1 | 0.75 | undefined;
+  /** Opens a pattern over the card instead of following its link; the card stays as it is. */
+  onPattern?: ((id: string) => void) | undefined;
+  /** Something is open over the card: its keys do nothing. */
+  paused?: boolean | undefined;
+  /** Opens without playing its sound, as when a session is resumed; Replay still plays it. */
+  quiet?: boolean | undefined;
+  /** Opens with its answer or text already showing. */
+  revealed?: boolean | undefined;
+  /** Told when the answer or text shows. */
+  onReveal?: (() => void) | undefined;
   onGrade: (grade: Grade) => void;
   onFlag: (note: string) => void;
 }
@@ -74,7 +84,9 @@ function Card(props: SentenceCardProps) {
   const { sentence, mode, schedule, onGrade, onFlag } = props;
   const player = props.player ?? defaultPlayer();
   const url = (props.audioUrl ?? contentAudioUrl)(sentence);
-  const [revealed, setRevealed] = useState(mode === "read" || (mode === "listen" && !url));
+  const [revealed, setRevealed] = useState(
+    props.revealed === true || mode === "read" || (mode === "listen" && !url),
+  );
   const [autoplay, setAutoplay] = useState(loadAutoplay);
   const [soundNote, setSoundNote] = useState<string | undefined>(undefined);
   const [typed, setTyped] = useState("");
@@ -104,7 +116,7 @@ function Card(props: SentenceCardProps) {
   });
 
   // Read plays once on opening (unless turned off), Listen always; Recall plays once the answer shows.
-  const soundNow = mode === "listen" || (mode === "read" && autoplay);
+  const soundNow = props.quiet !== true && (mode === "listen" || (mode === "read" && autoplay));
   useEffect(() => {
     if (soundNow) play(props.speed ?? 1);
     return () => {
@@ -121,6 +133,7 @@ function Card(props: SentenceCardProps) {
 
   const reveal = (answer?: Comparison) => {
     setRevealed(true);
+    props.onReveal?.();
     if (answer) setComparison(answer);
     // A take made before the answer plays first, then the voice, whatever the sound setting.
     if (mode === "recall" && !speak.reveal() && autoplay) play(props.speed ?? 1);
@@ -150,6 +163,7 @@ function Card(props: SentenceCardProps) {
     play,
     speak,
     onGrade,
+    paused: props.paused === true,
   });
   useEffect(() => {
     latestRef.current = {
@@ -161,18 +175,20 @@ function Card(props: SentenceCardProps) {
       play,
       speak,
       onGrade,
+      paused: props.paused === true,
     };
   });
   useEffect(() => {
     const onKeyUp = (event: KeyboardEvent) => {
+      if (latestRef.current.paused) return;
       if (event.key === " " && !leavesKeyToTarget(event)) event.preventDefault();
       if (event.key.toLowerCase() === "s") latestRef.current.speak.release();
     };
     const onKey = (event: KeyboardEvent) => {
       if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return;
-      const { revealed, mode, hasSound, suggested, reveal, play, speak, onGrade } =
+      const { revealed, mode, hasSound, suggested, reveal, play, speak, onGrade, paused } =
         latestRef.current;
-      if (isTyping(event.target)) return;
+      if (paused || isTyping(event.target)) return;
       const key = event.key.toLowerCase();
       if (key === " " && !leavesKeyToTarget(event)) {
         event.preventDefault();
@@ -245,7 +261,7 @@ function Card(props: SentenceCardProps) {
   );
 
   return (
-    <article class="card" data-mode={mode} aria-label={`${MODE_LABEL[mode]} card`}>
+    <article class="card" data-mode={mode} aria-label={`${MODE_LABEL[mode]} card`} tabIndex={-1}>
       {props.heading}
       <p class="card-mode">{MODE_LABEL[mode]}</p>
 
@@ -347,6 +363,7 @@ function Card(props: SentenceCardProps) {
               tags={sentence.patterns}
               patterns={props.patterns}
               patternHref={props.patternHref}
+              onPattern={props.onPattern}
             />
           ) : (
             <p class="card-hint">
@@ -359,6 +376,7 @@ function Card(props: SentenceCardProps) {
             firstDay={props.firstDay ?? schedule === undefined}
             patterns={props.patterns}
             href={props.patternHref}
+            onPattern={props.onPattern}
           />
 
           <div
@@ -464,10 +482,22 @@ export interface WordPartsProps {
   patterns?: ReadonlyMap<string, Pick<Pattern, "title">> | undefined;
   /** Where a pattern's page is; defaults to #/patterns/<id>. */
   patternHref?: ((id: string) => string) | undefined;
+  /** Opens a pattern in place instead of following its link. */
+  onPattern?: ((id: string) => void) | undefined;
 }
 
+/** A link's click handler that opens the pattern in place, when the host can. */
+const openInPlace = (onPattern: ((id: string) => void) | undefined, id: string) =>
+  onPattern === undefined
+    ? undefined
+    : (event: MouseEvent) => {
+        event.preventDefault();
+        onPattern(id);
+      };
+
 /** One word's parts under the sentence; also used by the pattern pages. */
-export function WordParts({ word, forms, tags = [], patterns, patternHref }: WordPartsProps) {
+export function WordParts(props: WordPartsProps) {
+  const { word, forms, tags = [], patterns, patternHref, onPattern } = props;
   const showBase = forms === undefined && word.base.toLowerCase() !== word.text.toLowerCase();
   return (
     <section class="parts" aria-label={`Parts of ${word.text}`}>
@@ -510,6 +540,7 @@ export function WordParts({ word, forms, tags = [], patterns, patternHref }: Wor
                 <a
                   class="part-link"
                   href={(patternHref ?? patternLink)(pattern)}
+                  onClick={openInPlace(onPattern, pattern)}
                   aria-label={`${part.meaning}, pattern: ${title ?? pattern}`}
                 >
                   {part.meaning}
@@ -536,6 +567,7 @@ function Notes(props: {
   firstDay: boolean;
   patterns: SentenceCardProps["patterns"];
   href: SentenceCardProps["patternHref"];
+  onPattern: SentenceCardProps["onPattern"];
 }) {
   const notes = props.sentence.notes ?? [];
   if (notes.length === 0) return null;
@@ -544,7 +576,10 @@ function Notes(props: {
       {notes.map((note, index) => (
         <div key={index} class="note">
           {note.pattern !== undefined && (
-            <a href={(props.href ?? patternLink)(note.pattern)}>
+            <a
+              href={(props.href ?? patternLink)(note.pattern)}
+              onClick={openInPlace(props.onPattern, note.pattern)}
+            >
               {props.firstDay ? "New pattern" : "Pattern"}:{" "}
               {props.patterns?.get(note.pattern)?.title ?? note.pattern}
             </a>
@@ -625,7 +660,7 @@ const NOT_TEXT = new Set([
 ]);
 
 /** True while the learner types into a field: keys belong to the field then. */
-function isTyping(target: EventTarget | null): boolean {
+export function isTyping(target: EventTarget | null): boolean {
   return (
     (target instanceof HTMLInputElement && !NOT_TEXT.has(target.type)) ||
     target instanceof HTMLTextAreaElement ||

@@ -263,3 +263,47 @@
 .gform {
   white-space: nowrap;
 }
+
+/* The pattern panel over the card: a sheet from the bottom on a phone, a box on a wide window. */
+.panel-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgb(0 0 0 / 40%);
+}
+
+.panel {
+  width: 100%;
+  max-width: 40rem;
+  max-height: 85dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-3);
+  padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+  background: var(--bg);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.panel-head h2 {
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  .panel-backdrop {
+    align-items: center;
+  }
+
+  .panel {
+    border-radius: var(--radius);
+  }
+}

@@ -1,8 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import type { Back } from "../back";
+import { BackLink } from "../BackLink";
 import type { AudioPlayer } from "../card/audio";
 import type { Curriculum } from "../content/load";
 import { UnitName } from "../content/UnitName";
 import { Diagram } from "../diagrams/Diagram";
+import type { Pattern } from "../content/schema";
 import type { Progress } from "../progress/schema";
 import { Details } from "./Details";
 import { notYetByUnit, summarisePatterns, type PatternSummary } from "./learned";
@@ -17,7 +20,11 @@ export interface PatternsScreenProps {
   /** The pattern whose page is open, from the hash; undefined for the list. */
   patternId?: string | undefined;
   player?: AudioPlayer | undefined;
+  /** Where a pattern page's Back goes: where the learner came from. */
+  back?: Back | undefined;
 }
+
+const TO_PATTERNS: Back = { href: "#/patterns", label: "Patterns" };
 
 export function PatternsScreen(props: PatternsScreenProps) {
   return props.patternId === undefined ? (
@@ -191,30 +198,15 @@ function PatternGroups(props: { summaries: PatternSummary[]; curriculum: Curricu
   );
 }
 
-function PatternPage({ progress, curriculum, patternId, player }: PatternsScreenProps) {
-  const [all, setAll] = useState(false);
-  const summary = useMemo(
-    () => summarisePatterns(curriculum, progress).find((s) => s.pattern.id === patternId),
-    [curriculum, progress, patternId],
-  );
-  if (!summary) {
-    return (
-      <>
-        <a class="back" href="#/patterns">
-          ← All patterns
-        </a>
-        <h1>Patterns</h1>
-        <p class="empty">There is no such pattern.</p>
-      </>
-    );
-  }
-  const { pattern, sentenceIds, learned } = summary;
+/** What a pattern says: produced or recognised, its rule, diagram and details. Also the panel's. */
+export function PatternBody(props: {
+  pattern: Pattern;
+  curriculum: Curriculum;
+  player?: AudioPlayer | undefined;
+}) {
+  const { pattern, curriculum, player } = props;
   return (
     <>
-      <a class="back" href="#/patterns">
-        ← All patterns
-      </a>
-      <h1>{pattern.title}</h1>
       <p class="pattern-kind">
         {pattern.kind === "P"
           ? "You will be asked to produce this."
@@ -232,6 +224,32 @@ function PatternPage({ progress, curriculum, patternId, player }: PatternsScreen
           Hear the sounds of Estonian →
         </a>
       )}
+    </>
+  );
+}
+
+function PatternPage(props: PatternsScreenProps) {
+  const { progress, curriculum, patternId, player, back = TO_PATTERNS } = props;
+  const [all, setAll] = useState(false);
+  const summary = useMemo(
+    () => summarisePatterns(curriculum, progress).find((s) => s.pattern.id === patternId),
+    [curriculum, progress, patternId],
+  );
+  if (!summary) {
+    return (
+      <>
+        <BackLink back={back} />
+        <h1>Patterns</h1>
+        <p class="empty">There is no such pattern.</p>
+      </>
+    );
+  }
+  const { pattern, sentenceIds, learned } = summary;
+  return (
+    <>
+      <BackLink back={back} />
+      <h1>{pattern.title}</h1>
+      <PatternBody pattern={pattern} curriculum={curriculum} player={player} />
       <h2>
         {plural(sentenceIds.length, "sentence", "sentences")}
         <span class="plink-count"> · {learned} learned</span>

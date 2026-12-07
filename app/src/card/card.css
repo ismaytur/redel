@@ -5,6 +5,11 @@
   gap: var(--space-3);
 }
 
+/* Focused when it opens, so a screen reader and the keyboard start on it; no ring for that. */
+.card:focus {
+  outline: none;
+}
+
 /* Where the sentence sits: unit and ladder, and the ladder's title on its first sentence. */
 .card-place {
   margin: 0;
