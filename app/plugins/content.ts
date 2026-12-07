@@ -1,7 +1,8 @@
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import type { Plugin } from "vite";
-import { buildCurriculum } from "../src/content/load.ts";
+import { buildCurriculum, type Curriculum } from "../src/content/load.ts";
+import { outlineOf } from "../src/content/outline.ts";
 import { LadderFile } from "../src/content/schema.ts";
 
 const INDEX = "virtual:redel-index";
@@ -9,16 +10,30 @@ const UNIT = "virtual:redel-unit/unit-";
 
 const readJson = (file: string): unknown => JSON.parse(readFileSync(file, "utf8"));
 
-/** Each unit's ladder files, in order; units with no ladder yet are left out. */
-function readUnits(contentDir: string): Map<number, { files: string[]; ladders: unknown[] }> {
-  const units = new Map<number, { files: string[]; ladders: unknown[] }>();
+interface UnitFiles {
+  files: string[];
+  ladders: unknown[];
+  /** The unit's plan, when it has one. */
+  plan?: unknown;
+}
+
+/** Each unit's ladder files, in order, and its plan; units with no ladder yet are left out. */
+function readUnits(contentDir: string): Map<number, UnitFiles> {
+  const units = new Map<number, UnitFiles>();
   for (const name of readdirSync(join(contentDir, "units")).sort()) {
     const dir = join(contentDir, "units", name);
-    const files = readdirSync(dir)
+    const ladderFiles = readdirSync(dir)
       .filter((f) => /^u\d{2}-l\d{2}\.json$/.test(f))
       .sort()
       .map((f) => join(dir, f));
-    if (files.length > 0) units.set(Number(name.slice(1)), { files, ladders: files.map(readJson) });
+    if (ladderFiles.length === 0) continue;
+    const planFile = join(dir, "unit.json");
+    const hasPlan = existsSync(planFile);
+    units.set(Number(name.slice(1)), {
+      files: hasPlan ? [...ladderFiles, planFile] : ladderFiles,
+      ladders: ladderFiles.map(readJson),
+      ...(hasPlan ? { plan: readJson(planFile) } : {}),
+    });
   }
   return units;
 }
@@ -33,39 +48,68 @@ export function audioNames(contentDir: string): string[] {
   return [...names].sort();
 }
 
-/** The content as modules: a small index (order, patterns) and one chunk per unit. */
+/** The whole course, read and worked out once per build (and again when a file changes). */
+function readCourse(contentDir: string): { units: Map<number, UnitFiles>; curriculum: Curriculum } {
+  const units = readUnits(contentDir);
+  const patternsFile = join(contentDir, "patterns.json");
+  const curriculum = buildCurriculum(
+    existsSync(patternsFile) ? readJson(patternsFile) : undefined,
+    [...units.values()].flatMap((u) => u.ladders),
+    [...units.values()].flatMap((u) => (u.plan === undefined ? [] : [u.plan])),
+  );
+  return { units, curriculum };
+}
+
+/**
+ * The content as modules: a small index (order, patterns, titles) and one chunk per unit (its
+ * ladders and the words new in each sentence).
+ */
 export function contentModules(contentDir: string): Plugin {
+  let course: ReturnType<typeof readCourse> | undefined;
   return {
     name: "redel-content",
+    buildStart() {
+      course = undefined;
+    },
+    watchChange() {
+      course = undefined;
+    },
     resolveId(id) {
       return id === INDEX || id.startsWith(UNIT) ? `\0${id}` : undefined;
     },
     load(id) {
       if (!id.startsWith("\0virtual:redel-")) return undefined;
-      const units = readUnits(contentDir);
+      course ??= readCourse(contentDir);
+      const { units, curriculum } = course;
+      // Marks depend on the whole course, so every module watches every content file.
+      const patternsFile = join(contentDir, "patterns.json");
+      if (existsSync(patternsFile)) this.addWatchFile(patternsFile);
+      for (const unit of units.values()) for (const f of unit.files) this.addWatchFile(f);
       if (id === `\0${INDEX}`) {
-        const patternsFile = join(contentDir, "patterns.json");
         const patterns = existsSync(patternsFile) ? readJson(patternsFile) : undefined;
-        if (patterns !== undefined) this.addWatchFile(patternsFile);
-        for (const unit of units.values()) for (const f of unit.files) this.addWatchFile(f);
-        const { order } = buildCurriculum(
-          patterns,
-          [...units.values()].flatMap((u) => u.ladders),
-        );
-        const sentences = order.map((s) => [s.id, s.recognitionOnly ? 1 : 0]);
+        const sentences = curriculum.order.map((s) => [s.id, s.recognitionOnly ? 1 : 0]);
+        const outline = outlineOf([...units.values()].flatMap((u) => u.plan ?? []));
         const loaders = [...units.keys()]
           .map((n) => `${String(n)}: () => import("${UNIT}${String(n)}")`)
           .join(",\n");
         return [
           `export const patterns = ${patterns === undefined ? "undefined" : JSON.stringify(patterns)};`,
           `export const sentences = ${JSON.stringify(sentences)};`,
+          `export const outline = ${JSON.stringify(outline)};`,
           `export const loaders = {${loaders}};`,
         ].join("\n");
       }
       const unit = units.get(Number(id.slice(`\0${UNIT}`.length)));
       if (!unit) throw new Error(`no such unit: ${id}`);
-      for (const f of unit.files) this.addWatchFile(f);
-      return `export default ${JSON.stringify(unit.ladders)};`;
+      const marks = Object.fromEntries(
+        unit.ladders
+          .flatMap((ladder) => LadderFile.parse(ladder).sentences)
+          .flatMap((s) => {
+            const words = curriculum.marks.get(s.id);
+            return words ? [[s.id, words]] : [];
+          }),
+      );
+      return `export default ${JSON.stringify({ ladders: unit.ladders, marks })};`;
     },
   };
 }

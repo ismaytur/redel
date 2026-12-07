@@ -4,7 +4,9 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterAll, describe, expect, it } from "vitest";
-import { audioNames } from "../../plugins/content";
+import { audioNames, contentModules } from "../../plugins/content";
+import { Outline } from "../content/outline";
+import { UnitChunk } from "../content/source";
 import { serviceWorker } from "../../plugins/serviceWorker";
 
 const root = mkdtempSync(join(tmpdir(), "redel-sw-"));
@@ -52,5 +54,52 @@ describe("the audio to download", () => {
     expect(new Set(names).size).toBe(names.length);
     for (const name of names.slice(0, 20))
       expect(existsSync(join(content, "audio", name))).toBe(true);
+  });
+});
+
+describe("the content modules", () => {
+  const content = fileURLToPath(new URL("../../../content", import.meta.url));
+  const load = (id: string): string => {
+    const plugin = contentModules(content);
+    const call = (hook: unknown, ...args: unknown[]) =>
+      String(
+        (hook as (this: unknown, ...a: unknown[]) => unknown).call(
+          { addWatchFile: () => undefined },
+          ...args,
+        ),
+      );
+    return call(plugin.load, call(plugin.resolveId, id));
+  };
+  const exported = (code: string, name: string): unknown => {
+    const line = code.split("\n").find((l) => l.startsWith(`export const ${name} = `)) ?? "";
+    return JSON.parse(line.slice(`export const ${name} = `.length, -1));
+  };
+
+  it("puts every unit's and ladder's title and kind in the index", () => {
+    const outline = Outline.parse(exported(load("virtual:redel-index"), "outline"));
+    expect(outline).toHaveLength(12);
+    expect(outline[5]?.title).toBe("Toit");
+    expect(outline[5]?.ladders.at(-1)).toEqual({
+      id: "u06-l17",
+      title: "Teeme pikniku!",
+      kind: "story",
+    });
+  });
+
+  it("gives each unit's chunk the words new in its sentences, worked out over the whole course", () => {
+    const code = load("virtual:redel-unit/unit-1");
+    const chunk = UnitChunk.parse(JSON.parse(code.slice("export default ".length, -1)));
+    const sentence = chunk.ladders
+      .flatMap((l) => l.sentences)
+      .find((s) => s.notes?.some((n) => n.pattern === "case-where"));
+    const marked = (chunk.marks[sentence?.id ?? ""] ?? []).map((i) => sentence?.words[i]?.text);
+    expect(marked).toContain("Tallinnas");
+    // A later unit's chunk knows what the earlier units taught: "ma" is not new there.
+    const later = UnitChunk.parse(
+      JSON.parse(load("virtual:redel-unit/unit-6").slice("export default ".length, -1)),
+    );
+    const first = later.ladders[0]?.sentences[0];
+    const newThere = (later.marks[first?.id ?? ""] ?? []).map((i) => first?.words[i]?.text);
+    expect(newThere).not.toContain("Ma");
   });
 });
