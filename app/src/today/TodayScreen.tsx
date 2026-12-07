@@ -1,5 +1,5 @@
 import type { ComponentChildren } from "preact";
-import { useState } from "preact/hooks";
+import { useLayoutEffect, useState } from "preact/hooks";
 import { SentenceCard } from "../card/SentenceCard";
 import type { Curriculum } from "../content/load";
 import { unitOf } from "../content/source";
@@ -24,6 +24,10 @@ export interface TodayScreenProps {
   loadFailed: boolean;
   /** Shown under the day's plan, never during a session. */
   aside?: ComponentChildren;
+  /** Told while a session or its summary is on screen: the app must not reload then. */
+  onSession?: (inSession: boolean) => void;
+  /** A new version is on its way: Start waits for it. */
+  updating?: boolean;
   clock: Clock;
   device: string;
   change: (change: (progress: Progress) => Progress) => void;
@@ -53,6 +57,14 @@ const minutes = (seconds: number) => Math.round(seconds / 60);
 export function TodayScreen(props: TodayScreenProps) {
   const { progress, curriculum, need, clock, device, change } = props;
   const [run, setRun] = useState<Run>({ step: "home" });
+  const { onSession } = props;
+  const inSession = run.step !== "home";
+  useLayoutEffect(() => {
+    onSession?.(inSession);
+    return () => {
+      onSession?.(false);
+    };
+  }, [onSession, inSession]);
 
   const start = () => {
     const { cards } = buildSession(progress, curriculum.order, clock());
@@ -175,8 +187,13 @@ function Home(props: TodayScreenProps & { onStart: () => void; session: Session 
       ) : (
         <>
           <p class="today-plan">{planText(session)}</p>
-          <button type="button" class="button button--primary button--big" onClick={onStart}>
-            Start
+          <button
+            type="button"
+            class="button button--primary button--big"
+            disabled={props.updating}
+            onClick={onStart}
+          >
+            {props.updating ? "Updating…" : "Start"}
           </button>
           {props.loadFailed && (
             <p class="notice" role="alert">

@@ -5,9 +5,12 @@ import { wholeContent, type ContentSource } from "./content/source";
 import { AllContent, useContent } from "./content/useContent";
 import type { KeyValueStorage } from "./progress/store";
 import { deviceId } from "./progress/store";
+import { BackupReminder } from "./backup/BackupReminder";
+import { saveFile, type SaveFile } from "./backup/saveFile";
 import { InstallHint } from "./pwa/InstallHint";
-import { UpdatePrompt } from "./pwa/UpdatePrompt";
-import type { InstallOffer, UpdateWatch } from "./pwa/offers";
+import { OfflineStatus } from "./pwa/OfflineStatus";
+import { useUpdate } from "./pwa/useUpdate";
+import type { DownloadWatch, InstallOffer, UpdateWatch } from "./pwa/offers";
 import { PatternsScreen } from "./patterns/PatternsScreen";
 import { ProgressScreen } from "./progress-view/ProgressScreen";
 import { SCREENS, patternIdFromHash, screenFromHash, type ScreenId } from "./screens";
@@ -23,6 +26,9 @@ export interface AppProps {
   content?: Curriculum | ContentSource;
   install?: InstallOffer | undefined;
   update?: UpdateWatch | undefined;
+  download?: DownloadWatch | undefined;
+  /** Hands the learner a file; the browser's download or share by default. */
+  save?: SaveFile;
 }
 
 const systemClock: Clock = () => new Date();
@@ -33,6 +39,8 @@ export function App({
   content = bundledContent,
   install,
   update,
+  download,
+  save = saveFile,
 }: AppProps) {
   const [hash, setHash] = useState(location.hash);
   const screen: ScreenId = screenFromHash(hash);
@@ -49,12 +57,13 @@ export function App({
   const [source] = useState(() => ("load" in content ? content : wholeContent(content)));
   const loaded = useContent(source);
   const handle = useProgress(storage, clock);
+  const [inSession, setInSession] = useState(false);
+  const updating = useUpdate(update, inSession);
   const [device] = useState(() => deviceId(storage, () => crypto.randomUUID()));
 
   return (
     <div class="shell">
       <main class="screen">
-        <UpdatePrompt watch={update} />
         {handle.notice && (
           <p class="notice" role="alert">
             {handle.notice}
@@ -69,7 +78,20 @@ export function App({
             clock={clock}
             device={device}
             change={handle.change}
-            aside={<InstallHint offer={install} storage={storage} />}
+            onSession={setInSession}
+            updating={updating}
+            aside={
+              <>
+                <BackupReminder
+                  progress={handle.progress}
+                  storage={storage}
+                  clock={clock}
+                  save={save}
+                />
+                <OfflineStatus watch={download} />
+                <InstallHint offer={install} storage={storage} />
+              </>
+            }
           />
         )}
         {screen === "settings" && (

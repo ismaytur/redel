@@ -1,8 +1,13 @@
-// The browser side of installing and updating; what the app shows is in the two components.
-import { SKIP_WAITING } from "./worker";
+// The browser side of installing, updating and downloading; what the app shows is in components.
+import { z } from "zod";
+import { DOWNLOAD_AUDIO, PROGRESS_MESSAGE, SKIP_WAITING } from "./worker";
 
-/** Tells `ready` when a new version waits; `apply` switches to it. Returns a stop function. */
-export type UpdateWatch = (ready: (apply: () => void) => void) => () => void;
+/** Where a new version stands. `apply` switches to it, or reloads once it has taken over. */
+export type Update =
+  { kind: "none" } | { kind: "downloading" } | { kind: "ready"; apply: () => void };
+
+/** Reports a new version as it comes. Returns a stop function. */
+export type UpdateWatch = (tell: (update: Update) => void) => () => void;
 
 export function updateWatch(
   container: ServiceWorkerContainer,
@@ -10,35 +15,48 @@ export function updateWatch(
   reload: () => void,
   page: Document = document,
 ): UpdateWatch {
-  return (ready) => {
-    // A first visit has no worker yet: its taking over is not an update.
+  return (tell) => {
+    // A first visit has no worker yet: its install and taking over are not an update.
     let controlled = container.controller !== null;
     let stopped = false;
+    const say = (update: Update) => {
+      if (!stopped && container.controller) tell(update);
+    };
     const onChange = () => {
-      if (controlled) reload();
+      if (controlled) say({ kind: "ready", apply: reload });
       controlled = true;
     };
     container.addEventListener("controllerchange", onChange);
-    const offer = (worker: ServiceWorker) => {
-      if (!stopped && container.controller)
-        ready(() => {
+    const ready = (worker: ServiceWorker) => {
+      say({
+        kind: "ready",
+        apply: () => {
           worker.postMessage(SKIP_WAITING);
-        });
+        },
+      });
+    };
+    const follow = (worker: ServiceWorker | null) => {
+      if (!worker) return;
+      say({ kind: "downloading" });
+      worker.addEventListener("statechange", () => {
+        if (worker.state === "installed") ready(worker);
+        // A failed install: the old version carries on.
+        if (worker.state === "redundant") say({ kind: "none" });
+      });
     };
     let check: (() => void) | undefined;
     container.register(url).then(
       (registration) => {
-        if (registration.waiting) offer(registration.waiting);
+        if (registration.waiting) ready(registration.waiting);
+        else follow(registration.installing);
         registration.addEventListener("updatefound", () => {
-          const worker = registration.installing;
-          worker?.addEventListener("statechange", () => {
-            if (worker.state === "installed") offer(worker);
-          });
+          follow(registration.installing);
         });
-        // A home-screen app stays open for days, so it looks again each time it is shown.
+        // Looks on opening, and again each time a home-screen app left open is shown.
         check = () => {
           if (page.visibilityState === "visible") void registration.update().catch(() => undefined);
         };
+        check();
         page.addEventListener("visibilitychange", check);
       },
       () => undefined, // no worker: the app still runs, without offline use
@@ -47,6 +65,54 @@ export function updateWatch(
       stopped = true;
       container.removeEventListener("controllerchange", onChange);
       if (check) page.removeEventListener("visibilitychange", check);
+    };
+  };
+}
+
+const audioProgress = z.object({
+  type: z.literal(PROGRESS_MESSAGE),
+  done: z.int().min(0),
+  total: z.int().min(0),
+  state: z.enum(["working", "more", "done", "stopped"]),
+});
+
+export type Download = Omit<z.infer<typeof audioProgress>, "type">;
+
+/** Keeps the worker downloading the audio, and reports how far it is. */
+export type DownloadWatch = (show: (download: Download) => void) => () => void;
+
+export function downloadWatch(
+  container: ServiceWorkerContainer,
+  page: Document = document,
+  network: EventTarget = window,
+): DownloadWatch {
+  return (show) => {
+    let stopped = false;
+    const ask = () => {
+      void container.ready.then((registration) => {
+        if (!stopped) registration.active?.postMessage(DOWNLOAD_AUDIO);
+      });
+    };
+    const onMessage = (event: Event) => {
+      const message = audioProgress.safeParse((event as MessageEvent<unknown>).data);
+      if (!message.success) return;
+      show(message.data);
+      if (message.data.state === "more") ask();
+    };
+    // The browser stops an idle app's worker, so each return to it asks again.
+    const onShown = () => {
+      if (page.visibilityState === "visible") ask();
+    };
+    container.addEventListener("message", onMessage);
+    container.startMessages();
+    page.addEventListener("visibilitychange", onShown);
+    network.addEventListener("online", ask);
+    ask();
+    return () => {
+      stopped = true;
+      container.removeEventListener("message", onMessage);
+      page.removeEventListener("visibilitychange", onShown);
+      network.removeEventListener("online", ask);
     };
   };
 }

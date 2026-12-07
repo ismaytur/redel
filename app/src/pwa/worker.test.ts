@@ -4,6 +4,8 @@ import {
   activate,
   audio,
   AUDIO_CACHE,
+  BATCH,
+  download,
   fromBuild,
   install,
   rangeOf,
@@ -17,6 +19,7 @@ const config: WorkerConfig = {
   scope: "https://redel.test/",
   version: "v2",
   precache: ["/", "/assets/a.js"],
+  audio: ["a.mp3", "b.mp3"],
 };
 
 const url = (path: string) => new URL(path, config.scope).href;
@@ -33,6 +36,8 @@ function fakeEnv(network: (url: string) => Response) {
         const cache: Cached = {
           match: (key) => Promise.resolve(store.get(key as string)?.clone()),
           put: (key, response) => Promise.resolve(void store.set(key as string, response)),
+          keys: () => Promise.resolve([...store.keys()].map((u) => ({ url: u }))),
+          delete: (key) => Promise.resolve(store.delete(key)),
         };
         return Promise.resolve(cache);
       },
@@ -134,5 +139,81 @@ describe("audio", () => {
 
   it("refuses a range past the end", async () => {
     expect((await rangeOf(mp3(), "bytes=20-")).status).toBe(416);
+  });
+});
+
+describe("the offline download", () => {
+  const held = (stores: Map<string, Map<string, Response>>) =>
+    [...(stores.get(AUDIO_CACHE)?.keys() ?? [])].sort();
+
+  it("saves every sentence's audio, which then plays without the network", async () => {
+    const { env, stores, asked } = fakeEnv(mp3);
+    const seen: number[] = [];
+    const last = await download(env, config, (p) => seen.push(p.done));
+    expect(last).toMatchObject({ done: 2, total: 2, state: "done" });
+    expect(seen).toEqual([0, 1, 2]);
+    expect(held(stores)).toEqual([url("/audio/a.mp3"), url("/audio/b.mp3")]);
+    asked.length = 0;
+    await audio(env, url("/audio/b.mp3"), "bytes=0-1");
+    expect(asked).toEqual([]);
+  });
+
+  it("fetches only what it lacks, so it resumes where it stopped", async () => {
+    let online = false;
+    const { env, asked } = fakeEnv((u) => {
+      if (!online && u.endsWith("b.mp3")) throw new TypeError("offline");
+      return mp3();
+    });
+    expect(await download(env, config, () => undefined)).toMatchObject({ state: "more", done: 1 });
+    expect(await download(env, config, () => undefined)).toMatchObject({ state: "stopped" });
+    online = true;
+    asked.length = 0;
+    expect(await download(env, config, () => undefined)).toMatchObject({ state: "done" });
+    expect(asked).toEqual([url("/audio/b.mp3")]);
+  });
+
+  it("goes a batch at a time and a few files at once", async () => {
+    const many = {
+      ...config,
+      audio: Array.from({ length: BATCH + 5 }, (_, i) => `${String(i)}.mp3`),
+    };
+    const { env } = fakeEnv(mp3);
+    let flying = 0;
+    let most = 0;
+    const slow = env.fetch;
+    env.fetch = async (u) => {
+      most = Math.max(most, ++flying);
+      await new Promise((resolve) => setTimeout(resolve, 0));
+      flying--;
+      return slow(u);
+    };
+    expect(await download(env, many, () => undefined)).toMatchObject({
+      done: BATCH,
+      state: "more",
+    });
+    expect(most).toBe(4);
+  });
+
+  it("does not store an answer that is not audio", async () => {
+    const { env, stores } = fakeEnv(() => new Response("<html>"));
+    expect(await download(env, config, () => undefined)).toMatchObject({ state: "stopped" });
+    expect(held(stores)).toEqual([]);
+  });
+});
+
+describe("an update", () => {
+  it("copies the unchanged hashed files instead of fetching them again", async () => {
+    const { env, asked } = fakeEnv((u) => new Response(u));
+    await install(env, { ...config, version: "v1" });
+    asked.length = 0;
+    await install(env, { ...config, precache: ["/", "/assets/a.js", "/assets/new.js"] });
+    expect(asked.sort()).toEqual([url("/"), url("/assets/new.js")]);
+  });
+
+  it("removes the audio no sentence uses any more and keeps the rest", async () => {
+    const { env, stores } = fakeEnv(mp3);
+    await download(env, config, () => undefined);
+    await activate(env, { ...config, audio: ["b.mp3", "c.mp3"] });
+    expect([...(stores.get(AUDIO_CACHE)?.keys() ?? [])]).toEqual([url("/audio/b.mp3")]);
   });
 });

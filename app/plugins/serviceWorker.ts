@@ -9,10 +9,10 @@ const filesIn = (dir: string): string[] =>
     .map((f) => relative(dir, join(dir, f)).split(sep).join("/"));
 
 /**
- * After a build, writes sw.js with the list of the build's files (all but the audio) and a version
- * that changes when any of them does. Nothing happens in dev or in tests.
+ * After a build, writes sw.js with the offline manifest (the build's files and every sentence's
+ * audio) and a version that changes when any of them does. Nothing happens in dev or in tests.
  */
-export function serviceWorker(entry: string): Plugin {
+export function serviceWorker(entry: string, audio: () => string[]): Plugin {
   let base = "/";
   let outDir = "dist";
   let publicDir = "";
@@ -33,6 +33,9 @@ export function serviceWorker(entry: string): Plugin {
       const files = [...new Set([...bundled, ...filesIn(publicDir)])].sort();
       const hash = createHash("sha256");
       for (const file of files) hash.update(file).update(readFileSync(join(outDir, file)));
+      const clips = audio();
+      // An audio file's name stands for its sound.
+      hash.update(JSON.stringify(clips));
       // The page is cached under the folder's address: hosts redirect /index.html there.
       const precache = files.map((f) => `${base}${f === "index.html" ? "" : f}`);
       await build({
@@ -41,6 +44,7 @@ export function serviceWorker(entry: string): Plugin {
         logLevel: "warn",
         define: {
           __PRECACHE__: JSON.stringify(precache),
+          __AUDIO__: JSON.stringify(clips),
           __VERSION__: JSON.stringify(hash.digest("hex").slice(0, 16)),
         },
         build: {
