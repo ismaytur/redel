@@ -2,7 +2,7 @@ import { cleanup, render, screen, within } from "@testing-library/preact";
 import { afterEach, describe, expect, it } from "vitest";
 import { flagSentence, recordAnswer, recordTime } from "../progress/record";
 import { emptyProgress } from "../progress/schema";
-import { fixtureCurriculum } from "../testing";
+import { fixtureCurriculum, ladderCurriculum } from "../testing";
 import { ProgressScreen } from "./ProgressScreen";
 
 afterEach(cleanup);
@@ -36,5 +36,27 @@ describe("Progress screen", () => {
     const flagged = within(screen.getByRole("region", { name: "Flagged sentences" }));
     expect(flagged.getByText("Tere b")).toBeTruthy();
     expect(flagged.getByText("sounds odd")).toBeTruthy();
+  });
+
+  it("lists each unit's story, a link once all its sentences are met", () => {
+    const curriculum = ladderCurriculum();
+    const meet = (ids: string[]) =>
+      ids.reduce((p, id) => recordAnswer(p, id, "good", now, "d"), emptyProgress());
+    const story = ["u01-l02-s01", "u01-l02-s02", "u01-l02-s03"];
+    const { unmount } = render(
+      <ProgressScreen
+        progress={meet(story.slice(0, 1))}
+        curriculum={curriculum}
+        clock={() => now}
+      />,
+    );
+    const stories = () => within(screen.getByRole("region", { name: "Stories" }));
+    expect(stories().queryByRole("link")).toBeNull();
+    expect(stories().getByText(/sentences met/).textContent).toBe("Hommik: 1 of 3 sentences met");
+    unmount();
+    render(<ProgressScreen progress={meet(story)} curriculum={curriculum} clock={() => now} />);
+    expect(stories().getByRole("link", { name: "Hommik" }).getAttribute("href")).toBe(
+      "#/story/u01-l02",
+    );
   });
 });

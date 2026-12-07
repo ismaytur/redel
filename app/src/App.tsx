@@ -14,7 +14,14 @@ import { useUpdate } from "./pwa/useUpdate";
 import type { DownloadWatch, InstallOffer, UpdateWatch } from "./pwa/offers";
 import { PatternsScreen } from "./patterns/PatternsScreen";
 import { ProgressScreen } from "./progress-view/ProgressScreen";
-import { SCREENS, patternIdFromHash, screenFromHash, type ScreenId } from "./screens";
+import {
+  SCREENS,
+  patternIdFromHash,
+  screenFromHash,
+  storyIdFromHash,
+  type ScreenId,
+} from "./screens";
+import { StoryScreen } from "./story/StoryScreen";
 import { SettingsScreen } from "./settings/SettingsScreen";
 import { TodayScreen } from "./today/TodayScreen";
 import { useProgress, type Clock } from "./useProgress";
@@ -33,6 +40,8 @@ export interface AppProps {
 }
 
 const systemClock: Clock = () => new Date();
+const BACK_TO_TODAY = { href: "#/today", label: "Today" };
+const BACK_TO_PROGRESS = { href: "#/progress", label: "Progress" };
 
 export function App({
   storage = localStorage,
@@ -45,8 +54,12 @@ export function App({
 }: AppProps) {
   const [hash, setHash] = useState(location.hash);
   const screen: ScreenId = screenFromHash(hash);
+  // A story goes back to the tab it was opened from: Today or Progress.
+  const [from, setFrom] = useState<ScreenId>(() => (screen === "story" ? "today" : screen));
   useEffect(() => {
     const onHash = () => {
+      const next = screenFromHash(location.hash);
+      if (next !== "story") setFrom(next);
       setHash(location.hash);
       scrollTo(0, 0);
     };
@@ -59,7 +72,8 @@ export function App({
   const loaded = useContent(source);
   const handle = useProgress(storage, clock);
   const [inSession, setInSession] = useState(false);
-  const updating = useUpdate(update, inSession);
+  // A story being read holds a new version back, as a session does.
+  const updating = useUpdate(update, inSession || screen === "story");
   const downloaded = useDownload(download);
   const [device] = useState(() => deviceId(storage, () => crypto.randomUUID()));
 
@@ -94,6 +108,16 @@ export function App({
                 <InstallHint offer={install} storage={storage} />
               </>
             }
+          />
+        )}
+        {screen === "story" && (
+          <StoryScreen
+            ladderId={storyIdFromHash(hash) ?? ""}
+            curriculum={loaded.curriculum}
+            need={loaded.need}
+            loadFailed={loaded.failed}
+            speed={handle.progress.settings.audioSpeed.value}
+            back={from === "progress" ? BACK_TO_PROGRESS : BACK_TO_TODAY}
           />
         )}
         {screen === "settings" && (
@@ -131,7 +155,11 @@ export function App({
             key={s.id}
             href={`#/${s.id}`}
             aria-current={
-              s.id === screen || (s.id === "today" && screen === "settings") ? "page" : undefined
+              s.id === screen ||
+              (s.id === "today" && screen === "settings") ||
+              (s.id === from && screen === "story")
+                ? "page"
+                : undefined
             }
             class="tab"
           >

@@ -1,7 +1,7 @@
 import { cleanup, render, screen, within } from "@testing-library/preact";
 import { afterEach, describe, expect, it } from "vitest";
 import { App } from "./App";
-import { SCREENS, screenFromHash } from "./screens";
+import { SCREENS, screenFromHash, storyIdFromHash } from "./screens";
 
 afterEach(() => {
   cleanup();
@@ -42,6 +42,14 @@ describe("app shell", () => {
 
   it("an unknown hash opens Today", () => {
     expect(screenFromHash("#/nowhere")).toBe("today");
+  });
+
+  it("a story opens from its ladder's hash, and a story hash without a ladder opens Today", () => {
+    expect(screenFromHash("#/story/u06-l17")).toBe("story");
+    expect(storyIdFromHash("#/story/u06-l17")).toBe("u06-l17");
+    expect(screenFromHash("#/story")).toBe("today");
+    expect(screenFromHash("#/story/nope")).toBe("today");
+    expect(storyIdFromHash("#/patterns/u06-l17")).toBeUndefined();
   });
 });
 
