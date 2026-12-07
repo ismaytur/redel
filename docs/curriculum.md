@@ -585,9 +585,10 @@ introduction.
 | u09-l09 | Lumememm ja sääsed | Step ladder: winter and summer outdoors (`lumememm, lumepall, jääpurikas, päikesepiste, sääsk, puuk, kärbes, liblikas, grillima`) | | 24 |
 | u09-l10 | Maal ja talus | Step ladder: the farm (`lammas, siga, kits, kukk, part, hani, hein, heinamaa, rukis, nisu, põllumees, traktor, lüpsma`) | | 24 |
 | u09-l11 | Metsloomad ja linnud | Step ladder: wild animals and birds (`ilves, hirv, metssiga, kotkas, kajakas, tuvi, vares, kägu, ööbik, pääsuke, konn, madu, hiir, sipelgas, ämblik`) | | 24 |
-| u09-l12 | Aias ja pargis | Step ladder: garden and park (`roos, tulp, põõsas, hekk, pärn, vaher, kadakas, pihlakas, sammal, muld, istutama, kastma, niitma, rohima`) | | 24 |
+| u09-l12 | Aias ja pargis | Step ladder: garden and park (`roos, tulp, põõsas, hekk, pärn, vaher, kadakas, pihlakas, sammal, muld, istutama, kastma, niitma`) | | 24 |
 | u09-l13 | Prügi ja energia | Step ladder: rubbish and energy (`prügikast, kompost, biojäätmed, taaskasutus, taaskasutama, reostus, saastama, kliimamuutus, keskkonnasõbralik, raiskama, päikesepaneel, tuulik, kütus, elektriauto`) | | 24 |
-| u09-l14 | Talvepealinn Otepää (story) | A reading-task-4-style text about a season and a place | | 20 |
+| u09-l14 | Kivid, rabad ja mäed | Step ladder: the Estonian landscape (`org, küngas, oja, tiik, raba, kalju, rändrahn, allikas, kõrgustik, nõlv, tasane`) | | 24 |
+| u09-l15 | Talvepealinn Otepää (story) | A reading-task-4-style text about a season and a place | | 20 |
 
 ### Unit 10. Kool ja keeled: education and languages
 
