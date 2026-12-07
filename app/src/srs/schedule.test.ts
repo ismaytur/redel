@@ -76,6 +76,19 @@ describe("grading", () => {
     expect(grade(inBox(3, 2), "good", morning).lapses).toBe(2);
   });
 
+  it("Again on a Recall card puts the sentence in the Listen box, due today, with a lapse", () => {
+    expect(grade(inBox(6, 1), "again", morning, "recall")).toMatchObject({
+      box: LISTEN_FROM_BOX,
+      due: today,
+      lapses: 2,
+    });
+  });
+
+  it("Again on a Read or Listen card sends the sentence to box 0", () => {
+    expect(grade(inBox(1), "again", morning, "read").box).toBe(0);
+    expect(grade(inBox(6), "again", morning, "listen")).toMatchObject({ box: 0, lapses: 1 });
+  });
+
   it("a review records the instant it happened", () => {
     expect(grade(inBox(1), "good", morning).lastReviewed).toBe(morning.toISOString());
   });

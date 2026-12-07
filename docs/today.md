@@ -30,8 +30,8 @@ count and the install offer (`docs/offline.md`). While a new version installs, S
   new sentence has its new words marked (below). An answer is
   saved at once (`recordAnswer`, and `recordTime`: the seconds since the card showed, at most
   `MAX_CARD_SECONDS` = 120, so a phone put down does not count as study). Again puts the sentence
-  back three cards later in Read (`afterAnswer`). A flag is saved with `flagSentence`. "End
-  session" stops early. The card's sound plays at the stored `audioSpeed`.
+  back three cards later, in Read, or in Listen after a missed Recall (`afterAnswer`). A flag is
+  saved with `flagSentence`. "End session" stops early. The card's sound plays at the stored `audioSpeed`.
 - **Summary** after the last card: reviews, new, minutes, how many answers
   were Again, the streak. "Back to Today" returns. The story offer (below) shows here too.
 - **Story offer**: once every sentence of a story ladder has been met (has a schedule), Today
@@ -122,7 +122,7 @@ progress back; reset on every device, or this one then the other.
 `content/bundled.ts` reads every ladder file (`content/units/*/u??-l??.json`), the unit files and
 `content/patterns.json` at build time; `content/load.ts` validates them with the content format
 and gives the curriculum: sentences by id, the scheduler's view of them in curriculum order (a
-sentence's place comes from its id; one using a recognise-only pattern is marked), the patterns,
-each ladder's title and kind with its unit's title (`content/outline.ts`), and each sentence's
-new words. `/audio/` serves `content/audio/` in the dev server and is copied into the build
-(`vite.config.ts`).
+sentence's place comes from its id; one that stops at Listen, over 7 words or with a
+recognise-only pattern, is marked), the patterns, each ladder's title and kind with its unit's title
+(`content/outline.ts`), and each sentence's new words. `/audio/` serves `content/audio/` in the dev
+server and is copied into the build (`vite.config.ts`).

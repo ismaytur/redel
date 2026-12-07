@@ -85,7 +85,7 @@ and `max` words per sentence), `phrases` (the unit's fixed phrases), `anchors` (
   `["Minu nimi on Mari."]`. Word order and short or long pronouns are accepted without it
   (`docs/card.md`). No parts and no audio.
 - `patterns`: every pattern the sentence uses (an empty list if none). A sentence that uses any R
-  pattern is never asked in Recall.
+  pattern is never asked in Recall, nor is one of more than 7 words.
 - `notes`: a note with `pattern` introduces that pattern; it sits on the pattern's first sentence
   only. A note without `pattern` is free (a second meaning, say).
 - `audio`: the file's name in `content/audio/`, written by the audio generator.

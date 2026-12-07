@@ -18,7 +18,7 @@ content to B1 ships inside it.
   past tense) has one explanation and the list of every sentence that uses it.
 - **Spaced repetition on sentences.** One schedule per sentence. As a sentence gets stronger, its
   review moves from reading it, to hearing it before seeing it, to producing it from the English;
-  a sentence with a recognise-only pattern stops at hearing.
+  a sentence of more than 7 words, or with a recognise-only pattern, stops at hearing.
 - **Audio for every sentence.** Generated once with the University of Tartu's Estonian speech
   synthesis (TartuNLP), several voices, playable at normal or 0.75x speed.
 

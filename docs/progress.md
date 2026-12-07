@@ -17,10 +17,12 @@ difficulty instead, which would bring more than the app uses.
 |---|---|---|
 | Good | one box up | after the new box's interval |
 | Easy | two boxes up | after the new box's interval |
-| Again | box 0 | the same day; comes back in this session |
+| Again, on a Read or Listen card | box 0 | the same day; comes back in this session |
+| Again, on a Recall card | box 2, the first Listen box | the same day; comes back in this session |
 
 A new sentence starts from box 0, so Good puts it in box 1 and Easy in box 2. Boxes stop at the
-top box. Again on a sentence in box 1 or higher counts one lapse.
+top box. Again on a sentence in box 1 or higher counts one lapse. A missed Recall goes back to
+Listen, not to the start: a mis-said word does not undo the climb.
 
 **Intervals** (days, by box), all in `app/src/srs/rules.ts`:
 
@@ -29,10 +31,11 @@ top box. Again on a sentence in box 1 or higher counts one lapse.
 | Days | 0 | 1 | 3 | 7 | 16 | 35 | 75 | 150 |
 
 **Mode follows strength.** Boxes 0-1 are shown in **Read** (text, audio, parts), boxes 2-3 in
-**Listen** (audio first), box 4 and up in **Recall** (English shown, produce the Estonian). A
-sentence that uses any recognise-only (R) pattern (`docs/curriculum.md`, section 4) never reaches
-Recall: from box 2 up it stays in Listen. Answering Good every time, a sentence is first shown in Listen
-on day 4 and in Recall on day 27.
+**Listen** (audio first), box 4 and up in **Recall** (English shown, produce the Estonian). Recall is
+only for sentences of up to 7 words (as split into `words`) with no recognise-only (R) pattern
+(`docs/curriculum.md`, section 4). The others stop at Listen: from box 2 up they climb boxes
+there, and a stored schedule in a Recall box keeps its box and due date. Answering Good every
+time, a sentence is first shown in Listen on day 4 and in Recall on day 27.
 
 **Days are local dates.** A day ends at the learner's midnight. Due dates are calendar dates
 (`YYYY-MM-DD`), counted from the local day of the review, so daylight-saving changes and late
@@ -46,8 +49,8 @@ evenings never shift them.
    against it.
 
 **In a session**, Again puts the sentence back three cards later (or last, if fewer remain),
-shown in Read; Good and Easy take it out of the session. The exam task that joins Today near the
-exam date belongs to the exam lab.
+shown in Read, or in Listen after a missed Recall; Good and Easy take it out of the session. The
+exam task that joins Today near the exam date belongs to the exam lab.
 
 ## Stored progress
 

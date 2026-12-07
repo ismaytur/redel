@@ -1,5 +1,5 @@
 import { localDate, type LocalDate } from "../srs/days";
-import { grade, type Grade } from "../srs/schedule";
+import { grade, type Grade, type Mode } from "../srs/schedule";
 import { planToday, type Card, type CurriculumSentence } from "../srs/today";
 import {
   emptyProgress,
@@ -31,9 +31,10 @@ export function recordAnswer(
   answer: Grade,
   now: Date,
   device: string,
+  shown?: Mode,
 ): Progress {
   const previous = progress.schedules[sentenceId];
-  const schedules = { ...progress.schedules, [sentenceId]: grade(previous, answer, now) };
+  const schedules = { ...progress.schedules, [sentenceId]: grade(previous, answer, now, shown) };
   return bump({ ...progress, schedules }, device, now, previous ? { reviews: 1 } : { new: 1 });
 }
 

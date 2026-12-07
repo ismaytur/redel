@@ -59,15 +59,6 @@ const PRONOUNS = new Map([
   ["su", "sinu"],
 ]);
 
-/** The words in any order, each pronoun in its long form: equal for equal wordings. */
-function wording(text: string): string {
-  return normalise(text)
-    .split(" ")
-    .map((word) => PRONOUNS.get(word) ?? word)
-    .sort()
-    .join(" ");
-}
-
 type Edit =
   | { op: "keep"; expected: string }
   | { op: "replace"; expected: string; typed: string }
@@ -121,17 +112,64 @@ function edits(expected: readonly string[], typed: readonly string[]): Edit[] {
 
 const isDiacritic = (char: string): char is DiacriticLetter => char in DIACRITICS;
 
+/** A word with each pronoun in its long form. */
+const long = (word: string): string => PRONOUNS.get(word) ?? word;
+
+/** The words of each clause: split at . ! ? , but not inside a number or after an ordinal. */
+function clauses(text: string): string[][] {
+  return text
+    .replace(/(\d)\.(?=\s+\p{Ll})/gu, "$1")
+    .split(/[.!?,](?!\d)/)
+    .map((clause) => normalise(clause))
+    .filter((clause) => clause !== "")
+    .map((clause) => clause.split(" "));
+}
+
+/** Whether `typed` is `word` with some or all of its ä, õ, ö, ü typed as the plain letter. */
+function lacksOnlyMarks(typed: string, word: string): boolean {
+  const letters = Array.from(typed);
+  const wanted = Array.from(word);
+  return (
+    letters.length === wanted.length &&
+    wanted.every(
+      (w, i) => letters[i] === w || (isDiacritic(w) && letters[i] === DIACRITICS[w].base),
+    )
+  );
+}
+
 /**
- * Compares the typed text with the answer letter by letter, ignoring case and punctuation. The
- * answer or an `alt` in another word order or with the other pronoun form is also right.
+ * The typed words with any left-out marks put back, if they are the words of `right` in any order
+ * within each clause, with either form of a pronoun; undefined otherwise.
  */
-export function compareAnswer(
-  answer: string,
-  typedText: string,
-  alts: readonly string[] = [],
-): Comparison {
-  const wanted = normalise(answer);
-  const given = normalise(typedText);
+function reworded(right: string, typed: string): string | undefined {
+  const words = typed.split(" ");
+  const parts = clauses(right);
+  if (parts.reduce((sum, clause) => sum + clause.length, 0) !== words.length) return undefined;
+  const out: string[] = [];
+  let start = 0;
+  for (const clause of parts) {
+    const left = [...clause];
+    const chunk = words.slice(start, start + clause.length);
+    start += clause.length;
+    const restored: (string | undefined)[] = chunk.map((word) => {
+      const at = left.findIndex((w) => long(w) === long(word));
+      if (at < 0) return undefined;
+      left.splice(at, 1);
+      return word;
+    });
+    for (const [i, word] of chunk.entries()) {
+      if (restored[i] !== undefined) continue;
+      const at = left.findIndex((w) => lacksOnlyMarks(word, w));
+      if (at < 0) return undefined;
+      restored[i] = left.splice(at, 1)[0];
+    }
+    out.push(...restored.map((word) => word ?? ""));
+  }
+  return out.join(" ");
+}
+
+/** Aligns two normalised texts letter by letter. */
+function letterByLetter(wanted: string, given: string): Comparison {
   const expected: Cell[] = [];
   const typed: Cell[] = [];
   const slips: DiacriticSlip[] = [];
@@ -173,15 +211,29 @@ export function compareAnswer(
     }
     if ("expected" in edit && edit.expected === " ") wordIndex++;
   }
-  const said = wording(given);
-  const status = !anyEdit
-    ? "exact"
-    : [answer, ...alts].some((right) => wording(right) === said)
-      ? "also"
-      : onlyDotsMissing
-        ? "diacritics"
-        : "different";
+  const status = !anyEdit ? "exact" : onlyDotsMissing ? "diacritics" : "different";
   return { status, expected, typed, slips };
+}
+
+/**
+ * Compares the typed text with the answer letter by letter, ignoring case and punctuation. The
+ * answer or an `alt` reordered within its clauses or with the other pronoun form is also right; so
+ * is the answer reworded that way with marks left out, which are then named.
+ */
+export function compareAnswer(
+  answer: string,
+  typedText: string,
+  alts: readonly string[] = [],
+): Comparison {
+  const given = normalise(typedText);
+  const own = letterByLetter(normalise(answer), given);
+  if (own.status === "exact") return own;
+  if ([answer, ...alts].some((right) => reworded(right, given) === given)) {
+    return { ...own, status: "also" };
+  }
+  if (own.status === "diacritics") return own;
+  const restored = reworded(answer, given);
+  return restored === undefined ? own : letterByLetter(restored, given);
 }
 
 /** Plain sentences naming each missing or changed ä, õ, ö, ü. */

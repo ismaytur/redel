@@ -13,8 +13,8 @@ Both come from the scheduler's own boxes (`app/src/srs/rules.ts`), so they move 
 - **Learned**: the sentence has a schedule in box 2 or higher (`LISTEN_FROM_BOX`): it has been
   answered well enough to leave Read and is shown in Listen or beyond. A new sentence, one in
   boxes 0-1 and one that fell back to box 0 with Again is not learned.
-- **Strong**: box 4 or higher (`RECALL_FROM_BOX`), the boxes shown in Recall. A recognise-only
-  sentence is shown in Listen at most, but counts as strong by its box.
+- **Strong**: box 4 or higher (`RECALL_FROM_BOX`), the boxes shown in Recall. A sentence
+  that stops at Listen (over 7 words, or recognise-only) counts as strong by its box.
 
 ## The overview
 
