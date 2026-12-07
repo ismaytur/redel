@@ -44,11 +44,13 @@ content to B1 ships inside it.
   claim, and a review by a separate content reviewer.
 
 **Running it**
-- Works on a phone and at a desk, installable to the home screen, the app and played audio usable
-  offline.
+- Works on a phone and at a desk, installable to the home screen. One visit downloads the whole
+  course, content and audio (about 50 MB), so all of it works offline. New versions apply by
+  themselves on opening, never during a session (`docs/offline.md`).
 - A static site on Cloudflare Pages: no backend, no login. Anyone with the link can use it; each
-  browser keeps its own progress and settings. Export and Import move progress between devices
-  (for example through a file in iCloud Drive) and serve as a backup.
+  browser keeps its own progress and settings. Export saves progress to a dated file (for example
+  in iCloud Drive) and Import merges such a file from another device, both in Settings; Today
+  reminds after 14 days without an export (`docs/progress.md`).
 - Every command runs through mise: `./redel <task>`.
 
 ## What is out

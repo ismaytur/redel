@@ -22,7 +22,7 @@ export function InstallHint(props: { offer: InstallOffer | undefined; storage: K
       {way.kind === "ios" ? (
         <p>
           To use Redel like an app, and offline: tap Share, then Add to Home Screen. It may keep its
-          own progress, so move yours with Export and Import in Settings.
+          own progress, so add it before you start learning.
         </p>
       ) : (
         <>

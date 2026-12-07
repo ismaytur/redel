@@ -1,25 +1,33 @@
 import { useState } from "preact/hooks";
+import { BackupSection } from "../backup/BackupSection";
+import type { SaveFile } from "../backup/saveFile";
 import { changeSetting } from "../progress/record";
 import type { Progress } from "../progress/schema";
+import type { KeyValueStorage } from "../progress/store";
 import { MAX_NEW_PER_DAY } from "../srs/rules";
-import type { Clock } from "../useProgress";
+import type { Clock, ProgressHandle } from "../useProgress";
 import "./settings.css";
 import { parseNewPerDay } from "./validate";
 
 export interface SettingsScreenProps {
   progress: Progress;
   clock: Clock;
-  change: (change: (progress: Progress) => Progress) => void;
+  change: ProgressHandle["change"];
   reset: () => void;
+  storage: KeyValueStorage;
+  save: SaveFile;
 }
 
 /** The settings, each saved as soon as it is valid; reset asks for confirmation in the page. */
-export function SettingsScreen({ progress, clock, change, reset }: SettingsScreenProps) {
+export function SettingsScreen(props: SettingsScreenProps) {
+  const { progress, clock, change, reset, storage, save } = props;
   const { newPerDay, audioSpeed } = progress.settings;
   const [perDay, setPerDay] = useState(String(newPerDay.value));
   const [perDayError, setPerDayError] = useState(false);
   const [confirming, setConfirming] = useState(false);
   const [wasReset, setWasReset] = useState(false);
+  // Starts the Backup section afresh after a reset, so it never shows totals that are gone.
+  const [resets, setResets] = useState(0);
 
   return (
     <div class="settings">
@@ -73,6 +81,20 @@ export function SettingsScreen({ progress, clock, change, reset }: SettingsScree
         <p class="field-help">The speed sound plays at by itself. Replay is always normal.</p>
       </fieldset>
 
+      <BackupSection
+        key={resets}
+        progress={progress}
+        storage={storage}
+        clock={clock}
+        save={save}
+        change={change}
+        onMerged={(merged) => {
+          setPerDay(String(merged.settings.newPerDay.value));
+          setPerDayError(false);
+          setWasReset(false);
+        }}
+      />
+
       <section class="danger" aria-labelledby="reset-title">
         <h2 id="reset-title">Reset progress</h2>
         <p>
@@ -90,6 +112,7 @@ export function SettingsScreen({ progress, clock, change, reset }: SettingsScree
                 class="button button--danger"
                 onClick={() => {
                   reset();
+                  setResets(resets + 1);
                   setConfirming(false);
                   setWasReset(true);
                 }}

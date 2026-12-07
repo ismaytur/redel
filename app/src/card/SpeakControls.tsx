@@ -8,16 +8,22 @@ const STATUS = {
   ready: undefined,
 } as const;
 
-/** Hold to record; release to hear yourself, then the voice. */
-export function SpeakControls({ speak, hasVoice }: { speak: Speak; hasVoice: boolean }) {
+/**
+ * Hold to record; release to hear yourself, then the voice. While the answer is hidden the take
+ * waits for it.
+ */
+export function SpeakControls(props: { speak: Speak; hasVoice: boolean; hidden?: boolean }) {
+  const { speak, hasVoice, hidden = false } = props;
   const { phase } = speak;
   const status =
     phase.name === "problem"
       ? phase.message
-      : phase.name === "ready"
-        ? (speak.soundNote ??
-          (hasVoice ? "Your recording, then the voice." : "Your recording. It has no voice yet."))
-        : STATUS[phase.name];
+      : phase.name === "ready" && hidden
+        ? "Recorded. Show the answer to hear it."
+        : phase.name === "ready"
+          ? (speak.soundNote ??
+            (hasVoice ? "Your recording, then the voice." : "Your recording. It has no voice yet."))
+          : STATUS[phase.name];
   const held = phase.name === "starting" || phase.name === "recording";
   return (
     <div class="speak">
@@ -35,7 +41,7 @@ export function SpeakControls({ speak, hasVoice }: { speak: Speak; hasVoice: boo
         >
           Hold to speak <kbd>s</kbd>
         </button>
-        {phase.name === "ready" && (
+        {phase.name === "ready" && !hidden && (
           <button type="button" class="btn" onClick={speak.replay}>
             Hear again
           </button>

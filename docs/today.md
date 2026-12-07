@@ -10,6 +10,9 @@ progress as component state) and `app/src/content/` (the bundled content). The c
 Before a session it shows the **streak**, today's counts (reviews, new sentences, minutes; all
 devices added up), what the session holds ("12 to review, 15 new") and **Start**.
 A link to Settings sits at the top; Settings is not in the bottom navigation.
+Under the plan, when they apply: the backup reminder (`docs/progress.md`), the offline download's
+count and the install offer (`docs/offline.md`). While a new version installs, Start says
+"Updating…" (`docs/offline.md`).
 
 - **Streak** (`progress/streak.ts`): days in a row, up to today, with at least one card answered on
   any device. A day not yet studied does not break it until it is over: it counts from yesterday.
@@ -45,6 +48,15 @@ Each setting is saved as soon as it is valid, through the progress store (`chang
 An invalid entry says so under the field and saves nothing. The audio speed is the speed of sound
 that plays by itself; Replay is always normal. (The "play sound by itself" switch is on the card
 and stays on the device, `docs/card.md`.)
+
+**Backup** (`app/src/backup/`) has two buttons:
+
+- **Export** hands over the dated progress file (`docs/progress.md`), the same as the reminder's.
+- **Import…** opens a file picker for `.json` files. The file is read and shown first: how many
+  sentences it has studied, and the first and last day a card was answered, with **Merge** and
+  **Cancel**. Nothing changes until Merge, which says "Merged" with this device's new totals.
+  A file that is not a Redel backup, is from a newer version, or is damaged says so and changes
+  nothing.
 
 **Reset progress** opens a confirmation in the page (no browser dialog): "Erase all progress?",
 with a danger button and "Keep my progress" focused. Confirming wipes the schedules, the history

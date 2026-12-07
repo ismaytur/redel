@@ -11,6 +11,7 @@ with every word shown in its parts, spaced repetition and audio.
 - Today, sessions and Settings: `docs/today.md`
 - Audio generation and pruning: `docs/audio.md`
 - Install and offline use: `docs/offline.md`
+- Hosting and deploying: `docs/hosting.md`
 - How work is done: `CLAUDE.md`
 
 ## Setup
@@ -25,7 +26,7 @@ git clone git@github.com:ismaytur/redel.git && cd redel
 ```
 
 Every command goes through `./redel <task>`; `./redel` alone lists them. The main ones:
-`dev`, `build`, `preview`, `lint`, `types`, `test`, `content:check`, `audio`, `audio:prune`, `check` (all checks, run
+`dev`, `build`, `preview`, `deploy`, `lint`, `types`, `test`, `content:check`, `audio`, `audio:prune`, `check` (all checks, run
 before every push), `exec <command>` (a one-off with the pinned tools on PATH).
 
 Tools and caches live in the clone's git folder (`.git/redel/`), shared by its worktrees; deleting

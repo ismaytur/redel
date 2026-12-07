@@ -9,6 +9,7 @@ export default defineConfig(
     "**/dist/",
     "**/coverage/",
     "**/.venv/",
+    "**/.wrangler/",
     ".claude/worktrees/",
     "docs/",
     "exam-materials/",

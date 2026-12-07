@@ -2,6 +2,7 @@ import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import type { Plugin } from "vite";
 import { buildCurriculum } from "../src/content/load.ts";
+import { LadderFile } from "../src/content/schema.ts";
 
 const INDEX = "virtual:redel-index";
 const UNIT = "virtual:redel-unit/unit-";
@@ -20,6 +21,16 @@ function readUnits(contentDir: string): Map<number, { files: string[]; ladders: 
     if (files.length > 0) units.set(Number(name.slice(1)), { files, ladders: files.map(readJson) });
   }
   return units;
+}
+
+/** The audio file of every sentence, each once: what the app downloads for offline use. */
+export function audioNames(contentDir: string): string[] {
+  const names = new Set<string>();
+  for (const unit of readUnits(contentDir).values())
+    for (const ladder of unit.ladders)
+      for (const sentence of LadderFile.parse(ladder).sentences)
+        if (sentence.audio !== undefined) names.add(sentence.audio);
+  return [...names].sort();
 }
 
 /** The content as modules: a small index (order, patterns) and one chunk per unit. */

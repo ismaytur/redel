@@ -4,7 +4,8 @@ import { fileURLToPath } from "node:url";
 import preact from "@preact/preset-vite";
 import type { Plugin } from "vite";
 import { defineConfig } from "vitest/config";
-import { contentModules } from "./plugins/content.ts";
+import { audioNames, contentModules } from "./plugins/content.ts";
+import { hosting } from "./plugins/hosting.ts";
 import { serviceWorker } from "./plugins/serviceWorker.ts";
 
 const appDir = dirname(fileURLToPath(import.meta.url));
@@ -49,7 +50,8 @@ export default defineConfig({
     preact(),
     contentModules(contentDir),
     contentAudio(),
-    serviceWorker(resolve(appDir, "src/pwa/sw.ts")),
+    hosting(),
+    serviceWorker(resolve(appDir, "src/pwa/sw.ts"), () => audioNames(contentDir)),
   ],
   test: {
     environment: "jsdom",

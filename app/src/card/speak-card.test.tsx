@@ -148,11 +148,58 @@ describe("Speak", () => {
     expect(hold()).toBeTruthy();
   });
 
-  it("waits for the answer in Recall, since the voice would give it away", () => {
+  const showAnswer = () => fireEvent.click(screen.getByRole("button", { name: /Show answer/ }));
+
+  it("records in Recall before the answer, and plays nothing until it shows", async () => {
+    show("recall", { speed: 0.75 });
+    down();
+    await recording();
+    up();
+    await says("Recorded. Show the answer to hear it.");
+    expect(played()).toEqual([]);
+    expect(screen.queryByRole("button", { name: "Hear again" })).toBeNull();
+    showAnswer();
+    expect(screen.getByText("Tere")).toBeTruthy();
+    expect(played()).toEqual(["blob:1"]);
+    player.end?.();
+    expect(player.played.at(-1)).toEqual({ url: "/audio/voice.mp3", speed: 0.75 });
+  });
+
+  it("plays the take, not the voice first, when sound plays by itself in Recall", async () => {
+    saveAutoplay(true);
     show("recall");
-    expect(screen.queryByRole("button", { name: /Hold to speak/ })).toBeNull();
-    fireEvent.keyDown(document.body, { key: "s" });
+    down();
+    await recording();
+    up();
+    await says("Recorded. Show the answer to hear it.");
+    showAnswer();
+    expect(played()).toEqual(["blob:1"]);
+  });
+
+  it("plays the voice alone on a Recall answer with no take", () => {
+    saveAutoplay(true);
+    show("recall");
+    showAnswer();
+    expect(played()).toEqual(["/audio/voice.mp3"]);
+  });
+
+  it("plays a take cut short by showing the answer once it is saved", async () => {
+    show("recall");
+    down();
+    await recording();
+    showAnswer();
+    await waitFor(() => {
+      expect(played()).toEqual(["blob:1"]);
+    });
+  });
+
+  it("records with the s key in Recall before the answer, outside the text field", async () => {
+    show("recall");
+    fireEvent.keyDown(screen.getByRole("textbox"), { key: "s" });
     expect(recorder.starts).toBe(0);
+    fireEvent.keyDown(document.body, { key: "s" });
+    await recording();
+    expect(screen.queryByRole("button", { name: /Replay/ })).toBeNull();
   });
 
   it("with no audio file plays only the recording", async () => {
