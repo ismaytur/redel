@@ -1,0 +1,2047 @@
+{
+  "id": "u07-l11",
+  "sentences": [
+    {
+      "id": "u07-l11-s01",
+      "et": "Apteeker müüb ravimeid ja vitamiine.",
+      "en": "The pharmacist sells medicines and vitamins.",
+      "words": [
+        {
+          "text": "Apteeker",
+          "base": "apteeker",
+          "parts": [
+            {
+              "text": "Apteeker",
+              "meaning": "pharmacist"
+            }
+          ]
+        },
+        {
+          "text": "müüb",
+          "base": "müüma",
+          "parts": [
+            {
+              "text": "müü",
+              "meaning": "sell"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ravimeid",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "ravime",
+              "meaning": "medicine"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vitamiine",
+          "base": "vitamiin",
+          "parts": [
+            {
+              "text": "vitamiin",
+              "meaning": "vitamin"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u07-l11-s02",
+      "et": "Apteeker ütles, et see rohi on hea.",
+      "en": "The pharmacist said this medicine is good.",
+      "words": [
+        {
+          "text": "Apteeker",
+          "base": "apteeker",
+          "parts": [
+            {
+              "text": "Apteeker",
+              "meaning": "pharmacist"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "rohi",
+          "base": "rohi",
+          "parts": [
+            {
+              "text": "rohi",
+              "meaning": "medicine"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "past", "conj-et"]
+    },
+    {
+      "id": "u07-l11-s03",
+      "et": "Apteeker küsis: kas teil on retsept?",
+      "en": "The pharmacist asked: do you have a prescription?",
+      "words": [
+        {
+          "text": "Apteeker",
+          "base": "apteeker",
+          "parts": [
+            {
+              "text": "Apteeker",
+              "meaning": "pharmacist"
+            }
+          ]
+        },
+        {
+          "text": "küsis",
+          "base": "küsima",
+          "parts": [
+            {
+              "text": "küsi",
+              "meaning": "ask"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teil",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you (plural, polite)"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "retsept",
+          "base": "retsept",
+          "parts": [
+            {
+              "text": "retsept",
+              "meaning": "prescription"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "mul-on", "past"],
+      "notes": [
+        {
+          "text": "retsept = prescription here (earlier: recipe)."
+        }
+      ]
+    },
+    {
+      "id": "u07-l11-s04",
+      "et": "Kõik rohud tuleb osta apteegist.",
+      "en": "All medicines should be bought at a pharmacy.",
+      "words": [
+        {
+          "text": "Kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "Kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "rohud",
+          "base": "rohi",
+          "parts": [
+            {
+              "text": "rohu",
+              "meaning": "medicine"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural, whole object)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "osta",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "apteegist",
+          "base": "apteek",
+          "parts": [
+            {
+              "text": "apteegi",
+              "meaning": "pharmacy"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "plural", "total-object", "indefinite", "tuleb"]
+    },
+    {
+      "id": "u07-l11-s05",
+      "et": "Igas kodus peab olema väike koduapteek.",
+      "en": "Every home should have a small medicine cabinet.",
+      "words": [
+        {
+          "text": "Igas",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "peab",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "olema",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "koduapteek",
+          "base": "koduapteek",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "apteek",
+              "meaning": "pharmacy"
+            }
+          ],
+          "note": "koduapteek = home medicine cabinet"
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "ma-inf"]
+    },
+    {
+      "id": "u07-l11-s06",
+      "et": "Minu koduapteegis on plaaster, side ja termomeeter.",
+      "en": "In my medicine cabinet there is a plaster, a bandage and a thermometer.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "koduapteegis",
+          "base": "koduapteek",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "apteegi",
+              "meaning": "pharmacy"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "plaaster",
+          "base": "plaaster",
+          "parts": [
+            {
+              "text": "plaaster",
+              "meaning": "plaster"
+            }
+          ]
+        },
+        {
+          "text": "side",
+          "base": "side",
+          "parts": [
+            {
+              "text": "side",
+              "meaning": "bandage"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "termomeeter",
+          "base": "termomeeter",
+          "parts": [
+            {
+              "text": "termomeeter",
+              "meaning": "thermometer"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "case-where", "existential"]
+    },
+    {
+      "id": "u07-l11-s07",
+      "et": "Koduapteegis on ka valuvaigisti ja köharohi.",
+      "en": "There is also a painkiller and cough medicine in the medicine cabinet.",
+      "words": [
+        {
+          "text": "Koduapteegis",
+          "base": "koduapteek",
+          "parts": [
+            {
+              "text": "Kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "apteegi",
+              "meaning": "pharmacy"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "valuvaigisti",
+          "base": "valuvaigisti",
+          "parts": [
+            {
+              "text": "valu",
+              "meaning": "pain"
+            },
+            {
+              "text": "vaigisti",
+              "meaning": "silencer"
+            }
+          ],
+          "note": "valuvaigisti = painkiller"
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "köharohi",
+          "base": "köharohi",
+          "parts": [
+            {
+              "text": "köha",
+              "meaning": "cough"
+            },
+            {
+              "text": "rohi",
+              "meaning": "medicine"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "existential"]
+    },
+    {
+      "id": "u07-l11-s08",
+      "et": "Mul valutab pea, kas teil on valuvaigistit?",
+      "en": "I have a headache, do you have a painkiller?",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "valutab",
+          "base": "valutama",
+          "parts": [
+            {
+              "text": "valuta",
+              "meaning": "ache, hurt"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "pea",
+          "base": "pea",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "head"
+            }
+          ]
+        },
+        {
+          "text": "kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "teil",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "tei",
+              "meaning": "you (plural, polite)"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["pl", "ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "valuvaigistit",
+          "base": "valuvaigisti",
+          "parts": [
+            {
+              "text": "valu",
+              "meaning": "pain"
+            },
+            {
+              "text": "vaigisti",
+              "meaning": "silencer"
+            },
+            {
+              "text": "t",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "present", "part-object", "mul-on", "experiencer"]
+    },
+    {
+      "id": "u07-l11-s09",
+      "et": "See valuvaigisti aitab hästi peavalu vastu.",
+      "en": "This painkiller works well against headaches.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "valuvaigisti",
+          "base": "valuvaigisti",
+          "parts": [
+            {
+              "text": "valu",
+              "meaning": "pain"
+            },
+            {
+              "text": "vaigisti",
+              "meaning": "silencer"
+            }
+          ],
+          "note": "valuvaigisti = painkiller"
+        },
+        {
+          "text": "aitab",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aita",
+              "meaning": "help"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        },
+        {
+          "text": "peavalu",
+          "base": "peavalu",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "head"
+            },
+            {
+              "text": "valu",
+              "meaning": "pain"
+            }
+          ]
+        },
+        {
+          "text": "vastu",
+          "base": "vastu",
+          "parts": [
+            {
+              "text": "vastu",
+              "meaning": "against"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present"]
+    },
+    {
+      "id": "u07-l11-s10",
+      "et": "Lapsele on siirup parem kui tabletid.",
+      "en": "For a child, syrup is better than pills.",
+      "words": [
+        {
+          "text": "Lapsele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "siirup",
+          "base": "siirup",
+          "parts": [
+            {
+              "text": "siirup",
+              "meaning": "syrup"
+            }
+          ]
+        },
+        {
+          "text": "parem",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parem",
+              "meaning": "better",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "than"
+            }
+          ]
+        },
+        {
+          "text": "tabletid",
+          "base": "tablett",
+          "parts": [
+            {
+              "text": "tableti",
+              "meaning": "pill"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "plural", "comparison"]
+    },
+    {
+      "id": "u07-l11-s11",
+      "et": "Võtke seda siirupit kaks korda päevas.",
+      "en": "Take this syrup twice a day.",
+      "words": [
+        {
+          "text": "Võtke",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "Võt",
+              "meaning": "take"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "siirupit",
+          "base": "siirup",
+          "parts": [
+            {
+              "text": "siirupi",
+              "meaning": "syrup"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "päevas",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ],
+          "note": "päevas = a day (literally: in a day)"
+        }
+      ],
+      "patterns": ["case-where", "part-object", "numbers", "imperative"]
+    },
+    {
+      "id": "u07-l11-s12",
+      "et": "See siirup on lastele hea köharohi.",
+      "en": "This syrup is a good cough medicine for children.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "siirup",
+          "base": "siirup",
+          "parts": [
+            {
+              "text": "siirup",
+              "meaning": "syrup"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "lastele",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "köharohi",
+          "base": "köharohi",
+          "parts": [
+            {
+              "text": "köha",
+              "meaning": "cough"
+            },
+            {
+              "text": "rohi",
+              "meaning": "medicine"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "plural-cases"]
+    },
+    {
+      "id": "u07-l11-s13",
+      "et": "Lapse annus on pool tabletti.",
+      "en": "A child's dose is half a pill.",
+      "words": [
+        {
+          "text": "Lapse",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Lapse",
+              "meaning": "child's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "annus",
+          "base": "annus",
+          "parts": [
+            {
+              "text": "annus",
+              "meaning": "dose"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pool",
+          "base": "pool",
+          "parts": [
+            {
+              "text": "pool",
+              "meaning": "half"
+            }
+          ]
+        },
+        {
+          "text": "tabletti",
+          "base": "tablett",
+          "parts": [
+            {
+              "text": "tabletti",
+              "meaning": "pill",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object"]
+    },
+    {
+      "id": "u07-l11-s14",
+      "et": "Ärge võtke kunagi suuremat annust!",
+      "en": "Never take a bigger dose!",
+      "words": [
+        {
+          "text": "Ärge",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "Är",
+              "meaning": "don't"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all)",
+              "label": ["neg", "imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "võtke",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võt",
+              "meaning": "take"
+            },
+            {
+              "text": "ke",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "suuremat",
+          "base": "suurem",
+          "parts": [
+            {
+              "text": "suurema",
+              "meaning": "bigger"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["comp", "part"]
+            }
+          ]
+        },
+        {
+          "text": "annust",
+          "base": "annus",
+          "parts": [
+            {
+              "text": "annus",
+              "meaning": "dose"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["neg-verb", "part-neg", "comparison", "imperative"]
+    },
+    {
+      "id": "u07-l11-s15",
+      "et": "Infoleht on alati ravimi pakendis.",
+      "en": "The leaflet is always in the medicine's packet.",
+      "words": [
+        {
+          "text": "Infoleht",
+          "base": "infoleht",
+          "parts": [
+            {
+              "text": "Info",
+              "meaning": "information"
+            },
+            {
+              "text": "leht",
+              "meaning": "sheet"
+            }
+          ],
+          "note": "infoleht = leaflet"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "ravimi",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "ravimi",
+              "meaning": "medicine's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pakendis",
+          "base": "pakend",
+          "parts": [
+            {
+              "text": "pakendi",
+              "meaning": "packet"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where"]
+    },
+    {
+      "id": "u07-l11-s16",
+      "et": "Lugege alati infolehte, seal on õige annus.",
+      "en": "Always read the leaflet, the right dose is there.",
+      "words": [
+        {
+          "text": "Lugege",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "Luge",
+              "meaning": "read"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "infolehte",
+          "base": "infoleht",
+          "parts": [
+            {
+              "text": "infolehte",
+              "meaning": "leaflet",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "õige",
+          "base": "õige",
+          "parts": [
+            {
+              "text": "õige",
+              "meaning": "right, correct"
+            }
+          ]
+        },
+        {
+          "text": "annus",
+          "base": "annus",
+          "parts": [
+            {
+              "text": "annus",
+              "meaning": "dose"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "part-object", "place-adverbs", "imperative"]
+    },
+    {
+      "id": "u07-l11-s17",
+      "et": "Infolehes on kõik ravimi kõrvaltoimed.",
+      "en": "All the side effects of the medicine are in the leaflet.",
+      "words": [
+        {
+          "text": "Infolehes",
+          "base": "infoleht",
+          "parts": [
+            {
+              "text": "Info",
+              "meaning": "information"
+            },
+            {
+              "text": "lehe",
+              "meaning": "sheet"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "ravimi",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "ravimi",
+              "meaning": "medicine's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõrvaltoimed",
+          "base": "kõrvaltoime",
+          "parts": [
+            {
+              "text": "kõrval",
+              "meaning": "side"
+            },
+            {
+              "text": "toime",
+              "meaning": "effect"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "existential", "plural", "indefinite"]
+    },
+    {
+      "id": "u07-l11-s18",
+      "et": "Kõrvaltoime võib olla iiveldus või pearinglus.",
+      "en": "A side effect can be nausea or dizziness.",
+      "words": [
+        {
+          "text": "Kõrvaltoime",
+          "base": "kõrvaltoime",
+          "parts": [
+            {
+              "text": "Kõrval",
+              "meaning": "side"
+            },
+            {
+              "text": "toime",
+              "meaning": "effect"
+            }
+          ]
+        },
+        {
+          "text": "võib",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "can, may"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "olla",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "olla",
+              "meaning": "to be",
+              "label": ["da"],
+              "note": "irregular: the da-form of olema"
+            }
+          ]
+        },
+        {
+          "text": "iiveldus",
+          "base": "iiveldus",
+          "parts": [
+            {
+              "text": "iiveldus",
+              "meaning": "nausea"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "pearinglus",
+          "base": "pearinglus",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "head"
+            },
+            {
+              "text": "ringlus",
+              "meaning": "going round"
+            }
+          ],
+          "note": "pearinglus = dizziness"
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "da-inf"]
+    },
+    {
+      "id": "u07-l11-s19",
+      "et": "Ravimeid tuleb hoida oma pakendis.",
+      "en": "Medicines should be kept in their own packet.",
+      "words": [
+        {
+          "text": "Ravimeid",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "Ravime",
+              "meaning": "medicine"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "hoida",
+          "base": "hoidma",
+          "parts": [
+            {
+              "text": "hoid",
+              "meaning": "keep, look after"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "pakendis",
+          "base": "pakend",
+          "parts": [
+            {
+              "text": "pakendi",
+              "meaning": "packet"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "plural", "oma", "part-plural", "tuleb"]
+    },
+    {
+      "id": "u07-l11-s20",
+      "et": "Vaata pakendilt alati ravimi kuupäeva!",
+      "en": "Always check the medicine's date on the packet!",
+      "words": [
+        {
+          "text": "Vaata",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "Vaata",
+              "meaning": "look",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "pakendilt",
+          "base": "pakend",
+          "parts": [
+            {
+              "text": "pakendi",
+              "meaning": "packet"
+            },
+            {
+              "text": "lt",
+              "meaning": "from, on",
+              "label": ["abl"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "ravimi",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "ravimi",
+              "meaning": "medicine's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kuupäeva",
+          "base": "kuupäev",
+          "parts": [
+            {
+              "text": "kuupäeva",
+              "meaning": "date (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "part-object", "imperative"]
+    },
+    {
+      "id": "u07-l11-s21",
+      "et": "Arst kirjutas mulle antibiootikumi retsepti.",
+      "en": "The doctor wrote me a prescription for an antibiotic.",
+      "words": [
+        {
+          "text": "Arst",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "Arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "kirjutas",
+          "base": "kirjutama",
+          "parts": [
+            {
+              "text": "kirjuta",
+              "meaning": "write"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "antibiootikumi",
+          "base": "antibiootikum",
+          "parts": [
+            {
+              "text": "antibiootikumi",
+              "meaning": "antibiotic's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "retsepti",
+          "base": "retsept",
+          "parts": [
+            {
+              "text": "retsepti",
+              "meaning": "prescription (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-motion", "pron-cases", "past", "total-object"]
+    },
+    {
+      "id": "u07-l11-s22",
+      "et": "Antibiootikum ei aita viiruse vastu.",
+      "en": "An antibiotic doesn't help against a virus.",
+      "words": [
+        {
+          "text": "Antibiootikum",
+          "base": "antibiootikum",
+          "parts": [
+            {
+              "text": "Antibiootikum",
+              "meaning": "antibiotic"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "aita",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aita",
+              "meaning": "help",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "viiruse",
+          "base": "viirus",
+          "parts": [
+            {
+              "text": "viiruse",
+              "meaning": "virus",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vastu",
+          "base": "vastu",
+          "parts": [
+            {
+              "text": "vastu",
+              "meaning": "against"
+            }
+          ]
+        }
+      ],
+      "patterns": ["neg-verb"]
+    },
+    {
+      "id": "u07-l11-s23",
+      "et": "Ma olen sellele ravimile allergiline.",
+      "en": "I'm allergic to this medicine.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "sellele",
+          "base": "see",
+          "parts": [
+            {
+              "text": "selle",
+              "meaning": "this"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ravimile",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "ravimi",
+              "meaning": "medicine"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "allergiline",
+          "base": "allergiline",
+          "parts": [
+            {
+              "text": "allergiline",
+              "meaning": "allergic"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion", "demonstratives"]
+    },
+    {
+      "id": "u07-l11-s24",
+      "et": "Mu poeg on allergiline, ta ei tohi pähkleid süüa.",
+      "en": "My son is allergic, he mustn't eat nuts.",
+      "words": [
+        {
+          "text": "Mu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "poeg",
+          "base": "poeg",
+          "parts": [
+            {
+              "text": "poeg",
+              "meaning": "son"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "allergiline",
+          "base": "allergiline",
+          "parts": [
+            {
+              "text": "allergiline",
+              "meaning": "allergic"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "pähkleid",
+          "base": "pähkel",
+          "parts": [
+            {
+              "text": "pähkle",
+              "meaning": "nut"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "süüa",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "süüa",
+              "meaning": "to eat",
+              "label": ["da"],
+              "note": "irregular: the da-form of sööma"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "olema",
+        "genitive-pron",
+        "neg-verb",
+        "part-neg",
+        "plural",
+        "part-plural",
+        "modals"
+      ]
+    },
+    {
+      "id": "u07-l11-s25",
+      "et": "Kas te olete mõnele ravimile allergiline?",
+      "en": "Are you allergic to any medicine?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "te",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "olete",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "mõnele",
+          "base": "mõni",
+          "parts": [
+            {
+              "text": "mõne",
+              "meaning": "any, some"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ravimile",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "ravimi",
+              "meaning": "medicine"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "allergiline",
+          "base": "allergiline",
+          "parts": [
+            {
+              "text": "allergiline",
+              "meaning": "allergic"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "questions", "case-motion"]
+    }
+  ]
+}
