@@ -1,2 +1,6 @@
 packages:
   - app
+# Wrangler's install scripts only fetch what local emulation needs; uploading static files does not.
+allowBuilds:
+  esbuild: false
+  workerd: false

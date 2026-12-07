@@ -34,6 +34,28 @@ run = "pnpm --filter @redel/app build"
 description = "Serves the built app (run build first)"
 run = "pnpm --filter @redel/app preview"
 
+[tasks."check:site"]
+description = "Refuses an app/dist that is not fit to publish (run build first)"
+run = "node app/plugins/check-site.ts"
+
+# The Cloudflare Pages project: the site is https://<project>.pages.dev
+[tasks.deploy]
+description = "Builds the app and publishes app/dist to Cloudflare Pages (docs/hosting.md)"
+env = { PAGES_PROJECT = "redel", WRANGLER_SEND_METRICS = "false" }
+run = [
+  { task = "install" },
+  { task = "content:check" },
+  { task = "build" },
+  { task = "check:site" },
+  "pnpm exec wrangler pages deploy app/dist --project-name \"$PAGES_PROJECT\" --branch main --commit-dirty=true",
+]
+
+[tasks.wrangler]
+description = "Cloudflare's tool, for logging in and creating the project: ./redel wrangler login"
+env = { WRANGLER_SEND_METRICS = "false" }
+raw = true
+run = "pnpm exec wrangler"
+
 [tasks.icons]
 description = "Draws the app's icons into app/public/icons from the design in app/plugins/icon.ts"
 run = "node app/plugins/write-icons.ts"
@@ -115,5 +137,6 @@ run = [
   { task = "test" },
   { task = "content:check" },
   { task = "build" },
+  { task = "check:site" },
   { task = "check:secrets" },
 ]
