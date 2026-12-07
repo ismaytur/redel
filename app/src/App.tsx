@@ -17,9 +17,11 @@ import { useUpdate } from "./pwa/useUpdate";
 import type { DownloadWatch, InstallOffer, UpdateWatch } from "./pwa/offers";
 import { PatternsScreen } from "./patterns/PatternsScreen";
 import { ProgressScreen } from "./progress-view/ProgressScreen";
+import { UnitScreen } from "./progress-view/UnitScreen";
 import {
   SCREENS,
   patternIdFromHash,
+  progressUnitFromHash,
   screenFromHash,
   storyIdFromHash,
   type ScreenId,
@@ -44,7 +46,6 @@ export interface AppProps {
 
 const systemClock: Clock = () => new Date();
 const BACK_TO_TODAY = { href: "#/today", label: "Today" };
-const BACK_TO_PROGRESS = { href: "#/progress", label: "Progress" };
 
 export function App({
   storage = localStorage,
@@ -57,12 +58,13 @@ export function App({
 }: AppProps) {
   const [hash, setHash] = useState(location.hash);
   const screen: ScreenId = screenFromHash(hash);
-  // A story goes back to the tab it was opened from: Today or Progress.
-  const [from, setFrom] = useState<ScreenId>(() => (screen === "story" ? "today" : screen));
+  // A story goes back to the page it was opened from: Today or a unit on Progress.
+  const [fromHash, setFromHash] = useState(() => (screen === "story" ? "" : location.hash));
+  const from = screenFromHash(fromHash);
+  const unit = progressUnitFromHash(hash);
   useEffect(() => {
     const onHash = () => {
-      const next = screenFromHash(location.hash);
-      if (next !== "story") setFrom(next);
+      if (screenFromHash(location.hash) !== "story") setFromHash(location.hash);
       setHash(location.hash);
       scrollTo(0, 0);
     };
@@ -140,7 +142,7 @@ export function App({
             need={loaded.need}
             loadFailed={loaded.failed}
             speed={handle.progress.settings.audioSpeed.value}
-            back={from === "progress" ? BACK_TO_PROGRESS : BACK_TO_TODAY}
+            back={from === "progress" ? { href: fromHash, label: "Progress" } : BACK_TO_TODAY}
           />
         )}
         {screen === "settings" && (
@@ -164,11 +166,15 @@ export function App({
         )}
         {screen === "progress" && (
           <AllContent title="Progress" source={source} handle={loaded}>
-            <ProgressScreen
-              progress={handle.progress}
-              curriculum={loaded.curriculum}
-              clock={clock}
-            />
+            {unit === undefined ? (
+              <ProgressScreen
+                progress={handle.progress}
+                curriculum={loaded.curriculum}
+                clock={clock}
+              />
+            ) : (
+              <UnitScreen unit={unit} progress={handle.progress} curriculum={loaded.curriculum} />
+            )}
           </AllContent>
         )}
         {screen === "patterns" && (

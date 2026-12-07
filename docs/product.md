@@ -34,7 +34,8 @@ content to B1 ships inside it.
 - Patterns: every pattern with its explanation and its sentences; search in Estonian and English.
 - Each card names its unit and ladder and marks what is new in a sentence. Each story ladder,
   once its sentences are met, can be read and heard as one text (ungraded).
-- Progress: sentences learned per unit, patterns met, words known, streak.
+- Progress: where you are and when the course ends at your pace, sentences learned per unit and
+  ladder, patterns met, words met and known, streak.
 - Flag a sentence that looks wrong; the flags are kept in progress for a later fix.
 
 **Content (to B1)**
