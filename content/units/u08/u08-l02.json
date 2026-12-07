@@ -1636,6 +1636,188 @@
         }
       ],
       "patterns": ["olema", "conj-basic", "past"]
+    },
+    {
+      "id": "u08-l02-s23",
+      "et": "Uus sõiduplaan tuleb internetti kahe nädala jooksul.",
+      "en": "The new timetable will be on the internet within two weeks.",
+      "words": [
+        {
+          "text": "Uus",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "Uus",
+              "meaning": "new"
+            }
+          ]
+        },
+        {
+          "text": "sõiduplaan",
+          "base": "sõiduplaan",
+          "parts": [
+            {
+              "text": "sõiduplaan",
+              "meaning": "timetable"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "come"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "internetti",
+          "base": "internet",
+          "parts": [
+            {
+              "text": "internetti",
+              "meaning": "onto the internet",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "kahe",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kahe",
+              "meaning": "two",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "nädala",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jooksul",
+          "base": "jooksul",
+          "parts": [
+            {
+              "text": "jooksul",
+              "meaning": "within"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "short-illative", "time-phrases"]
+    },
+    {
+      "id": "u08-l02-s24",
+      "et": "Sõit lennujaama kestab bussiga umbes 20 minutit.",
+      "en": "The ride to the airport takes about 20 minutes by bus.",
+      "words": [
+        {
+          "text": "Sõit",
+          "base": "sõit",
+          "parts": [
+            {
+              "text": "Sõit",
+              "meaning": "ride, journey"
+            }
+          ]
+        },
+        {
+          "text": "lennujaama",
+          "base": "lennujaam",
+          "parts": [
+            {
+              "text": "lennujaama",
+              "meaning": "to the airport",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "kestab",
+          "base": "kestma",
+          "parts": [
+            {
+              "text": "kesta",
+              "meaning": "last"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "bussiga",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "umbes",
+          "base": "umbes",
+          "parts": [
+            {
+              "text": "umbes",
+              "meaning": "about"
+            }
+          ]
+        },
+        {
+          "text": "20",
+          "base": "20",
+          "parts": [
+            {
+              "text": "20",
+              "meaning": "20 (kahekümne)"
+            }
+          ]
+        },
+        {
+          "text": "minutit",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "part-number", "short-illative", "ga"]
     }
   ]
 }

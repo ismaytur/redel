@@ -2027,6 +2027,181 @@
         }
       ],
       "patterns": ["pronouns", "olema", "case-where", "perfect"]
+    },
+    {
+      "id": "u08-l04-s25",
+      "et": "Ma olen kodumaale lennanud ainult kaks korda.",
+      "en": "I've flown to my home country only twice.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kodumaale",
+          "base": "kodumaa",
+          "parts": [
+            {
+              "text": "kodumaa",
+              "meaning": "home country"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "lennanud",
+          "base": "lendama",
+          "parts": [
+            {
+              "text": "lenna",
+              "meaning": "fly"
+            },
+            {
+              "text": "nud",
+              "meaning": "(have done, after olema)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "korda",
+          "base": "kord",
+          "parts": [
+            {
+              "text": "korda",
+              "meaning": "time",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-motion", "numbers", "perfect"]
+    },
+    {
+      "id": "u08-l04-s26",
+      "et": "Minu lend Ameerikasse kestis kümme tundi.",
+      "en": "My flight to America took ten hours.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lend",
+          "base": "lend",
+          "parts": [
+            {
+              "text": "lend",
+              "meaning": "flight"
+            }
+          ]
+        },
+        {
+          "text": "Ameerikasse",
+          "base": "Ameerika",
+          "name": true,
+          "parts": [
+            {
+              "text": "Ameerika",
+              "meaning": "America"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "kestis",
+          "base": "kestma",
+          "parts": [
+            {
+              "text": "kest",
+              "meaning": "last"
+            },
+            {
+              "text": "is",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kümme",
+          "base": "kümme",
+          "parts": [
+            {
+              "text": "kümme",
+              "meaning": "ten"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "case-motion", "numbers", "part-number", "past"]
     }
   ]
 }

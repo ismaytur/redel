@@ -1558,6 +1558,208 @@
         }
       ],
       "patterns": ["olema", "questions"]
+    },
+    {
+      "id": "u08-l01-s23",
+      "et": "Jalakäija peab ülekäigurajal alati vaatama vasakule ja paremale.",
+      "en": "At a pedestrian crossing a pedestrian must always look left and right.",
+      "words": [
+        {
+          "text": "Jalakäija",
+          "base": "jalakäija",
+          "parts": [
+            {
+              "text": "Jala",
+              "meaning": "foot"
+            },
+            {
+              "text": "käija",
+              "meaning": "walker"
+            }
+          ],
+          "note": "jalakäija = pedestrian"
+        },
+        {
+          "text": "peab",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ülekäigurajal",
+          "base": "ülekäigurada",
+          "parts": [
+            {
+              "text": "ülekäiguraja",
+              "meaning": "pedestrian crossing"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "vaatama",
+          "base": "vaatama",
+          "parts": [
+            {
+              "text": "vaata",
+              "meaning": "look"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "vasakule",
+          "base": "vasakule",
+          "parts": [
+            {
+              "text": "vasakule",
+              "meaning": "to the left"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "paremale",
+          "base": "paremale",
+          "parts": [
+            {
+              "text": "paremale",
+              "meaning": "to the right"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "ma-inf"]
+    },
+    {
+      "id": "u08-l01-s24",
+      "et": "Minge mööda tänavat edasi, siis näete silda.",
+      "en": "Go on along the street, then you'll see the bridge.",
+      "words": [
+        {
+          "text": "Minge",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "Min",
+              "meaning": "go"
+            },
+            {
+              "text": "ge",
+              "meaning": "(you all) do!",
+              "label": ["imp", "2pl"]
+            }
+          ]
+        },
+        {
+          "text": "mööda",
+          "base": "mööda",
+          "parts": [
+            {
+              "text": "mööda",
+              "meaning": "along"
+            }
+          ]
+        },
+        {
+          "text": "tänavat",
+          "base": "tänav",
+          "parts": [
+            {
+              "text": "tänava",
+              "meaning": "street"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "edasi",
+          "base": "edasi",
+          "parts": [
+            {
+              "text": "edasi",
+              "meaning": "on, further"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "näete",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näe",
+              "meaning": "see"
+            },
+            {
+              "text": "te",
+              "meaning": "you (plural, polite)",
+              "label": ["2pl"]
+            }
+          ]
+        },
+        {
+          "text": "silda",
+          "base": "sild",
+          "parts": [
+            {
+              "text": "silda",
+              "meaning": "bridge",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "imperative"]
     }
   ]
 }

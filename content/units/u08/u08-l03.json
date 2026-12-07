@@ -1850,6 +1850,87 @@
         }
       ],
       "patterns": ["olema", "conj-basic", "comparison"]
+    },
+    {
+      "id": "u08-l03-s24",
+      "et": "Helsingis on metroo kiirem kui buss.",
+      "en": "In Helsinki the metro is faster than the bus.",
+      "words": [
+        {
+          "text": "Helsingis",
+          "base": "Helsingi",
+          "name": true,
+          "parts": [
+            {
+              "text": "Helsingi",
+              "meaning": "Helsinki"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "metroo",
+          "base": "metroo",
+          "parts": [
+            {
+              "text": "metroo",
+              "meaning": "metro"
+            }
+          ]
+        },
+        {
+          "text": "kiirem",
+          "base": "kiirem",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "than"
+            }
+          ]
+        },
+        {
+          "text": "buss",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "buss",
+              "meaning": "bus"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "comparison"]
     }
   ]
 }

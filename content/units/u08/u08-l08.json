@@ -1883,6 +1883,95 @@
         }
       ],
       "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l08-s24",
+      "et": "Reisibüroo broneeris mulle ühekohalise toa hotellis.",
+      "en": "The travel agency booked me a single room in a hotel.",
+      "words": [
+        {
+          "text": "Reisibüroo",
+          "base": "reisibüroo",
+          "parts": [
+            {
+              "text": "Reisi",
+              "meaning": "travel"
+            },
+            {
+              "text": "büroo",
+              "meaning": "office, agency"
+            }
+          ]
+        },
+        {
+          "text": "broneeris",
+          "base": "broneerima",
+          "parts": [
+            {
+              "text": "broneeri",
+              "meaning": "book"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "ühekohalise",
+          "base": "ühekohaline",
+          "parts": [
+            {
+              "text": "ühekohalise",
+              "meaning": "single (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "toa",
+          "base": "tuba",
+          "parts": [
+            {
+              "text": "toa",
+              "meaning": "room (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "hotellis",
+          "base": "hotell",
+          "parts": [
+            {
+              "text": "hotelli",
+              "meaning": "hotel"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "case-motion", "pron-cases", "past", "total-object"]
     }
   ]
 }
