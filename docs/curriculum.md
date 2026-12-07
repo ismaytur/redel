@@ -1,6 +1,6 @@
 # The curriculum map
 
-The plan for every sentence from zero to the B1 exam: 12 units, 141 ladders, 3,034 sentences,
+The plan for every sentence from zero to the B1 exam: 12 units, 142 ladders, 3,058 sentences,
 about 2,500 words and 95 grammar patterns in teaching order. Content is written from this map in
 four batches (units 1-3, 4-6, 7-9, 10-12) that can be written at the same time and still fit
 together, because each batch knows exactly what the units before it taught (sections 4, 5 and 7).
@@ -84,13 +84,13 @@ Topics are the handbook's B1 topic blocks (section 4.2).
 | 4 | Vaba aeg: free time | Free time and entertainment: ask about plans and hobbies, tell about free-time events | S1, W1, W2, L3 | 13 | 282 | 220 |
 | 5 | Ostud ja teenused: shopping and services | Shopping and prices; services: shops, goods, prices, opening hours; phoning a service | R1, S2, L1 | 16 | 373 | 230 |
 | 6 | Toit: food and drink | Food and drink: places to eat, ordering, asking about a dish, recipes | S1, R3, L1 | 17 | 385 | 230 |
-| 7 | Tervis: health | Feeling and health: say you feel unwell, describe symptoms, see a doctor, healthy living | W2, R4, L4, S2 | 14 | 318 | 210 |
+| 7 | Tervis: health | Feeling and health: say you feel unwell, describe symptoms, see a doctor, healthy living | W2, R4, L4, S2 | 15 | 342 | 210 |
 | 8 | Reisimine: travel and transport | Travel, transport, sights; asking the way: plan trips, use transport, tell a travel story | S1, S2, L1, L2 | 15 | 342 | 220 |
 | 9 | Ilm ja loodus: weather and nature | Environment, places, nature, weather: seasons, forecasts, your region's nature | L1, R3, R4 | 14 | 318 | 210 |
 | 10 | Kool ja keeled: education and languages | Education; culture and languages, learning languages: your schooling, courses, describing people | L3, S2, W2 | 8 | 158 | 200 |
 | 11 | Eesti ja ühiskond: Estonia and society | Culture; people in society: Estonian history, holidays, culture, news, organisations | R2, R3, L2 | 8 | 158 | 200 |
 | 12 | Plaanid ja kogemused: plans and experiences | The B1 general scale: describe experiences, events, dreams and goals, and give reasons for opinions and plans | W2, S1 | 8 | 156 | 160 |
-| | **Total** | | | **141** | **3,034** | **2,500** |
+| | **Total** | | | **142** | **3,058** | **2,500** |
 
 ## 3. How grammar is sequenced
 
@@ -501,10 +501,11 @@ introduction.
 | u07-l08 | Rind, kõht ja kopsud | Step ladder: the body inside and out (`rind, kops, magu, aju, lihas, närv, huul, põsk, kulm, küüs, varvas, küünarnukk, ranne, puus, habe`) | | 24 |
 | u07-l09 | Köha, nohu ja kurguvalu | Step ladder: symptoms (`aevastama, sügelema, oksendama, iiveldus, pearinglus, põletik, viirus, nakkav, kähe, paistes, higi`; `peavalu, kõhuvalu`) | | 24 |
 | u07-l10 | Haiglas | Step ladder: in hospital (`patsient, palat, operatsioon, opereerima, kirurg, röntgen, ooteruum, saatekiri, termomeeter, side, kips, kark, ratastool, meditsiin`) | | 24 |
-| u07-l11 | Apteegis | Step ladder: at the pharmacy (`apteeker, valuvaigisti, siirup, tilk, salv, kapsel, annus, pakend, kõrvaltoime, infoleht, vaktsiin, vaktsineerima, antibiootikum, allergiline`; `retsept` as prescription) | | 24 |
-| u07-l12 | Terviserajal | Step ladder: exercise, from the *Uued terviserajad* and *tervisejooks* texts (`terviserada, tervisejooks, jooksja, kepikõnd, venitama, soojendus, vorm, pulss, kalor, rasv, jalutuskäik, samm, higistama, treening`) | | 24 |
-| u07-l13 | Tuju ja meeleolu | Step ladder: mood, sleep and rest (`tuju, meeleolu, närviline, vihane, üksildane, nutma, unetus, väsimus, pinge, rahustama, lõdvestuma`) | | 24 |
-| u07-l14 | Tervislik elu (story) | A model answer to the *Tervislik elu* task | | 20 |
+| u07-l11 | Apteegis | Step ladder: at the pharmacy (`apteeker, valuvaigisti, siirup, annus, pakend, kõrvaltoime, infoleht, koduapteek, antibiootikum, allergiline`; `retsept` as prescription), from the *Koduapteek* text | | 24 |
+| u07-l12 | Terviserajal | Step ladder: exercise, from the *Uued terviserajad* and *tervisejooks* texts (`terviserada, tervisejooks, jooksja, jooksmine, kepikõnd, venitama, soojendus, vorm, treener, pulss, kalor, rasv, dieet, higistama, treening`) | | 24 |
+| u07-l13 | Tuju ja meeleolu | Step ladder: mood, sleep and rest (`tuju, meeleolu, närviline, vihane, üksildane, nutma, unetus, unerohi, väsimus, pinge, rahustama, lõdvestuma`) | | 24 |
+| u07-l14 | Hambaarsti juures | Step ladder: at the dentist (`hambavalu, auk, plomm, tuimestus, puurima, kontroll, ige, hambakivi, hambahari, hambaniit, tõmbama`) | | 24 |
+| u07-l15 | Tervislik elu (story) | A model answer to the *Tervislik elu* task | | 20 |
 
 ### Unit 8. Reisimine: travel and transport
 
@@ -690,12 +691,12 @@ introduction.
 
 | Unit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 14 | 15 | 14 | 8 | 8 | 8 | 141 |
-| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 318 | 342 | 318 | 158 | 158 | 156 | 3,034 |
+| Ladders | 10 | 9 | 9 | 13 | 16 | 17 | 15 | 15 | 14 | 8 | 8 | 8 | 142 |
+| Sentences | 192 | 174 | 178 | 282 | 373 | 385 | 342 | 342 | 318 | 158 | 158 | 156 | 3,058 |
 | New words | 200 | 210 | 210 | 220 | 230 | 230 | 210 | 220 | 210 | 200 | 200 | 160 | 2,500 |
 | Patterns | 22 | 11 | 11 | 11 | 9 | 5 | 4 | 5 | 2 | 5 | 5 | 5 | 95 |
 
-Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 978, 640; 10-12: 472, 560.
+Batches: units 1-3: 544 sentences, 620 words; 4-6: 1,040, 680; 7-9: 1,002, 640; 10-12: 472, 560.
 
 ## 7. Rules for the four content batches
 
