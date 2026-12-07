@@ -1,0 +1,2026 @@
+{
+  "id": "u07-l04",
+  "sentences": [
+    {
+      "id": "u07-l04-s01",
+      "et": "Gripi ajal pead sa palju vett jooma.",
+      "en": "When you have the flu, you have to drink a lot of water.",
+      "words": [
+        {
+          "text": "Gripi",
+          "base": "gripp",
+          "parts": [
+            {
+              "text": "Gripi",
+              "meaning": "flu's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "pead",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "jooma",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "joo",
+              "meaning": "drink"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-where", "ma-inf", "part-amount"],
+      "notes": [
+        {
+          "text": "gripi ajal = during the flu (aja-l = at the time)."
+        }
+      ]
+    },
+    {
+      "id": "u07-l04-s02",
+      "et": "Gripi ajal tuleb palju vett juua.",
+      "en": "When you have the flu, you should drink a lot of water.",
+      "words": [
+        {
+          "text": "Gripi",
+          "base": "gripp",
+          "parts": [
+            {
+              "text": "Gripi",
+              "meaning": "flu's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "juua",
+          "base": "jooma",
+          "parts": [
+            {
+              "text": "juu",
+              "meaning": "drink"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-amount", "tuleb"],
+      "notes": [
+        {
+          "pattern": "tuleb",
+          "text": "Tuleb juua = one has to drink: tuleb + the da-form, with no person, gives a rule or advice for everyone."
+        }
+      ]
+    },
+    {
+      "id": "u07-l04-s03",
+      "et": "Gripi ajal tuleb palju magada.",
+      "en": "When you have the flu, you should sleep a lot.",
+      "words": [
+        {
+          "text": "Gripi",
+          "base": "gripp",
+          "parts": [
+            {
+              "text": "Gripi",
+              "meaning": "flu's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "magada",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "tuleb"]
+    },
+    {
+      "id": "u07-l04-s04",
+      "et": "Gripi ajal tuleb kodus puhata.",
+      "en": "When you have the flu, you should rest at home.",
+      "words": [
+        {
+          "text": "Gripi",
+          "base": "gripp",
+          "parts": [
+            {
+              "text": "Gripi",
+              "meaning": "flu's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "puhata",
+          "base": "puhkama",
+          "parts": [
+            {
+              "text": "puha",
+              "meaning": "rest"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "tuleb"]
+    },
+    {
+      "id": "u07-l04-s05",
+      "et": "Palaviku ajal tuleb kodus puhata.",
+      "en": "When you have a fever, you should rest at home.",
+      "words": [
+        {
+          "text": "Palaviku",
+          "base": "palavik",
+          "parts": [
+            {
+              "text": "Palaviku",
+              "meaning": "fever's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "kodus",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "kodu",
+              "meaning": "home"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "puhata",
+          "base": "puhkama",
+          "parts": [
+            {
+              "text": "puha",
+              "meaning": "rest"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "tuleb"]
+    },
+    {
+      "id": "u07-l04-s06",
+      "et": "Köögiviljades ja puuviljades on palju vitamiine.",
+      "en": "There are a lot of vitamins in vegetables and fruit.",
+      "words": [
+        {
+          "text": "Köögiviljades",
+          "base": "köögivili",
+          "parts": [
+            {
+              "text": "Köögivilja",
+              "meaning": "vegetable"
+            },
+            {
+              "text": "des",
+              "meaning": "in (plural)",
+              "label": ["pl", "in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "puuviljades",
+          "base": "puuvili",
+          "parts": [
+            {
+              "text": "puuvilja",
+              "meaning": "fruit"
+            },
+            {
+              "text": "des",
+              "meaning": "in (plural)",
+              "label": ["pl", "in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "vitamiine",
+          "base": "vitamiin",
+          "parts": [
+            {
+              "text": "vitamiin",
+              "meaning": "vitamin"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "existential",
+        "plural",
+        "part-plural",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u07-l04-s07",
+      "et": "Vitamiinid on tervisele väga kasulikud.",
+      "en": "Vitamins are very good for your health.",
+      "words": [
+        {
+          "text": "Vitamiinid",
+          "base": "vitamiin",
+          "parts": [
+            {
+              "text": "Vitamiini",
+              "meaning": "vitamin"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tervisele",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervise",
+              "meaning": "health"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "kasulikud",
+          "base": "kasulik",
+          "parts": [
+            {
+              "text": "kasuliku",
+              "meaning": "useful, good for you"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "plural"]
+    },
+    {
+      "id": "u07-l04-s08",
+      "et": "Mul on vaja rohkem vitamiine.",
+      "en": "I need more vitamins.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "vitamiine",
+          "base": "vitamiin",
+          "parts": [
+            {
+              "text": "vitamiin",
+              "meaning": "vitamin"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "plural", "part-plural", "part-amount", "vaja"]
+    },
+    {
+      "id": "u07-l04-s09",
+      "et": "Sport on tervisele kasulik, aga suitsetamine kahjulik.",
+      "en": "Sport is good for your health, but smoking is harmful.",
+      "words": [
+        {
+          "text": "Sport",
+          "base": "sport",
+          "parts": [
+            {
+              "text": "Sport",
+              "meaning": "sport"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tervisele",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervise",
+              "meaning": "health"
+            },
+            {
+              "text": "le",
+              "meaning": "to, for",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kasulik",
+          "base": "kasulik",
+          "parts": [
+            {
+              "text": "kasulik",
+              "meaning": "useful, good for you"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "suitsetamine",
+          "base": "suitsetamine",
+          "parts": [
+            {
+              "text": "suitseta",
+              "meaning": "smoke"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "kahjulik",
+          "base": "kahjulik",
+          "parts": [
+            {
+              "text": "kahju",
+              "meaning": "harm"
+            },
+            {
+              "text": "lik",
+              "meaning": "-ful"
+            }
+          ],
+          "note": "kahjulik = harmful"
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "mine-noun"]
+    },
+    {
+      "id": "u07-l04-s10",
+      "et": "Iga päev tuleb natuke liikuda.",
+      "en": "You should move a little every day.",
+      "words": [
+        {
+          "text": "Iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "Iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "liikuda",
+          "base": "liikuma",
+          "parts": [
+            {
+              "text": "liiku",
+              "meaning": "move"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "tuleb"]
+    },
+    {
+      "id": "u07-l04-s11",
+      "et": "Kui sa töötad palju arvutiga, tuleb rohkem liikuda.",
+      "en": "If you work a lot at the computer, you should move more.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "töötad",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "arvutiga",
+          "base": "arvuti",
+          "parts": [
+            {
+              "text": "arvuti",
+              "meaning": "computer"
+            },
+            {
+              "text": "ga",
+              "meaning": "with, at",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "liikuda",
+          "base": "liikuma",
+          "parts": [
+            {
+              "text": "liiku",
+              "meaning": "move"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "ga", "tuleb"]
+    },
+    {
+      "id": "u07-l04-s12",
+      "et": "Vanaema liigub vähe, see ei ole hea.",
+      "en": "Grandmother moves very little, that's not good.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "liigub",
+          "base": "liikuma",
+          "parts": [
+            {
+              "text": "liigu",
+              "meaning": "move"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vähe",
+          "base": "vähe",
+          "parts": [
+            {
+              "text": "vähe",
+              "meaning": "little, few"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        }
+      ],
+      "patterns": ["ei-ole", "compounds", "present"]
+    },
+    {
+      "id": "u07-l04-s13",
+      "et": "Liikumine värskes õhus on kasulik.",
+      "en": "Moving in the fresh air is good for you.",
+      "words": [
+        {
+          "text": "Liikumine",
+          "base": "liikumine",
+          "parts": [
+            {
+              "text": "Liiku",
+              "meaning": "move"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "värskes",
+          "base": "värske",
+          "parts": [
+            {
+              "text": "värske",
+              "meaning": "fresh"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "õhus",
+          "base": "õhk",
+          "parts": [
+            {
+              "text": "õhu",
+              "meaning": "air"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kasulik",
+          "base": "kasulik",
+          "parts": [
+            {
+              "text": "kasulik",
+              "meaning": "useful, good for you"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "mine-noun"]
+    },
+    {
+      "id": "u07-l04-s14",
+      "et": "Sa oled väsinud, sa peaksid rohkem magama.",
+      "en": "You're tired, you should sleep more.",
+      "words": [
+        {
+          "text": "Sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "Sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "oled",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "d",
+              "meaning": "you",
+              "label": ["2sg"]
+            }
+          ]
+        },
+        {
+          "text": "väsinud",
+          "base": "väsinud",
+          "parts": [
+            {
+              "text": "väsinud",
+              "meaning": "tired"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "peaksid",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "ksid",
+              "meaning": "you would",
+              "label": ["cond", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "magama",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "ma-inf", "cond-polite"]
+    },
+    {
+      "id": "u07-l04-s15",
+      "et": "Sa peaksid suitsetamise kohe lõpetama.",
+      "en": "You should stop smoking at once.",
+      "words": [
+        {
+          "text": "Sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "Sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "peaksid",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "ksid",
+              "meaning": "you would",
+              "label": ["cond", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "suitsetamise",
+          "base": "suitsetamine",
+          "parts": [
+            {
+              "text": "suitsetamise",
+              "meaning": "smoking (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kohe",
+          "base": "kohe",
+          "parts": [
+            {
+              "text": "kohe",
+              "meaning": "straight away"
+            }
+          ]
+        },
+        {
+          "text": "lõpetama",
+          "base": "lõpetama",
+          "parts": [
+            {
+              "text": "lõpeta",
+              "meaning": "finish, stop"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "ma-inf", "mine-noun", "total-object", "cond-polite"]
+    },
+    {
+      "id": "u07-l04-s16",
+      "et": "Sul on vaja rohkem und, mine varem magama.",
+      "en": "You need more sleep, go to bed earlier.",
+      "words": [
+        {
+          "text": "Sul",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "Su",
+              "meaning": "you"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "und",
+          "base": "uni",
+          "parts": [
+            {
+              "text": "und",
+              "meaning": "sleep (object)",
+              "label": ["part"],
+              "note": "irregular: the partitive of uni"
+            }
+          ]
+        },
+        {
+          "text": "mine",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "mine",
+              "meaning": "go (!)",
+              "label": ["2sg", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "varem",
+          "base": "varem",
+          "parts": [
+            {
+              "text": "varem",
+              "meaning": "earlier"
+            }
+          ]
+        },
+        {
+          "text": "magama",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "ma-inf", "part-amount", "vaja", "imperative"]
+    },
+    {
+      "id": "u07-l04-s17",
+      "et": "Ole ettevaatlik, see tee on ohtlik.",
+      "en": "Be careful, this road is dangerous.",
+      "words": [
+        {
+          "text": "Ole",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "Ole",
+              "meaning": "be (!)",
+              "label": ["2sg", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "ettevaatlik",
+          "base": "ettevaatlik",
+          "parts": [
+            {
+              "text": "ettevaatlik",
+              "meaning": "careful"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "tee",
+          "base": "tee",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "road"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "ohtlik",
+          "base": "ohtlik",
+          "parts": [
+            {
+              "text": "ohtlik",
+              "meaning": "dangerous"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "imperative"],
+      "notes": [
+        {
+          "text": "tee = road here (earlier: tea)."
+        }
+      ]
+    },
+    {
+      "id": "u07-l04-s18",
+      "et": "Ravimitega tuleb alati olla ettevaatlik.",
+      "en": "You should always be careful with medicines.",
+      "words": [
+        {
+          "text": "Ravimitega",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "Ravimi",
+              "meaning": "medicine"
+            },
+            {
+              "text": "tega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "olla",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "olla",
+              "meaning": "to be",
+              "label": ["da"],
+              "note": "irregular: the da-form of olema"
+            }
+          ]
+        },
+        {
+          "text": "ettevaatlik",
+          "base": "ettevaatlik",
+          "parts": [
+            {
+              "text": "ettevaatlik",
+              "meaning": "careful"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "ga", "plural-cases", "tuleb"]
+    },
+    {
+      "id": "u07-l04-s19",
+      "et": "Ravimeid tuleb hoida lastest kaugel.",
+      "en": "Medicines should be kept away from children.",
+      "words": [
+        {
+          "text": "Ravimeid",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "Ravime",
+              "meaning": "medicine"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "hoida",
+          "base": "hoidma",
+          "parts": [
+            {
+              "text": "hoid",
+              "meaning": "keep, look after"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "lastest",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "las",
+              "meaning": "child"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["pl", "el"]
+            }
+          ]
+        },
+        {
+          "text": "kaugel",
+          "base": "kaugel",
+          "parts": [
+            {
+              "text": "kaugel",
+              "meaning": "far"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "present",
+        "case-motion",
+        "part-object",
+        "plural",
+        "part-plural",
+        "plural-cases",
+        "tuleb"
+      ]
+    },
+    {
+      "id": "u07-l04-s20",
+      "et": "Kas ravimeid tuleb hoida külmkapis?",
+      "en": "Should medicines be kept in the fridge?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "ravimeid",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "ravime",
+              "meaning": "medicine"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "hoida",
+          "base": "hoidma",
+          "parts": [
+            {
+              "text": "hoid",
+              "meaning": "keep, look after"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "külmkapis",
+          "base": "külmkapp",
+          "parts": [
+            {
+              "text": "külmkapi",
+              "meaning": "fridge"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "questions",
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "tuleb"
+      ]
+    },
+    {
+      "id": "u07-l04-s21",
+      "et": "Ravimite kuupäeva tuleb alati jälgida.",
+      "en": "You should always watch the date on medicines.",
+      "words": [
+        {
+          "text": "Ravimite",
+          "base": "ravim",
+          "parts": [
+            {
+              "text": "Ravimi",
+              "meaning": "medicine"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "kuupäeva",
+          "base": "kuupäev",
+          "parts": [
+            {
+              "text": "kuupäeva",
+              "meaning": "date (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "jälgida",
+          "base": "jälgima",
+          "parts": [
+            {
+              "text": "jälgi",
+              "meaning": "watch, follow"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "plural-cases", "tuleb"]
+    },
+    {
+      "id": "u07-l04-s22",
+      "et": "Väikesi lapsi tuleb alati jälgida.",
+      "en": "Small children should always be watched.",
+      "words": [
+        {
+          "text": "Väikesi",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "Väikes",
+              "meaning": "small"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "lapsi",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "laps",
+              "meaning": "child"
+            },
+            {
+              "text": "i",
+              "meaning": "(some, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "jälgida",
+          "base": "jälgima",
+          "parts": [
+            {
+              "text": "jälgi",
+              "meaning": "watch, follow"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "plural", "part-plural", "tuleb"]
+    },
+    {
+      "id": "u07-l04-s23",
+      "et": "Ma jälgin oma kaalu ja söön vähem.",
+      "en": "I watch my weight and eat less.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "jälgin",
+          "base": "jälgima",
+          "parts": [
+            {
+              "text": "jälgi",
+              "meaning": "watch, follow"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "kaalu",
+          "base": "kaal",
+          "parts": [
+            {
+              "text": "kaalu",
+              "meaning": "weight (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "söön",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "vähem",
+          "base": "vähem",
+          "parts": [
+            {
+              "text": "vähem",
+              "meaning": "less"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "part-object", "oma"]
+    },
+    {
+      "id": "u07-l04-s24",
+      "et": "Oma tervist tuleb hoida juba noorena.",
+      "en": "You should look after your health while you're young.",
+      "words": [
+        {
+          "text": "Oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "Oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "tervist",
+          "base": "tervis",
+          "parts": [
+            {
+              "text": "tervis",
+              "meaning": "health"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "hoida",
+          "base": "hoidma",
+          "parts": [
+            {
+              "text": "hoid",
+              "meaning": "keep, look after"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "noorena",
+          "base": "noor",
+          "parts": [
+            {
+              "text": "noore",
+              "meaning": "young"
+            },
+            {
+              "text": "na",
+              "meaning": "as",
+              "label": ["es"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "oma", "na", "tuleb"]
+    }
+  ]
+}
