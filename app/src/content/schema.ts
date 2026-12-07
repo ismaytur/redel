@@ -129,12 +129,18 @@ export const UnitFile = z.strictObject({
 });
 export type UnitFile = z.infer<typeof UnitFile>;
 
+/** The diagrams the app can draw; a pattern entry may name one. */
+export const DIAGRAMS = ["place-cases", "clock"] as const;
+export const DiagramName = z.enum(DIAGRAMS);
+export type DiagramName = z.infer<typeof DiagramName>;
+
 export const Pattern = z.strictObject({
   id: patternId,
   title: text,
   explanation: text,
   kind: z.enum(["P", "R"]).describe("P: produced (Recall); R: recognised only."),
   ladder: ladderId.describe("The ladder that introduces it."),
+  diagram: DiagramName.optional().describe("The diagram on the pattern's page."),
 });
 export type Pattern = z.infer<typeof Pattern>;
 

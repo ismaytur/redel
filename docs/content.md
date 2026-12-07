@@ -34,6 +34,7 @@ its id when sentences around it change; a new sentence takes an unused number.
 | `explanation` | The rule, once, in plain English (Markdown backticks allowed) |
 | `kind`        | `P` produced (can be asked in Recall) or `R` recognised only |
 | `ladder`      | The ladder that introduces it                               |
+| `diagram`     | Optional: `place-cases` or `clock` (`docs/patterns.md`)      |
 
 **`unit.json`**: `id`, `title` (Estonian), `english`, `wordTarget` (new words), `length` (`min`
 and `max` words per sentence), `phrases` (the unit's fixed phrases), `anchors` (`field` and

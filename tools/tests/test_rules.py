@@ -393,3 +393,8 @@ def test_a_written_ladder_uses_the_patterns_it_introduces(fixture: Fixture) -> N
     fixture.sentence(4, untag)
     [message] = only(fixture, "pattern-note")
     assert 'introduces the pattern "case-where", but none of its sentences is tagged' in message
+
+
+def test_a_pattern_naming_an_unknown_diagram_is_refused(fixture: Fixture) -> None:
+    fixture.edit("patterns.json", lambda d: d["patterns"][0].update(diagram="abacus"))
+    assert any("abacus" in str(p) for p in fixture.problems())

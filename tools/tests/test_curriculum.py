@@ -56,3 +56,9 @@ def test_content_that_drifts_from_the_curriculum_is_refused(tmp_path: Path) -> N
         "(run ./redel content:curriculum)",
         "content/units/u12/unit.json: is missing (run ./redel content:curriculum)",
     ]
+
+
+def test_a_diagram_for_a_pattern_the_table_lacks_is_refused() -> None:
+    text = DOC.read_text(encoding="utf-8")
+    with pytest.raises(CurriculumError, match='no pattern "nope"'):
+        parse(text.replace("- Diagram `clock`: `clock`.", "- Diagram `clock`: `nope`."))
