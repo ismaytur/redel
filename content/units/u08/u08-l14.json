@@ -1,0 +1,2483 @@
+{
+  "id": "u08-l14",
+  "sentences": [
+    {
+      "id": "u08-l14-s01",
+      "et": "Reisilaev sõidab Tallinnast Helsingisse kaks tundi.",
+      "en": "The ferry goes from Tallinn to Helsinki in two hours.",
+      "words": [
+        {
+          "text": "Reisilaev",
+          "base": "reisilaev",
+          "parts": [
+            {
+              "text": "Reisi",
+              "meaning": "trip, passenger"
+            },
+            {
+              "text": "laev",
+              "meaning": "ship"
+            }
+          ],
+          "note": "reisilaev = passenger ship, ferry"
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Tallinnast",
+          "base": "Tallinn",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tallinna",
+              "meaning": "Tallinn"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "Helsingisse",
+          "base": "Helsingi",
+          "name": true,
+          "parts": [
+            {
+              "text": "Helsingi",
+              "meaning": "Helsinki"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "tundi",
+          "base": "tund",
+          "parts": [
+            {
+              "text": "tundi",
+              "meaning": "hour",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "numbers", "part-number"]
+    },
+    {
+      "id": "u08-l14-s02",
+      "et": "Suurel reisilaeval on kajutid, kohvikud ja poed.",
+      "en": "On a big passenger ship there are cabins, cafés and shops.",
+      "words": [
+        {
+          "text": "Suurel",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "Suure",
+              "meaning": "big"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "reisilaeval",
+          "base": "reisilaev",
+          "parts": [
+            {
+              "text": "reisi",
+              "meaning": "passenger"
+            },
+            {
+              "text": "laeva",
+              "meaning": "ship"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kajutid",
+          "base": "kajut",
+          "parts": [
+            {
+              "text": "kajuti",
+              "meaning": "cabin"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kohvikud",
+          "base": "kohvik",
+          "parts": [
+            {
+              "text": "kohviku",
+              "meaning": "café"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "poed",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "poe",
+              "meaning": "shop"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u08-l14-s03",
+      "et": "Reisilaeva kapten räägib reisijatega eesti ja inglise keeles.",
+      "en": "The ship's captain talks to the passengers in Estonian and English.",
+      "words": [
+        {
+          "text": "Reisilaeva",
+          "base": "reisilaev",
+          "parts": [
+            {
+              "text": "Reisilaeva",
+              "meaning": "passenger ship's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kapten",
+          "base": "kapten",
+          "parts": [
+            {
+              "text": "kapten",
+              "meaning": "captain"
+            }
+          ]
+        },
+        {
+          "text": "räägib",
+          "base": "rääkima",
+          "parts": [
+            {
+              "text": "räägi",
+              "meaning": "speak"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "reisijatega",
+          "base": "reisija",
+          "parts": [
+            {
+              "text": "reisija",
+              "meaning": "passenger"
+            },
+            {
+              "text": "tega",
+              "meaning": "with (plural)",
+              "label": ["pl", "kom"]
+            }
+          ]
+        },
+        {
+          "text": "eesti",
+          "base": "eesti",
+          "parts": [
+            {
+              "text": "eesti",
+              "meaning": "Estonian"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "inglise",
+          "base": "inglise",
+          "parts": [
+            {
+              "text": "inglise",
+              "meaning": "English"
+            }
+          ]
+        },
+        {
+          "text": "keeles",
+          "base": "keel",
+          "parts": [
+            {
+              "text": "keele",
+              "meaning": "language"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "ga", "plural-cases"]
+    },
+    {
+      "id": "u08-l14-s04",
+      "et": "Me ostsime laeval kahekohalise kajuti, mitte ühekohalise.",
+      "en": "On the ship we bought a double cabin, not a single one.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ostsime",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
+            }
+          ]
+        },
+        {
+          "text": "laeval",
+          "base": "laev",
+          "parts": [
+            {
+              "text": "laeva",
+              "meaning": "ship"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "kahekohalise",
+          "base": "kahekohaline",
+          "parts": [
+            {
+              "text": "kahekohalise",
+              "meaning": "double (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kajuti",
+          "base": "kajut",
+          "parts": [
+            {
+              "text": "kajuti",
+              "meaning": "cabin (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "ühekohalise",
+          "base": "ühekohaline",
+          "parts": [
+            {
+              "text": "ühekohalise",
+              "meaning": "single (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "past", "total-object"]
+    },
+    {
+      "id": "u08-l14-s05",
+      "et": "Kajutis on kaks voodit ja väike aken.",
+      "en": "In the cabin there are two beds and a small window.",
+      "words": [
+        {
+          "text": "Kajutis",
+          "base": "kajut",
+          "parts": [
+            {
+              "text": "Kajuti",
+              "meaning": "cabin"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "voodit",
+          "base": "voodi",
+          "parts": [
+            {
+              "text": "voodi",
+              "meaning": "bed"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "aken",
+          "base": "aken",
+          "parts": [
+            {
+              "text": "aken",
+              "meaning": "window"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u08-l14-s06",
+      "et": "Kui lained on suured, on paljud reisijad merehaiged.",
+      "en": "When the waves are big, many passengers are seasick.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "lained",
+          "base": "laine",
+          "parts": [
+            {
+              "text": "laine",
+              "meaning": "wave"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suured",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "paljud",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "many"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "reisijad",
+          "base": "reisija",
+          "parts": [
+            {
+              "text": "reisija",
+              "meaning": "passenger"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "merehaiged",
+          "base": "merehaige",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea"
+            },
+            {
+              "text": "haige",
+              "meaning": "sick"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ],
+          "note": "merehaige = seasick"
+        }
+      ],
+      "patterns": ["olema", "plural", "conj-kui"]
+    },
+    {
+      "id": "u08-l14-s07",
+      "et": "Minu õde jääb laeval alati merehaigeks.",
+      "en": "My sister always gets seasick on a ship.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "jääb",
+          "base": "jääma",
+          "parts": [
+            {
+              "text": "jää",
+              "meaning": "stay"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "laeval",
+          "base": "laev",
+          "parts": [
+            {
+              "text": "laeva",
+              "meaning": "ship"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "merehaigeks",
+          "base": "merehaige",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea"
+            },
+            {
+              "text": "haige",
+              "meaning": "sick"
+            },
+            {
+              "text": "ks",
+              "meaning": "(becomes)",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-where", "ks-become"]
+    },
+    {
+      "id": "u08-l14-s08",
+      "et": "Merehaigel reisijal on tekil parem olla.",
+      "en": "A seasick passenger feels better on deck.",
+      "words": [
+        {
+          "text": "Merehaigel",
+          "base": "merehaige",
+          "parts": [
+            {
+              "text": "Mere",
+              "meaning": "sea"
+            },
+            {
+              "text": "haige",
+              "meaning": "sick"
+            },
+            {
+              "text": "l",
+              "meaning": "(feels)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "reisijal",
+          "base": "reisija",
+          "parts": [
+            {
+              "text": "reisija",
+              "meaning": "passenger"
+            },
+            {
+              "text": "l",
+              "meaning": "(feels)",
+              "label": ["ad"]
+            }
+          ],
+          "note": "reisijal on parem olla = the passenger feels better"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tekil",
+          "base": "tekk",
+          "parts": [
+            {
+              "text": "teki",
+              "meaning": "deck (of a ship)"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"],
+              "note": "tekk = blanket, and also a ship's deck"
+            }
+          ]
+        },
+        {
+          "text": "parem",
+          "base": "parem",
+          "parts": [
+            {
+              "text": "parem",
+              "meaning": "better",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "olla",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "olla",
+              "meaning": "to be",
+              "label": ["da"],
+              "note": "irregular: the da-form of olema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "da-inf", "comparison"]
+    },
+    {
+      "id": "u08-l14-s09",
+      "et": "Kapten ütleb, et täna on suured lained.",
+      "en": "The captain says that there are big waves today.",
+      "words": [
+        {
+          "text": "Kapten",
+          "base": "kapten",
+          "parts": [
+            {
+              "text": "Kapten",
+              "meaning": "captain"
+            }
+          ]
+        },
+        {
+          "text": "ütleb",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suured",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suure",
+              "meaning": "big"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lained",
+          "base": "laine",
+          "parts": [
+            {
+              "text": "laine",
+              "meaning": "wave"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "plural", "conj-et"]
+    },
+    {
+      "id": "u08-l14-s10",
+      "et": "Vetelpäästjal on alati paat ja päästevestid.",
+      "en": "The lifeguard always has a boat and life jackets.",
+      "words": [
+        {
+          "text": "Vetelpäästjal",
+          "base": "vetelpäästja",
+          "parts": [
+            {
+              "text": "Vetelpäästja",
+              "meaning": "lifeguard"
+            },
+            {
+              "text": "l",
+              "meaning": "(has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "paat",
+          "base": "paat",
+          "parts": [
+            {
+              "text": "paat",
+              "meaning": "boat"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "päästevestid",
+          "base": "päästevest",
+          "parts": [
+            {
+              "text": "pääste",
+              "meaning": "rescue"
+            },
+            {
+              "text": "vesti",
+              "meaning": "vest"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ],
+          "note": "päästevest = life jacket"
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u08-l14-s11",
+      "et": "Kanuus peavad kõik kandma päästevesti.",
+      "en": "In a canoe everyone has to wear a life jacket.",
+      "words": [
+        {
+          "text": "Kanuus",
+          "base": "kanuu",
+          "parts": [
+            {
+              "text": "Kanuu",
+              "meaning": "canoe"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "peavad",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everyone",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "kandma",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kand",
+              "meaning": "wear"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "päästevesti",
+          "base": "päästevest",
+          "parts": [
+            {
+              "text": "päästevesti",
+              "meaning": "life jacket (object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "part-object", "plural", "ma-inf", "indefinite"]
+    },
+    {
+      "id": "u08-l14-s12",
+      "et": "Paadi kapten on minu onu, ta tunneb merd hästi.",
+      "en": "The boat's captain is my uncle, he knows the sea well.",
+      "words": [
+        {
+          "text": "Paadi",
+          "base": "paat",
+          "parts": [
+            {
+              "text": "Paadi",
+              "meaning": "boat",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kapten",
+          "base": "kapten",
+          "parts": [
+            {
+              "text": "kapten",
+              "meaning": "captain"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "onu",
+          "base": "onu",
+          "parts": [
+            {
+              "text": "onu",
+              "meaning": "uncle"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "tunneb",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tunne",
+              "meaning": "know (a person)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "merd",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "merd",
+              "meaning": "sea (object)",
+              "label": ["part"],
+              "note": "irregular: meri, merd"
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "genitive-pron", "present", "part-object"]
+    },
+    {
+      "id": "u08-l14-s13",
+      "et": "Rannas on kohvik, kiosk ja palju rannatoole.",
+      "en": "On the beach there's a café, a kiosk and lots of beach chairs.",
+      "words": [
+        {
+          "text": "Rannas",
+          "base": "rand",
+          "parts": [
+            {
+              "text": "Ranna",
+              "meaning": "beach"
+            },
+            {
+              "text": "s",
+              "meaning": "on, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kohvik",
+          "base": "kohvik",
+          "parts": [
+            {
+              "text": "kohvik",
+              "meaning": "café"
+            }
+          ]
+        },
+        {
+          "text": "kiosk",
+          "base": "kiosk",
+          "parts": [
+            {
+              "text": "kiosk",
+              "meaning": "kiosk"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "rannatoole",
+          "base": "rannatool",
+          "parts": [
+            {
+              "text": "ranna",
+              "meaning": "beach"
+            },
+            {
+              "text": "tool",
+              "meaning": "chair"
+            },
+            {
+              "text": "e",
+              "meaning": "(plural, after an amount)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural", "part-plural"]
+    },
+    {
+      "id": "u08-l14-s14",
+      "et": "Kioskist saab osta jäätist ja külma vett.",
+      "en": "At the kiosk you can buy ice cream and cold water.",
+      "words": [
+        {
+          "text": "Kioskist",
+          "base": "kiosk",
+          "parts": [
+            {
+              "text": "Kioski",
+              "meaning": "kiosk"
+            },
+            {
+              "text": "st",
+              "meaning": "from, at",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "osta",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "jäätist",
+          "base": "jäätis",
+          "parts": [
+            {
+              "text": "jäätis",
+              "meaning": "ice cream"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "külma",
+          "base": "külm",
+          "parts": [
+            {
+              "text": "külma",
+              "meaning": "cold (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-motion", "part-object", "saab-da"]
+    },
+    {
+      "id": "u08-l14-s15",
+      "et": "Rannatoolis on hea päevitada ja raamatut lugeda.",
+      "en": "In a beach chair it's nice to sunbathe and read a book.",
+      "words": [
+        {
+          "text": "Rannatoolis",
+          "base": "rannatool",
+          "parts": [
+            {
+              "text": "Ranna",
+              "meaning": "beach"
+            },
+            {
+              "text": "tooli",
+              "meaning": "chair"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "päevitada",
+          "base": "päevitama",
+          "parts": [
+            {
+              "text": "päevita",
+              "meaning": "sunbathe"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "raamatut",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamatu",
+              "meaning": "book"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "lugeda",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "luge",
+              "meaning": "read"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-object", "da-inf"]
+    },
+    {
+      "id": "u08-l14-s16",
+      "et": "Väikesed lapsed suplevad kalda lähedal madalas vees.",
+      "en": "Small children bathe near the shore in shallow water.",
+      "words": [
+        {
+          "text": "Väikesed",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "Väikese",
+              "meaning": "small"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "suplevad",
+          "base": "suplema",
+          "parts": [
+            {
+              "text": "suple",
+              "meaning": "bathe (in the sea)"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kalda",
+          "base": "kallas",
+          "parts": [
+            {
+              "text": "kalda",
+              "meaning": "shore",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lähedal",
+          "base": "lähedal",
+          "parts": [
+            {
+              "text": "lähedal",
+              "meaning": "near"
+            }
+          ]
+        },
+        {
+          "text": "madalas",
+          "base": "madal",
+          "parts": [
+            {
+              "text": "madala",
+              "meaning": "shallow"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vees",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "vee",
+              "meaning": "water"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "postpositions", "plural"]
+    },
+    {
+      "id": "u08-l14-s17",
+      "et": "Kalda lähedal on vesi madal, edasi on meri sügav.",
+      "en": "Near the shore the water is shallow, further out the sea is deep.",
+      "words": [
+        {
+          "text": "Kalda",
+          "base": "kallas",
+          "parts": [
+            {
+              "text": "Kalda",
+              "meaning": "shore",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lähedal",
+          "base": "lähedal",
+          "parts": [
+            {
+              "text": "lähedal",
+              "meaning": "near"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vesi",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "vesi",
+              "meaning": "water"
+            }
+          ]
+        },
+        {
+          "text": "madal",
+          "base": "madal",
+          "parts": [
+            {
+              "text": "madal",
+              "meaning": "shallow"
+            }
+          ]
+        },
+        {
+          "text": "edasi",
+          "base": "edasi",
+          "parts": [
+            {
+              "text": "edasi",
+              "meaning": "on, further"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meri",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "meri",
+              "meaning": "sea"
+            }
+          ]
+        },
+        {
+          "text": "sügav",
+          "base": "sügav",
+          "parts": [
+            {
+              "text": "sügav",
+              "meaning": "deep"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "postpositions"]
+    },
+    {
+      "id": "u08-l14-s18",
+      "et": "Sügavas vees ujuge ainult vetelpäästja lähedal.",
+      "en": "In deep water swim only near the lifeguard.",
+      "words": [
+        {
+          "text": "Sügavas",
+          "base": "sügav",
+          "parts": [
+            {
+              "text": "Sügava",
+              "meaning": "deep"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "vees",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "vee",
+              "meaning": "water"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ujuge",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "ge",
+              "meaning": "you all",
+              "label": ["2pl", "imp"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "vetelpäästja",
+          "base": "vetelpäästja",
+          "parts": [
+            {
+              "text": "vetel",
+              "meaning": "on the waters"
+            },
+            {
+              "text": "päästja",
+              "meaning": "rescuer"
+            }
+          ],
+          "note": "vetelpäästja = lifeguard"
+        },
+        {
+          "text": "lähedal",
+          "base": "lähedal",
+          "parts": [
+            {
+              "text": "lähedal",
+              "meaning": "near"
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "imperative"]
+    },
+    {
+      "id": "u08-l14-s19",
+      "et": "Vetelpäästja ütleb, et siin ei tohi sukelduda.",
+      "en": "The lifeguard says that you're not allowed to dive here.",
+      "words": [
+        {
+          "text": "Vetelpäästja",
+          "base": "vetelpäästja",
+          "parts": [
+            {
+              "text": "Vetel",
+              "meaning": "on the waters"
+            },
+            {
+              "text": "päästja",
+              "meaning": "rescuer"
+            }
+          ],
+          "note": "vetelpäästja = lifeguard"
+        },
+        {
+          "text": "ütleb",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "siin",
+          "base": "siin",
+          "parts": [
+            {
+              "text": "siin",
+              "meaning": "here"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "sukelduda",
+          "base": "sukelduma",
+          "parts": [
+            {
+              "text": "sukeldu",
+              "meaning": "dive"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "neg-verb", "place-adverbs", "conj-et", "modals"]
+    },
+    {
+      "id": "u08-l14-s20",
+      "et": "Minu vend sukeldub sügavasse vette, mina suplen kaldal.",
+      "en": "My brother dives into the deep water, I bathe by the shore.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vend",
+          "base": "vend",
+          "parts": [
+            {
+              "text": "vend",
+              "meaning": "brother"
+            }
+          ]
+        },
+        {
+          "text": "sukeldub",
+          "base": "sukelduma",
+          "parts": [
+            {
+              "text": "sukeldu",
+              "meaning": "dive"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "sügavasse",
+          "base": "sügav",
+          "parts": [
+            {
+              "text": "sügava",
+              "meaning": "deep"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "vette",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tte",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "mina",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mina",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "suplen",
+          "base": "suplema",
+          "parts": [
+            {
+              "text": "suple",
+              "meaning": "bathe (in the sea)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kaldal",
+          "base": "kallas",
+          "parts": [
+            {
+              "text": "kalda",
+              "meaning": "shore"
+            },
+            {
+              "text": "l",
+              "meaning": "on, by",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "genitive-pron",
+        "present",
+        "case-where",
+        "case-motion",
+        "short-illative"
+      ]
+    },
+    {
+      "id": "u08-l14-s21",
+      "et": "Rätik, ujumispüksid ja ujumismüts on kotis.",
+      "en": "The towel, the swimming trunks and the swimming cap are in the bag.",
+      "words": [
+        {
+          "text": "Rätik",
+          "base": "rätik",
+          "parts": [
+            {
+              "text": "Rätik",
+              "meaning": "towel"
+            }
+          ]
+        },
+        {
+          "text": "ujumispüksid",
+          "base": "ujumispüksid",
+          "parts": [
+            {
+              "text": "ujumis",
+              "meaning": "swimming"
+            },
+            {
+              "text": "püksi",
+              "meaning": "trousers"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ],
+          "note": "ujumispüksid = swimming trunks"
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ujumismüts",
+          "base": "ujumismüts",
+          "parts": [
+            {
+              "text": "ujumis",
+              "meaning": "swimming"
+            },
+            {
+              "text": "müts",
+              "meaning": "cap"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kotis",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "koti",
+              "meaning": "bag"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "plural"]
+    },
+    {
+      "id": "u08-l14-s22",
+      "et": "Ujulas peab kandma ujumismütsi ja ujumispükse.",
+      "en": "At the swimming pool you have to wear a swimming cap and swimming trunks.",
+      "words": [
+        {
+          "text": "Ujulas",
+          "base": "ujula",
+          "parts": [
+            {
+              "text": "Ujula",
+              "meaning": "swimming pool"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "peab",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kandma",
+          "base": "kandma",
+          "parts": [
+            {
+              "text": "kand",
+              "meaning": "wear"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        },
+        {
+          "text": "ujumismütsi",
+          "base": "ujumismüts",
+          "parts": [
+            {
+              "text": "ujumismütsi",
+              "meaning": "swimming cap (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "ujumispükse",
+          "base": "ujumispüksid",
+          "parts": [
+            {
+              "text": "ujumis",
+              "meaning": "swimming"
+            },
+            {
+              "text": "püks",
+              "meaning": "trousers"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "plural",
+        "ma-inf",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u08-l14-s23",
+      "et": "Ma unustasin ujumispüksid koju, ostsin kioskist uued.",
+      "en": "I forgot my swimming trunks at home, I bought new ones at the kiosk.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "unustasin",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ujumispüksid",
+          "base": "ujumispüksid",
+          "parts": [
+            {
+              "text": "ujumis",
+              "meaning": "swimming"
+            },
+            {
+              "text": "püksi",
+              "meaning": "trousers"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ],
+          "note": "ujumispüksid = swimming trunks"
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "kioskist",
+          "base": "kiosk",
+          "parts": [
+            {
+              "text": "kioski",
+              "meaning": "kiosk"
+            },
+            {
+              "text": "st",
+              "meaning": "from, at",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "uued",
+          "base": "uus",
+          "parts": [
+            {
+              "text": "uue",
+              "meaning": "new"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-motion", "short-illative", "plural", "past", "total-object"]
+    },
+    {
+      "id": "u08-l14-s24",
+      "et": "Pärast ujumist päevitame rannatoolides ja sööme jäätist.",
+      "en": "After swimming we sunbathe in beach chairs and eat ice cream.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "ujumist",
+          "base": "ujumine",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "mis",
+              "meaning": "-ing"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "päevitame",
+          "base": "päevitama",
+          "parts": [
+            {
+              "text": "päevita",
+              "meaning": "sunbathe"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "rannatoolides",
+          "base": "rannatool",
+          "parts": [
+            {
+              "text": "ranna",
+              "meaning": "beach"
+            },
+            {
+              "text": "tooli",
+              "meaning": "chair"
+            },
+            {
+              "text": "des",
+              "meaning": "in (plural)",
+              "label": ["pl", "in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sööme",
+          "base": "sööma",
+          "parts": [
+            {
+              "text": "söö",
+              "meaning": "eat"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "jäätist",
+          "base": "jäätis",
+          "parts": [
+            {
+              "text": "jäätis",
+              "meaning": "ice cream"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "conj-basic",
+        "present",
+        "case-where",
+        "part-object",
+        "enne-parast",
+        "mine-noun",
+        "plural-cases"
+      ]
+    },
+    {
+      "id": "u08-l14-s25",
+      "et": "Rannas saab laenutada paate ja kanuusid.",
+      "en": "On the beach you can rent boats and canoes.",
+      "words": [
+        {
+          "text": "Rannas",
+          "base": "rand",
+          "parts": [
+            {
+              "text": "Ranna",
+              "meaning": "beach"
+            },
+            {
+              "text": "s",
+              "meaning": "on, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "laenutada",
+          "base": "laenutama",
+          "parts": [
+            {
+              "text": "laenuta",
+              "meaning": "rent, hire"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "paate",
+          "base": "paat",
+          "parts": [
+            {
+              "text": "paat",
+              "meaning": "boat"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kanuusid",
+          "base": "kanuu",
+          "parts": [
+            {
+              "text": "kanuu",
+              "meaning": "canoe"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "plural", "part-plural", "saab-da"]
+    }
+  ]
+}
