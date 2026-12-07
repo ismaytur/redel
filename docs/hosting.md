@@ -7,7 +7,11 @@ deploys; that would be a new project.
 
 Cloudflare suggests Workers for new static sites. Redel uses Pages for the `pages.dev` address.
 
-## Once, by the organiser
+The live site is <https://redel-a6c.pages.dev> (Pages project `redel`; `redel.pages.dev` was taken).
+
+## Setting it up again
+
+Only for a new account or project.
 
 1. Create a free account at <https://dash.cloudflare.com/sign-up> and verify the email. A new
    account may not be able to create a Pages project for its first 48 hours.
@@ -20,8 +24,10 @@ Cloudflare suggests Workers for new static sites. Redel uses Pages for the `page
 3. Choose the project name, which is the address (`redel` gives `redel.pages.dev`). Create it:
 
    ```bash
-   ./redel wrangler pages project create redel --production-branch main
+   ./redel wrangler pages project create redel --production-branch main --force
    ```
+
+   `--force` (once, only here) keeps Wrangler from making a Workers project instead.
 
    The command prints the address; if the name is taken elsewhere, it has a suffix. For another
    name, change `PAGES_PROJECT` in `mise.toml` too.
@@ -31,6 +37,9 @@ Cloudflare suggests Workers for new static sites. Redel uses Pages for the `page
 ```bash
 ./redel deploy
 ```
+
+It needs the tool logged in (`./redel wrangler login`), or `CLOUDFLARE_API_TOKEN` (with Pages edit
+rights) and `CLOUDFLARE_ACCOUNT_ID` set for that run. Neither is kept in the repository.
 
 It installs, checks the content, builds, checks the build (`check:site`) and uploads `app/dist` as
 the live site, from whatever is checked out. `--branch main` in the task means "production" to
