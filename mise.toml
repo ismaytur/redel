@@ -41,7 +41,7 @@ run = "node app/plugins/check-site.ts"
 # The Cloudflare Pages project: the site is https://<project>.pages.dev
 [tasks.deploy]
 description = "Builds the app and publishes app/dist to Cloudflare Pages (docs/hosting.md)"
-env = { PAGES_PROJECT = "redel", WRANGLER_SEND_METRICS = "false" }
+env = { PAGES_PROJECT = "redelapp", WRANGLER_SEND_METRICS = "false" }
 run = [
   { task = "install" },
   { task = "content:check" },

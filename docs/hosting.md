@@ -7,7 +7,7 @@ deploys; that would be a new project.
 
 Cloudflare suggests Workers for new static sites. Redel uses Pages for the `pages.dev` address.
 
-The live site is <https://redel-a6c.pages.dev> (Pages project `redel`; `redel.pages.dev` was taken).
+The live site is <https://redelapp.pages.dev> (Pages project `redelapp`).
 
 ## Setting it up again
 
@@ -21,10 +21,10 @@ Only for a new account or project.
    ./redel wrangler login
    ```
 
-3. Choose the project name, which is the address (`redel` gives `redel.pages.dev`). Create it:
+3. Choose the project name, which is the address (`redelapp` gives `redelapp.pages.dev`). Create it:
 
    ```bash
-   ./redel wrangler pages project create redel --production-branch main --force
+   ./redel wrangler pages project create redelapp --production-branch main --force
    ```
 
    `--force` (once, only here) keeps Wrangler from making a Workers project instead.
