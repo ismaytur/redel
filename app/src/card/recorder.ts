@@ -29,10 +29,16 @@ export const browserRecorder: Recorder = {
       return {
         stop: () =>
           new Promise<Blob>((resolve, reject) => {
-            recorder.addEventListener("stop", () => {
+            const finish = () => {
               release();
               resolve(new Blob(chunks, { type: recorder.mimeType }));
-            });
+            };
+            // It stops by itself when the device is lost; its stop event is then long gone.
+            if (recorder.state === "inactive") {
+              finish();
+              return;
+            }
+            recorder.addEventListener("stop", finish);
             try {
               recorder.stop();
             } catch (error) {

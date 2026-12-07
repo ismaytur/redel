@@ -38,6 +38,25 @@ describe("the browser recorder", () => {
     expect(microphone.stop).toHaveBeenCalled();
   });
 
+  it("still gives the recording when the recorder had stopped by itself", async () => {
+    const microphone = fakeMicrophone();
+    let made: FakeMediaRecorder | undefined;
+    vi.stubGlobal(
+      "MediaRecorder",
+      class extends FakeMediaRecorder {
+        override start() {
+          super.start();
+          // eslint-disable-next-line @typescript-eslint/no-this-alias
+          made = this;
+        }
+      },
+    );
+    const take = await browserRecorder.start();
+    made?.stop();
+    expect((await take.stop()).size).toBe(5);
+    expect(microphone.stop).toHaveBeenCalled();
+  });
+
   it("releases the microphone when a take is cancelled", async () => {
     const microphone = fakeMicrophone();
     vi.stubGlobal("MediaRecorder", FakeMediaRecorder);

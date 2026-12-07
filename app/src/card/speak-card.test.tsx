@@ -128,6 +128,21 @@ describe("Speak", () => {
     expect(recorder.starts).toBe(1);
   });
 
+  it("does not record while s is typed into the flag note", () => {
+    show();
+    fireEvent.click(screen.getByRole("button", { name: "Flag this sentence" }));
+    fireEvent.keyDown(screen.getByRole("textbox"), { key: "s" });
+    expect(recorder.starts).toBe(0);
+  });
+
+  it("says nothing of a voice cut off by the recording", async () => {
+    saveAutoplay(true);
+    player.failWith = new DOMException("cut", "AbortError");
+    show();
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    expect(screen.queryByRole("status")).toBeNull();
+  });
+
   it("is on a Listen card before the text shows", () => {
     show("listen");
     expect(hold()).toBeTruthy();

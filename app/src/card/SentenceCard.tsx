@@ -11,6 +11,7 @@ import { compareAnswer, describeSlips, type Cell, type Comparison } from "./comp
 import { GRADES, nextIntervals } from "./interval.ts";
 import { loadAutoplay, saveAutoplay } from "./preferences.ts";
 import { browserRecorder, type Recorder } from "./recorder.ts";
+import { errorName } from "./speak.ts";
 import { SpeakControls } from "./SpeakControls.tsx";
 import { useSpeak } from "./useSpeak.ts";
 import { splitSentence } from "./words.ts";
@@ -71,9 +72,9 @@ function Card(props: SentenceCardProps) {
     if (url === undefined) return;
     setSoundNote(undefined);
     player.play(url, speed).catch((error: unknown) => {
-      setSoundNote(
-        error instanceof DOMException && error.name === "NotAllowedError" ? BLOCKED : FAILED,
-      );
+      const name = errorName(error);
+      // AbortError only means another sound, or a recording, took over.
+      if (name !== "AbortError") setSoundNote(name === "NotAllowedError" ? BLOCKED : FAILED);
     });
   };
 
