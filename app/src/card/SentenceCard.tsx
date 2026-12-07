@@ -1,5 +1,5 @@
 import type { ComponentChildren } from "preact";
-import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import { useEffect, useRef, useState } from "preact/hooks";
 import type { KeyForms, Pattern, Sentence, Word } from "../content/schema.ts";
 import type { Grade, Mode, Schedule } from "../srs/schedule.ts";
 import {
@@ -9,7 +9,6 @@ import {
   type AudioUrl,
 } from "./audio.ts";
 import { compareAnswer, describeSlips, type Cell, type Comparison } from "./compare.ts";
-import { GRADES, nextIntervals } from "./interval.ts";
 import { partPattern } from "./partPattern.ts";
 import { loadAutoplay, saveAutoplay } from "./preferences.ts";
 import { browserRecorder, type Recorder } from "./recorder.ts";
@@ -23,7 +22,7 @@ export interface SentenceCardProps {
   sentence: Sentence;
   /** How to show it. The card never changes it: the scheduler decides, R-pattern sentences included. */
   mode: Mode;
-  /** The sentence's schedule, for the intervals on the grade buttons; undefined when it is new. */
+  /** The sentence's schedule; undefined when it is new. */
   schedule?: Schedule | undefined;
   /** On the sentence's first day its pattern is called new; defaults to "it has no schedule". */
   firstDay?: boolean | undefined;
@@ -61,6 +60,8 @@ export interface SentenceCardProps {
 
 const MODE_LABEL: Record<Mode, string> = { read: "Read", listen: "Listen", recall: "Recall" };
 const GRADE_LABEL: Record<Grade, string> = { again: "Again", good: "Good", easy: "Easy" };
+const GRADES: readonly Grade[] = ["again", "good", "easy"];
+
 /** One line under the grade buttons: what each grade means in this mode. */
 export const GRADE_HELP: Record<Mode, string> = {
   read: "Again: didn't follow it · Good: understood it with the help · Easy: knew it already",
@@ -95,7 +96,6 @@ function Card(props: SentenceCardProps) {
   const [flag, setFlag] = useState<"closed" | "open" | "sent">("closed");
   const [flagNote, setFlagNote] = useState("");
   const fieldRef = useRef<HTMLInputElement>(null);
-  const intervals = useMemo(() => nextIntervals(schedule), [schedule]);
 
   const play = (speed: number) => {
     if (url === undefined) return;
@@ -395,7 +395,6 @@ function Card(props: SentenceCardProps) {
                 }}
               >
                 <span class="grade-name">{GRADE_LABEL[answer]}</span>
-                <span class="grade-interval">{intervals[answer]}</span>
                 <kbd>{index + 1}</kbd>
               </button>
             ))}

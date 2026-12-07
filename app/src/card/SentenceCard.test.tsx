@@ -310,20 +310,16 @@ describe("Read", () => {
 });
 
 describe("grade buttons", () => {
-  it("show the next interval: a new sentence is today, 1 day, 3 days", () => {
-    show("read");
-    expect(button(/^Again/).textContent).toContain("today");
-    expect(button(/^Good/).textContent).toContain("1 day");
-    expect(button(/^Easy/).textContent).toContain("3 days");
-  });
-
-  it("show the next interval from the sentence's box", () => {
-    show("recall", { schedule: box4 });
-    key(" ");
-    expect(button(/^Again/).textContent).toContain("today");
-    expect(button(/^Good/).textContent).toContain("5 weeks");
-    expect(button(/^Easy/).textContent).toContain("2 months");
-  });
+  it.each<Mode>(["read", "listen", "recall"])(
+    "say only Again, Good, Easy and their keys, with no day count, in %s",
+    (mode) => {
+      show(mode, { schedule: box4 });
+      if (mode !== "read") key(" ");
+      const group = screen.getByRole("group", { name: "How did it go?" });
+      const labels = [...group.querySelectorAll("button")].map((b) => b.textContent);
+      expect(labels).toEqual(["Again1", "Good2", "Easy3"]);
+    },
+  );
 
   it("tapping reports the grade", () => {
     show("read");
