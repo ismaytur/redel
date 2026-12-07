@@ -93,6 +93,13 @@ the app carries on with what was saved. A stored copy that cannot be read (damag
 a newer version) is copied once to `redel.progress.unreadable.<instant>` and replaced by empty
 progress, and the app says so; nothing is overwritten unread.
 
+An unfinished session is kept beside it under `redel.session` (`today/stored-session.ts`, checked
+with Zod): the day it began, the cards left, the session's counts and whether the card on screen
+shows its answer; nothing typed or recorded. One from another day, or that cannot be read, is
+ignored (`docs/today.md`). Undo after a grade puts the sentence's schedule and the device's counts
+for the day back as they were (`today/undo.ts`) and stores that without the merge, which would keep
+the grade (`restore` in `useProgress.ts`).
+
 ## Merging two copies
 
 The phone and the desk each keep a copy. Merging two copies gives one that holds everything

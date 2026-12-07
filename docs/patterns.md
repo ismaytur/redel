@@ -30,7 +30,18 @@ sentences that use it in curriculum order, with how many are learned. The first 
 tappable words (a word opens its parts, the card's `WordParts`, so the display is the card's own:
 key forms, and each part linked to its pattern),
 the English, a Play button when the sentence has audio, its notes, and a link to each pattern it
-uses. An unknown id says so and links back.
+uses. An unknown id says so. Back at the top returns to where the page was opened from: the
+session's card, Patterns, Grammar at a glance, another pattern (`docs/today.md`, Back).
+
+## The pattern panel
+
+A pattern link on a session's card (a part's meaning, or a note) does not leave the card: the
+pattern opens in a panel over it (`patterns/PatternPanel.tsx`), a sheet from the bottom on a phone
+and a box on a wide window. It shows the pattern's title and what its page shows above the
+sentences (`PatternBody`: produced or recognised, the rule, diagram and details), then "Open the
+full pattern page". **Close**, Escape or a tap outside closes it and gives the focus back to the
+link; the card under it is untouched, so nothing replays and no grade is lost. While it is open the
+focus stays in it and the card's keys do nothing. The full page's Back returns to the card.
 
 ## Details
 
@@ -89,5 +100,5 @@ total), each a `SentenceRow`.
 ## Navigation
 
 `screens.ts` reads `#/patterns/<id>` with `patternIdFromHash`, and `#/grammar` as its own screen;
-`App` keeps the hash and scrolls to the top when it changes. The card's pattern note already links
-to `#/patterns/<id>`.
+`App` keeps the hash and scrolls to the top when it changes. The card's pattern links point at
+`#/patterns/<id>`; in a session they open the panel instead.

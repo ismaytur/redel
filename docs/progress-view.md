@@ -43,6 +43,7 @@ Both come from the scheduler's own boxes (`app/src/srs/rules.ts`), so they move 
 
 `#/progress/u01`: the unit's ladders in order, numbered, with their titles and learned of total.
 The story ladder also links to its story page (`docs/today.md`) once every sentence of it is met,
-and until then says "Story: N of M sentences met". A story opened here goes back here.
+and until then says "Story: N of M sentences met". A story opened here goes back here. Back at
+the top returns to Progress, or wherever the unit was opened from (`docs/today.md`).
 
 The screen is the bottom navigation's Progress tab. It is read only.

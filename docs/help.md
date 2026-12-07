@@ -30,15 +30,18 @@ Screen). It is read once, as the intro opens. The quieter offer on Today stays a
 ## Help
 
 `#/help`, linked from the Today header ("Help", beside "Settings") and from Settings ("Help: how
-Redel works"). Like Settings, it is not in the bottom navigation, and Today stays the current tab.
+Redel works"). Like Settings, it is not in the bottom navigation, and Learn stays the current tab.
+Back at the top returns to where it was opened from, Learn or Settings (`docs/today.md`).
 
 It opens with its contents, then "Show the intro again", then the sections:
 
 - **The method**: ladders (with the ladder drawing), parts, patterns (with a link to Grammar at a
   glance), the schedule, and the three modes (with the modes drawing).
 - **Sounds of Estonian**: a link to the Sounds page.
-- **What the grades mean**, per mode, and what Again, Good and Easy do.
-- **Keyboard shortcuts**: the card's keys (`docs/card.md`) and the intro's. Shown on touch screens
+- **What the grades mean**, per mode, and what Again, Good and Easy do; Undo after a grade, and
+  Continue for a session left for another screen.
+- **Keyboard shortcuts**: the card's keys (`docs/card.md`), Undo's (u, Ctrl/Cmd+Z) and the
+  intro's. Shown on touch screens
   too, unlike the card's key hints.
 - **Backup and moving devices**: progress stays in the browser; Export, Import (merges), the
   14-day reminder, and the iPhone Home Screen app's separate progress (`docs/progress.md`).

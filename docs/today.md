@@ -1,11 +1,14 @@
-# Today and Settings
+# Learn (Today) and Settings
 
-The screen the learner opens every day, and the settings behind it. The code: `app/src/today/`
+The screen the learner opens every day, and the settings behind it. Its tab in the bottom
+navigation is **Learn**; the screen is headed **Today**. The code: `app/src/today/`
 (the screen and the session builder), `app/src/settings/`, `app/src/useProgress.ts` (stored
 progress as component state) and `app/src/content/` (the bundled content). The card it hosts is
 `docs/card.md`; the scheduling and the stored document are `docs/progress.md`.
 
 ## Today
+
+The bottom navigation has three tabs: **Learn** (this screen), Patterns and Progress.
 
 Before a session it shows the **streak**, **Done today** (cards and minutes; all
 devices added up), what the session holds with about how long it takes ("29 to review, 15 new ·
@@ -39,11 +42,28 @@ count and the install offer (`docs/offline.md`). While a new version installs, S
   `MAX_CARD_SECONDS` = 120, so a phone put down does not count as study). Again puts the sentence
   back three cards later, in Read, or in Listen after a missed Recall (`afterAnswer`). A flag is
   saved with `flagSentence`. "End session" stops early. The card's sound plays at the stored `audioSpeed`.
+- **Card N of M** over the card: the cards answered plus one, of those answered plus those left
+  (an Again adds one to M). After a grade the page scrolls to the top and the focus moves to the
+  new card (a Recall card's field keeps it), so a grade tapped low on a long card plainly moves on.
+- **A pattern link** on the card opens the pattern in a panel over it (`docs/patterns.md`); closing
+  it returns to the card as it was.
+- **Undo**: for `UNDO_SECONDS` = 5 after each grade, a bar over the tabs says the grade with
+  **Undo** (on a desk also `u`, or Ctrl/Cmd+Z when no field has text of its own to undo). It puts
+  the last card back, showing its answer and without replaying its sound, with the sentence's
+  schedule (due, box, lapses), the day's counts and so the streak exactly as before the grade
+  (`today/undo.ts`: a snapshot of what one grade changes). Only the last grade; from the summary
+  it brings back the last card. A Recall card's typed answer and recording are not kept.
+- **Leaving a session** (another tab, a pattern page, a reload, the app closed) keeps it: it is
+  stored with each step (`redel.session`, `docs/progress.md`). Learn then shows **Continue · N
+  left** in place of Start, which opens the same card in the same state (its text or answer
+  showing if it was) without replaying its sound; Replay is there. Back from a page opened during
+  the session (`#/today/card`) opens the card straight away. A session from another day is
+  ignored, and a finished one (the summary, or End session) is forgotten, so Start begins afresh.
 - **Summary** after the last card: reviews, new, minutes, how many answers
   were Again, the streak, and "Tomorrow: about N cards" (what is due by tomorrow plus the next new
   sentences; left out when there are none). When reviews are still due (past the cap, or the
   session ended early) it says "N more waiting", adding ": start again for the next 100" when
-  more than 100 wait. "Back to Today" returns. The story offer (below) shows here too.
+  more than 100 wait. "Back to Learn" returns. The story offer (below) shows here too.
 - **Story offer**: once every sentence of a story ladder has been met (has a schedule), Today
   offers "Read and listen to the whole story", with the unit and the story's title, under the
   plan and on the summary. It is the latest such story in curriculum order, so it stays until the
@@ -99,9 +119,20 @@ the sentence playing; **Pause** stops it, **Resume** plays that sentence again f
 **From the start** begins again at the first, and the sentence playing is kept on screen. A
 sentence without a file is skipped. Keys: space
 plays and pauses, r starts over (a focused button keeps its own keys). Leaving the page stops the
-sound. The back link returns to where it came from, Today or the unit on Progress.
+sound. Back returns to where it came from, Learn or the unit on Progress.
 
 Reading is not graded: the page writes nothing to progress and changes no schedule.
+
+## Back
+
+Every screen outside the tabs (a pattern page, a unit, a story, Help, Grammar at a glance,
+Sounds, Settings) has **Back** at the top, a 44px link named "Back to <place>" ("← Card", "←
+Patterns", "← Unit 2"). `App` keeps the places visited (`back.ts`: `nextTrail`, `backFor`), so Back
+goes to the one before: the session's card, Progress, Patterns, Settings, Help. Going there is a
+step back, so Back can be pressed again; moving between Help's topics is not a step. A screen
+opened directly has nothing before it and goes to the screen above it (a pattern page to Patterns,
+a unit to Progress, Sounds to Help, the others to Learn). Learn left mid-session is remembered as
+the card (`#/today/card`). The home-screen app has no browser Back, so this is the way back.
 
 ## Settings
 

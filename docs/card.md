@@ -15,6 +15,11 @@ is given a sentence and a mode, and reports an answer.
   schedule={schedules[id]}   // for the intervals on the buttons; undefined for a new sentence
   patterns={patternsById}    // optional: titles for the pattern links
   forms={formsByBase}        // optional: key forms by base (content/forms.json)
+  onPattern={(id) => ...}    // optional: open a pattern in place instead of following its link
+  paused={panelOpen}         // optional: something is open over the card, its keys do nothing
+  quiet                      // optional: open without playing the sound (a resumed card)
+  revealed={wasRevealed}     // optional: open with the answer or text already showing
+  onReveal={() => ...}       // optional: told when the answer or text shows
   onGrade={(grade) => ...}   // "again" | "good" | "easy"
   onFlag={(note) => ...}     // the learner flagged the sentence; the note may be empty
 />
@@ -32,7 +37,16 @@ is given a sentence and a mode, and reports an answer.
   browser's audio element) are interfaces (`audio.ts`), so the host can say where the files are
   and tests can listen without a speaker. `speed` (1 or 0.75) is the speed of sound that plays by
   itself; it takes the stored `audioSpeed` setting.
-- `patternHref` says where a pattern's page is; the default is `#/patterns/<id>`.
+- `patternHref` says where a pattern's page is; the default is `#/patterns/<id>`. With
+  `onPattern`, a pattern link (a part's or a note's) calls it instead of being followed: Today opens
+  the pattern in a panel over the card, so the card stays as it is (`docs/today.md`). `paused`
+  turns the card's keys off meanwhile.
+- `quiet` and `revealed` let the host bring a card back as it was left: no sound on opening
+  (Replay is there), and the text or answer showing. `onReveal` tells the host when it shows, so it
+  can keep that. A Recall card brought back shows its answer without the comparison or the
+  recording, which are not kept.
+- The card (`article`) can take the focus (`tabindex="-1"`), so the host can move the focus to a
+  new card.
 - `heading` is what the host puts above the card. Today puts the unit and ladder there,
   "Unit 6 · Toit · Restoranis", and on a new ladder's first new sentence the ladder's title as a
   small heading under "New ladder" (`docs/today.md`).
