@@ -16,7 +16,7 @@ the intro again" opens it; closing it returns to Help.
 | Add Redel to your Home Screen first | Only on an iPhone or iPad browser outside the Home Screen app: Share, then Add to Home Screen; the Home Screen app keeps its own progress, and progress already made here moves with Export and Import. One button, **Not now**, goes on. |
 | Estonian from zero to B1, a sentence at a time | What Redel is; a ladder, one new thing per sentence, with a drawing of a ladder of four sentences |
 | Tap any word to see its parts | `koolis` = `kooli` (school) + `-s` (in); patterns have a note the first time; Help has a Sounds page for `õ ä ö ü` and long sounds |
-| Your day: one button | Reviews first, then the day's new sentences (the learner's setting), about how long that takes at first, the same estimate Today shows with no history, one minute at least (`dayMinutes`); what the grades do, and to be honest |
+| Your day: one button | Reviews first, then the day's new sentences (the learner's setting), about how long that takes at first, the same estimate Today shows with no history, one minute at least (`dayMinutes`); what the grades do, and to be honest; that Help explains how sentences come back (named, not linked, like the Sounds page) |
 | Read, then Listen, then Recall | A drawing of the three modes and when each comes (Listen from about day 4, Recall from about week 4, answering Good every time); where Help is |
 
 Each screen counts "2 of 4", with **Next** (the last says **Start learning**), **Back** and
@@ -40,6 +40,10 @@ It opens with its contents, then "Show the intro again", then the sections:
 - **Sounds of Estonian**: a link to the Sounds page.
 - **What the grades mean**, per mode, and what Again, Good and Easy do; Undo after a grade, and
   Continue for a session left for another screen.
+- **How sentences come back** (`#/help/schedule`): Again returns in the session, Good later, Easy
+  much later; the gaps with Good each time (read from `INTERVAL_DAYS`); a sentence never stops
+  coming, and forgetting it brings it back sooner; Read, then Listen (about day 4), then Recall
+  (about day 27), with the ones that stay in Listen (`docs/progress.md`).
 - **Keyboard shortcuts**: the card's keys (`docs/card.md`), Undo's (u, Ctrl/Cmd+Z) and the
   intro's. Shown on touch screens
   too, unlike the card's key hints.

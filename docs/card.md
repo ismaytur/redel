@@ -12,7 +12,7 @@ is given a sentence and a mode, and reports an answer.
   mode={card.mode}           // "read" | "listen" | "recall", from the scheduler
   heading={<CardHeading />}  // optional: shown at the top (Today: unit and ladder)
   marked={[0, 2]}            // optional: words to mark as new, by index
-  schedule={schedules[id]}   // for the intervals on the buttons; undefined for a new sentence
+  schedule={schedules[id]}   // undefined for a new sentence
   patterns={patternsById}    // optional: titles for the pattern links
   forms={formsByBase}        // optional: key forms by base (content/forms.json)
   onPattern={(id) => ...}    // optional: open a pattern in place instead of following its link
@@ -90,9 +90,9 @@ is given a sentence and a mode, and reports an answer.
 - **With no audio file** for the sentence the card says "There is no sound for this sentence
   yet." and works without it: Replay is off, and Listen shows the text at once, since there is
   nothing to listen to.
-- **Grade buttons** show the interval each grade would give, read from the scheduler (`grade()`):
-  for a new sentence Again today, Good 1 day, Easy 3 days. After a Recall check the likely grade
-  is outlined: Good for an exact match, another right wording, or one that only lacks ä, õ, ö, ü marks (the slip is named; a phone keyboard may not have them), Again otherwise. The learner may choose any.
+- **Grade buttons** say only Again, Good and Easy (and their keys), in every mode: no days or
+  weeks, which read as a promise. Help says how sentences come back (`docs/help.md`).
+  After a Recall check the likely grade is outlined: Good for an exact match, another right wording, or one that only lacks ä, õ, ö, ü marks (the slip is named; a phone keyboard may not have them), Again otherwise. The learner may choose any.
 - **Under the grade buttons**, one line says what the grades mean in this mode (Read: "Again:
   didn't follow it · Good: understood it with the help · Easy: knew it already"; Listen: "Good:
   understood it before seeing the text"; Recall: "Good: said or wrote it right"), so a misread
