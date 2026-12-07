@@ -5,6 +5,27 @@
   gap: var(--space-3);
 }
 
+/* Where the sentence sits: unit and ladder, and the ladder's title on its first sentence. */
+.card-place {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.card-ladder {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.card-ladder-label {
+  display: block;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .card-mode {
   margin: 0;
   color: var(--muted);
@@ -156,6 +177,13 @@ kbd {
   color: inherit;
   font: inherit;
   cursor: pointer;
+}
+
+/* A word new in the course: tinted, with a solid line rather than the dotted one. */
+.word--new {
+  border-bottom: 2px solid var(--text);
+  border-radius: 4px 4px 0 0;
+  background: var(--new-bg);
 }
 
 .word[aria-expanded="true"] {
