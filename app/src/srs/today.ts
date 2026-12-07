@@ -1,8 +1,6 @@
 import type { LocalDate } from "./days.ts";
 import { AGAIN_GAP } from "./rules.ts";
-import { isDue, modeFor, type Grade, type Mode, type Schedule } from "./schedule.ts";
-
-export type PatternKind = "P" | "R";
+import { boxAfterAgain, isDue, modeFor, type Grade, type Mode, type Schedule } from "./schedule.ts";
 
 /** What the scheduler needs to know about a sentence of the curriculum. */
 export interface CurriculumSentence {
@@ -11,13 +9,8 @@ export interface CurriculumSentence {
   unit: number;
   ladder: number;
   position: number;
-  /** True when the sentence uses any recognise-only (R) pattern. */
-  recognitionOnly: boolean;
-}
-
-/** A sentence uses a recognise-only pattern when any of its patterns is R. */
-export function isRecognitionOnly(kinds: readonly PatternKind[]): boolean {
-  return kinds.includes("R");
+  /** True when the sentence is never asked in Recall. */
+  stopsAtListen: boolean;
 }
 
 /** One card of a session: which sentence, how it is shown, and whether it is new today. */
@@ -25,7 +18,7 @@ export interface Card {
   sentenceId: string;
   mode: Mode;
   isNew: boolean;
-  recognitionOnly: boolean;
+  stopsAtListen: boolean;
 }
 
 /** Sorts sentences by unit, then ladder, then position. */
@@ -56,7 +49,7 @@ export function planToday(input: TodayInput): Card[] {
     .sort((a, b) =>
       a.schedule.due < b.schedule.due ? -1 : a.schedule.due > b.schedule.due ? 1 : 0,
     )
-    .map(({ s, schedule }) => card(s, modeFor(schedule.box, s.recognitionOnly), false));
+    .map(({ s, schedule }) => card(s, modeFor(schedule.box, s.stopsAtListen), false));
   const room = Math.max(0, input.newPerDay - input.newStartedToday);
   const fresh = ordered
     .filter((s) => input.schedules[s.id] === undefined)
@@ -66,16 +59,21 @@ export function planToday(input: TodayInput): Card[] {
 }
 
 function card(s: CurriculumSentence, mode: Card["mode"], isNew: boolean): Card {
-  return { sentenceId: s.id, mode, isNew, recognitionOnly: s.recognitionOnly };
+  return { sentenceId: s.id, mode, isNew, stopsAtListen: s.stopsAtListen };
 }
 
 /**
  * The queue after answering its first card. Again puts the sentence back AGAIN_GAP cards later
- * (or at the end of a shorter queue), shown in Read, so it comes back within the session.
+ * (or at the end of a shorter queue), in the mode of the box Again put it in,
+ * so it comes back within the session.
  */
 export function afterAnswer(queue: readonly Card[], answer: Grade): Card[] {
   const [head, ...rest] = queue;
   if (!head || answer !== "again") return rest;
-  const again: Card = { ...head, isNew: false, mode: modeFor(0, head.recognitionOnly) };
+  const again: Card = {
+    ...head,
+    isNew: false,
+    mode: modeFor(boxAfterAgain(head.mode), head.stopsAtListen),
+  };
   return [...rest.slice(0, AGAIN_GAP), again, ...rest.slice(AGAIN_GAP)];
 }

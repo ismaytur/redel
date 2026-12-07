@@ -87,7 +87,7 @@ export function contentModules(contentDir: string): Plugin {
       for (const unit of units.values()) for (const f of unit.files) this.addWatchFile(f);
       if (id === `\0${INDEX}`) {
         const patterns = existsSync(patternsFile) ? readJson(patternsFile) : undefined;
-        const sentences = curriculum.order.map((s) => [s.id, s.recognitionOnly ? 1 : 0]);
+        const sentences = curriculum.order.map((s) => [s.id, s.stopsAtListen ? 1 : 0]);
         const outline = outlineOf([...units.values()].flatMap((u) => u.plan ?? []));
         const loaders = [...units.keys()]
           .map((n) => `${String(n)}: () => import("${UNIT}${String(n)}")`)

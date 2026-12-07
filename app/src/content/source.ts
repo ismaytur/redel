@@ -35,10 +35,10 @@ export function contentSource(
       ? []
       : PatternsFile.parse(patternsFile).patterns.map((p) => [p.id, p]),
   );
-  const order = Index.parse(sentenceIndex).map(([id, recognitionOnly]) => ({
+  const order = Index.parse(sentenceIndex).map(([id, stopsAtListen]) => ({
     id,
     ...placeOf(id),
-    recognitionOnly: recognitionOnly === 1,
+    stopsAtListen: stopsAtListen === 1,
   }));
   const units = Object.keys(loaders)
     .map(Number)

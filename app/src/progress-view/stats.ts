@@ -11,7 +11,7 @@ import type { Schedule } from "../srs/schedule";
 export const isLearned = (schedule: Schedule | undefined): boolean =>
   schedule !== undefined && schedule.box >= LISTEN_FROM_BOX;
 
-/** Strong: in the boxes the scheduler shows in Recall (recognise-only sentences count as well). */
+/** Strong: in the boxes the scheduler shows in Recall (sentences that stop at Listen count as well). */
 export const isStrong = (schedule: Schedule | undefined): boolean =>
   schedule !== undefined && schedule.box >= RECALL_FROM_BOX;
 

@@ -31,7 +31,7 @@ describe("where a card's sentence sits", () => {
         unit: 1,
         ladder: 1,
         position,
-        recognitionOnly: false,
+        stopsAtListen: false,
       })),
     );
     expect(cardPlace("u01-l01-s02", order, curriculum.ladders).ladderStart).toBe("Tervitused");
