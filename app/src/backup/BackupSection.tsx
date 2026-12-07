@@ -2,7 +2,7 @@ import { useLayoutEffect, useRef, useState } from "preact/hooks";
 import type { Progress } from "../progress/schema";
 import type { KeyValueStorage } from "../progress/store";
 import { importProgress } from "../progress/sync";
-import { localDate } from "../srs/days";
+import { localDate, type LocalDate } from "../srs/days";
 import type { Clock, ProgressHandle } from "../useProgress";
 import { exportBackup } from "./exportBackup";
 import { holdsOf, previewBackup, type Holds, type Problem } from "./preview";
@@ -16,22 +16,20 @@ const PROBLEMS: Record<Problem, string> = {
 
 type Step =
   | { at: "idle" }
-  | { at: "preview"; name: string; text: string; holds: Holds }
+  | { at: "preview"; name: string; text: string; holds: Holds; madeOn: LocalDate | undefined }
   | { at: "merged"; holds: Holds }
   | { at: "failed"; message: string };
 
 const unchanged = (why: string): Step => ({ at: "failed", message: `${why} Nothing was changed.` });
 
-function HoldsText({ holds }: { holds: Holds }) {
-  const { sentences, firstDay, lastDay } = holds;
-  return (
-    <p>
-      {sentences} {sentences === 1 ? "sentence" : "sentences"} studied.{" "}
-      {firstDay === undefined || lastDay === undefined
-        ? "No study days yet."
-        : `First studied ${firstDay}, last studied ${lastDay}.`}
-    </p>
-  );
+function HoldsText({ holds, madeOn }: { holds: Holds; madeOn?: LocalDate | undefined }) {
+  const { sentences, lastDay } = holds;
+  const parts = [
+    `${String(sentences)} ${sentences === 1 ? "sentence" : "sentences"} studied`,
+    lastDay && `last studied ${lastDay}`,
+    madeOn && `backup made ${madeOn}`,
+  ];
+  return <p>{parts.filter(Boolean).join(" · ")}</p>;
 }
 
 /** Export the progress file, or import one: shown first, merged only on Merge. */
@@ -63,10 +61,10 @@ export function BackupSection(props: {
       setStep(unchanged("That file could not be read."));
       return;
     }
-    const preview = previewBackup(text);
+    const preview = previewBackup(text, file.name);
     setStep(
       preview.ok
-        ? { at: "preview", name: file.name, text, holds: preview.holds }
+        ? { at: "preview", name: file.name, text, holds: preview.holds, madeOn: preview.madeOn }
         : unchanged(PROBLEMS[preview.problem]),
     );
   };
@@ -147,7 +145,7 @@ export function BackupSection(props: {
           <p id="import-ask">
             <strong>Merge {step.name}?</strong>
           </p>
-          <HoldsText holds={step.holds} />
+          <HoldsText holds={step.holds} madeOn={step.madeOn} />
           <div class="confirm-buttons">
             <button
               ref={mergeButton}

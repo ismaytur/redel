@@ -113,11 +113,12 @@ remote copy that cannot be read, or a merge that would not load back, is never p
 with an error.
 
 **Export and import.** Export writes the document as a JSON file, `redel-progress-YYYY-MM-DD.json`
-(the local date). On iPhone and iPad it opens the share sheet (Save to Files); elsewhere it
-downloads. Import reads one (migrating it if old) and merges it into the current progress
-(`importProgress`), so an import never loses anything. Both are in Settings (`docs/today.md`); to
-move progress between phone and desk, export on one (for example to iCloud Drive) and import the
-file on the other.
+(the local date). The file also records that day (`madeOn`); it is about the file, not part of
+progress, so an import neither merges nor stores it, and a file without it imports the same. On
+iPhone and iPad it opens the share sheet (Save to Files); elsewhere it downloads. Import reads one
+(migrating it if old) and merges it into the current progress (`importProgress`), so an import
+never loses anything. Both are in Settings (`docs/today.md`); to move progress between phone and
+desk, export on one (for example to iCloud Drive) and import the file on the other.
 
 **Backup reminder** (`app/src/backup/`). When there is something to lose (a schedule or a flag)
 and 14 days have passed since the last export or dismissal, or with neither since the first day

@@ -1,3 +1,5 @@
+import { z } from "zod";
+import type { LocalDate } from "../srs/days";
 import { mergeProgress } from "./merge";
 import { checkProgress, parseProgress, parseProgressText } from "./migrate";
 import type { Progress } from "./schema";
@@ -24,9 +26,17 @@ export async function syncWith(remote: SyncRemote, local: Progress): Promise<Pro
   return merged;
 }
 
-/** Progress as a file the learner can keep. */
-export function exportProgress(progress: Progress): string {
-  return JSON.stringify(progress, null, 2);
+// About the file, not the learner: reading progress drops it, so it is never merged or stored.
+const fileSchema = z.object({ madeOn: z.iso.date() });
+
+/** Progress as a file the learner can keep, recording the day it was made. */
+export function exportProgress(progress: Progress, madeOn: LocalDate): string {
+  return JSON.stringify({ ...progress, madeOn }, null, 2);
+}
+
+/** The day a readable file says it was made; undefined for one that says none or no real date. */
+export function madeOnDay(text: string): LocalDate | undefined {
+  return fileSchema.safeParse(JSON.parse(text)).data?.madeOn;
 }
 
 /** Progress with an exported file merged in: importing never loses what is already here. */

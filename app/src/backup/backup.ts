@@ -43,3 +43,9 @@ export function backupDue(progress: Progress, backup: Backup, today: LocalDate):
 }
 
 export const exportName = (today: LocalDate): string => `redel-progress-${today}.json`;
+
+/** The day in an export's name; undefined once the file has been renamed. */
+export function dayInName(name: string): LocalDate | undefined {
+  const day = /^redel-progress-(\d{4}-\d{2}-\d{2})\.json$/.exec(name)?.[1];
+  return z.iso.date().safeParse(day).data;
+}

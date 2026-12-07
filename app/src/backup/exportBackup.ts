@@ -12,7 +12,7 @@ export async function exportBackup(
   today: LocalDate,
   save: SaveFile,
 ): Promise<Backup | undefined> {
-  if (!(await save(exportName(today), exportProgress(progress)))) return undefined;
+  if (!(await save(exportName(today), exportProgress(progress, today)))) return undefined;
   const next = { ...loadBackup(storage), exportedOn: today };
   saveBackup(storage, next);
   return next;

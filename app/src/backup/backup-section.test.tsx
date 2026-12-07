@@ -33,7 +33,7 @@ const pick = (text: string) => {
   fireEvent.change(screen.getByLabelText("Backup file"), { target: { files: [file] } });
 };
 const pickProgress = (progress: Progress) => {
-  pick(exportProgress(progress));
+  pick(exportProgress(progress, "2027-03-04"));
 };
 const click = (name: string) => fireEvent.click(screen.getByRole("button", { name }));
 const merged = () => screen.findByRole("status");
@@ -54,6 +54,7 @@ describe("Export in Settings", () => {
     click("Export");
     expect(save.mock.calls[0]?.[0]).toBe("redel-progress-2027-03-20.json");
     expect(save.mock.calls[0]?.[1]).toContain("u01-l01-s01");
+    expect(save.mock.calls[0]?.[1]).toContain('"madeOn": "2027-03-20"');
     await waitFor(() => {
       expect(loadBackup(storage)).toEqual({ exportedOn: "2027-03-20" });
     });
@@ -84,7 +85,7 @@ describe("Import in Settings", () => {
       name: "Merge redel-progress-2027-03-02.json?",
     });
     expect(preview.textContent).toContain(
-      "1 sentence studied. First studied 2027-03-02, last studied 2027-03-02.",
+      "1 sentence studied · last studied 2027-03-02 · backup made 2027-03-04",
     );
     expect(document.activeElement).toBe(screen.getByRole("button", { name: "Merge" }));
     expect(storage.getItem(PROGRESS_KEY)).toBe(before);
@@ -107,7 +108,7 @@ describe("Import in Settings", () => {
     await screen.findByRole("button", { name: "Merge" });
     click("Merge");
     expect((await merged()).textContent).toContain(
-      "Merged. This device now holds:2 sentences studied. First studied 2027-03-02, last studied 2027-03-10.",
+      "Merged. This device now holds:2 sentences studied · last studied 2027-03-10",
     );
     expect(Object.keys(stored().schedules)).toEqual(["u01-l01-s01", "u01-l01-s02"]);
     expect(document.activeElement).toBe(screen.getByRole("button", { name: "Import…" }));
@@ -120,6 +121,22 @@ describe("Import in Settings", () => {
     click("Merge");
     await merged();
     expect(screen.getByLabelText<HTMLInputElement>("New sentences per day").value).toBe("7");
+  });
+
+  it("merges an older file without the day, and never stores the day", async () => {
+    open();
+    pick(JSON.stringify(there));
+    await screen.findByRole("button", { name: "Merge" });
+    click("Merge");
+    await merged();
+    expect(Object.keys(stored().schedules)).toHaveLength(2);
+    cleanup();
+    open();
+    pickProgress(there);
+    await screen.findByRole("button", { name: "Merge" });
+    click("Merge");
+    await merged();
+    expect(storage.getItem(PROGRESS_KEY)).not.toContain("madeOn");
   });
 
   it("does not count as a backup", async () => {

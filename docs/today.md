@@ -52,9 +52,11 @@ and stays on the device, `docs/card.md`.)
 **Backup** (`app/src/backup/`) has two buttons:
 
 - **Export** hands over the dated progress file (`docs/progress.md`), the same as the reminder's.
-- **Import…** opens a file picker for `.json` files. The file is read and shown first: how many
-  sentences it has studied, and the first and last day a card was answered, with **Merge** and
-  **Cancel**. Nothing changes until Merge, which says "Merged" with this device's new totals.
+- **Import…** opens a file picker for `.json` files. The file is read and shown first: "sentences
+  studied · last studied <date> · backup made <date>", with **Merge** and **Cancel**. The day made
+  comes from the file, or for an older one from a name like `redel-progress-YYYY-MM-DD.json`;
+  without either it is left out. Nothing changes until Merge, which says "Merged" with this
+  device's new totals.
   A file that is not a Redel backup, is from a newer version, or is damaged says so and changes
   nothing.
 

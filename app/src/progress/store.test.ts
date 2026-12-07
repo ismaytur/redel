@@ -147,12 +147,12 @@ describe("sync", () => {
 describe("export and import", () => {
   it("an exported file imports back to the same progress", () => {
     const p = answered("s1", "phone");
-    expect(importProgress(emptyProgress(), exportProgress(p))).toEqual(p);
+    expect(importProgress(emptyProgress(), exportProgress(p, "2027-03-20"))).toEqual(p);
   });
 
   it("importing merges into what is here, losing nothing", () => {
     const here = answered("s1", "phone");
-    const file = exportProgress(answered("s2", "desk"));
+    const file = exportProgress(answered("s2", "desk"), "2027-03-20");
     expect(Object.keys(importProgress(here, file).schedules)).toEqual(["s1", "s2"]);
   });
 
