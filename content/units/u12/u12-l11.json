@@ -497,62 +497,15 @@
     },
     {
       "id": "u12-l11-s06",
-      "et": "Paljudel uustulnukatel on alguses kultuurišokk ja koduigatsus.",
-      "en": "Many newcomers have culture shock and homesickness at first.",
+      "et": "Alguses oli mul Eestis tugev koduigatsus.",
+      "en": "At first I was very homesick in Estonia.",
       "words": [
         {
-          "text": "Paljudel",
-          "base": "palju",
-          "parts": [
-            {
-              "text": "Palju",
-              "meaning": "many"
-            },
-            {
-              "text": "del",
-              "meaning": "at, on (plural)",
-              "label": ["ad", "pl"]
-            }
-          ]
-        },
-        {
-          "text": "uustulnukatel",
-          "base": "uustulnukas",
-          "parts": [
-            {
-              "text": "uustulnuka",
-              "meaning": "newcomer"
-            },
-            {
-              "text": "te",
-              "meaning": "(plural)",
-              "label": ["pl"]
-            },
-            {
-              "text": "l",
-              "meaning": "at, have",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "alguses",
+          "text": "Alguses",
           "base": "algus",
           "parts": [
             {
-              "text": "alguse",
+              "text": "Alguse",
               "meaning": "beginning, start"
             },
             {
@@ -563,22 +516,58 @@
           ]
         },
         {
-          "text": "kultuurišokk",
-          "base": "kultuurišokk",
+          "text": "oli",
+          "base": "olema",
           "parts": [
             {
-              "text": "kultuurišokk",
-              "meaning": "culture shock"
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
             }
           ]
         },
         {
-          "text": "ja",
-          "base": "ja",
+          "text": "mul",
+          "base": "mina",
           "parts": [
             {
-              "text": "ja",
-              "meaning": "and"
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tugev",
+          "base": "tugev",
+          "parts": [
+            {
+              "text": "tugev",
+              "meaning": "strong"
             }
           ]
         },
@@ -593,7 +582,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "conj-basic", "case-where", "plural-cases"]
+      "patterns": ["olema", "case-where", "mul-on", "past"]
     },
     {
       "id": "u12-l11-s07",
@@ -707,13 +696,13 @@
           "parts": [
             {
               "text": "firma",
-              "meaning": "firm's",
+              "meaning": "firm (whole object)",
               "label": ["gen"]
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "plural", "ks-for"]
+      "patterns": ["conj-basic", "present", "case-where", "plural", "total-object", "ks-for"]
     },
     {
       "id": "u12-l11-s08",
@@ -911,15 +900,62 @@
     },
     {
       "id": "u12-l11-s10",
-      "et": "Alguses oli mul Eestis tugev koduigatsus.",
-      "en": "At first I was very homesick in Estonia.",
+      "et": "Paljudel uustulnukatel on alguses kultuurišokk ja koduigatsus.",
+      "en": "Many newcomers have culture shock and homesickness at first.",
       "words": [
         {
-          "text": "Alguses",
+          "text": "Paljudel",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "Palju",
+              "meaning": "many"
+            },
+            {
+              "text": "del",
+              "meaning": "at, on (plural)",
+              "label": ["ad", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "uustulnukatel",
+          "base": "uustulnukas",
+          "parts": [
+            {
+              "text": "uustulnuka",
+              "meaning": "newcomer"
+            },
+            {
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "l",
+              "meaning": "at, have",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "alguses",
           "base": "algus",
           "parts": [
             {
-              "text": "Alguse",
+              "text": "alguse",
               "meaning": "beginning, start"
             },
             {
@@ -930,58 +966,22 @@
           ]
         },
         {
-          "text": "oli",
-          "base": "olema",
+          "text": "kultuurišokk",
+          "base": "kultuurišokk",
           "parts": [
             {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
+              "text": "kultuurišokk",
+              "meaning": "culture shock"
             }
           ]
         },
         {
-          "text": "mul",
-          "base": "mina",
+          "text": "ja",
+          "base": "ja",
           "parts": [
             {
-              "text": "mu",
-              "meaning": "I, me"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "Eestis",
-          "base": "Eesti",
-          "name": true,
-          "parts": [
-            {
-              "text": "Eesti",
-              "meaning": "Estonia"
-            },
-            {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
-            }
-          ]
-        },
-        {
-          "text": "tugev",
-          "base": "tugev",
-          "parts": [
-            {
-              "text": "tugev",
-              "meaning": "strong"
+              "text": "ja",
+              "meaning": "and"
             }
           ]
         },
@@ -996,7 +996,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-where", "mul-on", "past"]
+      "patterns": ["olema", "conj-basic", "case-where", "plural-cases"]
     },
     {
       "id": "u12-l11-s11",
@@ -2129,83 +2129,98 @@
     },
     {
       "id": "u12-l11-s23",
-      "et": "Minevik on minevik, nüüd mõtleme tulevikule!",
-      "en": "The past is the past, now let's think about the future!",
+      "et": "Kolida Eestisse oli minu jaoks mõistlik otsus.",
+      "en": "Moving to Estonia was a sensible decision for me.",
       "words": [
         {
-          "text": "Minevik",
-          "base": "minevik",
+          "text": "Kolida",
+          "base": "kolima",
           "parts": [
             {
-              "text": "Minevik",
-              "meaning": "past"
+              "text": "Koli",
+              "meaning": "move (house)"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
             }
           ]
         },
         {
-          "text": "on",
+          "text": "Eestisse",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
           "base": "olema",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "minevik",
-          "base": "minevik",
-          "parts": [
-            {
-              "text": "minevik",
-              "meaning": "past"
-            }
-          ]
-        },
-        {
-          "text": "nüüd",
-          "base": "nüüd",
-          "parts": [
-            {
-              "text": "nüüd",
-              "meaning": "now"
-            }
-          ]
-        },
-        {
-          "text": "mõtleme",
-          "base": "mõtlema",
-          "parts": [
-            {
-              "text": "mõtle",
-              "meaning": "think"
+              "text": "ol",
+              "meaning": "be"
             },
             {
-              "text": "me",
-              "meaning": "let's, we",
-              "label": ["1pl"]
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
             }
           ]
         },
         {
-          "text": "tulevikule",
-          "base": "tulevik",
+          "text": "minu",
+          "base": "mina",
           "parts": [
             {
-              "text": "tuleviku",
-              "meaning": "future"
-            },
+              "text": "minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jaoks",
+          "base": "jaoks",
+          "parts": [
             {
-              "text": "le",
-              "meaning": "about",
-              "label": ["all"]
+              "text": "jaoks",
+              "meaning": "for"
+            }
+          ]
+        },
+        {
+          "text": "mõistlik",
+          "base": "mõistlik",
+          "parts": [
+            {
+              "text": "mõistlik",
+              "meaning": "sensible"
+            }
+          ]
+        },
+        {
+          "text": "otsus",
+          "base": "otsus",
+          "parts": [
+            {
+              "text": "otsus",
+              "meaning": "decision"
             }
           ]
         }
       ],
-      "patterns": ["olema", "present", "case-motion"]
+      "patterns": ["olema", "genitive-pron", "case-motion", "past", "da-subject"]
     },
     {
       "id": "u12-l11-s24",

@@ -13,7 +13,8 @@
           "parts": [
             {
               "text": "Mari",
-              "meaning": "Mari"
+              "meaning": "Mari's",
+              "label": ["gen"]
             }
           ]
         },
@@ -488,7 +489,8 @@
           "parts": [
             {
               "text": "kutse",
-              "meaning": "invitation"
+              "meaning": "invitation",
+              "label": ["gen"]
             }
           ]
         },
@@ -1147,12 +1149,13 @@
           "parts": [
             {
               "text": "edu",
-              "meaning": "success"
+              "meaning": "success",
+              "label": ["part"]
             }
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-motion"]
+      "patterns": ["conj-basic", "present", "case-motion", "part-object"]
     },
     {
       "id": "u12-l08-s14",
@@ -1989,7 +1992,8 @@
           "parts": [
             {
               "text": "Vanaema",
-              "meaning": "grandmother"
+              "meaning": "grandmother's",
+              "label": ["gen"]
             }
           ]
         },
@@ -2081,7 +2085,8 @@
           "parts": [
             {
               "text": "Isa",
-              "meaning": "father"
+              "meaning": "father's",
+              "label": ["gen"]
             }
           ]
         },

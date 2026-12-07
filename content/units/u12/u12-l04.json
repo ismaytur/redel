@@ -524,7 +524,7 @@
           "parts": [
             {
               "text": "näinud",
-              "meaning": "seen (after ei)",
+              "meaning": "seen (after olema)",
               "label": ["nud"],
               "note": "irregular: the -nud form of nägema"
             }
@@ -841,7 +841,7 @@
             },
             {
               "text": "nud",
-              "meaning": "(done, after oleks-)",
+              "meaning": "(have done, after olema)",
               "label": ["nud"]
             }
           ]
@@ -1637,7 +1637,8 @@
           "parts": [
             {
               "text": "vanaisa",
-              "meaning": "grandfather"
+              "meaning": "grandfather's",
+              "label": ["gen"]
             }
           ]
         },
@@ -2193,7 +2194,7 @@
           "parts": [
             {
               "text": "kui",
-              "meaning": "when, if"
+              "meaning": "as"
             }
           ]
         },
@@ -2208,7 +2209,7 @@
           ]
         }
       ],
-      "patterns": ["olema", "ei-ole", "mul-on", "part-neg", "neg-past", "conj-kui"]
+      "patterns": ["olema", "ei-ole", "mul-on", "part-neg", "neg-past"]
     },
     {
       "id": "u12-l04-s24",

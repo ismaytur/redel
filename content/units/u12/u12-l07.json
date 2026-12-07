@@ -1281,7 +1281,8 @@
           "parts": [
             {
               "text": "abi",
-              "meaning": "help"
+              "meaning": "help",
+              "label": ["gen"]
             }
           ]
         },
@@ -1513,7 +1514,8 @@
           "parts": [
             {
               "text": "hea",
-              "meaning": "good"
+              "meaning": "good",
+              "label": ["gen"]
             }
           ]
         },
@@ -1523,7 +1525,8 @@
           "parts": [
             {
               "text": "töö",
-              "meaning": "work"
+              "meaning": "work",
+              "label": ["gen"]
             }
           ]
         },
@@ -1745,7 +1748,8 @@
           "parts": [
             {
               "text": "edu",
-              "meaning": "success"
+              "meaning": "success",
+              "label": ["part"]
             }
           ]
         },
@@ -1780,7 +1784,7 @@
           ]
         }
       ],
-      "patterns": ["compounds", "present", "case-where", "case-motion", "pron-cases"]
+      "patterns": ["compounds", "present", "case-where", "case-motion", "pron-cases", "part-amount"]
     },
     {
       "id": "u12-l07-s19",

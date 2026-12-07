@@ -686,109 +686,6 @@
     },
     {
       "id": "u12-l10-s08",
-      "et": "See oli väga piinlik, mul oli kohutav häbi.",
-      "en": "It was very embarrassing, I was terribly ashamed.",
-      "words": [
-        {
-          "text": "See",
-          "base": "see",
-          "parts": [
-            {
-              "text": "See",
-              "meaning": "this, it"
-            }
-          ]
-        },
-        {
-          "text": "oli",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
-            }
-          ]
-        },
-        {
-          "text": "väga",
-          "base": "väga",
-          "parts": [
-            {
-              "text": "väga",
-              "meaning": "very"
-            }
-          ]
-        },
-        {
-          "text": "piinlik",
-          "base": "piinlik",
-          "parts": [
-            {
-              "text": "piinlik",
-              "meaning": "embarrassing, embarrassed"
-            }
-          ]
-        },
-        {
-          "text": "mul",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "mu",
-              "meaning": "I, me"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "oli",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
-            }
-          ]
-        },
-        {
-          "text": "kohutav",
-          "base": "kohutav",
-          "parts": [
-            {
-              "text": "kohutav",
-              "meaning": "terrible"
-            }
-          ]
-        },
-        {
-          "text": "häbi",
-          "base": "häbi",
-          "parts": [
-            {
-              "text": "häbi",
-              "meaning": "shame"
-            }
-          ]
-        }
-      ],
-      "patterns": ["olema", "mul-on", "past"]
-    },
-    {
-      "id": "u12-l10-s09",
       "et": "Mul oli häbi, sest ma tegin rumala vea.",
       "en": "I was ashamed because I made a stupid mistake.",
       "words": [
@@ -891,6 +788,109 @@
         }
       ],
       "patterns": ["pronouns", "olema", "mul-on", "sest", "past", "total-object"]
+    },
+    {
+      "id": "u12-l10-s09",
+      "et": "See oli väga piinlik, mul oli kohutav häbi.",
+      "en": "It was very embarrassing, I was terribly ashamed.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "piinlik",
+          "base": "piinlik",
+          "parts": [
+            {
+              "text": "piinlik",
+              "meaning": "embarrassing, embarrassed"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kohutav",
+          "base": "kohutav",
+          "parts": [
+            {
+              "text": "kohutav",
+              "meaning": "terrible"
+            }
+          ]
+        },
+        {
+          "text": "häbi",
+          "base": "häbi",
+          "parts": [
+            {
+              "text": "häbi",
+              "meaning": "shame"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on", "past"]
     },
     {
       "id": "u12-l10-s10",

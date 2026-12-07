@@ -2303,11 +2303,12 @@
         },
         {
           "text": "taha",
-          "base": "taha",
+          "base": "tahtma",
           "parts": [
             {
               "text": "taha",
-              "meaning": "behind (to)"
+              "meaning": "want",
+              "label": ["neg"]
             }
           ]
         },
@@ -2378,7 +2379,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "ei-ole", "conj-basic", "da-inf"]
+      "patterns": ["pronouns", "ei-ole", "conj-basic", "neg-verb", "da-inf"]
     }
   ]
 }

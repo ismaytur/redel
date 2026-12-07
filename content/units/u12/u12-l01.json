@@ -648,41 +648,16 @@
     },
     {
       "id": "u12-l01-s07",
-      "et": "Ma kardan, et firma koondab mind.",
-      "en": "I'm afraid the firm will lay me off.",
+      "et": "Kui firma mind koondab, kolin ma Tartusse.",
+      "en": "If the firm lays me off, I'll move to Tartu.",
       "words": [
         {
-          "text": "Ma",
-          "base": "mina",
+          "text": "Kui",
+          "base": "kui",
           "parts": [
             {
-              "text": "Ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "kardan",
-          "base": "kartma",
-          "parts": [
-            {
-              "text": "karda",
-              "meaning": "fear, be afraid"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "et",
-          "base": "et",
-          "parts": [
-            {
-              "text": "et",
-              "meaning": "that"
+              "text": "Kui",
+              "meaning": "when, if"
             }
           ]
         },
@@ -692,8 +667,19 @@
           "parts": [
             {
               "text": "firma",
-              "meaning": "firm's",
-              "label": ["gen"]
+              "meaning": "firm"
+            }
+          ]
+        },
+        {
+          "text": "mind",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
             }
           ]
         },
@@ -713,19 +699,48 @@
           ]
         },
         {
-          "text": "mind",
+          "text": "kolin",
+          "base": "kolima",
+          "parts": [
+            {
+              "text": "koli",
+              "meaning": "move (house)"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
           "base": "mina",
           "parts": [
             {
-              "text": "mind",
-              "meaning": "me",
-              "label": ["part"],
-              "note": "partitive of mina"
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "Tartusse",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "sse",
+              "meaning": "into, to",
+              "label": ["ill"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "pron-cases", "conj-et"]
+      "patterns": ["pronouns", "present", "case-motion", "part-object", "pron-cases", "conj-kui"]
     },
     {
       "id": "u12-l01-s08",
@@ -1768,8 +1783,9 @@
           "parts": [
             {
               "text": "Tallinna",
-              "meaning": "Tallinn's",
-              "label": ["gen"]
+              "meaning": "(in)to Tallinn",
+              "label": ["ill"],
+              "note": "short form of into"
             }
           ]
         },
@@ -1822,6 +1838,7 @@
         "mul-on",
         "numbers",
         "part-number",
+        "short-illative",
         "da-inf"
       ]
     },
@@ -2106,7 +2123,9 @@
           "parts": [
             {
               "text": "Soome",
-              "meaning": "Finland"
+              "meaning": "to Finland",
+              "label": ["ill"],
+              "note": "short form of into"
             }
           ]
         },
@@ -2126,7 +2145,15 @@
           ]
         }
       ],
-      "patterns": ["olema", "case-motion", "mul-on", "numbers", "da-inf", "ks-for"]
+      "patterns": [
+        "olema",
+        "case-motion",
+        "mul-on",
+        "numbers",
+        "short-illative",
+        "da-inf",
+        "ks-for"
+      ]
     },
     {
       "id": "u12-l01-s22",
@@ -2179,7 +2206,7 @@
           "parts": [
             {
               "text": "saa",
-              "meaning": "get"
+              "meaning": "become"
             },
             {
               "text": "da",
@@ -2244,13 +2271,22 @@
           "parts": [
             {
               "text": "firma",
-              "meaning": "firm's",
+              "meaning": "firm (whole object)",
               "label": ["gen"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "present", "case-where", "oma", "da-inf", "ks-become"]
+      "patterns": [
+        "pronouns",
+        "conj-basic",
+        "present",
+        "case-where",
+        "oma",
+        "da-inf",
+        "total-object",
+        "ks-become"
+      ]
     },
     {
       "id": "u12-l01-s23",

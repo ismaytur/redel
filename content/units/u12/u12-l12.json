@@ -123,8 +123,9 @@
           "parts": [
             {
               "text": "Tallinna",
-              "meaning": "Tallinn's",
-              "label": ["gen"]
+              "meaning": "(in)to Tallinn",
+              "label": ["ill"],
+              "note": "short form of into"
             }
           ]
         }
@@ -133,6 +134,7 @@
         "pronouns",
         "conj-basic",
         "case-motion",
+        "short-illative",
         "particle-verbs",
         "past",
         "total-object"
@@ -420,7 +422,7 @@
             {
               "text": "kahetse",
               "meaning": "regret",
-              "label": ["imp", "2sg"]
+              "label": ["neg"]
             }
           ]
         },
@@ -437,7 +439,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "conj-basic", "part-neg", "past", "imperative", "indefinite"]
+      "patterns": ["pronouns", "conj-basic", "neg-verb", "part-neg", "past", "indefinite"]
     },
     {
       "id": "u12-l12-s05",
@@ -681,7 +683,8 @@
           "parts": [
             {
               "text": "töö",
-              "meaning": "work"
+              "meaning": "job (whole object)",
+              "label": ["gen"]
             }
           ]
         },
@@ -1409,7 +1412,8 @@
           "parts": [
             {
               "text": "kutse",
-              "meaning": "invitation"
+              "meaning": "invitation",
+              "label": ["gen"]
             }
           ]
         },
@@ -2176,8 +2180,8 @@
           "parts": [
             {
               "text": "häbene",
-              "meaning": "be ashamed, be shy",
-              "label": ["imp", "2sg"]
+              "meaning": "be ashamed",
+              "label": ["neg"]
             }
           ]
         },
@@ -2222,7 +2226,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic", "mul-on", "part-neg", "da-inf", "imperative"]
+      "patterns": ["pronouns", "olema", "conj-basic", "neg-verb", "mul-on", "part-neg", "da-inf"]
     },
     {
       "id": "u12-l12-s19",
@@ -2602,7 +2606,7 @@
             {
               "text": "kahetse",
               "meaning": "regret",
-              "label": ["imp", "2sg"]
+              "label": ["neg"]
             }
           ]
         },
@@ -2719,12 +2723,12 @@
         "pronouns",
         "conj-basic",
         "case-where",
+        "neg-verb",
         "part-neg",
         "oma",
         "sest",
         "past",
-        "total-object",
-        "imperative"
+        "total-object"
       ]
     }
   ]

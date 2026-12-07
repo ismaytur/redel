@@ -155,7 +155,7 @@
             },
             {
               "text": "nud",
-              "meaning": "(past, after ei)",
+              "meaning": "(done, after oleks-)",
               "label": ["nud"]
             }
           ]
@@ -248,7 +248,7 @@
             },
             {
               "text": "nud",
-              "meaning": "(past, after ei)",
+              "meaning": "(done, after oleks-)",
               "label": ["nud"]
             }
           ]
@@ -358,7 +358,7 @@
             },
             {
               "text": "nud",
-              "meaning": "(past, after ei)",
+              "meaning": "(done, after oleks-)",
               "label": ["nud"]
             }
           ]
@@ -704,7 +704,7 @@
             },
             {
               "text": "nud",
-              "meaning": "(past, after ei)",
+              "meaning": "(done, after oleks-)",
               "label": ["nud"]
             }
           ]
@@ -773,8 +773,8 @@
     },
     {
       "id": "u12-l03-s08",
-      "et": "Kui sa oleksid helistanud, oleksin ma sind aidanud.",
-      "en": "If you had called, I would have helped you.",
+      "et": "Kui ta oleks rohkem töötanud, ei oleks ülemus teda vallandanud.",
+      "en": "If he had worked more, the boss wouldn't have fired him.",
       "words": [
         {
           "text": "Kui",
@@ -783,154 +783,6 @@
             {
               "text": "Kui",
               "meaning": "when, if"
-            }
-          ]
-        },
-        {
-          "text": "sa",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "sa",
-              "meaning": "you"
-            }
-          ]
-        },
-        {
-          "text": "oleksid",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ole",
-              "meaning": "be"
-            },
-            {
-              "text": "ksid",
-              "meaning": "you would",
-              "label": ["cond", "2sg"]
-            }
-          ]
-        },
-        {
-          "text": "helistanud",
-          "base": "helistama",
-          "parts": [
-            {
-              "text": "helista",
-              "meaning": "call"
-            },
-            {
-              "text": "nud",
-              "meaning": "(done, after oleks-)",
-              "label": ["nud"]
-            }
-          ]
-        },
-        {
-          "text": "oleksin",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ole",
-              "meaning": "be"
-            },
-            {
-              "text": "ksin",
-              "meaning": "I would",
-              "label": ["cond", "1sg"]
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "sind",
-          "base": "sina",
-          "parts": [
-            {
-              "text": "sind",
-              "meaning": "you",
-              "label": ["part"],
-              "note": "partitive of sina"
-            }
-          ]
-        },
-        {
-          "text": "aidanud",
-          "base": "aitama",
-          "parts": [
-            {
-              "text": "aida",
-              "meaning": "help"
-            },
-            {
-              "text": "nud",
-              "meaning": "(done, after oleks-)",
-              "label": ["nud"]
-            }
-          ]
-        }
-      ],
-      "patterns": [
-        "pronouns",
-        "olema",
-        "part-object",
-        "pron-cases",
-        "conj-kui",
-        "cond-if",
-        "cond-past"
-      ]
-    },
-    {
-      "id": "u12-l03-s09",
-      "et": "Pärast lahutust kahetses ta paljusid asju.",
-      "en": "After the divorce he regretted many things.",
-      "words": [
-        {
-          "text": "Pärast",
-          "base": "pärast",
-          "parts": [
-            {
-              "text": "Pärast",
-              "meaning": "after"
-            }
-          ]
-        },
-        {
-          "text": "lahutust",
-          "base": "lahutus",
-          "parts": [
-            {
-              "text": "lahutus",
-              "meaning": "divorce"
-            },
-            {
-              "text": "t",
-              "meaning": "(after pärast)",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "kahetses",
-          "base": "kahetsema",
-          "parts": [
-            {
-              "text": "kahetse",
-              "meaning": "regret"
-            },
-            {
-              "text": "s",
-              "meaning": "he (past)",
-              "label": ["past", "3sg"]
             }
           ]
         },
@@ -945,40 +797,120 @@
           ]
         },
         {
-          "text": "paljusid",
-          "base": "palju",
+          "text": "oleks",
+          "base": "olema",
           "parts": [
             {
-              "text": "palju",
-              "meaning": "many"
+              "text": "ole",
+              "meaning": "be"
             },
             {
-              "text": "sid",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
             }
           ]
         },
         {
-          "text": "asju",
-          "base": "asi",
+          "text": "rohkem",
+          "base": "rohkem",
           "parts": [
             {
-              "text": "asj",
-              "meaning": "thing"
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "töötanud",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
             },
             {
-              "text": "u",
-              "meaning": "(object, plural)",
-              "label": ["pl", "part"]
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "oleks",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
+            }
+          ]
+        },
+        {
+          "text": "ülemus",
+          "base": "ülemus",
+          "parts": [
+            {
+              "text": "ülemus",
+              "meaning": "boss"
+            }
+          ]
+        },
+        {
+          "text": "teda",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "teda",
+              "meaning": "him, her",
+              "label": ["part"],
+              "note": "partitive of tema"
+            }
+          ]
+        },
+        {
+          "text": "vallandanud",
+          "base": "vallandama",
+          "parts": [
+            {
+              "text": "vallanda",
+              "meaning": "fire (from a job)"
+            },
+            {
+              "text": "nud",
+              "meaning": "(done, after oleks-)",
+              "label": ["nud"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "part-object", "plural", "enne-parast", "part-plural", "past"]
+      "patterns": [
+        "pronouns",
+        "olema",
+        "part-neg",
+        "pron-cases",
+        "conj-kui",
+        "cond-if",
+        "cond-past"
+      ]
     },
     {
-      "id": "u12-l03-s10",
+      "id": "u12-l03-s09",
       "et": "Ma kahetsen, et ma ei tulnud eile sinu sünnipäevapeole.",
       "en": "I'm sorry I didn't come to your birthday party yesterday.",
       "words": [
@@ -1092,9 +1024,97 @@
       "patterns": ["pronouns", "genitive-pron", "present", "case-motion", "neg-past", "conj-et"]
     },
     {
+      "id": "u12-l03-s10",
+      "et": "Pärast lahutust kahetses ta paljusid asju.",
+      "en": "After the divorce he regretted many things.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "lahutust",
+          "base": "lahutus",
+          "parts": [
+            {
+              "text": "lahutus",
+              "meaning": "divorce"
+            },
+            {
+              "text": "t",
+              "meaning": "(after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kahetses",
+          "base": "kahetsema",
+          "parts": [
+            {
+              "text": "kahetse",
+              "meaning": "regret"
+            },
+            {
+              "text": "s",
+              "meaning": "he (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "paljusid",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "many"
+            },
+            {
+              "text": "sid",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "asju",
+          "base": "asi",
+          "parts": [
+            {
+              "text": "asj",
+              "meaning": "thing"
+            },
+            {
+              "text": "u",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "part-object", "plural", "enne-parast", "part-plural", "past"]
+    },
+    {
       "id": "u12-l03-s11",
-      "et": "Ära kahetse, see oli mõistlik otsus.",
-      "en": "Don't regret it, it was a sensible decision.",
+      "et": "Ära kahetse midagi, minevik on minevik.",
+      "en": "Don't regret anything, the past is the past.",
       "words": [
         {
           "text": "Ära",
@@ -1118,52 +1138,51 @@
           ]
         },
         {
-          "text": "see",
-          "base": "see",
+          "text": "midagi",
+          "base": "miski",
           "parts": [
             {
-              "text": "see",
-              "meaning": "this, it"
+              "text": "midagi",
+              "meaning": "something, anything",
+              "label": ["part"],
+              "note": "partitive of miski"
             }
           ]
         },
         {
-          "text": "oli",
+          "text": "minevik",
+          "base": "minevik",
+          "parts": [
+            {
+              "text": "minevik",
+              "meaning": "past"
+            }
+          ]
+        },
+        {
+          "text": "on",
           "base": "olema",
           "parts": [
             {
-              "text": "ol",
-              "meaning": "be"
-            },
-            {
-              "text": "i",
-              "meaning": "he, she, it (past)",
-              "label": ["past", "3sg"]
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
             }
           ]
         },
         {
-          "text": "mõistlik",
-          "base": "mõistlik",
+          "text": "minevik",
+          "base": "minevik",
           "parts": [
             {
-              "text": "mõistlik",
-              "meaning": "sensible"
-            }
-          ]
-        },
-        {
-          "text": "otsus",
-          "base": "otsus",
-          "parts": [
-            {
-              "text": "otsus",
-              "meaning": "decision"
+              "text": "minevik",
+              "meaning": "past"
             }
           ]
         }
       ],
-      "patterns": ["olema", "particle-verbs", "past", "imperative"]
+      "patterns": ["olema", "part-object", "particle-verbs", "imperative", "indefinite"]
     },
     {
       "id": "u12-l03-s12",
@@ -1925,7 +1944,7 @@
             },
             {
               "text": "nud",
-              "meaning": "(past, after ei)",
+              "meaning": "(done, after oleks-)",
               "label": ["nud"]
             }
           ]
@@ -1993,7 +2012,7 @@
           "parts": [
             {
               "text": "näinud",
-              "meaning": "seen (after ei)",
+              "meaning": "seen (after oleks-)",
               "label": ["nud"],
               "note": "irregular: the -nud form of nägema"
             }
@@ -2004,8 +2023,8 @@
     },
     {
       "id": "u12-l03-s21",
-      "et": "Ma oleksin kandideerinud, aga ma jäin tähtajaga hiljaks.",
-      "en": "I would have applied, but I missed the deadline.",
+      "et": "Ma oleksin kandideerinud, aga tähtaeg oli juba läbi.",
+      "en": "I would have applied, but the deadline had already passed.",
       "words": [
         {
           "text": "Ma",
@@ -2058,58 +2077,52 @@
           ]
         },
         {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "jäin",
-          "base": "jääma",
-          "parts": [
-            {
-              "text": "jä",
-              "meaning": "stay, remain"
-            },
-            {
-              "text": "in",
-              "meaning": "I (past)",
-              "label": ["past", "1sg"]
-            }
-          ]
-        },
-        {
-          "text": "tähtajaga",
+          "text": "tähtaeg",
           "base": "tähtaeg",
           "parts": [
             {
-              "text": "tähtaja",
+              "text": "tähtaeg",
               "meaning": "deadline"
-            },
-            {
-              "text": "ga",
-              "meaning": "with",
-              "label": ["kom"]
             }
-          ],
-          "note": "hiljaks jääma + -ga = to miss"
+          ]
         },
         {
-          "text": "hiljaks",
-          "base": "hiljaks",
+          "text": "oli",
+          "base": "olema",
           "parts": [
             {
-              "text": "hiljaks",
-              "meaning": "late (jääma hiljaks = be late)"
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "juba",
+          "base": "juba",
+          "parts": [
+            {
+              "text": "juba",
+              "meaning": "already"
+            }
+          ]
+        },
+        {
+          "text": "läbi",
+          "base": "läbi",
+          "parts": [
+            {
+              "text": "läbi",
+              "meaning": "done, cooked through"
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "conj-basic", "ga", "past", "cond-past"]
+      "patterns": ["pronouns", "olema", "conj-basic", "pluperfect", "cond-past"]
     },
     {
       "id": "u12-l03-s22",

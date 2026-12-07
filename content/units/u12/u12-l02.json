@@ -1208,8 +1208,7 @@
           "parts": [
             {
               "text": "aasta",
-              "meaning": "year's, of the year",
-              "label": ["gen"]
+              "meaning": "year"
             }
           ]
         },
@@ -2148,106 +2147,6 @@
     },
     {
       "id": "u12-l02-s20",
-      "et": "See on suur risk, aga ma tahan proovida.",
-      "en": "It's a big risk, but I want to try.",
-      "words": [
-        {
-          "text": "See",
-          "base": "see",
-          "parts": [
-            {
-              "text": "See",
-              "meaning": "this, it"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "suur",
-          "base": "suur",
-          "parts": [
-            {
-              "text": "suur",
-              "meaning": "big"
-            }
-          ]
-        },
-        {
-          "text": "risk",
-          "base": "risk",
-          "parts": [
-            {
-              "text": "risk",
-              "meaning": "risk"
-            }
-          ]
-        },
-        {
-          "text": "aga",
-          "base": "aga",
-          "parts": [
-            {
-              "text": "aga",
-              "meaning": "but"
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "tahan",
-          "base": "tahtma",
-          "parts": [
-            {
-              "text": "taha",
-              "meaning": "want"
-            },
-            {
-              "text": "n",
-              "meaning": "I",
-              "label": ["1sg"]
-            }
-          ]
-        },
-        {
-          "text": "proovida",
-          "base": "proovima",
-          "parts": [
-            {
-              "text": "proovi",
-              "meaning": "try (on)"
-            },
-            {
-              "text": "da",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
-        }
-      ],
-      "patterns": ["pronouns", "olema", "conj-basic", "present", "da-inf"]
-    },
-    {
-      "id": "u12-l02-s21",
       "et": "Kui see ei oleks nii suur risk, prooviksin ma kindlasti.",
       "en": "If it weren't such a big risk, I would definitely try.",
       "words": [
@@ -2363,6 +2262,112 @@
         }
       ],
       "patterns": ["pronouns", "olema", "conj-kui", "cond-if"]
+    },
+    {
+      "id": "u12-l02-s21",
+      "et": "See on suur risk, aga ma ei karda proovida.",
+      "en": "It's a big risk, but I'm not afraid to try.",
+      "words": [
+        {
+          "text": "See",
+          "base": "see",
+          "parts": [
+            {
+              "text": "See",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "risk",
+          "base": "risk",
+          "parts": [
+            {
+              "text": "risk",
+              "meaning": "risk"
+            }
+          ]
+        },
+        {
+          "text": "aga",
+          "base": "aga",
+          "parts": [
+            {
+              "text": "aga",
+              "meaning": "but"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "karda",
+          "base": "kartma",
+          "parts": [
+            {
+              "text": "karda",
+              "meaning": "be afraid",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "proovida",
+          "base": "proovima",
+          "parts": [
+            {
+              "text": "proovi",
+              "meaning": "try (on)"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "neg-verb", "da-inf"]
     },
     {
       "id": "u12-l02-s22",
