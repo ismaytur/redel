@@ -2726,217 +2726,2487 @@
       "title": "Verb + particle",
       "explanation": "A particle changes the meaning and comes after the verb: `tõusen üles` (get up), `tulen tagasi`, `lähen ära` (leave); with a second verb, particle and infinitive go to the end: `pean vara üles tõusma`.",
       "kind": "P",
-      "ladder": "u03-l01"
+      "ladder": "u03-l01",
+      "details": [
+        {
+          "text": "A small word after the verb changes its meaning: `tõusma` is rise, `tõusen üles` is I get up. The particle comes after the verb, often at the end of the sentence."
+        },
+        {
+          "table": {
+            "head": ["particle", "means", "example"],
+            "rows": [
+              [
+                {
+                  "et": "üles",
+                  "base": "üles"
+                },
+                "up",
+                [
+                  {
+                    "et": "tõuse-n",
+                    "base": "tõusma",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "üles",
+                    "base": "üles"
+                  }
+                ]
+              ],
+              [
+                {
+                  "et": "ära",
+                  "base": "ära"
+                },
+                "away",
+                [
+                  {
+                    "et": "lähe-n",
+                    "base": "minema",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "ära",
+                    "base": "ära"
+                  }
+                ]
+              ],
+              [
+                {
+                  "et": "tagasi",
+                  "base": "tagasi"
+                },
+                "back",
+                [
+                  {
+                    "et": "tule-n",
+                    "base": "tulema",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "tagasi",
+                    "base": "tagasi"
+                  }
+                ]
+              ],
+              [
+                {
+                  "et": "välja",
+                  "base": "välja"
+                },
+                "out",
+                [
+                  {
+                    "et": "lähe-n",
+                    "base": "minema",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "välja",
+                    "base": "välja"
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "text": "With a second verb, the particle goes just before the infinitive at the end: `Pean vara üles tõusma.` `Tahan välja minna.`"
+        },
+        {
+          "examples": ["u03-l01-s02", "u03-l01-s14", "u03-l05-s02"]
+        }
+      ]
     },
     {
       "id": "q-cases",
       "title": "Question words in cases",
       "explanation": "Question words decline like nouns: `mida` (what, object), `keda` (whom), `kellele` (to whom); `milline` (which, what kind) like an adjective.",
       "kind": "P",
-      "ladder": "u03-l02"
+      "ladder": "u03-l02",
+      "details": [
+        {
+          "text": "A question word takes the case its answer will take. `aitama` (help) takes a partitive object, so: `Keda Peeter aitab? Ametnikku.`"
+        },
+        {
+          "table": {
+            "head": ["", "who", "what"],
+            "rows": [
+              [
+                "subject",
+                {
+                  "et": "kes",
+                  "base": "kes"
+                },
+                {
+                  "et": "mis",
+                  "base": "mis"
+                }
+              ],
+              [
+                "object",
+                {
+                  "et": "keda",
+                  "base": "kes",
+                  "label": ["part"]
+                },
+                {
+                  "et": "mida",
+                  "base": "mis",
+                  "label": ["part"]
+                }
+              ],
+              [
+                "whose, of what",
+                {
+                  "et": "kelle",
+                  "base": "kes",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "mille",
+                  "base": "mis",
+                  "label": ["gen"]
+                }
+              ],
+              [
+                "to whom, to what",
+                {
+                  "et": "kelle-le",
+                  "base": "kes",
+                  "label": ["all"]
+                },
+                {
+                  "et": "mille-le",
+                  "base": "mis",
+                  "label": ["all"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`milline` (which, what kind) declines like an adjective: `Milline vastus on õige?`"
+        },
+        {
+          "examples": ["u03-l02-s01", "u03-l02-s05", "u03-l02-s04"]
+        }
+      ]
     },
     {
       "id": "ga",
       "title": "With, by",
       "explanation": "`-ga`: `bussi-ga` by bus, `sõbra-ga` with a friend; `kelle-ga?`, `mille-ga?`",
       "kind": "P",
-      "ladder": "u03-l03"
+      "ladder": "u03-l03",
+      "details": [
+        {
+          "text": "`-ga` is 'with' and 'by', on the genitive stem: `sõbra-ga` (with a friend), `bussi-ga` (by bus). Ask `kellega?` (with whom?) or `millega?` (with what, by what?)."
+        },
+        {
+          "table": {
+            "head": ["", "nominative", "genitive", "with, by"],
+            "rows": [
+              [
+                "friend",
+                {
+                  "et": "sõber",
+                  "base": "sõber"
+                },
+                {
+                  "et": "sõbra",
+                  "base": "sõber",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "sõbra-ga",
+                  "base": "sõber",
+                  "label": ["kom"]
+                }
+              ],
+              [
+                "bus",
+                {
+                  "et": "buss",
+                  "base": "buss"
+                },
+                {
+                  "et": "bussi",
+                  "base": "buss",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "bussi-ga",
+                  "base": "buss",
+                  "label": ["kom"]
+                }
+              ],
+              [
+                "car",
+                {
+                  "et": "auto",
+                  "base": "auto"
+                },
+                {
+                  "et": "auto",
+                  "base": "auto",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "auto-ga",
+                  "base": "auto",
+                  "label": ["kom"]
+                }
+              ],
+              [
+                "colleague",
+                {
+                  "et": "kolleeg",
+                  "base": "kolleeg"
+                },
+                {
+                  "et": "kolleegi",
+                  "base": "kolleeg",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "kolleegi-ga",
+                  "base": "kolleeg",
+                  "label": ["kom"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "With an adjective, only the noun takes `-ga`: `uue autoga` (with a new car). On foot is `jala` or `jalgsi`."
+        },
+        {
+          "examples": ["u03-l03-s01", "u03-l03-s05", "u03-l03-s04"]
+        }
+      ]
     },
     {
       "id": "da-inf",
       "title": "The da-infinitive",
       "explanation": "After want, can, know how, may: `tahan minna`, `oskan lugeda`, `saan aidata`, `võin tulla`; the dictionary gives the form.",
       "kind": "P",
-      "ladder": "u03-l04"
+      "ladder": "u03-l04",
+      "details": [
+        {
+          "text": "The da-infinitive is the verb's second dictionary form. It follows verbs of wanting, being able and knowing how: `tahan minna` (I want to go), `oskan lugeda` (I can read), `saan aidata` (I can help), `võin tulla` (I may come)."
+        },
+        {
+          "text": "Its ending is `-da`, `-ta` or `-a`, and the stem may change, so learn it with the verb:"
+        },
+        {
+          "table": {
+            "head": ["", "ma-form", "da-form"],
+            "rows": [
+              [
+                "read",
+                {
+                  "et": "lugema",
+                  "base": "lugema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "lugeda",
+                  "base": "lugema",
+                  "label": ["da"]
+                }
+              ],
+              [
+                "go",
+                {
+                  "et": "minema",
+                  "base": "minema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "minna",
+                  "base": "minema",
+                  "label": ["da"]
+                }
+              ],
+              [
+                "come",
+                {
+                  "et": "tulema",
+                  "base": "tulema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "tulla",
+                  "base": "tulema",
+                  "label": ["da"]
+                }
+              ],
+              [
+                "do",
+                {
+                  "et": "tegema",
+                  "base": "tegema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "teha",
+                  "base": "tegema",
+                  "label": ["da"]
+                }
+              ],
+              [
+                "help",
+                {
+                  "et": "aitama",
+                  "base": "aitama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "aidata",
+                  "base": "aitama",
+                  "label": ["da"]
+                }
+              ],
+              [
+                "look",
+                {
+                  "et": "vaatama",
+                  "base": "vaatama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "vaadata",
+                  "base": "vaatama",
+                  "label": ["da"]
+                }
+              ],
+              [
+                "rest",
+                {
+                  "et": "puhkama",
+                  "base": "puhkama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "puhata",
+                  "base": "puhkama",
+                  "label": ["da"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`oskan` is 'can' as in know how (`Oskan arvutit kasutada`); `saan` is 'can' as in it is possible; `võin` is 'may'. The infinitive does not change for the person: `ma tahan minna`, `nad tahavad minna`."
+        },
+        {
+          "examples": ["u03-l04-s01", "u03-l04-s03", "u03-l04-s05"]
+        }
+      ]
     },
     {
       "id": "ma-inf",
       "title": "The ma-infinitive",
       "explanation": "After go, come, must, start: `lähen sööma`, `pean töötama`, `hakkan tegema`.",
       "kind": "P",
-      "ladder": "u03-l05"
+      "ladder": "u03-l05",
+      "details": [
+        {
+          "text": "The ma-infinitive is the dictionary form itself. It follows verbs of going and coming (to do something), of having to, and of starting: `lähen sööma` (I go to eat), `pean töötama` (I must work), `hakkan tegema` (I'm starting to do)."
+        },
+        {
+          "table": {
+            "caption": "Which infinitive follows",
+            "head": ["+ ma-form", "+ da-form"],
+            "rows": [
+              [
+                {
+                  "et": "minema",
+                  "base": "minema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "tahtma",
+                  "base": "tahtma",
+                  "label": ["ma"]
+                }
+              ],
+              [
+                {
+                  "et": "tulema",
+                  "base": "tulema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "saama",
+                  "base": "saama",
+                  "label": ["ma"]
+                }
+              ],
+              [
+                {
+                  "et": "pidama",
+                  "base": "pidama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "oskama",
+                  "base": "oskama",
+                  "label": ["ma"]
+                }
+              ],
+              [
+                {
+                  "et": "hakkama",
+                  "base": "hakkama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "võima",
+                  "base": "võima",
+                  "label": ["ma"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "A rule of thumb: go, come, must, start take the ma-form; want, can, know how, may take the da-form."
+        },
+        {
+          "examples": ["u03-l05-s01", "u03-l05-s03", "u03-l05-s08"]
+        }
+      ]
     },
     {
       "id": "na",
       "title": "As, in the role of",
       "explanation": "`-na`: `töötan õpetaja-na`; `Kelle-na te töötate?`",
       "kind": "P",
-      "ladder": "u03-l06"
+      "ladder": "u03-l06",
+      "details": [
+        {
+          "text": "`-na` is 'as, in the role of', on the genitive stem: `Töötan õpetaja-na` (I work as a teacher). Ask `Kellena te töötate?`"
+        },
+        {
+          "table": {
+            "head": ["", "nominative", "as"],
+            "rows": [
+              [
+                "teacher",
+                {
+                  "et": "õpetaja",
+                  "base": "õpetaja"
+                },
+                {
+                  "et": "õpetaja-na",
+                  "base": "õpetaja",
+                  "label": ["es"]
+                }
+              ],
+              [
+                "journalist",
+                {
+                  "et": "ajakirjanik",
+                  "base": "ajakirjanik"
+                },
+                {
+                  "et": "ajakirjaniku-na",
+                  "base": "ajakirjanik",
+                  "label": ["es"]
+                }
+              ],
+              [
+                "programmer",
+                {
+                  "et": "programmeerija",
+                  "base": "programmeerija"
+                },
+                {
+                  "et": "programmeerija-na",
+                  "base": "programmeerija",
+                  "label": ["es"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u03-l06-s01", "u03-l06-s02", "u03-l06-s06"]
+        }
+      ]
     },
     {
       "id": "person-words",
       "title": "-ja and -lane",
       "explanation": "`-ja` = one who does (`õpeta-ja`, `müü-ja`); `-lane` = one from (`eest-lane`, `soom-lane`).",
       "kind": "P",
-      "ladder": "u03-l06"
+      "ladder": "u03-l06",
+      "details": [
+        {
+          "text": "`-ja` on a verb stem makes the one who does it: `korista-ma` (clean) → `korista-ja` (cleaner); `õpetaja` (teacher) and `müüja` (shop assistant) are made the same way. `-lane` makes the one from a place: `Eesti` → `eestlane`."
+        },
+        {
+          "table": {
+            "head": ["from", "the person"],
+            "rows": [
+              [
+                {
+                  "et": "koristama",
+                  "base": "koristama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "koristaja",
+                  "base": "koristaja"
+                }
+              ],
+              [
+                {
+                  "et": "lugema",
+                  "base": "lugema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "lugeja",
+                  "base": "lugeja"
+                }
+              ],
+              [
+                {
+                  "et": "juhatama",
+                  "base": "juhatama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "juhataja",
+                  "base": "juhataja"
+                }
+              ],
+              [
+                {
+                  "et": "Eesti",
+                  "base": "Eesti",
+                  "name": true
+                },
+                {
+                  "et": "eestlane",
+                  "base": "eestlane"
+                }
+              ],
+              [
+                {
+                  "et": "Soome",
+                  "base": "Soome",
+                  "name": true
+                },
+                {
+                  "et": "soomlane",
+                  "base": "soomlane"
+                }
+              ],
+              [
+                {
+                  "et": "Läti",
+                  "base": "Läti",
+                  "name": true
+                },
+                {
+                  "et": "lätlane",
+                  "base": "lätlane"
+                }
+              ],
+              [
+                {
+                  "et": "Tartu",
+                  "base": "Tartu",
+                  "name": true
+                },
+                {
+                  "et": "tartlane",
+                  "base": "tartlane"
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "Words for nationalities and people from a town are written small: `Mari on eestlane.`"
+        },
+        {
+          "examples": ["u03-l06-s01", "u03-l06-s07", "u03-l07-s20"]
+        }
+      ]
     },
     {
       "id": "enne-parast",
       "title": "Before, after",
       "explanation": "`enne` and `pärast` + partitive: `enne tööd`, `pärast lõunat`.",
       "kind": "P",
-      "ladder": "u03-l07"
+      "ladder": "u03-l07",
+      "details": [
+        {
+          "text": "`enne` (before) and `pärast` (after) come before a noun in the partitive:"
+        },
+        {
+          "table": {
+            "head": ["", "before", "after"],
+            "rows": [
+              [
+                "work",
+                [
+                  {
+                    "et": "enne",
+                    "base": "enne"
+                  },
+                  {
+                    "et": "tööd",
+                    "base": "töö",
+                    "label": ["part"]
+                  }
+                ],
+                [
+                  {
+                    "et": "pärast",
+                    "base": "pärast"
+                  },
+                  {
+                    "et": "tööd",
+                    "base": "töö",
+                    "label": ["part"]
+                  }
+                ]
+              ],
+              [
+                "lunch",
+                [
+                  {
+                    "et": "enne",
+                    "base": "enne"
+                  },
+                  {
+                    "et": "lõunat",
+                    "base": "lõuna",
+                    "label": ["part"]
+                  }
+                ],
+                [
+                  {
+                    "et": "pärast",
+                    "base": "pärast"
+                  },
+                  {
+                    "et": "lõunat",
+                    "base": "lõuna",
+                    "label": ["part"]
+                  }
+                ]
+              ],
+              [
+                "the call",
+                [
+                  {
+                    "et": "enne",
+                    "base": "enne"
+                  },
+                  {
+                    "et": "kõnet",
+                    "base": "kõne",
+                    "label": ["part"]
+                  }
+                ],
+                [
+                  {
+                    "et": "pärast",
+                    "base": "pärast"
+                  },
+                  {
+                    "et": "kõnet",
+                    "base": "kõne",
+                    "label": ["part"]
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u03-l07-s01", "u03-l07-s03", "u03-l07-s02"]
+        }
+      ]
     },
     {
       "id": "times-per",
       "title": "Times per",
       "explanation": "Number + `korda` + `-s`: `kaks korda nädala-s` = twice a week.",
       "kind": "P",
-      "ladder": "u03-l07"
+      "ladder": "u03-l07",
+      "details": [
+        {
+          "text": "A number, then `korda` (times), then the period in `-s`: `kaks korda nädala-s` (twice a week). Once is `üks kord`."
+        },
+        {
+          "table": {
+            "head": ["", "how often"],
+            "rows": [
+              [
+                "once a week",
+                [
+                  {
+                    "et": "üks",
+                    "base": "üks"
+                  },
+                  {
+                    "et": "kord",
+                    "base": "kord"
+                  },
+                  {
+                    "et": "nädala-s",
+                    "base": "nädal",
+                    "label": ["in"]
+                  }
+                ]
+              ],
+              [
+                "twice a week",
+                [
+                  {
+                    "et": "kaks",
+                    "base": "kaks"
+                  },
+                  {
+                    "et": "korda",
+                    "base": "kord",
+                    "label": ["part"]
+                  },
+                  {
+                    "et": "nädala-s",
+                    "base": "nädal",
+                    "label": ["in"]
+                  }
+                ]
+              ],
+              [
+                "three times a day",
+                [
+                  {
+                    "et": "kolm",
+                    "base": "kolm"
+                  },
+                  {
+                    "et": "korda",
+                    "base": "kord",
+                    "label": ["part"]
+                  },
+                  {
+                    "et": "päeva-s",
+                    "base": "päev",
+                    "label": ["in"]
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u03-l07-s04", "u03-l07-s08", "u03-l07-s14"]
+        }
+      ]
     },
     {
       "id": "adverbs",
       "title": "-ly",
       "explanation": "`-lt` or `-sti` on the genitive stem make an adverb: `tavalise-lt` usually, `kiire-sti` quickly, `aeglase-lt` slowly; `hea → hästi`, `halb → halvasti`.",
       "kind": "P",
-      "ladder": "u03-l07"
+      "ladder": "u03-l07",
+      "details": [
+        {
+          "text": "`-lt` on an adjective's genitive stem makes an adverb: `tavaline → tavalise → tavaliselt` (usually). Some take `-sti`: `kiire → kiiresti` (quickly)."
+        },
+        {
+          "table": {
+            "head": ["", "adjective", "genitive", "adverb"],
+            "rows": [
+              [
+                "usual",
+                {
+                  "et": "tavaline",
+                  "base": "tavaline"
+                },
+                {
+                  "et": "tavalise",
+                  "base": "tavaline",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "tavaliselt",
+                  "base": "tavaliselt"
+                }
+              ],
+              [
+                "slow",
+                {
+                  "et": "aeglane",
+                  "base": "aeglane"
+                },
+                {
+                  "et": "aeglase",
+                  "base": "aeglane",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "aeglaselt",
+                  "base": "aeglaselt"
+                }
+              ],
+              [
+                "constant",
+                {
+                  "et": "pidev",
+                  "base": "pidev"
+                },
+                {
+                  "et": "pideva",
+                  "base": "pidev",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "pidevalt",
+                  "base": "pidevalt"
+                }
+              ],
+              [
+                "quick",
+                {
+                  "et": "kiire",
+                  "base": "kiire"
+                },
+                {
+                  "et": "kiire",
+                  "base": "kiire",
+                  "label": ["gen"]
+                },
+                {
+                  "et": "kiiresti",
+                  "base": "kiiresti"
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "Two common ones are their own: `hea → hästi` (well), `halb → halvasti` (badly)."
+        },
+        {
+          "examples": ["u03-l07-s05", "u03-l07-s06", "u03-l07-s07"]
+        }
+      ]
     },
     {
       "id": "sest",
       "title": "Because",
       "explanation": "`sest` (or `sellepärast et`) + a normal sentence: `Ma lähen koju, sest ma olen väsinud`.",
       "kind": "P",
-      "ladder": "u03-l08"
+      "ladder": "u03-l08",
+      "details": [
+        {
+          "text": "`sest` (because) joins a reason, and the reason is a normal sentence, with a comma before `sest`: `Olen väsinud, sest töötan pidevalt.` `sellepärast et` means the same."
+        },
+        {
+          "text": "`sellepärast` alone, without `et`, means 'so, that's why': `Kontoritöö on igav, sellepärast loen raamatut.`"
+        },
+        {
+          "examples": ["u03-l08-s01", "u03-l08-s06", "u03-l08-s07"]
+        }
+      ]
     },
     {
       "id": "meeldib-da",
       "title": "I like doing",
       "explanation": "`Mulle meeldib` + da-infinitive: `Mulle meeldib lugeda`.",
       "kind": "P",
-      "ladder": "u04-l01"
+      "ladder": "u04-l01",
+      "details": [
+        {
+          "text": "`meeldima` + the da-infinitive is 'like doing': `Mulle meeldib lugeda` (I like reading). The activity is the subject, so the verb stays `meeldib` however many activities you list: `Mulle meeldib kududa ja lugeda.`"
+        },
+        {
+          "text": "The one who likes is in `-le`, as before: `Liisale meeldib hommikuti ujuda.` Not liking: `Mulle ei meeldi joosta.`"
+        },
+        {
+          "examples": ["u04-l01-s01", "u04-l01-s16", "u04-l01-s18"]
+        }
+      ]
     },
     {
       "id": "mine-noun",
       "title": "-mine nouns",
       "explanation": "Verb stem + `-mine` = the activity: `uju-mine` swimming, `luge-mine` reading.",
       "kind": "P",
-      "ladder": "u04-l01"
+      "ladder": "u04-l01",
+      "details": [
+        {
+          "text": "`-mine` on the stem of the ma-form makes the activity, a noun: `uju-ma` → `uju-mine` (swimming). It declines like other nouns in `-ne`: `Kati armastab joonistamist.`"
+        },
+        {
+          "table": {
+            "head": ["", "verb", "activity", "partitive"],
+            "rows": [
+              [
+                "swim",
+                {
+                  "et": "ujuma",
+                  "base": "ujuma",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "ujumine",
+                  "base": "ujumine"
+                },
+                {
+                  "et": "ujumist",
+                  "base": "ujumine",
+                  "label": ["part"]
+                }
+              ],
+              [
+                "read",
+                {
+                  "et": "lugema",
+                  "base": "lugema",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "lugemine",
+                  "base": "lugemine"
+                },
+                {
+                  "et": "lugemist",
+                  "base": "lugemine",
+                  "label": ["part"]
+                }
+              ],
+              [
+                "run",
+                {
+                  "et": "jooksma",
+                  "base": "jooksma",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "jooksmine",
+                  "base": "jooksmine"
+                },
+                {
+                  "et": "jooksmist",
+                  "base": "jooksmine",
+                  "label": ["part"]
+                }
+              ],
+              [
+                "draw",
+                {
+                  "et": "joonistama",
+                  "base": "joonistama",
+                  "label": ["ma"]
+                },
+                {
+                  "et": "joonistamine",
+                  "base": "joonistamine"
+                },
+                {
+                  "et": "joonistamist",
+                  "base": "joonistamine",
+                  "label": ["part"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u04-l01-s11", "u04-l01-s14", "u04-l01-s20"]
+        }
+      ]
     },
     {
       "id": "mas",
       "title": "Away doing",
       "explanation": "`käima`/`olema` + `-mas` = go to do, be out doing: `Käin uju-mas`; `-mast` = back from it (`tulen ujumast`, R).",
       "kind": "P",
-      "ladder": "u04-l02"
+      "ladder": "u04-l02",
+      "details": [
+        {
+          "text": "`käima` + `-mas` is going somewhere to do something and coming back: `Käin ujumas` (I go swimming). `olema` + `-mas` is being out doing it: `Ta on ujumas` (she's out swimming)."
+        },
+        {
+          "text": "`-mast` is coming back from it: `Tulen ujumast.` You only need to recognise that one."
+        },
+        {
+          "table": {
+            "head": ["", "out doing", "back from"],
+            "rows": [
+              [
+                "swim",
+                {
+                  "et": "uju-mas",
+                  "base": "ujuma",
+                  "label": ["mas"]
+                },
+                {
+                  "et": "uju-mast",
+                  "base": "ujuma",
+                  "label": ["mast"]
+                }
+              ],
+              [
+                "run",
+                {
+                  "et": "jooks-mas",
+                  "base": "jooksma",
+                  "label": ["mas"]
+                },
+                {
+                  "et": "jooks-mast",
+                  "base": "jooksma",
+                  "label": ["mast"]
+                }
+              ],
+              [
+                "skate",
+                {
+                  "et": "uisuta-mas",
+                  "base": "uisutama",
+                  "label": ["mas"]
+                },
+                {
+                  "et": "uisuta-mast",
+                  "base": "uisutama",
+                  "label": ["mast"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u04-l02-s01", "u04-l02-s13", "u04-l09-s17"]
+        }
+      ]
     },
     {
       "id": "part-plural",
       "title": "Partitive plural",
       "explanation": "Plural objects and amounts: `filme`, `raamatuid`, `palju inimesi`.",
       "kind": "P",
-      "ladder": "u04-l03"
+      "ladder": "u04-l03",
+      "details": [
+        {
+          "text": "Plural objects go into the partitive plural: `Ma vaatan filme` (I watch films). So do countable things after `palju` (many): `palju inimesi`."
+        },
+        {
+          "table": {
+            "head": ["", "one", "partitive", "partitive plural"],
+            "rows": [
+              [
+                "film",
+                {
+                  "et": "film",
+                  "base": "film"
+                },
+                {
+                  "et": "filmi",
+                  "base": "film",
+                  "label": ["part"]
+                },
+                {
+                  "et": "filme",
+                  "base": "film",
+                  "label": ["pl", "part"]
+                }
+              ],
+              [
+                "game",
+                {
+                  "et": "mäng",
+                  "base": "mäng"
+                },
+                {
+                  "et": "mängu",
+                  "base": "mäng",
+                  "label": ["part"]
+                },
+                {
+                  "et": "mänge",
+                  "base": "mäng",
+                  "label": ["pl", "part"]
+                }
+              ],
+              [
+                "person",
+                {
+                  "et": "inimene",
+                  "base": "inimene"
+                },
+                {
+                  "et": "inimest",
+                  "base": "inimene",
+                  "label": ["part"]
+                },
+                {
+                  "et": "inimesi",
+                  "base": "inimene",
+                  "label": ["pl", "part"]
+                }
+              ],
+              [
+                "photo",
+                {
+                  "et": "foto",
+                  "base": "foto"
+                },
+                {
+                  "et": "fotot",
+                  "base": "foto",
+                  "label": ["part"]
+                },
+                {
+                  "et": "fotosid",
+                  "base": "foto",
+                  "label": ["pl", "part"]
+                }
+              ],
+              [
+                "book",
+                {
+                  "et": "raamat",
+                  "base": "raamat"
+                },
+                {
+                  "et": "raamatut",
+                  "base": "raamat",
+                  "label": ["part"]
+                },
+                {
+                  "et": "raamatuid",
+                  "base": "raamat",
+                  "label": ["pl", "part"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "The endings vary: `-e`, `-i`, `-sid`, `-id`. Learn them by sight; reading and listening will make them familiar."
+        },
+        {
+          "text": "After a number the noun stays singular: `kaks filmi`. After `palju`, a countable thing is plural: `palju filme`."
+        },
+        {
+          "examples": ["u04-l03-s02", "u04-l11-s01", "u04-l11-s03"]
+        }
+      ]
     },
     {
       "id": "pron-cases",
       "title": "Pronouns in all cases",
       "explanation": "`mind, sind, teda` (partitive), `mulle` (to me), `minuga` (with me), `minust` (about me), `Mind huvitab…`",
       "kind": "P",
-      "ladder": "u04-l04"
+      "ladder": "u04-l04",
+      "details": [
+        {
+          "table": {
+            "head": ["", "object", "to", "with"],
+            "rows": [
+              [
+                {
+                  "et": "ma",
+                  "base": "mina"
+                },
+                {
+                  "et": "mind",
+                  "base": "mina",
+                  "label": ["part"]
+                },
+                {
+                  "et": "mulle",
+                  "base": "mina",
+                  "label": ["all"]
+                },
+                {
+                  "et": "minu-ga",
+                  "base": "mina",
+                  "label": ["kom"]
+                }
+              ],
+              [
+                {
+                  "et": "sa",
+                  "base": "sina"
+                },
+                {
+                  "et": "sind",
+                  "base": "sina",
+                  "label": ["part"]
+                },
+                {
+                  "et": "sulle",
+                  "base": "sina",
+                  "label": ["all"]
+                },
+                {
+                  "et": "sinu-ga",
+                  "base": "sina",
+                  "label": ["kom"]
+                }
+              ],
+              [
+                {
+                  "et": "ta",
+                  "base": "tema"
+                },
+                {
+                  "et": "teda",
+                  "base": "tema",
+                  "label": ["part"]
+                },
+                {
+                  "et": "talle",
+                  "base": "tema",
+                  "label": ["all"]
+                },
+                {
+                  "et": "tema-ga",
+                  "base": "tema",
+                  "label": ["kom"]
+                }
+              ],
+              [
+                {
+                  "et": "me",
+                  "base": "mina",
+                  "label": ["pl"]
+                },
+                {
+                  "et": "meid",
+                  "base": "mina",
+                  "label": ["pl", "part"]
+                },
+                {
+                  "et": "meile",
+                  "base": "mina",
+                  "label": ["pl", "all"]
+                },
+                {
+                  "et": "meie-ga",
+                  "base": "mina",
+                  "label": ["pl", "kom"]
+                }
+              ],
+              [
+                {
+                  "et": "te",
+                  "base": "sina",
+                  "label": ["pl"]
+                },
+                {
+                  "et": "teid",
+                  "base": "sina",
+                  "label": ["pl", "part"]
+                },
+                {
+                  "et": "teile",
+                  "base": "sina",
+                  "label": ["pl", "all"]
+                },
+                {
+                  "et": "teie-ga",
+                  "base": "sina",
+                  "label": ["pl", "kom"]
+                }
+              ],
+              [
+                {
+                  "et": "nad",
+                  "base": "tema",
+                  "label": ["pl"]
+                },
+                {
+                  "et": "neid",
+                  "base": "tema",
+                  "label": ["pl", "part"]
+                },
+                {
+                  "et": "neile",
+                  "base": "tema",
+                  "label": ["pl", "all"]
+                },
+                {
+                  "et": "nendega",
+                  "base": "tema",
+                  "label": ["pl", "kom"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "Verbs that take a partitive object take `mind, sind, teda`: `Anna kutsub mind` (Anna invites me). `-st` gives 'about me': `minust`, `temast`."
+        },
+        {
+          "text": "`huvitama` (to interest) works like `meeldima` the other way round: the person is the object: `Mind huvitab sport` (I'm interested in sport)."
+        },
+        {
+          "examples": ["u04-l04-s01", "u04-l04-s06", "u04-l04-s14"]
+        }
+      ]
     },
     {
       "id": "st-about",
       "title": "About",
       "explanation": "`-st` also means about: `Räägi oma töö-st`, `Ma kirjutan sellest päevast`.",
       "kind": "P",
-      "ladder": "u04-l04"
+      "ladder": "u04-l04",
+      "details": [
+        {
+          "text": "`-st` (out of) also means 'about', after verbs of talking, thinking and writing: `Räägi oma tööst`, `Ma mõtlen sellest filmist`."
+        },
+        {
+          "text": "Ask with `millest?` (about what?) or `kellest?` (about whom?): `Millest sa mõtled?`"
+        },
+        {
+          "examples": ["u04-l04-s20", "u04-l04-s21", "u04-l04-s23"]
+        }
+      ]
     },
     {
       "id": "past",
       "title": "Past tense",
       "explanation": "`-si-` or `-i-` before the endings: `elasin, elasid, elas, elasime, elasite, elasid`; `olin, tegin, käisin, läksin`; `kaks aastat tagasi` = two years ago.",
       "kind": "P",
-      "ladder": "u04-l05"
+      "ladder": "u04-l05",
+      "details": [
+        {
+          "text": "Most verbs put `-si-` between the stem and the person ending: `ela-si-n` (I lived). The 'he, she' form is just `-s`: `ela-s`."
+        },
+        {
+          "table": {
+            "head": ["", "elama (live)", "olema (be)"],
+            "rows": [
+              [
+                {
+                  "et": "ma",
+                  "base": "mina"
+                },
+                {
+                  "et": "ela-si-n",
+                  "base": "elama",
+                  "label": ["past", "1sg"]
+                },
+                {
+                  "et": "olin",
+                  "base": "olema",
+                  "label": ["past", "1sg"]
+                }
+              ],
+              [
+                {
+                  "et": "sa",
+                  "base": "sina"
+                },
+                {
+                  "et": "ela-si-d",
+                  "base": "elama",
+                  "label": ["past", "2sg"]
+                },
+                {
+                  "et": "olid",
+                  "base": "olema",
+                  "label": ["past", "2sg"]
+                }
+              ],
+              [
+                {
+                  "et": "ta",
+                  "base": "tema"
+                },
+                {
+                  "et": "ela-s",
+                  "base": "elama",
+                  "label": ["past", "3sg"]
+                },
+                {
+                  "et": "oli",
+                  "base": "olema",
+                  "label": ["past", "3sg"]
+                }
+              ],
+              [
+                {
+                  "et": "me",
+                  "base": "mina",
+                  "label": ["pl"]
+                },
+                {
+                  "et": "ela-si-me",
+                  "base": "elama",
+                  "label": ["past", "1pl"]
+                },
+                {
+                  "et": "olime",
+                  "base": "olema",
+                  "label": ["past", "1pl"]
+                }
+              ],
+              [
+                {
+                  "et": "te",
+                  "base": "sina",
+                  "label": ["pl"]
+                },
+                {
+                  "et": "ela-si-te",
+                  "base": "elama",
+                  "label": ["past", "2pl"]
+                },
+                {
+                  "et": "olite",
+                  "base": "olema",
+                  "label": ["past", "2pl"]
+                }
+              ],
+              [
+                {
+                  "et": "nad",
+                  "base": "tema",
+                  "label": ["pl"]
+                },
+                {
+                  "et": "ela-si-d",
+                  "base": "elama",
+                  "label": ["past", "3pl"]
+                },
+                {
+                  "et": "olid",
+                  "base": "olema",
+                  "label": ["past", "3pl"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "Some common verbs change their stem, and you learn their 'I' form: `olin` (I was), `tegin` (I did), `tulin` (I came), `läksin` (I went), `käisin` (I went and came back)."
+        },
+        {
+          "text": "The past is 'I lived' and 'I was living'. Time words: `eile` (yesterday), `üleeile` (the day before), `kaks aastat tagasi` (two years ago)."
+        },
+        {
+          "examples": ["u04-l05-s02", "u04-l05-s05", "u04-l12-s04"]
+        }
+      ]
     },
     {
       "id": "neg-past",
       "title": "Did not",
       "explanation": "`ei` + `-nud`, every person: `ma ei käi-nud`, `nad ei ol-nud`.",
       "kind": "P",
-      "ladder": "u04-l06"
+      "ladder": "u04-l06",
+      "details": [
+        {
+          "text": "'Did not' is `ei` + the nud-form, the same for every person: `ma ei käinud`, `nad ei olnud`. Learn the nud-form with the verb:"
+        },
+        {
+          "table": {
+            "head": ["", "I did", "I did not"],
+            "rows": [
+              [
+                "go (and come back)",
+                {
+                  "et": "käisin",
+                  "base": "käima",
+                  "label": ["past", "1sg"]
+                },
+                [
+                  {
+                    "et": "ei",
+                    "base": "ei",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "käi-nud",
+                    "base": "käima",
+                    "label": ["nud"]
+                  }
+                ]
+              ],
+              [
+                "be",
+                {
+                  "et": "olin",
+                  "base": "olema",
+                  "label": ["past", "1sg"]
+                },
+                [
+                  {
+                    "et": "ei",
+                    "base": "ei",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "ol-nud",
+                    "base": "olema",
+                    "label": ["nud"]
+                  }
+                ]
+              ],
+              [
+                "come",
+                {
+                  "et": "tulin",
+                  "base": "tulema",
+                  "label": ["past", "1sg"]
+                },
+                [
+                  {
+                    "et": "ei",
+                    "base": "ei",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "tul-nud",
+                    "base": "tulema",
+                    "label": ["nud"]
+                  }
+                ]
+              ],
+              [
+                "go",
+                {
+                  "et": "läksin",
+                  "base": "minema",
+                  "label": ["past", "1sg"]
+                },
+                [
+                  {
+                    "et": "ei",
+                    "base": "ei",
+                    "label": ["neg"]
+                  },
+                  {
+                    "et": "läi-nud",
+                    "base": "minema",
+                    "label": ["nud"]
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "examples": ["u04-l06-s02", "u04-l06-s08", "u04-l06-s10"]
+        }
+      ]
     },
     {
       "id": "conj-et",
       "title": "That, in order to",
       "explanation": "`et` + a normal sentence: `Ma arvan, et see on hea mõte`; `et` + da-inf = in order to: `Helistan, et küsida…`",
       "kind": "P",
-      "ladder": "u04-l07"
+      "ladder": "u04-l07",
+      "details": [
+        {
+          "text": "`et` (that) joins what you think, know or say, and a normal sentence follows. English can leave 'that' out; Estonian keeps `et`, with a comma before it: `Ma arvan, et see on hea mõte.`"
+        },
+        {
+          "text": "`et` + the da-infinitive is 'in order to': `Ma tulin näitusele, et fotosid näha.`"
+        },
+        {
+          "examples": ["u04-l07-s02", "u04-l07-s13", "u04-l07-s14"]
+        }
+      ]
     },
     {
       "id": "conj-kui",
       "title": "When, if",
       "explanation": "`kui` … (`siis`) …: `Kui ma olen vaba, (siis) ma loen`.",
       "kind": "P",
-      "ladder": "u04-l07"
+      "ladder": "u04-l07",
+      "details": [
+        {
+          "text": "`kui` is both 'when' and 'if'. The `kui` part often comes first, and `siis` (then) may start the rest: `Kui ma olen vaba, siis ma loen.` `siis` can be left out."
+        },
+        {
+          "text": "`kui` also means 'than' after a comparative (unit 5) and 'how' in exclamations: `Kui tore!`"
+        },
+        {
+          "examples": ["u04-l07-s15", "u04-l07-s20", "u04-l08-s09"]
+        }
+      ]
     },
     {
       "id": "suggest",
       "title": "Making plans",
       "explanation": "`Lähme kinno!` `Kas sa tuled kaasa?` `Mis sa arvad?` `Hea mõte!` `Olen nõus.` `Kahjuks ma ei saa.`",
       "kind": "P",
-      "ladder": "u04-l08"
+      "ladder": "u04-l08",
+      "details": [
+        {
+          "text": "To suggest, use the 'we' form: `Lähme kinno!` (Let's go to the cinema!), `Kohtume kell kuus?` (Shall we meet at six?). To ask what someone thinks: `Mis sa arvad?`"
+        },
+        {
+          "text": "To agree: `Hea mõte!`, `Olen nõus.`, `Olgu!`, `See sobib mulle.` To say no kindly: `Kahjuks ma ei saa.`, `See ei sobi mulle.`"
+        },
+        {
+          "examples": ["u04-l08-s02", "u04-l08-s03", "u04-l08-s15"]
+        }
+      ]
     },
     {
       "id": "part-amount",
       "title": "Amounts",
       "explanation": "After an amount the thing is partitive: `kilo õun-u`, `pudel vett`, `natuke aega`, `palju tööd`; `paar` + partitive singular (`paar päeva`); `mõni` + nominative singular (`mõni päev`), `mõned` + nominative plural (`mõned inimesed`).",
       "kind": "P",
-      "ladder": "u05-l01"
+      "ladder": "u05-l01",
+      "details": [
+        {
+          "text": "After a word of amount, the thing is in the partitive: plural for things you count (`kilo õunu`, a kilo of apples), singular for stuff (`pudel piima`, a bottle of milk)."
+        },
+        {
+          "table": {
+            "head": ["", "amount"],
+            "rows": [
+              [
+                "a kilo of apples",
+                [
+                  {
+                    "et": "kilo",
+                    "base": "kilo"
+                  },
+                  {
+                    "et": "õunu",
+                    "base": "õun",
+                    "label": ["pl", "part"]
+                  }
+                ]
+              ],
+              [
+                "a bottle of milk",
+                [
+                  {
+                    "et": "pudel",
+                    "base": "pudel"
+                  },
+                  {
+                    "et": "piima",
+                    "base": "piim",
+                    "label": ["part"]
+                  }
+                ]
+              ],
+              [
+                "a packet of coffee",
+                [
+                  {
+                    "et": "pakk",
+                    "base": "pakk"
+                  },
+                  {
+                    "et": "kohvi",
+                    "base": "kohv",
+                    "label": ["part"]
+                  }
+                ]
+              ],
+              [
+                "a lot of work",
+                [
+                  {
+                    "et": "palju",
+                    "base": "palju"
+                  },
+                  {
+                    "et": "tööd",
+                    "base": "töö",
+                    "label": ["part"]
+                  }
+                ]
+              ],
+              [
+                "a couple of days",
+                [
+                  {
+                    "et": "paar",
+                    "base": "paar"
+                  },
+                  {
+                    "et": "päeva",
+                    "base": "päev",
+                    "label": ["part"]
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`paar` (a couple) takes the partitive singular, like a number. `mõni` (some, a few) is different: it takes the plain nominative, `mõni päev`, and in the plural `mõned inimesed`."
+        },
+        {
+          "examples": ["u05-l01-s02", "u05-l01-s06", "u05-l01-s08"]
+        }
+      ]
     },
     {
       "id": "vaja",
       "title": "I need",
       "explanation": "`Mul on vaja` + a partitive or a da-inf: `Mul on vaja uut jopet`, `Mul on vaja minna`.",
       "kind": "P",
-      "ladder": "u05-l01"
+      "ladder": "u05-l01",
+      "details": [
+        {
+          "text": "`Mul on vaja` is 'I need': the person in `-l`, `on vaja`, then the thing in the partitive or an action in the da-infinitive: `Mul on vaja piima`, `Mul on vaja minna poodi`."
+        },
+        {
+          "text": "Not needing: `Mul ei ole vaja.`"
+        },
+        {
+          "examples": ["u05-l01-s10", "u05-l01-s15", "u05-l07-s02"]
+        }
+      ]
     },
     {
       "id": "total-object",
       "title": "The whole object",
       "explanation": "A whole, finished object is genitive (plural nominative): `Ma ostan selle jope`, compare `Ma vaatan jopesid`; with the imperative it is nominative: `Osta see jope!`",
       "kind": "P",
-      "ladder": "u05-l02"
+      "ladder": "u05-l02",
+      "details": [
+        {
+          "text": "So far objects were partitive. When the object is whole and the action is done to the end, the object is in the genitive: `Ma ostan selle jope` (I'll buy this jacket: all of it, done)."
+        },
+        {
+          "table": {
+            "head": ["", "part, or going on", "whole and done"],
+            "rows": [
+              [
+                "jacket",
+                [
+                  {
+                    "et": "proovi-n",
+                    "base": "proovima",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "jopet",
+                    "base": "jope",
+                    "label": ["part"]
+                  }
+                ],
+                [
+                  {
+                    "et": "osta-n",
+                    "base": "ostma",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "jope",
+                    "base": "jope",
+                    "label": ["gen"]
+                  }
+                ]
+              ],
+              [
+                "dress",
+                [
+                  {
+                    "et": "proovisin",
+                    "base": "proovima",
+                    "label": ["past", "1sg"]
+                  },
+                  {
+                    "et": "kleiti",
+                    "base": "kleit",
+                    "label": ["part"]
+                  }
+                ],
+                [
+                  {
+                    "et": "ostsin",
+                    "base": "ostma",
+                    "label": ["past", "1sg"]
+                  },
+                  {
+                    "et": "kleidi",
+                    "base": "kleit",
+                    "label": ["gen"]
+                  }
+                ]
+              ],
+              [
+                "jackets",
+                [
+                  {
+                    "et": "vaata-n",
+                    "base": "vaatama",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "jopesid",
+                    "base": "jope",
+                    "label": ["pl", "part"]
+                  }
+                ],
+                [
+                  {
+                    "et": "osta-n",
+                    "base": "ostma",
+                    "label": ["1sg"]
+                  },
+                  {
+                    "et": "joped",
+                    "base": "jope",
+                    "label": ["pl"]
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "text": "A whole plural object is in the nominative plural: `Ma ostan need joped.`"
+        },
+        {
+          "text": "The object stays partitive after a negative (`Ma ei osta jopet`), with verbs that never reach an end (`vaatama`, `ootama`, `armastama`), and for 'some' (`Ma ostan leiba`, some bread)."
+        },
+        {
+          "text": "With the imperative, the whole object is in the nominative: `Osta see jope!`"
+        },
+        {
+          "examples": ["u05-l02-s03", "u05-l02-s09", "u05-l11-s10"]
+        }
+      ]
     },
     {
       "id": "comparison",
       "title": "-er, -est",
       "explanation": "Comparative `-m` + `kui`: `odava-m kui`; superlative `kõige` + comparative: `kõige odavam`; `parem` better.",
       "kind": "P",
-      "ladder": "u05-l04"
+      "ladder": "u05-l04",
+      "details": [
+        {
+          "text": "The comparative is the genitive stem + `-m`: `odav → odava → odava-m` (cheaper). In short words a final `-a` becomes `-e`: `soe → sooja → soojem`. 'Than' is `kui`: `See jope on odavam kui see mantel.`"
+        },
+        {
+          "table": {
+            "head": ["", "", "-er", "-est"],
+            "rows": [
+              [
+                "cheap",
+                {
+                  "et": "odav",
+                  "base": "odav"
+                },
+                {
+                  "et": "odava-m",
+                  "base": "odavam",
+                  "label": ["comp"]
+                },
+                [
+                  {
+                    "et": "kõige",
+                    "base": "kõige"
+                  },
+                  {
+                    "et": "odava-m",
+                    "base": "odavam",
+                    "label": ["comp"]
+                  }
+                ]
+              ],
+              [
+                "dear",
+                {
+                  "et": "kallis",
+                  "base": "kallis"
+                },
+                {
+                  "et": "kalli-m",
+                  "base": "kallim",
+                  "label": ["comp"]
+                },
+                [
+                  {
+                    "et": "kõige",
+                    "base": "kõige"
+                  },
+                  {
+                    "et": "kalli-m",
+                    "base": "kallim",
+                    "label": ["comp"]
+                  }
+                ]
+              ],
+              [
+                "warm",
+                {
+                  "et": "soe",
+                  "base": "soe"
+                },
+                {
+                  "et": "sooje-m",
+                  "base": "soojem",
+                  "label": ["comp"]
+                },
+                [
+                  {
+                    "et": "kõige",
+                    "base": "kõige"
+                  },
+                  {
+                    "et": "sooje-m",
+                    "base": "soojem",
+                    "label": ["comp"]
+                  }
+                ]
+              ],
+              [
+                "good",
+                {
+                  "et": "hea",
+                  "base": "hea"
+                },
+                {
+                  "et": "parem",
+                  "base": "parem",
+                  "label": ["comp"]
+                },
+                [
+                  {
+                    "et": "kõige",
+                    "base": "kõige"
+                  },
+                  {
+                    "et": "parem",
+                    "base": "parem",
+                    "label": ["comp"]
+                  }
+                ]
+              ],
+              [
+                "bad",
+                {
+                  "et": "halb",
+                  "base": "halb"
+                },
+                {
+                  "et": "halve-m",
+                  "base": "halvem",
+                  "label": ["comp"]
+                },
+                [
+                  {
+                    "et": "kõige",
+                    "base": "kõige"
+                  },
+                  {
+                    "et": "halve-m",
+                    "base": "halvem",
+                    "label": ["comp"]
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "text": "The superlative is `kõige` + the comparative: `kõige odavam` (the cheapest). Both decline like adjectives: `Need saapad on soojemad.`"
+        },
+        {
+          "examples": ["u05-l04-s02", "u05-l04-s06", "u05-l04-s09"]
+        }
+      ]
     },
     {
       "id": "comparison-equal",
       "title": "As … as, like",
       "explanation": "`sama` … `kui`: `sama hind kui eile`; `nagu` = like: `Ta räägib nagu eestlane`.",
       "kind": "P",
-      "ladder": "u05-l04"
+      "ladder": "u05-l04",
+      "details": [
+        {
+          "text": "`sama … kui` is 'the same … as': `Selle salli hind on sama kui eile.` `sama` declines like an adjective: `samas majas` (in the same building)."
+        },
+        {
+          "text": "`nagu` is 'like, as': `Ta räägib nagu eestlane`, `nagu alati` (as always)."
+        },
+        {
+          "examples": ["u05-l04-s12", "u05-l04-s16", "u05-l13-s06"]
+        }
+      ]
     },
     {
       "id": "cond-polite",
       "title": "Would like",
       "explanation": "Conditional `-ks-` + ending for polite wishes: `sooviksin, tahaksin, saaksite, võiksime, oleks`.",
       "kind": "P",
-      "ladder": "u05-l05"
+      "ladder": "u05-l05",
+      "details": [
+        {
+          "text": "The conditional puts `-ks-` between the stem and the person ending: `taha-ksi-n` (I would like). It makes a request polite:"
+        },
+        {
+          "table": {
+            "head": ["", "tahtma (want)", "olema (be)"],
+            "rows": [
+              [
+                {
+                  "et": "ma",
+                  "base": "mina"
+                },
+                {
+                  "et": "taha-ksi-n",
+                  "base": "tahtma",
+                  "label": ["cond", "1sg"]
+                },
+                {
+                  "et": "ole-ksi-n",
+                  "base": "olema",
+                  "label": ["cond", "1sg"]
+                }
+              ],
+              [
+                {
+                  "et": "sa",
+                  "base": "sina"
+                },
+                {
+                  "et": "taha-ksi-d",
+                  "base": "tahtma",
+                  "label": ["cond", "2sg"]
+                },
+                {
+                  "et": "ole-ksi-d",
+                  "base": "olema",
+                  "label": ["cond", "2sg"]
+                }
+              ],
+              [
+                {
+                  "et": "ta",
+                  "base": "tema"
+                },
+                {
+                  "et": "taha-ks",
+                  "base": "tahtma",
+                  "label": ["cond", "3sg"]
+                },
+                {
+                  "et": "ole-ks",
+                  "base": "olema",
+                  "label": ["cond", "3sg"]
+                }
+              ],
+              [
+                {
+                  "et": "me",
+                  "base": "mina",
+                  "label": ["pl"]
+                },
+                {
+                  "et": "taha-ksi-me",
+                  "base": "tahtma",
+                  "label": ["cond", "1pl"]
+                },
+                {
+                  "et": "ole-ksi-me",
+                  "base": "olema",
+                  "label": ["cond", "1pl"]
+                }
+              ],
+              [
+                {
+                  "et": "te",
+                  "base": "sina",
+                  "label": ["pl"]
+                },
+                {
+                  "et": "taha-ksi-te",
+                  "base": "tahtma",
+                  "label": ["cond", "2pl"]
+                },
+                {
+                  "et": "ole-ksi-te",
+                  "base": "olema",
+                  "label": ["cond", "2pl"]
+                }
+              ],
+              [
+                {
+                  "et": "nad",
+                  "base": "tema",
+                  "label": ["pl"]
+                },
+                {
+                  "et": "taha-ksi-d",
+                  "base": "tahtma",
+                  "label": ["cond", "3pl"]
+                },
+                {
+                  "et": "ole-ksi-d",
+                  "base": "olema",
+                  "label": ["cond", "3pl"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "`oleks` also serves every person: `Kas teil oleks seda jopet teises suuruses?` (Would you have this jacket in another size?). `Kas ma saaksin…?` is 'Could I…?'"
+        },
+        {
+          "examples": ["u05-l05-s02", "u05-l05-s05", "u05-l05-s06"]
+        }
+      ]
     },
     {
       "id": "imperative",
       "title": "Do it!",
       "explanation": "`tule!` (you), `tul-ge!` (you all, polite); not: `ära tule!`, `ärge tulge!`; `lähme` = let's go.",
       "kind": "P",
-      "ladder": "u05-l06"
+      "ladder": "u05-l06",
+      "details": [
+        {
+          "text": "To one person you know, the command is the bare stem, the same form as after `ei`: `Tule!` (Come!). To several people, or politely to one, add `-ge` or `-ke` to the stem of the da-form: `tulla → tul-ge`, `vaadata → vaada-ke`, `osta → ost-ke`."
+        },
+        {
+          "table": {
+            "head": ["", "do!", "don't!"],
+            "rows": [
+              [
+                "come (you)",
+                {
+                  "et": "tule",
+                  "base": "tulema",
+                  "label": ["imp", "2sg"]
+                },
+                [
+                  {
+                    "et": "ära",
+                    "base": "ära",
+                    "label": ["neg", "imp", "2sg"]
+                  },
+                  {
+                    "et": "tule",
+                    "base": "tulema",
+                    "label": ["imp", "2sg"]
+                  }
+                ]
+              ],
+              [
+                "come (you all)",
+                {
+                  "et": "tul-ge",
+                  "base": "tulema",
+                  "label": ["imp", "2pl"]
+                },
+                [
+                  {
+                    "et": "är-ge",
+                    "base": "ära",
+                    "label": ["neg", "imp", "2pl"]
+                  },
+                  {
+                    "et": "tul-ge",
+                    "base": "tulema",
+                    "label": ["imp", "2pl"]
+                  }
+                ]
+              ],
+              [
+                "wait (you)",
+                {
+                  "et": "oota",
+                  "base": "ootama",
+                  "label": ["imp", "2sg"]
+                },
+                [
+                  {
+                    "et": "ära",
+                    "base": "ära",
+                    "label": ["neg", "imp", "2sg"]
+                  },
+                  {
+                    "et": "oota",
+                    "base": "ootama",
+                    "label": ["imp", "2sg"]
+                  }
+                ]
+              ],
+              [
+                "wait (you all)",
+                {
+                  "et": "ooda-ke",
+                  "base": "ootama",
+                  "label": ["imp", "2pl"]
+                },
+                [
+                  {
+                    "et": "är-ge",
+                    "base": "ära",
+                    "label": ["neg", "imp", "2pl"]
+                  },
+                  {
+                    "et": "ooda-ke",
+                    "base": "ootama",
+                    "label": ["imp", "2pl"]
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "text": "'Let's go' is `lähme`; for other verbs the 'we' form serves: `Kohtume kell kuus!`"
+        },
+        {
+          "examples": ["u05-l06-s01", "u05-l06-s02", "u05-l06-s08"]
+        }
+      ]
     },
     {
       "id": "indefinite",
       "title": "Someone, nothing",
       "explanation": "`keegi`, `miski` (`midagi`), `mõni`, `kõik`, `muu`; with `ei`: `mitte keegi`, `mitte midagi`, `mitte kunagi`.",
       "kind": "P",
-      "ladder": "u05-l07"
+      "ladder": "u05-l07",
+      "details": [
+        {
+          "text": "`keegi` (someone, anyone), `midagi` (something, anything), `mõni` (some, any one), `kõik` (all, everyone, everything), `muu` (other). With `ei` they mean no one, nothing: `Keegi pole vaba` (nobody is free), `Ma ei tea midagi`."
+        },
+        {
+          "table": {
+            "head": ["", "some", "with not, stronger"],
+            "rows": [
+              [
+                "person",
+                {
+                  "et": "keegi",
+                  "base": "keegi"
+                },
+                [
+                  {
+                    "et": "mitte",
+                    "base": "mitte"
+                  },
+                  {
+                    "et": "keegi",
+                    "base": "keegi"
+                  }
+                ]
+              ],
+              [
+                "thing",
+                {
+                  "et": "midagi",
+                  "base": "miski",
+                  "label": ["part"]
+                },
+                [
+                  {
+                    "et": "mitte",
+                    "base": "mitte"
+                  },
+                  {
+                    "et": "midagi",
+                    "base": "miski",
+                    "label": ["part"]
+                  }
+                ]
+              ],
+              [
+                "time",
+                {
+                  "et": "kunagi",
+                  "base": "kunagi"
+                },
+                [
+                  {
+                    "et": "mitte",
+                    "base": "mitte"
+                  },
+                  {
+                    "et": "kunagi",
+                    "base": "kunagi"
+                  }
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "text": "They decline: `kedagi` (anyone, as object), `kõiki` (all of them): `Teenindaja aitas kõiki kliente.`"
+        },
+        {
+          "examples": ["u05-l07-s01", "u05-l07-s04", "u05-l07-s19"]
+        }
+      ]
     },
     {
       "id": "dates",
       "title": "Dates, months, years",
       "explanation": "Months take `-s` (`jaanuari-s`); a date is ordinal + `-l`: `viiendal mail`, written `5. mail`; `2027. aasta-l`, `19. sajandi-l`.",
       "kind": "P",
-      "ladder": "u05-l08"
+      "ladder": "u05-l08",
+      "details": [
+        {
+          "text": "Months are written small and take `-s` for 'in': `jaanuaris` (in January)."
+        },
+        {
+          "table": {
+            "head": ["month", "in it"],
+            "rows": [
+              [
+                {
+                  "et": "jaanuar",
+                  "base": "jaanuar"
+                },
+                {
+                  "et": "jaanuari-s",
+                  "base": "jaanuar",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "veebruar",
+                  "base": "veebruar"
+                },
+                {
+                  "et": "veebruari-s",
+                  "base": "veebruar",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "märts",
+                  "base": "märts"
+                },
+                {
+                  "et": "märtsi-s",
+                  "base": "märts",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "aprill",
+                  "base": "aprill"
+                },
+                {
+                  "et": "aprilli-s",
+                  "base": "aprill",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "mai",
+                  "base": "mai"
+                },
+                {
+                  "et": "mai-s",
+                  "base": "mai",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "juuni",
+                  "base": "juuni"
+                },
+                {
+                  "et": "juuni-s",
+                  "base": "juuni",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "juuli",
+                  "base": "juuli"
+                },
+                {
+                  "et": "juuli-s",
+                  "base": "juuli",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "august",
+                  "base": "august"
+                },
+                {
+                  "et": "augusti-s",
+                  "base": "august",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "september",
+                  "base": "september"
+                },
+                {
+                  "et": "septembri-s",
+                  "base": "september",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "oktoober",
+                  "base": "oktoober"
+                },
+                {
+                  "et": "oktoobri-s",
+                  "base": "oktoober",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "november",
+                  "base": "november"
+                },
+                {
+                  "et": "novembri-s",
+                  "base": "november",
+                  "label": ["in"]
+                }
+              ],
+              [
+                {
+                  "et": "detsember",
+                  "base": "detsember"
+                },
+                {
+                  "et": "detsembri-s",
+                  "base": "detsember",
+                  "label": ["in"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "text": "On a date, both the ordinal and the month take `-l`: `viiendal mail` (on the fifth of May), written `5. mail`. A year: `2027. aastal`, read `kahe tuhande kahekümne seitsmendal aastal`. A century: `19. sajandil`."
+        },
+        {
+          "examples": ["u05-l08-s01", "u05-l08-s04", "u05-l08-s08"]
+        }
+      ]
     },
     {
       "id": "ks-for",
