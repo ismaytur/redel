@@ -14,6 +14,10 @@ export interface Speak {
   release: () => void;
   /** The recording, then the voice. */
   replay: () => void;
+  /**
+   * The answer is now shown: plays a take made before it, then the voice. False when there is none.
+   */
+  reveal: () => boolean;
 }
 
 export function useSpeak(options: {
@@ -21,6 +25,8 @@ export function useSpeak(options: {
   player: AudioPlayer;
   voiceUrl: string | undefined;
   voiceSpeed: number;
+  /** True while the answer is hidden: a take is kept, not played, so the voice gives nothing away. */
+  hidden: boolean;
 }): Speak {
   const [phase, setPhase] = useState<SpeakPhase>({ name: "idle" });
   const [soundNote, setSoundNote] = useState<string | undefined>(undefined);
@@ -28,6 +34,7 @@ export function useSpeak(options: {
   const phaseRef = useRef(phase);
   const takeRef = useRef<Take | undefined>(undefined);
   const recordingRef = useRef<string | undefined>(undefined);
+  const hiddenRef = useRef(options.hidden);
   // Counts presses; a microphone or recording that arrives for an older one is dropped.
   const attemptRef = useRef(0);
 
@@ -98,12 +105,23 @@ export function useSpeak(options: {
         send({ type: "recorded", size: blob.size });
         if (blob.size === 0) return;
         recordingRef.current = URL.createObjectURL(blob);
-        replay();
+        if (!hiddenRef.current) replay();
       },
       (error: unknown) => {
         if (attempt === attemptRef.current) send({ type: "failed", error });
       },
     );
+  };
+
+  const reveal = () => {
+    hiddenRef.current = false;
+    const { name } = phaseRef.current;
+    if (name === "starting" || name === "recording") release();
+    // A take still being saved plays when it is ready.
+    if (phaseRef.current.name === "saving") return true;
+    if (recordingRef.current === undefined) return false;
+    replay();
+    return true;
   };
 
   // Leaving the card drops the take, frees the microphone and forgets the recording.
@@ -133,5 +151,5 @@ export function useSpeak(options: {
     };
   }, []);
 
-  return { phase, soundNote, press, release, replay };
+  return { phase, soundNote, press, release, replay, reveal };
 }

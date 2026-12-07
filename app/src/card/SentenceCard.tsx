@@ -83,6 +83,7 @@ function Card(props: SentenceCardProps) {
     player,
     voiceUrl: url,
     voiceSpeed: props.speed ?? 1,
+    hidden: mode === "recall" && !revealed,
   });
 
   // Read plays once on opening (unless turned off), Listen always; Recall plays once the answer shows.
@@ -104,7 +105,8 @@ function Card(props: SentenceCardProps) {
   const reveal = (answer?: Comparison) => {
     setRevealed(true);
     if (answer) setComparison(answer);
-    if (mode === "recall" && autoplay) play(props.speed ?? 1);
+    // A take made before the answer plays first, then the voice, whatever the sound setting.
+    if (mode === "recall" && !speak.reveal() && autoplay) play(props.speed ?? 1);
   };
 
   const check = (event: Event) => {
@@ -164,7 +166,7 @@ function Card(props: SentenceCardProps) {
         onGrade(GRADES[Number(key) - 1] ?? "good");
       } else if (key === "r" && hasSound && (revealed || mode !== "recall")) {
         play(1);
-      } else if (key === "s" && (revealed || mode !== "recall")) {
+      } else if (key === "s") {
         speak.press();
       }
     };
@@ -217,6 +219,12 @@ function Card(props: SentenceCardProps) {
       <SpeakControls speak={speak} hasVoice={url !== undefined} />
     </div>
   );
+  // Before a Recall answer only the learner's own voice: the sentence's would give it away.
+  const early = !soundVisible && (
+    <div class="card-sound">
+      <SpeakControls speak={speak} hasVoice={url !== undefined} hidden />
+    </div>
+  );
 
   return (
     <article class="card" data-mode={mode} aria-label={`${MODE_LABEL[mode]} card`}>
@@ -266,6 +274,7 @@ function Card(props: SentenceCardProps) {
       {mode === "listen" && !revealed && <p class="card-hint">Listen first. The text is hidden.</p>}
 
       {!revealed && sound}
+      {early}
 
       {mode === "listen" && !revealed && (
         <button
