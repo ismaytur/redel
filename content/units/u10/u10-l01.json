@@ -1,0 +1,2067 @@
+{
+  "id": "u10-l01",
+  "sentences": [
+    {
+      "id": "u10-l01-s01",
+      "et": "Kati käis enne kooli kolm aastat lasteaias.",
+      "en": "Before school Kati went to kindergarten for three years.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "käis",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "enne",
+          "base": "enne",
+          "parts": [
+            {
+              "text": "enne",
+              "meaning": "before"
+            }
+          ]
+        },
+        {
+          "text": "kooli",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "lasteaias",
+          "base": "lasteaed",
+          "parts": [
+            {
+              "text": "lasteaia",
+              "meaning": "kindergarten"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "numbers", "part-number", "short-illative", "enne-parast", "past"]
+    },
+    {
+      "id": "u10-l01-s02",
+      "et": "Mart on seitse aastat vana ja käib esimeses klassis.",
+      "en": "Mart is seven years old and is in the first class.",
+      "words": [
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "seitse",
+          "base": "seitse",
+          "parts": [
+            {
+              "text": "seitse",
+              "meaning": "seven"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "käib",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "esimeses",
+          "base": "esimene",
+          "parts": [
+            {
+              "text": "esimese",
+              "meaning": "first"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "klassis",
+          "base": "klass",
+          "parts": [
+            {
+              "text": "klassi",
+              "meaning": "class, school year"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "present",
+        "case-where",
+        "numbers",
+        "part-number",
+        "ordinals"
+      ]
+    },
+    {
+      "id": "u10-l01-s03",
+      "et": "Kati käib neljandas klassis ja Mart esimeses.",
+      "en": "Kati is in the fourth class and Mart in the first.",
+      "words": [
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "käib",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "neljandas",
+          "base": "neljas",
+          "parts": [
+            {
+              "text": "neljanda",
+              "meaning": "fourth"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "klassis",
+          "base": "klass",
+          "parts": [
+            {
+              "text": "klassi",
+              "meaning": "class, school year"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "Mart",
+          "base": "Mart",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mart",
+              "meaning": "Mart"
+            }
+          ]
+        },
+        {
+          "text": "esimeses",
+          "base": "esimene",
+          "parts": [
+            {
+              "text": "esimese",
+              "meaning": "first"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "ordinals"]
+    },
+    {
+      "id": "u10-l01-s04",
+      "et": "Mari õpetab Kati koolis matemaatikat ja füüsikat.",
+      "en": "Mari teaches maths and physics at Kati's school.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "õpetab",
+          "base": "õpetama",
+          "parts": [
+            {
+              "text": "õpeta",
+              "meaning": "teach"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "matemaatikat",
+          "base": "matemaatika",
+          "parts": [
+            {
+              "text": "matemaatika",
+              "meaning": "maths"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "füüsikat",
+          "base": "füüsika",
+          "parts": [
+            {
+              "text": "füüsika",
+              "meaning": "physics"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "case-where", "part-object"]
+    },
+    {
+      "id": "u10-l01-s05",
+      "et": "Eesti lapsed käivad põhikoolis üheksa aastat.",
+      "en": "Estonian children go to basic school for nine years.",
+      "words": [
+        {
+          "text": "Eesti",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "lapsed",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "lapse",
+              "meaning": "child"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "käivad",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (regularly)"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "põhikoolis",
+          "base": "põhikool",
+          "parts": [
+            {
+              "text": "põhikooli",
+              "meaning": "basic school (years 1-9)"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "üheksa",
+          "base": "üheksa",
+          "parts": [
+            {
+              "text": "üheksa",
+              "meaning": "nine"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "part-number", "plural"]
+    },
+    {
+      "id": "u10-l01-s06",
+      "et": "Pärast põhikooli tahab Kati astuda gümnaasiumi.",
+      "en": "After basic school Kati wants to go on to upper secondary school.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "põhikooli",
+          "base": "põhikool",
+          "parts": [
+            {
+              "text": "põhikooli",
+              "meaning": "basic school",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tahab",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Kati",
+          "base": "Kati",
+          "name": true,
+          "parts": [
+            {
+              "text": "Kati",
+              "meaning": "Kati"
+            }
+          ]
+        },
+        {
+          "text": "astuda",
+          "base": "astuma",
+          "parts": [
+            {
+              "text": "astu",
+              "meaning": "enter, go on to"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "gümnaasiumi",
+          "base": "gümnaasium",
+          "parts": [
+            {
+              "text": "gümnaasiumi",
+              "meaning": "upper secondary school",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "short-illative", "da-inf", "enne-parast"]
+    },
+    {
+      "id": "u10-l01-s07",
+      "et": "Jüri ei läinud gümnaasiumi, ta läks kutsekooli.",
+      "en": "Jüri didn't go to upper secondary school, he went to vocational school.",
+      "words": [
+        {
+          "text": "Jüri",
+          "base": "Jüri",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jüri",
+              "meaning": "Jüri"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "läinud",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läinud",
+              "meaning": "gone (after ei)",
+              "label": ["nud"],
+              "note": "irregular: the -nud form of minema"
+            }
+          ]
+        },
+        {
+          "text": "gümnaasiumi",
+          "base": "gümnaasium",
+          "parts": [
+            {
+              "text": "gümnaasiumi",
+              "meaning": "upper secondary school",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "läks",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "läks",
+              "meaning": "went",
+              "label": ["past", "3sg"],
+              "note": "irregular: past of minema"
+            }
+          ]
+        },
+        {
+          "text": "kutsekooli",
+          "base": "kutsekool",
+          "parts": [
+            {
+              "text": "kutsekooli",
+              "meaning": "vocational school",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "short-illative", "past", "neg-past"]
+    },
+    {
+      "id": "u10-l01-s08",
+      "et": "Kutsekoolis õppis Jüri kolm aastat kokaks.",
+      "en": "At vocational school Jüri trained as a cook for three years.",
+      "words": [
+        {
+          "text": "Kutsekoolis",
+          "base": "kutsekool",
+          "parts": [
+            {
+              "text": "Kutsekooli",
+              "meaning": "vocational school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "õppis",
+          "base": "õppima",
+          "parts": [
+            {
+              "text": "õppi",
+              "meaning": "study"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "Jüri",
+          "base": "Jüri",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jüri",
+              "meaning": "Jüri"
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "kokaks",
+          "base": "kokk",
+          "parts": [
+            {
+              "text": "koka",
+              "meaning": "cook"
+            },
+            {
+              "text": "ks",
+              "meaning": "(to become)",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "numbers", "part-number", "past", "ks-for"]
+    },
+    {
+      "id": "u10-l01-s09",
+      "et": "Jüri vanemad lõpetasid keskkooli 1990. aastal.",
+      "en": "Jüri's parents finished secondary school in 1990.",
+      "words": [
+        {
+          "text": "Jüri",
+          "base": "Jüri",
+          "name": true,
+          "parts": [
+            {
+              "text": "Jüri",
+              "meaning": "Jüri"
+            }
+          ]
+        },
+        {
+          "text": "vanemad",
+          "base": "vanem",
+          "parts": [
+            {
+              "text": "vanema",
+              "meaning": "parent"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "lõpetasid",
+          "base": "lõpetama",
+          "parts": [
+            {
+              "text": "lõpeta",
+              "meaning": "finish"
+            },
+            {
+              "text": "sid",
+              "meaning": "they (past)",
+              "label": ["past", "3pl"]
+            }
+          ]
+        },
+        {
+          "text": "keskkooli",
+          "base": "keskkool",
+          "parts": [
+            {
+              "text": "keskkooli",
+              "meaning": "secondary school",
+              "label": ["gen"]
+            }
+          ],
+          "note": "keskkooli lõpetama = finish secondary school"
+        },
+        {
+          "text": "1990",
+          "base": "1990",
+          "parts": [
+            {
+              "text": "1990",
+              "meaning": "1990th (written 1990.)",
+              "note": "1990. aastal = in the year 1990"
+            }
+          ]
+        },
+        {
+          "text": "aastal",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "l",
+              "meaning": "in (a year)",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["case-where", "plural", "past"]
+    },
+    {
+      "id": "u10-l01-s10",
+      "et": "Pärast keskkooli astus Mari Tartu ülikooli.",
+      "en": "After secondary school Mari went to the University of Tartu.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "keskkooli",
+          "base": "keskkool",
+          "parts": [
+            {
+              "text": "keskkooli",
+              "meaning": "secondary school",
+              "label": ["gen"]
+            }
+          ],
+          "note": "keskkooli lõpetama = finish secondary school"
+        },
+        {
+          "text": "astus",
+          "base": "astuma",
+          "parts": [
+            {
+              "text": "astu",
+              "meaning": "enter, go on to"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "Tartu",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ülikooli",
+          "base": "ülikool",
+          "parts": [
+            {
+              "text": "ülikooli",
+              "meaning": "university",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["short-illative", "enne-parast", "past"]
+    },
+    {
+      "id": "u10-l01-s11",
+      "et": "Mari eriala Tartu ülikoolis oli matemaatika.",
+      "en": "Mari's subject at the University of Tartu was maths.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "eriala",
+          "base": "eriala",
+          "parts": [
+            {
+              "text": "eriala",
+              "meaning": "subject, field of study"
+            }
+          ]
+        },
+        {
+          "text": "Tartu",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ülikoolis",
+          "base": "ülikool",
+          "parts": [
+            {
+              "text": "ülikooli",
+              "meaning": "university"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "matemaatika",
+          "base": "matemaatika",
+          "parts": [
+            {
+              "text": "matemaatika",
+              "meaning": "maths"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "past"]
+    },
+    {
+      "id": "u10-l01-s12",
+      "et": "Mari oli viis aastat Tartus üliõpilane.",
+      "en": "Mari was a university student in Tartu for five years.",
+      "words": [
+        {
+          "text": "Mari",
+          "base": "Mari",
+          "name": true,
+          "parts": [
+            {
+              "text": "Mari",
+              "meaning": "Mari"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "üliõpilane",
+          "base": "üliõpilane",
+          "parts": [
+            {
+              "text": "üliõpilane",
+              "meaning": "university student"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "numbers", "part-number", "past"]
+    },
+    {
+      "id": "u10-l01-s13",
+      "et": "Tartus elab palju tudengeid, sest seal on vana ülikool.",
+      "en": "Many students live in Tartu, because there is an old university there.",
+      "words": [
+        {
+          "text": "Tartus",
+          "base": "Tartu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tartu",
+              "meaning": "Tartu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "tudengeid",
+          "base": "tudeng",
+          "parts": [
+            {
+              "text": "tudenge",
+              "meaning": "student"
+            },
+            {
+              "text": "id",
+              "meaning": "(plural, after palju)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "seal",
+          "base": "seal",
+          "parts": [
+            {
+              "text": "seal",
+              "meaning": "there"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "ülikool",
+          "base": "ülikool",
+          "parts": [
+            {
+              "text": "ülikool",
+              "meaning": "university"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "present",
+        "case-where",
+        "part-object",
+        "place-adverbs",
+        "plural",
+        "sest",
+        "part-plural"
+      ]
+    },
+    {
+      "id": "u10-l01-s14",
+      "et": "Õpilane käib koolis, tudeng käib ülikoolis.",
+      "en": "A pupil goes to school, a student goes to university.",
+      "words": [
+        {
+          "text": "Õpilane",
+          "base": "õpilane",
+          "parts": [
+            {
+              "text": "Õpilane",
+              "meaning": "pupil"
+            }
+          ]
+        },
+        {
+          "text": "käib",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tudeng",
+          "base": "tudeng",
+          "parts": [
+            {
+              "text": "tudeng",
+              "meaning": "student"
+            }
+          ]
+        },
+        {
+          "text": "käib",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go, visit"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ülikoolis",
+          "base": "ülikool",
+          "parts": [
+            {
+              "text": "ülikooli",
+              "meaning": "university"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where"]
+    },
+    {
+      "id": "u10-l01-s15",
+      "et": "Ma käisin koolis Inglismaal, mitte Eestis.",
+      "en": "I went to school in England, not in Estonia.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "käisin",
+          "base": "käima",
+          "parts": [
+            {
+              "text": "käi",
+              "meaning": "go (and come back)"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "Inglismaal",
+          "base": "Inglismaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Inglismaa",
+              "meaning": "England"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "mitte",
+          "base": "mitte",
+          "parts": [
+            {
+              "text": "mitte",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-where", "past"]
+    },
+    {
+      "id": "u10-l01-s16",
+      "et": "Koolis meeldis mulle kõige rohkem ajalugu.",
+      "en": "At school I liked history most of all.",
+      "words": [
+        {
+          "text": "Koolis",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "Kooli",
+              "meaning": "school"
+            },
+            {
+              "text": "s",
+              "meaning": "in, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "meeldis",
+          "base": "meeldima",
+          "parts": [
+            {
+              "text": "meeldi",
+              "meaning": "please (be liked)"
+            },
+            {
+              "text": "s",
+              "meaning": "it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "ajalugu",
+          "base": "ajalugu",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time's"
+            },
+            {
+              "text": "lugu",
+              "meaning": "story"
+            }
+          ],
+          "note": "ajalugu = history"
+        }
+      ],
+      "patterns": ["case-where", "case-motion", "meeldima", "past", "comparison"]
+    },
+    {
+      "id": "u10-l01-s17",
+      "et": "Minu õde armastas kirjandust ja luges palju.",
+      "en": "My sister loved literature and read a lot.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "õde",
+          "base": "õde",
+          "parts": [
+            {
+              "text": "õde",
+              "meaning": "sister"
+            }
+          ]
+        },
+        {
+          "text": "armastas",
+          "base": "armastama",
+          "parts": [
+            {
+              "text": "armasta",
+              "meaning": "love"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kirjandust",
+          "base": "kirjandus",
+          "parts": [
+            {
+              "text": "kirjandus",
+              "meaning": "literature"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "luges",
+          "base": "lugema",
+          "parts": [
+            {
+              "text": "luge",
+              "meaning": "read"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "conj-basic", "part-object", "past"]
+    },
+    {
+      "id": "u10-l01-s18",
+      "et": "Matemaatika oli mulle kõige raskem aine.",
+      "en": "Maths was the hardest subject for me.",
+      "words": [
+        {
+          "text": "Matemaatika",
+          "base": "matemaatika",
+          "parts": [
+            {
+              "text": "Matemaatika",
+              "meaning": "maths"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mulle",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "lle",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "kõige",
+          "base": "kõige",
+          "parts": [
+            {
+              "text": "kõige",
+              "meaning": "most (with -m: the …-est)"
+            }
+          ]
+        },
+        {
+          "text": "raskem",
+          "base": "raskem",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard"
+            },
+            {
+              "text": "m",
+              "meaning": "-er",
+              "label": ["comp"]
+            }
+          ]
+        },
+        {
+          "text": "aine",
+          "base": "aine",
+          "parts": [
+            {
+              "text": "aine",
+              "meaning": "school subject"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-motion", "pron-cases", "past", "comparison"]
+    },
+    {
+      "id": "u10-l01-s19",
+      "et": "Kooli lõpus saavad kõik õpilased tunnistuse.",
+      "en": "At the end of school all pupils get a certificate.",
+      "words": [
+        {
+          "text": "Kooli",
+          "base": "kool",
+          "parts": [
+            {
+              "text": "Kooli",
+              "meaning": "school",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "lõpus",
+          "base": "lõpp",
+          "parts": [
+            {
+              "text": "lõpu",
+              "meaning": "end"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "saavad",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everything, all"
+            }
+          ]
+        },
+        {
+          "text": "õpilased",
+          "base": "õpilane",
+          "parts": [
+            {
+              "text": "õpilase",
+              "meaning": "pupil"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "tunnistuse",
+          "base": "tunnistus",
+          "parts": [
+            {
+              "text": "tunnistuse",
+              "meaning": "school certificate (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "present",
+        "case-where",
+        "short-illative",
+        "plural",
+        "total-object",
+        "indefinite"
+      ]
+    },
+    {
+      "id": "u10-l01-s20",
+      "et": "Ma lõpetasin ülikooli Londonis ja sain diplomi.",
+      "en": "I finished university in London and got a diploma.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lõpetasin",
+          "base": "lõpetama",
+          "parts": [
+            {
+              "text": "lõpeta",
+              "meaning": "finish"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ülikooli",
+          "base": "ülikool",
+          "parts": [
+            {
+              "text": "ülikooli",
+              "meaning": "university",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "Londonis",
+          "base": "London",
+          "name": true,
+          "parts": [
+            {
+              "text": "Londoni",
+              "meaning": "London"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sain",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "get, become"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "diplomi",
+          "base": "diplom",
+          "parts": [
+            {
+              "text": "diplomi",
+              "meaning": "diploma (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "case-where", "short-illative", "past", "total-object"]
+    },
+    {
+      "id": "u10-l01-s21",
+      "et": "Haridus on Eestis tasuta, ka ülikoolis.",
+      "en": "Education is free in Estonia, also at university.",
+      "words": [
+        {
+          "text": "Haridus",
+          "base": "haridus",
+          "parts": [
+            {
+              "text": "Haridus",
+              "meaning": "education"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "tasuta",
+          "base": "tasu",
+          "parts": [
+            {
+              "text": "tasu",
+              "meaning": "payment, fee"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "ülikoolis",
+          "base": "ülikool",
+          "parts": [
+            {
+              "text": "ülikooli",
+              "meaning": "university"
+            },
+            {
+              "text": "s",
+              "meaning": "at, in",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "ta"]
+    },
+    {
+      "id": "u10-l01-s22",
+      "et": "Mul on kõrgharidus, ma lõpetasin ülikooli 2010. aastal.",
+      "en": "I have a higher education, I finished university in 2010.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kõrgharidus",
+          "base": "kõrgharidus",
+          "parts": [
+            {
+              "text": "kõrg",
+              "meaning": "high"
+            },
+            {
+              "text": "haridus",
+              "meaning": "education"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lõpetasin",
+          "base": "lõpetama",
+          "parts": [
+            {
+              "text": "lõpeta",
+              "meaning": "finish"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ülikooli",
+          "base": "ülikool",
+          "parts": [
+            {
+              "text": "ülikooli",
+              "meaning": "university",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "2010",
+          "base": "2010",
+          "parts": [
+            {
+              "text": "2010",
+              "meaning": "2010th (written 2010.)",
+              "note": "2010. aastal = in the year 2010"
+            }
+          ]
+        },
+        {
+          "text": "aastal",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "l",
+              "meaning": "in (a year)",
+              "label": ["ad"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "mul-on", "short-illative", "past"]
+    }
+  ]
+}
