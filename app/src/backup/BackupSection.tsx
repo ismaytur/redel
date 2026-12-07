@@ -77,12 +77,11 @@ export function BackupSection(props: {
       merged = change((current) => importProgress(current, text));
     } catch {
       // The browser refused the write (storage full).
-      setStep(unchanged("The merged progress could not be saved."));
-      return;
+      merged = undefined;
     }
-    // A refused save has its own notice at the top of the screen.
+    // Said here too: the screen's notice may be out of sight.
     if (merged === undefined) {
-      setStep({ at: "idle" });
+      setStep(unchanged("The merged progress could not be saved."));
       return;
     }
     onMerged(merged);

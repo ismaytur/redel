@@ -49,8 +49,8 @@ content to B1 ships inside it.
   themselves on opening, never during a session (`docs/offline.md`).
 - A static site on Cloudflare Pages: no backend, no login. Anyone with the link can use it; each
   browser keeps its own progress and settings. Export saves progress to a dated file (for example
-  in iCloud Drive); Today reminds after 14 days without one (`docs/progress.md`). Import, which
-  will move progress between devices, has no button yet.
+  in iCloud Drive) and Import merges such a file from another device, both in Settings; Today
+  reminds after 14 days without an export (`docs/progress.md`).
 - Every command runs through mise: `./redel <task>`.
 
 ## What is out

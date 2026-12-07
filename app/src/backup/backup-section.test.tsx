@@ -97,6 +97,7 @@ describe("Import in Settings", () => {
     await screen.findByRole("group");
     click("Cancel");
     expect(screen.queryByRole("group", { name: /^Merge/ })).toBeNull();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Import…" }));
     expect(storage.getItem(PROGRESS_KEY)).toBe(before);
   });
 
@@ -109,6 +110,7 @@ describe("Import in Settings", () => {
       "Merged. This device now holds:2 sentences studied. First studied 2027-03-02, last studied 2027-03-10.",
     );
     expect(Object.keys(stored().schedules)).toEqual(["u01-l01-s01", "u01-l01-s02"]);
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Import…" }));
   });
 
   it("shows an imported setting in its field", async () => {
