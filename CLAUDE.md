@@ -51,15 +51,15 @@ everything ships finished: content, tests, docs.
 ## Sessions
 - **Coordinator**: starts one builder per issue and one reviewer per builder, with the model and
   effort the issue names; checks reports against the branch and the issue.
-- **Builder**: builds its issue on its own branch (`issue-<n>-<slug>`, cut from `dev`) in its own
+- **Builder**: builds its issue on its own branch (`issue-<n>-<slug>`, cut from `main`) in its own
   worktree, with tests and docs; keeps Current state; asks its reviewer when the issue's
   agreements are checked one by one and `./redel check` passes.
 - **Reviewer**: gets the issue and the diff, not the history. At most two rounds; anything still
   disputed goes to the organiser.
-- **Joining**: after the reviewer agrees, the builder merges `dev` into its branch, runs `./redel
-  check`, pushes onto `dev` (`git push origin HEAD:dev`; a rejected push means merge again; never
-  force), comments and closes the issue. `main` moves only by fast-forward to
-  `dev` on the organiser's word.
+- **Joining**: after the reviewer agrees, the builder merges `main` into its branch, runs `./redel
+  check`, pushes onto `main` (`git push origin HEAD:main`; a rejected push means merge again; never
+  force), comments and closes the issue. `main` is the only long-lived branch; the site changes
+  only when the organiser runs `./redel deploy`.
 - Commits: small, Conventional Commits (`feat:`, `fix:`, `content:`, `docs:`) with the issue
   number.
 - A session writes only in its own worktree and stops only processes it started.
