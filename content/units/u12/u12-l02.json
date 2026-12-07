@@ -466,155 +466,6 @@
     },
     {
       "id": "u12-l02-s05",
-      "et": "Kui mul oleks palju raha, siis ma ostaksin maja mere ääres.",
-      "en": "If I had a lot of money, I would buy a house by the sea.",
-      "words": [
-        {
-          "text": "Kui",
-          "base": "kui",
-          "parts": [
-            {
-              "text": "Kui",
-              "meaning": "when, if"
-            }
-          ]
-        },
-        {
-          "text": "mul",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "mu",
-              "meaning": "I, me"
-            },
-            {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
-            }
-          ]
-        },
-        {
-          "text": "oleks",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "ole",
-              "meaning": "be"
-            },
-            {
-              "text": "ks",
-              "meaning": "would",
-              "label": ["cond"]
-            }
-          ]
-        },
-        {
-          "text": "palju",
-          "base": "palju",
-          "parts": [
-            {
-              "text": "palju",
-              "meaning": "much, a lot"
-            }
-          ]
-        },
-        {
-          "text": "raha",
-          "base": "raha",
-          "parts": [
-            {
-              "text": "raha",
-              "meaning": "money",
-              "label": ["part"]
-            }
-          ]
-        },
-        {
-          "text": "siis",
-          "base": "siis",
-          "parts": [
-            {
-              "text": "siis",
-              "meaning": "then"
-            }
-          ]
-        },
-        {
-          "text": "ma",
-          "base": "mina",
-          "parts": [
-            {
-              "text": "ma",
-              "meaning": "I"
-            }
-          ]
-        },
-        {
-          "text": "ostaksin",
-          "base": "ostma",
-          "parts": [
-            {
-              "text": "osta",
-              "meaning": "buy"
-            },
-            {
-              "text": "ksin",
-              "meaning": "I would",
-              "label": ["cond", "1sg"]
-            }
-          ]
-        },
-        {
-          "text": "maja",
-          "base": "maja",
-          "parts": [
-            {
-              "text": "maja",
-              "meaning": "house",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "mere",
-          "base": "meri",
-          "parts": [
-            {
-              "text": "mere",
-              "meaning": "sea",
-              "label": ["gen"]
-            }
-          ]
-        },
-        {
-          "text": "ääres",
-          "base": "äär",
-          "parts": [
-            {
-              "text": "ääre",
-              "meaning": "edge, side"
-            },
-            {
-              "text": "s",
-              "meaning": "at, by",
-              "label": ["in"]
-            }
-          ]
-        }
-      ],
-      "patterns": [
-        "pronouns",
-        "olema",
-        "case-where",
-        "mul-on",
-        "conj-kui",
-        "part-amount",
-        "cond-if"
-      ]
-    },
-    {
-      "id": "u12-l02-s06",
       "et": "Kui ma oleksin rikas, ostaksin ma maja mere ääres.",
       "en": "If I were rich, I would buy a house by the sea.",
       "words": [
@@ -729,6 +580,121 @@
       "patterns": ["pronouns", "olema", "case-where", "conj-kui", "cond-if"]
     },
     {
+      "id": "u12-l02-s06",
+      "et": "Kui ma oleksin rikas, ostaksin ma villa mere ääres.",
+      "en": "If I were rich, I would buy a villa by the sea.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "rikas",
+          "base": "rikas",
+          "parts": [
+            {
+              "text": "rikas",
+              "meaning": "rich"
+            }
+          ]
+        },
+        {
+          "text": "ostaksin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "osta",
+              "meaning": "buy"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "villa",
+          "base": "villa",
+          "parts": [
+            {
+              "text": "villa",
+              "meaning": "villa (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "mere",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ääres",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "ääre",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "s",
+              "meaning": "at, by",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "conj-kui", "total-object", "cond-if"]
+    },
+    {
       "id": "u12-l02-s07",
       "et": "Kui ma oleksin rikas, sõidaksin ma ümber maailma.",
       "en": "If I were rich, I would travel around the world.",
@@ -830,8 +796,8 @@
     },
     {
       "id": "u12-l02-s08",
-      "et": "Kui ma võidaksin miljon eurot, sõidaksin ma ümber maailma.",
-      "en": "If I won a million euros, I would travel around the world.",
+      "et": "Kui ma võidaksin lotoga miljon eurot, sõidaksin ma ümber maailma.",
+      "en": "If I won a million euros in the lottery, I would travel around the world.",
       "words": [
         {
           "text": "Kui",
@@ -865,6 +831,21 @@
               "text": "ksin",
               "meaning": "I would",
               "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "lotoga",
+          "base": "loto",
+          "parts": [
+            {
+              "text": "loto",
+              "meaning": "lottery"
+            },
+            {
+              "text": "ga",
+              "meaning": "in (with)",
+              "label": ["kom"]
             }
           ]
         },
@@ -941,12 +922,12 @@
           "note": "ümber + genitive = around"
         }
       ],
-      "patterns": ["pronouns", "part-object", "conj-kui", "cond-if"]
+      "patterns": ["pronouns", "part-object", "ga", "conj-kui", "cond-if"]
     },
     {
       "id": "u12-l02-s09",
-      "et": "Mida te teeksite, kui te võidaksite miljon eurot?",
-      "en": "What would you do if you won a million euros?",
+      "et": "Mida te teeksite, kui te võidaksite lotoga miljon eurot?",
+      "en": "What would you do if you won a million euros in the lottery?",
       "words": [
         {
           "text": "Mida",
@@ -1026,6 +1007,21 @@
           ]
         },
         {
+          "text": "lotoga",
+          "base": "loto",
+          "parts": [
+            {
+              "text": "loto",
+              "meaning": "lottery"
+            },
+            {
+              "text": "ga",
+              "meaning": "in (with)",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
           "text": "miljon",
           "base": "miljon",
           "parts": [
@@ -1051,7 +1047,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "part-object", "q-cases", "conj-kui", "cond-if"]
+      "patterns": ["pronouns", "questions", "part-object", "q-cases", "ga", "conj-kui", "cond-if"]
     },
     {
       "id": "u12-l02-s10",
@@ -1238,8 +1234,8 @@
     },
     {
       "id": "u12-l02-s12",
-      "et": "Kui sa saaksid valida, kus sa elaksid?",
-      "en": "If you could choose, where would you live?",
+      "et": "Kui sul oleks üks soov, mida sa sooviksid?",
+      "en": "If you had one wish, what would you wish for?",
       "words": [
         {
           "text": "Kui",
@@ -1252,52 +1248,67 @@
           ]
         },
         {
-          "text": "sa",
+          "text": "sul",
           "base": "sina",
           "parts": [
             {
-              "text": "sa",
+              "text": "su",
               "meaning": "you"
-            }
-          ]
-        },
-        {
-          "text": "saaksid",
-          "base": "saama",
-          "parts": [
-            {
-              "text": "saa",
-              "meaning": "can"
             },
             {
-              "text": "ksid",
-              "meaning": "you would",
-              "label": ["cond", "2sg"]
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
             }
           ]
         },
         {
-          "text": "valida",
-          "base": "valima",
+          "text": "oleks",
+          "base": "olema",
           "parts": [
             {
-              "text": "vali",
-              "meaning": "choose"
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ks",
+              "meaning": "would",
+              "label": ["cond"]
+            }
+          ]
+        },
+        {
+          "text": "üks",
+          "base": "üks",
+          "parts": [
+            {
+              "text": "üks",
+              "meaning": "one"
+            }
+          ]
+        },
+        {
+          "text": "soov",
+          "base": "soov",
+          "parts": [
+            {
+              "text": "soov",
+              "meaning": "wish"
+            }
+          ]
+        },
+        {
+          "text": "mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "mi",
+              "meaning": "what"
             },
             {
               "text": "da",
-              "meaning": "to",
-              "label": ["da"]
-            }
-          ]
-        },
-        {
-          "text": "kus",
-          "base": "kus",
-          "parts": [
-            {
-              "text": "kus",
-              "meaning": "where"
+              "meaning": "(object)",
+              "label": ["part"]
             }
           ]
         },
@@ -1312,12 +1323,12 @@
           ]
         },
         {
-          "text": "elaksid",
-          "base": "elama",
+          "text": "sooviksid",
+          "base": "soovima",
           "parts": [
             {
-              "text": "ela",
-              "meaning": "live"
+              "text": "soovi",
+              "meaning": "wish"
             },
             {
               "text": "ksid",
@@ -1327,12 +1338,21 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "questions", "da-inf", "conj-kui", "cond-if"]
+      "patterns": [
+        "pronouns",
+        "olema",
+        "questions",
+        "mul-on",
+        "numbers",
+        "q-cases",
+        "conj-kui",
+        "cond-if"
+      ]
     },
     {
       "id": "u12-l02-s13",
-      "et": "Kui ma saaksin valida, elaksin ma Itaalias mere ääres.",
-      "en": "If I could choose, I would live in Italy by the sea.",
+      "et": "Kui ma saaksin valida, elaksin ma mõnes soojas paigas.",
+      "en": "If I could choose, I would live somewhere warm.",
       "words": [
         {
           "text": "Kui",
@@ -1410,13 +1430,12 @@
           ]
         },
         {
-          "text": "Itaalias",
-          "base": "Itaalia",
-          "name": true,
+          "text": "mõnes",
+          "base": "mõni",
           "parts": [
             {
-              "text": "Itaalia",
-              "meaning": "Italy"
+              "text": "mõne",
+              "meaning": "some"
             },
             {
               "text": "s",
@@ -1426,27 +1445,31 @@
           ]
         },
         {
-          "text": "mere",
-          "base": "meri",
+          "text": "soojas",
+          "base": "soe",
           "parts": [
             {
-              "text": "mere",
-              "meaning": "sea",
-              "label": ["gen"]
+              "text": "sooja",
+              "meaning": "warm"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         },
         {
-          "text": "ääres",
-          "base": "äär",
+          "text": "paigas",
+          "base": "paik",
           "parts": [
             {
-              "text": "ääre",
-              "meaning": "edge, side"
+              "text": "paiga",
+              "meaning": "place"
             },
             {
               "text": "s",
-              "meaning": "at, by",
+              "meaning": "in",
               "label": ["in"]
             }
           ]
@@ -1551,8 +1574,8 @@
     },
     {
       "id": "u12-l02-s15",
-      "et": "Ma tahaksin kindlasti kunagi Jaapanisse reisida, sest seal on teine kultuur.",
-      "en": "I would definitely like to travel to Japan some day, because the culture there is different.",
+      "et": "Ma tahaksin kindlasti Jaapanisse reisida, ma unistan sellest juba ammu.",
+      "en": "I'd definitely like to travel to Japan, I've been dreaming of it for a long time.",
       "words": [
         {
           "text": "Ma",
@@ -1590,16 +1613,6 @@
           ]
         },
         {
-          "text": "kunagi",
-          "base": "kunagi",
-          "parts": [
-            {
-              "text": "kunagi",
-              "meaning": "ever, never (with ei)"
-            }
-          ]
-        },
-        {
           "text": "Jaapanisse",
           "base": "Jaapan",
           "name": true,
@@ -1631,66 +1644,73 @@
           ]
         },
         {
-          "text": "sest",
-          "base": "sest",
+          "text": "ma",
+          "base": "mina",
           "parts": [
             {
-              "text": "sest",
-              "meaning": "because"
+              "text": "ma",
+              "meaning": "I"
             }
           ]
         },
         {
-          "text": "seal",
-          "base": "seal",
+          "text": "unistan",
+          "base": "unistama",
           "parts": [
             {
-              "text": "seal",
-              "meaning": "there"
+              "text": "unista",
+              "meaning": "dream"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "sellest",
+          "base": "see",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "selle",
+              "meaning": "this, that"
+            },
+            {
+              "text": "st",
+              "meaning": "about",
+              "label": ["el"]
             }
           ]
         },
         {
-          "text": "teine",
-          "base": "teine",
+          "text": "juba",
+          "base": "juba",
           "parts": [
             {
-              "text": "teine",
-              "meaning": "second, other"
+              "text": "juba",
+              "meaning": "already"
             }
           ]
         },
         {
-          "text": "kultuur",
-          "base": "kultuur",
+          "text": "ammu",
+          "base": "ammu",
           "parts": [
             {
-              "text": "kultuur",
-              "meaning": "culture"
+              "text": "ammu",
+              "meaning": "long ago, for a long time"
             }
           ]
         }
       ],
       "patterns": [
         "pronouns",
-        "olema",
+        "present",
         "case-motion",
-        "place-adverbs",
-        "ordinals",
+        "demonstratives",
         "da-inf",
-        "sest",
+        "st-about",
         "cond-polite"
       ]
     },
@@ -1954,11 +1974,12 @@
         },
         {
           "text": "julge",
-          "base": "julge",
+          "base": "julgema",
           "parts": [
             {
               "text": "julge",
-              "meaning": "brave"
+              "meaning": "dare",
+              "label": ["neg"]
             }
           ]
         },
@@ -2028,7 +2049,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "case-where", "da-inf"]
+      "patterns": ["pronouns", "case-where", "neg-verb", "da-inf"]
     },
     {
       "id": "u12-l02-s19",
@@ -2345,8 +2366,8 @@
     },
     {
       "id": "u12-l02-s22",
-      "et": "Kui täna oleks soe, läheksime me randa.",
-      "en": "If it were warm today, we would go to the beach.",
+      "et": "Kui mul oleks võimalus, elaksin ma paar aastat välismaal.",
+      "en": "If I had the chance, I would live abroad for a couple of years.",
       "words": [
         {
           "text": "Kui",
@@ -2359,12 +2380,17 @@
           ]
         },
         {
-          "text": "täna",
-          "base": "täna",
+          "text": "mul",
+          "base": "mina",
           "parts": [
             {
-              "text": "täna",
-              "meaning": "today"
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
             }
           ]
         },
@@ -2384,55 +2410,287 @@
           ]
         },
         {
-          "text": "soe",
-          "base": "soe",
+          "text": "võimalus",
+          "base": "võimalus",
           "parts": [
             {
-              "text": "soe",
-              "meaning": "warm"
+              "text": "võimalus",
+              "meaning": "chance, possibility"
             }
           ]
         },
         {
-          "text": "läheksime",
-          "base": "minema",
+          "text": "elaksin",
+          "base": "elama",
           "parts": [
             {
-              "text": "lähe",
-              "meaning": "go"
+              "text": "ela",
+              "meaning": "live"
             },
             {
-              "text": "ksime",
-              "meaning": "we would",
-              "label": ["cond", "1pl"]
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
             }
           ]
         },
         {
-          "text": "me",
+          "text": "ma",
           "base": "mina",
           "parts": [
             {
-              "text": "me",
-              "meaning": "we",
-              "label": ["pl"]
+              "text": "ma",
+              "meaning": "I"
             }
           ]
         },
         {
-          "text": "randa",
-          "base": "rand",
+          "text": "paar",
+          "base": "paar",
           "parts": [
             {
-              "text": "randa",
-              "meaning": "to the beach",
-              "label": ["ill"],
-              "note": "short form of into"
+              "text": "paar",
+              "meaning": "a couple, two or three"
+            }
+          ]
+        },
+        {
+          "text": "aastat",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "välismaal",
+          "base": "välismaa",
+          "parts": [
+            {
+              "text": "välismaa",
+              "meaning": "abroad"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "short-illative", "conj-kui", "cond-if"]
+      "patterns": [
+        "pronouns",
+        "olema",
+        "case-where",
+        "mul-on",
+        "conj-kui",
+        "part-amount",
+        "cond-if"
+      ]
+    },
+    {
+      "id": "u12-l02-s23",
+      "et": "Kui ma oleksin Austraalias, ujuksin ma ookeanis delfiinidega.",
+      "en": "If I were in Australia, I would swim with dolphins in the ocean.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oleksin",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "Austraalias",
+          "base": "Austraalia",
+          "name": true,
+          "parts": [
+            {
+              "text": "Austraalia",
+              "meaning": "Australia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ujuksin",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "ksin",
+              "meaning": "I would",
+              "label": ["cond", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ookeanis",
+          "base": "ookean",
+          "parts": [
+            {
+              "text": "ookeani",
+              "meaning": "ocean"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "delfiinidega",
+          "base": "delfiin",
+          "parts": [
+            {
+              "text": "delfiini",
+              "meaning": "dolphin"
+            },
+            {
+              "text": "de",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "case-where", "ga", "conj-kui", "plural-cases", "cond-if"]
+    },
+    {
+      "id": "u12-l02-s24",
+      "et": "Minu unistus on näha kunagi virmalisi.",
+      "en": "My dream is to see the northern lights one day.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "unistus",
+          "base": "unistus",
+          "parts": [
+            {
+              "text": "unistus",
+              "meaning": "dream"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "näha",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näha",
+              "meaning": "see",
+              "label": ["da"],
+              "note": "irregular: the da-form of nägema"
+            }
+          ]
+        },
+        {
+          "text": "kunagi",
+          "base": "kunagi",
+          "parts": [
+            {
+              "text": "kunagi",
+              "meaning": "ever, never (with ei)"
+            }
+          ]
+        },
+        {
+          "text": "virmalisi",
+          "base": "virmalised",
+          "parts": [
+            {
+              "text": "virmalis",
+              "meaning": "northern lights"
+            },
+            {
+              "text": "i",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "part-object", "plural", "da-inf", "part-plural"]
     }
   ]
 }

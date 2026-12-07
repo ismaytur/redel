@@ -452,8 +452,8 @@
     },
     {
       "id": "u12-l01-s05",
-      "et": "Järgmisel aastal hakkan ma eksamiks õppima.",
-      "en": "Next year I'll start studying for the exam.",
+      "et": "Järgmisel aastal hakkan ma eksamiks valmistuma.",
+      "en": "Next year I'll start preparing for the exam.",
       "words": [
         {
           "text": "Järgmisel",
@@ -526,12 +526,12 @@
           ]
         },
         {
-          "text": "õppima",
-          "base": "õppima",
+          "text": "valmistuma",
+          "base": "valmistuma",
           "parts": [
             {
-              "text": "õppi",
-              "meaning": "learn"
+              "text": "valmistu",
+              "meaning": "prepare"
             },
             {
               "text": "ma",
@@ -545,8 +545,8 @@
     },
     {
       "id": "u12-l01-s06",
-      "et": "Tulevikus tahan ma tööl eesti keelt rääkida.",
-      "en": "In the future I want to speak Estonian at work.",
+      "et": "Tulevikus kavatsen ma tööl eesti keelt rääkida.",
+      "en": "In the future I intend to speak Estonian at work.",
       "words": [
         {
           "text": "Tulevikus",
@@ -564,12 +564,12 @@
           ]
         },
         {
-          "text": "tahan",
-          "base": "tahtma",
+          "text": "kavatsen",
+          "base": "kavatsema",
           "parts": [
             {
-              "text": "taha",
-              "meaning": "want"
+              "text": "kavatse",
+              "meaning": "intend"
             },
             {
               "text": "n",
@@ -648,90 +648,84 @@
     },
     {
       "id": "u12-l01-s07",
-      "et": "Minu plaan on tulevikus Tartusse kolida.",
-      "en": "My plan is to move to Tartu in the future.",
+      "et": "Ma kardan, et firma koondab mind.",
+      "en": "I'm afraid the firm will lay me off.",
       "words": [
         {
-          "text": "Minu",
+          "text": "Ma",
           "base": "mina",
           "parts": [
             {
-              "text": "Minu",
-              "meaning": "my",
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kardan",
+          "base": "kartma",
+          "parts": [
+            {
+              "text": "karda",
+              "meaning": "fear, be afraid"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "firma",
+          "base": "firma",
+          "parts": [
+            {
+              "text": "firma",
+              "meaning": "firm's",
               "label": ["gen"]
             }
           ]
         },
         {
-          "text": "plaan",
-          "base": "plaan",
+          "text": "koondab",
+          "base": "koondama",
           "parts": [
             {
-              "text": "plaan",
-              "meaning": "plan"
-            }
-          ]
-        },
-        {
-          "text": "on",
-          "base": "olema",
-          "parts": [
-            {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
-            }
-          ]
-        },
-        {
-          "text": "tulevikus",
-          "base": "tulevik",
-          "parts": [
-            {
-              "text": "tuleviku",
-              "meaning": "future"
+              "text": "koonda",
+              "meaning": "lay off"
             },
             {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
             }
           ]
         },
         {
-          "text": "Tartusse",
-          "base": "Tartu",
-          "name": true,
+          "text": "mind",
+          "base": "mina",
           "parts": [
             {
-              "text": "Tartu",
-              "meaning": "Tartu"
-            },
-            {
-              "text": "sse",
-              "meaning": "into, to",
-              "label": ["ill"]
-            }
-          ]
-        },
-        {
-          "text": "kolida",
-          "base": "kolima",
-          "parts": [
-            {
-              "text": "koli",
-              "meaning": "move (house)"
-            },
-            {
-              "text": "da",
-              "meaning": "to",
-              "label": ["da"]
+              "text": "mind",
+              "meaning": "me",
+              "label": ["part"],
+              "note": "partitive of mina"
             }
           ]
         }
       ],
-      "patterns": ["olema", "genitive-pron", "case-where", "case-motion", "da-inf"]
+      "patterns": ["pronouns", "present", "part-object", "pron-cases", "conj-et"]
     },
     {
       "id": "u12-l01-s08",
@@ -822,51 +816,26 @@
     },
     {
       "id": "u12-l01-s09",
-      "et": "Ma otsustasin, et hakkan iga päev eesti keelt õppima.",
-      "en": "I decided that I'll start learning Estonian every day.",
+      "et": "Loodetavasti sooritan ma järgmisel aastal eesti keele eksami.",
+      "en": "Hopefully I'll pass the Estonian exam next year.",
       "words": [
         {
-          "text": "Ma",
-          "base": "mina",
+          "text": "Loodetavasti",
+          "base": "loodetavasti",
           "parts": [
             {
-              "text": "Ma",
-              "meaning": "I"
+              "text": "Loodetavasti",
+              "meaning": "hopefully"
             }
           ]
         },
         {
-          "text": "otsustasin",
-          "base": "otsustama",
+          "text": "sooritan",
+          "base": "sooritama",
           "parts": [
             {
-              "text": "otsusta",
-              "meaning": "decide"
-            },
-            {
-              "text": "sin",
-              "meaning": "I",
-              "label": ["past", "1sg"]
-            }
-          ]
-        },
-        {
-          "text": "et",
-          "base": "et",
-          "parts": [
-            {
-              "text": "et",
-              "meaning": "that"
-            }
-          ]
-        },
-        {
-          "text": "hakkan",
-          "base": "hakkama",
-          "parts": [
-            {
-              "text": "hakka",
-              "meaning": "start"
+              "text": "soorita",
+              "meaning": "pass (an exam)"
             },
             {
               "text": "n",
@@ -876,22 +845,42 @@
           ]
         },
         {
-          "text": "iga",
-          "base": "iga",
+          "text": "ma",
+          "base": "mina",
           "parts": [
             {
-              "text": "iga",
-              "meaning": "every"
+              "text": "ma",
+              "meaning": "I"
             }
           ]
         },
         {
-          "text": "päev",
-          "base": "päev",
+          "text": "järgmisel",
+          "base": "järgmine",
           "parts": [
             {
-              "text": "päev",
-              "meaning": "day"
+              "text": "järgmise",
+              "meaning": "next"
+            },
+            {
+              "text": "l",
+              "meaning": "on, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "aastal",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year"
+            },
+            {
+              "text": "l",
+              "meaning": "in (a year)",
+              "label": ["ad"]
             }
           ]
         },
@@ -906,37 +895,29 @@
           ]
         },
         {
-          "text": "keelt",
+          "text": "keele",
           "base": "keel",
           "parts": [
             {
-              "text": "keel",
-              "meaning": "language"
-            },
-            {
-              "text": "t",
-              "meaning": "(object)",
-              "label": ["part"]
+              "text": "keele",
+              "meaning": "language",
+              "label": ["gen"]
             }
           ]
         },
         {
-          "text": "õppima",
-          "base": "õppima",
+          "text": "eksami",
+          "base": "eksam",
           "parts": [
             {
-              "text": "õppi",
-              "meaning": "learn"
-            },
-            {
-              "text": "ma",
-              "meaning": "to",
-              "label": ["ma"]
+              "text": "eksami",
+              "meaning": "exam (whole object)",
+              "label": ["gen"]
             }
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "part-object", "ma-inf", "past", "conj-et"]
+      "patterns": ["pronouns", "present", "case-where", "total-object"]
     },
     {
       "id": "u12-l01-s10",
@@ -1118,8 +1099,8 @@
     },
     {
       "id": "u12-l01-s12",
-      "et": "Iga kuu säästan ma sada eurot reisi jaoks.",
-      "en": "Every month I save a hundred euros for a trip.",
+      "et": "Iga kuu säästan ma sada eurot maailmareisi jaoks.",
+      "en": "Every month I save a hundred euros for a trip around the world.",
       "words": [
         {
           "text": "Iga",
@@ -1192,12 +1173,12 @@
           ]
         },
         {
-          "text": "reisi",
-          "base": "reis",
+          "text": "maailmareisi",
+          "base": "maailmareis",
           "parts": [
             {
-              "text": "reisi",
-              "meaning": "trip",
+              "text": "maailmareisi",
+              "meaning": "trip around the world (whole object)",
               "label": ["gen"]
             }
           ]
@@ -1213,7 +1194,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "present", "numbers", "part-number"]
+      "patterns": ["pronouns", "present", "numbers", "part-number", "total-object"]
     },
     {
       "id": "u12-l01-s13",
@@ -1397,8 +1378,8 @@
     },
     {
       "id": "u12-l01-s15",
-      "et": "Pensionil tahab isa maal elada ja aias töötada.",
-      "en": "In retirement father wants to live in the country and work in the garden.",
+      "et": "Pensionil tahab isa maal elada ja lapselastega mängida.",
+      "en": "In retirement father wants to live in the country and play with his grandchildren.",
       "words": [
         {
           "text": "Pensionil",
@@ -1481,27 +1462,32 @@
           ]
         },
         {
-          "text": "aias",
-          "base": "aed",
+          "text": "lapselastega",
+          "base": "lapselaps",
           "parts": [
             {
-              "text": "aia",
-              "meaning": "garden"
+              "text": "lapselas",
+              "meaning": "grandchild"
             },
             {
-              "text": "s",
-              "meaning": "in",
-              "label": ["in"]
+              "text": "te",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
             }
           ]
         },
         {
-          "text": "töötada",
-          "base": "töötama",
+          "text": "mängida",
+          "base": "mängima",
           "parts": [
             {
-              "text": "tööta",
-              "meaning": "work"
+              "text": "mängi",
+              "meaning": "play"
             },
             {
               "text": "da",
@@ -1511,12 +1497,12 @@
           ]
         }
       ],
-      "patterns": ["conj-basic", "present", "case-where", "da-inf"]
+      "patterns": ["conj-basic", "present", "case-where", "ga", "da-inf", "plural-cases"]
     },
     {
       "id": "u12-l01-s16",
-      "et": "Anna mõtleb palju oma karjäärile Eestis.",
-      "en": "Anna is thinking about her career in Estonia.",
+      "et": "Anna kavatseb tulevikus Eestis karjääri teha.",
+      "en": "Anna intends to build a career in Estonia in the future.",
       "words": [
         {
           "text": "Anna",
@@ -1530,12 +1516,12 @@
           ]
         },
         {
-          "text": "mõtleb",
-          "base": "mõtlema",
+          "text": "kavatseb",
+          "base": "kavatsema",
           "parts": [
             {
-              "text": "mõtle",
-              "meaning": "think"
+              "text": "kavatse",
+              "meaning": "intend"
             },
             {
               "text": "b",
@@ -1545,40 +1531,19 @@
           ]
         },
         {
-          "text": "palju",
-          "base": "palju",
+          "text": "tulevikus",
+          "base": "tulevik",
           "parts": [
             {
-              "text": "palju",
-              "meaning": "much, a lot"
-            }
-          ]
-        },
-        {
-          "text": "oma",
-          "base": "oma",
-          "parts": [
-            {
-              "text": "oma",
-              "meaning": "own"
-            }
-          ]
-        },
-        {
-          "text": "karjäärile",
-          "base": "karjäär",
-          "parts": [
-            {
-              "text": "karjääri",
-              "meaning": "career"
+              "text": "tuleviku",
+              "meaning": "future"
             },
             {
-              "text": "le",
-              "meaning": "about",
-              "label": ["all"]
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
-          ],
-          "note": "mõtlema + -le = think about"
+          ]
         },
         {
           "text": "Eestis",
@@ -1595,14 +1560,37 @@
               "label": ["in"]
             }
           ]
+        },
+        {
+          "text": "karjääri",
+          "base": "karjäär",
+          "parts": [
+            {
+              "text": "karjääri",
+              "meaning": "career (object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "teha",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "teha",
+              "meaning": "do",
+              "label": ["da"],
+              "note": "irregular: the da-form of tegema"
+            }
+          ]
         }
       ],
-      "patterns": ["present", "case-where", "case-motion", "oma"]
+      "patterns": ["present", "case-where", "part-object", "da-inf"]
     },
     {
       "id": "u12-l01-s17",
-      "et": "Toomas tegi firmas väga kiiresti karjääri.",
-      "en": "Toomas made a career in the firm very quickly.",
+      "et": "Toomas tegi firmas kiiresti karjääri ja saavutas palju.",
+      "en": "Toomas made a quick career in the firm and achieved a lot.",
       "words": [
         {
           "text": "Toomas",
@@ -1643,16 +1631,6 @@
           ]
         },
         {
-          "text": "väga",
-          "base": "väga",
-          "parts": [
-            {
-              "text": "väga",
-              "meaning": "very"
-            }
-          ]
-        },
-        {
           "text": "kiiresti",
           "base": "kiiresti",
           "parts": [
@@ -1672,9 +1650,44 @@
               "label": ["part"]
             }
           ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "saavutas",
+          "base": "saavutama",
+          "parts": [
+            {
+              "text": "saavuta",
+              "meaning": "achieve"
+            },
+            {
+              "text": "s",
+              "meaning": "he (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
         }
       ],
-      "patterns": ["case-where", "part-object", "adverbs", "past"]
+      "patterns": ["conj-basic", "case-where", "part-object", "adverbs", "past"]
     },
     {
       "id": "u12-l01-s18",
@@ -1814,8 +1827,8 @@
     },
     {
       "id": "u12-l01-s19",
-      "et": "See on raske valik, ma pean veel mõtlema.",
-      "en": "It's a hard choice, I still have to think.",
+      "et": "See on raske valik ja ma pean kiiresti otsustama.",
+      "en": "It's a hard choice and I have to decide quickly.",
       "words": [
         {
           "text": "See",
@@ -1860,6 +1873,16 @@
           ]
         },
         {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
           "text": "ma",
           "base": "mina",
           "parts": [
@@ -1885,22 +1908,22 @@
           ]
         },
         {
-          "text": "veel",
-          "base": "veel",
+          "text": "kiiresti",
+          "base": "kiiresti",
           "parts": [
             {
-              "text": "veel",
-              "meaning": "yet, still"
+              "text": "kiiresti",
+              "meaning": "quickly"
             }
           ]
         },
         {
-          "text": "mõtlema",
-          "base": "mõtlema",
+          "text": "otsustama",
+          "base": "otsustama",
           "parts": [
             {
-              "text": "mõtle",
-              "meaning": "think"
+              "text": "otsusta",
+              "meaning": "decide"
             },
             {
               "text": "ma",
@@ -1910,7 +1933,7 @@
           ]
         }
       ],
-      "patterns": ["pronouns", "olema", "present", "ma-inf"]
+      "patterns": ["pronouns", "olema", "conj-basic", "present", "ma-inf", "adverbs"]
     },
     {
       "id": "u12-l01-s20",
@@ -2107,93 +2130,325 @@
     },
     {
       "id": "u12-l01-s22",
-      "et": "Mis plaanid sul järgmiseks aastaks on?",
-      "en": "What plans do you have for next year?",
+      "et": "Tulevikus tahan ma saada ettevõtjaks ja avada oma firma.",
+      "en": "In the future I want to become an entrepreneur and open my own firm.",
       "words": [
         {
-          "text": "Mis",
-          "base": "mis",
+          "text": "Tulevikus",
+          "base": "tulevik",
           "parts": [
             {
-              "text": "Mis",
-              "meaning": "what"
+              "text": "Tuleviku",
+              "meaning": "future"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
             }
           ]
         },
         {
-          "text": "plaanid",
-          "base": "plaan",
+          "text": "tahan",
+          "base": "tahtma",
           "parts": [
             {
-              "text": "plaani",
-              "meaning": "plan"
+              "text": "taha",
+              "meaning": "want"
             },
             {
-              "text": "d",
-              "meaning": "(plural)",
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "saada",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "ettevõtjaks",
+          "base": "ettevõtja",
+          "parts": [
+            {
+              "text": "ettevõtja",
+              "meaning": "entrepreneur"
+            },
+            {
+              "text": "ks",
+              "meaning": "(become)",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "avada",
+          "base": "avama",
+          "parts": [
+            {
+              "text": "ava",
+              "meaning": "open"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "firma",
+          "base": "firma",
+          "parts": [
+            {
+              "text": "firma",
+              "meaning": "firm's",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-where", "oma", "da-inf", "ks-become"]
+    },
+    {
+      "id": "u12-l01-s23",
+      "et": "Me võtsime pangast kodulaenu, et osta oma korteri.",
+      "en": "We took a home loan from the bank to buy our own flat.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
               "label": ["pl"]
             }
           ]
         },
         {
-          "text": "sul",
-          "base": "sina",
+          "text": "võtsime",
+          "base": "võtma",
           "parts": [
             {
-              "text": "su",
-              "meaning": "you"
+              "text": "võt",
+              "meaning": "take"
             },
             {
-              "text": "l",
-              "meaning": "at",
-              "label": ["ad"]
+              "text": "sime",
+              "meaning": "we (past)",
+              "label": ["past", "1pl"]
             }
           ]
         },
         {
-          "text": "järgmiseks",
-          "base": "järgmine",
+          "text": "pangast",
+          "base": "pank",
           "parts": [
             {
-              "text": "järgmise",
-              "meaning": "next"
+              "text": "panga",
+              "meaning": "bank"
             },
             {
-              "text": "ks",
-              "meaning": "for",
-              "label": ["tr"]
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
             }
           ]
         },
         {
-          "text": "aastaks",
-          "base": "aasta",
+          "text": "kodulaenu",
+          "base": "kodulaen",
           "parts": [
             {
-              "text": "aasta",
-              "meaning": "year"
-            },
-            {
-              "text": "ks",
-              "meaning": "for",
-              "label": ["tr"]
+              "text": "kodulaenu",
+              "meaning": "home loan (object)",
+              "label": ["part"]
             }
           ]
         },
         {
-          "text": "on",
-          "base": "olema",
+          "text": "et",
+          "base": "et",
           "parts": [
             {
-              "text": "on",
-              "meaning": "is",
-              "label": ["3sg"],
-              "note": "irregular"
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "osta",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "korteri",
+          "base": "korter",
+          "parts": [
+            {
+              "text": "korteri",
+              "meaning": "flat",
+              "label": ["gen"]
             }
           ]
         }
       ],
-      "patterns": ["olema", "questions", "mul-on", "plural", "ks-for"]
+      "patterns": ["pronouns", "case-motion", "part-object", "oma", "past", "conj-et"]
+    },
+    {
+      "id": "u12-l01-s24",
+      "et": "Kodulaen tuleb tagasi maksta kahekümne aasta jooksul.",
+      "en": "The home loan has to be paid back within twenty years.",
+      "words": [
+        {
+          "text": "Kodulaen",
+          "base": "kodulaen",
+          "parts": [
+            {
+              "text": "Kodulaen",
+              "meaning": "home loan"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "tagasi",
+          "base": "tagasi",
+          "parts": [
+            {
+              "text": "tagasi",
+              "meaning": "back"
+            }
+          ]
+        },
+        {
+          "text": "maksta",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maks",
+              "meaning": "pay"
+            },
+            {
+              "text": "ta",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "kahekümne",
+          "base": "kakskümmend",
+          "parts": [
+            {
+              "text": "kahekümne",
+              "meaning": "twenty",
+              "label": ["gen"]
+            }
+          ],
+          "note": "üle + a number in the genitive = more than"
+        },
+        {
+          "text": "aasta",
+          "base": "aasta",
+          "parts": [
+            {
+              "text": "aasta",
+              "meaning": "year's, of the year",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jooksul",
+          "base": "jooksul",
+          "parts": [
+            {
+              "text": "jooksul",
+              "meaning": "within"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "numbers", "particle-verbs", "tuleb"]
     }
   ]
 }
