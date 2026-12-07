@@ -1,0 +1,2252 @@
+{
+  "id": "u07-l13",
+  "sentences": [
+    {
+      "id": "u07-l13-s01",
+      "et": "Mul on täna väga hea tuju.",
+      "en": "I'm in a very good mood today.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "väga",
+          "base": "väga",
+          "parts": [
+            {
+              "text": "väga",
+              "meaning": "very"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "tuju",
+          "base": "tuju",
+          "parts": [
+            {
+              "text": "tuju",
+              "meaning": "mood"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "mul-on"]
+    },
+    {
+      "id": "u07-l13-s02",
+      "et": "Kuidas on sinu meeleolu täna?",
+      "en": "How is your mood today?",
+      "words": [
+        {
+          "text": "Kuidas",
+          "base": "kuidas",
+          "parts": [
+            {
+              "text": "Kuidas",
+              "meaning": "how"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "sinu",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sinu",
+              "meaning": "your",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "meeleolu",
+          "base": "meeleolu",
+          "parts": [
+            {
+              "text": "meele",
+              "meaning": "mind's"
+            },
+            {
+              "text": "olu",
+              "meaning": "state"
+            }
+          ],
+          "note": "meeleolu = mood"
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "questions", "genitive-pron"]
+    },
+    {
+      "id": "u07-l13-s03",
+      "et": "Liikumine ja hea toitumine parandavad meeleolu.",
+      "en": "Exercise and good food improve your mood.",
+      "words": [
+        {
+          "text": "Liikumine",
+          "base": "liikumine",
+          "parts": [
+            {
+              "text": "Liiku",
+              "meaning": "move"
+            },
+            {
+              "text": "mine",
+              "meaning": "-ing (the activity)"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "toitumine",
+          "base": "toitumine",
+          "parts": [
+            {
+              "text": "toitumine",
+              "meaning": "eating, diet"
+            }
+          ]
+        },
+        {
+          "text": "parandavad",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "improve"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "meeleolu",
+          "base": "meeleolu",
+          "parts": [
+            {
+              "text": "meele",
+              "meaning": "mind's"
+            },
+            {
+              "text": "olu",
+              "meaning": "state"
+            }
+          ],
+          "note": "meeleolu = mood"
+        }
+      ],
+      "patterns": ["conj-basic", "present", "mine-noun"]
+    },
+    {
+      "id": "u07-l13-s04",
+      "et": "Ma olen närviline, sest homme on operatsioon.",
+      "en": "I'm nervous because the operation is tomorrow.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "närviline",
+          "base": "närviline",
+          "parts": [
+            {
+              "text": "närvi",
+              "meaning": "nerve"
+            },
+            {
+              "text": "line",
+              "meaning": "-y, full of"
+            }
+          ],
+          "note": "närviline = nervous"
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "homme",
+          "base": "homme",
+          "parts": [
+            {
+              "text": "homme",
+              "meaning": "tomorrow"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "operatsioon",
+          "base": "operatsioon",
+          "parts": [
+            {
+              "text": "operatsioon",
+              "meaning": "operation"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "sest"]
+    },
+    {
+      "id": "u07-l13-s05",
+      "et": "Linnas on elu kiire ja närviline.",
+      "en": "Life in the city is fast and nervous.",
+      "words": [
+        {
+          "text": "Linnas",
+          "base": "linn",
+          "parts": [
+            {
+              "text": "Linna",
+              "meaning": "town"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "elu",
+          "base": "elu",
+          "parts": [
+            {
+              "text": "elu",
+              "meaning": "life"
+            }
+          ]
+        },
+        {
+          "text": "kiire",
+          "base": "kiire",
+          "parts": [
+            {
+              "text": "kiire",
+              "meaning": "fast, busy"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "närviline",
+          "base": "närviline",
+          "parts": [
+            {
+              "text": "närvi",
+              "meaning": "nerve"
+            },
+            {
+              "text": "line",
+              "meaning": "-y, full of"
+            }
+          ],
+          "note": "närviline = nervous"
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u07-l13-s06",
+      "et": "Pärast pikka tööpäeva tunnen ma suurt väsimust.",
+      "en": "After a long working day I feel great tiredness.",
+      "words": [
+        {
+          "text": "Pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "Pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "pikka",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikka",
+              "meaning": "long",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tööpäeva",
+          "base": "tööpäev",
+          "parts": [
+            {
+              "text": "tööpäeva",
+              "meaning": "working day",
+              "label": ["part"],
+              "note": "after pärast"
+            }
+          ]
+        },
+        {
+          "text": "tunnen",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tunne",
+              "meaning": "feel"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "suurt",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "väsimust",
+          "base": "väsimus",
+          "parts": [
+            {
+              "text": "väsimus",
+              "meaning": "tiredness"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "compounds", "present", "part-object", "enne-parast"]
+    },
+    {
+      "id": "u07-l13-s07",
+      "et": "Tööl on palju pinget ja stressi.",
+      "en": "There's a lot of tension and stress at work.",
+      "words": [
+        {
+          "text": "Tööl",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "Töö",
+              "meaning": "work"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "pinget",
+          "base": "pinge",
+          "parts": [
+            {
+              "text": "pinge",
+              "meaning": "tension"
+            },
+            {
+              "text": "t",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "stressi",
+          "base": "stress",
+          "parts": [
+            {
+              "text": "stressi",
+              "meaning": "stress",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where", "part-amount"]
+    },
+    {
+      "id": "u07-l13-s08",
+      "et": "Pinge ja stress on närvidele kahjulikud.",
+      "en": "Tension and stress are bad for the nerves.",
+      "words": [
+        {
+          "text": "Pinge",
+          "base": "pinge",
+          "parts": [
+            {
+              "text": "Pinge",
+              "meaning": "tension"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "stress",
+          "base": "stress",
+          "parts": [
+            {
+              "text": "stress",
+              "meaning": "stress"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "närvidele",
+          "base": "närv",
+          "parts": [
+            {
+              "text": "närvi",
+              "meaning": "nerve"
+            },
+            {
+              "text": "dele",
+              "meaning": "to, for (plural)",
+              "label": ["pl", "all"]
+            }
+          ]
+        },
+        {
+          "text": "kahjulikud",
+          "base": "kahjulik",
+          "parts": [
+            {
+              "text": "kahjuliku",
+              "meaning": "harmful"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "plural", "plural-cases"]
+    },
+    {
+      "id": "u07-l13-s09",
+      "et": "Kui mul on valu ja väsimus, on tuju halb.",
+      "en": "When I'm in pain and tired, my mood is bad.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "valu",
+          "base": "valu",
+          "parts": [
+            {
+              "text": "valu",
+              "meaning": "pain"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "väsimus",
+          "base": "väsimus",
+          "parts": [
+            {
+              "text": "väsimus",
+              "meaning": "tiredness"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tuju",
+          "base": "tuju",
+          "parts": [
+            {
+              "text": "tuju",
+              "meaning": "mood"
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on"]
+    },
+    {
+      "id": "u07-l13-s10",
+      "et": "Unetus on suur mure, ma ei maga öösel hästi.",
+      "en": "Insomnia is a big worry, I don't sleep well at night.",
+      "words": [
+        {
+          "text": "Unetus",
+          "base": "unetus",
+          "parts": [
+            {
+              "text": "Une",
+              "meaning": "sleep's"
+            },
+            {
+              "text": "tus",
+              "meaning": "-lessness"
+            }
+          ],
+          "note": "unetus = insomnia"
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "mure",
+          "base": "mure",
+          "parts": [
+            {
+              "text": "mure",
+              "meaning": "worry, trouble"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "maga",
+          "base": "magama",
+          "parts": [
+            {
+              "text": "maga",
+              "meaning": "sleep",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "öösel",
+          "base": "öösel",
+          "parts": [
+            {
+              "text": "öösel",
+              "meaning": "at night"
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "neg-verb"]
+    },
+    {
+      "id": "u07-l13-s11",
+      "et": "Unetuse ravi võib olla pikk ja raske.",
+      "en": "Treating insomnia can be long and hard.",
+      "words": [
+        {
+          "text": "Unetuse",
+          "base": "unetus",
+          "parts": [
+            {
+              "text": "Unetuse",
+              "meaning": "insomnia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ravi",
+          "base": "ravi",
+          "parts": [
+            {
+              "text": "ravi",
+              "meaning": "treatment"
+            }
+          ]
+        },
+        {
+          "text": "võib",
+          "base": "võima",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "can, may"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "olla",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "olla",
+              "meaning": "to be",
+              "label": ["da"],
+              "note": "irregular: the da-form of olema"
+            }
+          ]
+        },
+        {
+          "text": "pikk",
+          "base": "pikk",
+          "parts": [
+            {
+              "text": "pikk",
+              "meaning": "long"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult, heavy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "present", "da-inf"]
+    },
+    {
+      "id": "u07-l13-s12",
+      "et": "Vanaisa võtab unetuse vastu unerohtu.",
+      "en": "Grandfather takes sleeping pills for his insomnia.",
+      "words": [
+        {
+          "text": "Vanaisa",
+          "base": "vanaisa",
+          "parts": [
+            {
+              "text": "Vanaisa",
+              "meaning": "grandfather"
+            }
+          ]
+        },
+        {
+          "text": "võtab",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võta",
+              "meaning": "take"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "unetuse",
+          "base": "unetus",
+          "parts": [
+            {
+              "text": "unetuse",
+              "meaning": "insomnia's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "vastu",
+          "base": "vastu",
+          "parts": [
+            {
+              "text": "vastu",
+              "meaning": "against"
+            }
+          ]
+        },
+        {
+          "text": "unerohtu",
+          "base": "unerohi",
+          "parts": [
+            {
+              "text": "unerohtu",
+              "meaning": "sleeping pills (some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "present", "part-object"]
+    },
+    {
+      "id": "u07-l13-s13",
+      "et": "Arst ütles, et unerohtu ei tohi võtta iga päev.",
+      "en": "The doctor said that you mustn't take sleeping pills every day.",
+      "words": [
+        {
+          "text": "Arst",
+          "base": "arst",
+          "parts": [
+            {
+              "text": "Arst",
+              "meaning": "doctor"
+            }
+          ]
+        },
+        {
+          "text": "ütles",
+          "base": "ütlema",
+          "parts": [
+            {
+              "text": "ütle",
+              "meaning": "say"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "et",
+          "base": "et",
+          "parts": [
+            {
+              "text": "et",
+              "meaning": "that"
+            }
+          ]
+        },
+        {
+          "text": "unerohtu",
+          "base": "unerohi",
+          "parts": [
+            {
+              "text": "unerohtu",
+              "meaning": "sleeping pills (some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "tohi",
+          "base": "tohtima",
+          "parts": [
+            {
+              "text": "tohi",
+              "meaning": "may, be allowed",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "võtta",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võtt",
+              "meaning": "take"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        },
+        {
+          "text": "iga",
+          "base": "iga",
+          "parts": [
+            {
+              "text": "iga",
+              "meaning": "every"
+            }
+          ]
+        },
+        {
+          "text": "päev",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päev",
+              "meaning": "day"
+            }
+          ]
+        }
+      ],
+      "patterns": ["neg-verb", "part-neg", "past", "conj-et", "modals"]
+    },
+    {
+      "id": "u07-l13-s14",
+      "et": "Apteegis ostsin ma unerohtu ja valuvaigistit.",
+      "en": "At the pharmacy I bought sleeping pills and a painkiller.",
+      "words": [
+        {
+          "text": "Apteegis",
+          "base": "apteek",
+          "parts": [
+            {
+              "text": "Apteegi",
+              "meaning": "pharmacy"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ostsin",
+          "base": "ostma",
+          "parts": [
+            {
+              "text": "ost",
+              "meaning": "buy"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "unerohtu",
+          "base": "unerohi",
+          "parts": [
+            {
+              "text": "unerohtu",
+              "meaning": "sleeping pills (some)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "valuvaigistit",
+          "base": "valuvaigisti",
+          "parts": [
+            {
+              "text": "valu",
+              "meaning": "pain"
+            },
+            {
+              "text": "vaigisti",
+              "meaning": "silencer"
+            },
+            {
+              "text": "t",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "case-where", "part-object", "past"]
+    },
+    {
+      "id": "u07-l13-s15",
+      "et": "Isa oli närviline ja vihane, sest ma tulin hilja koju.",
+      "en": "Dad was nervous and angry because I came home late.",
+      "words": [
+        {
+          "text": "Isa",
+          "base": "isa",
+          "parts": [
+            {
+              "text": "Isa",
+              "meaning": "father"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "närviline",
+          "base": "närviline",
+          "parts": [
+            {
+              "text": "närvi",
+              "meaning": "nerve"
+            },
+            {
+              "text": "line",
+              "meaning": "-y, full of"
+            }
+          ],
+          "note": "närviline = nervous"
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vihane",
+          "base": "vihane",
+          "parts": [
+            {
+              "text": "vihane",
+              "meaning": "angry"
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tulin",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tul",
+              "meaning": "come"
+            },
+            {
+              "text": "in",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "hilja",
+          "base": "hilja",
+          "parts": [
+            {
+              "text": "hilja",
+              "meaning": "late"
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "short-illative", "sest", "past"]
+    },
+    {
+      "id": "u07-l13-s16",
+      "et": "Kui ma tunnen väsimust, olen ma kiiresti vihane.",
+      "en": "When I feel tired, I get angry quickly.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tunnen",
+          "base": "tundma",
+          "parts": [
+            {
+              "text": "tunne",
+              "meaning": "feel"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "väsimust",
+          "base": "väsimus",
+          "parts": [
+            {
+              "text": "väsimus",
+              "meaning": "tiredness"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "olen",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ole",
+              "meaning": "be"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "kiiresti",
+          "base": "kiiresti",
+          "parts": [
+            {
+              "text": "kiiresti",
+              "meaning": "quickly"
+            }
+          ]
+        },
+        {
+          "text": "vihane",
+          "base": "vihane",
+          "parts": [
+            {
+              "text": "vihane",
+              "meaning": "angry"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "part-object", "adverbs"]
+    },
+    {
+      "id": "u07-l13-s17",
+      "et": "Vanaema elab üksi ja on tihti üksildane.",
+      "en": "Grandmother lives alone and is often lonely.",
+      "words": [
+        {
+          "text": "Vanaema",
+          "base": "vanaema",
+          "parts": [
+            {
+              "text": "Vanaema",
+              "meaning": "grandmother"
+            }
+          ]
+        },
+        {
+          "text": "elab",
+          "base": "elama",
+          "parts": [
+            {
+              "text": "ela",
+              "meaning": "live"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "üksi",
+          "base": "üksi",
+          "parts": [
+            {
+              "text": "üksi",
+              "meaning": "alone"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "tihti",
+          "base": "tihti",
+          "parts": [
+            {
+              "text": "tihti",
+              "meaning": "often"
+            }
+          ]
+        },
+        {
+          "text": "üksildane",
+          "base": "üksildane",
+          "parts": [
+            {
+              "text": "üksildane",
+              "meaning": "lonely"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "compounds", "conj-basic", "present"]
+    },
+    {
+      "id": "u07-l13-s18",
+      "et": "Üksildasel inimesel on vaja sõpru ja abi.",
+      "en": "A lonely person needs friends and help.",
+      "words": [
+        {
+          "text": "Üksildasel",
+          "base": "üksildane",
+          "parts": [
+            {
+              "text": "Üksildase",
+              "meaning": "lonely"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "inimesel",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimese",
+              "meaning": "person"
+            },
+            {
+              "text": "l",
+              "meaning": "at, on (has)",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "sõpru",
+          "base": "sõber",
+          "parts": [
+            {
+              "text": "sõpru",
+              "meaning": "friend",
+              "label": ["pl", "part"],
+              "note": "irregular: sõber, sõpru"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "abi",
+          "base": "abi",
+          "parts": [
+            {
+              "text": "abi",
+              "meaning": "help"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "part-object",
+        "plural",
+        "part-plural",
+        "vaja"
+      ]
+    },
+    {
+      "id": "u07-l13-s19",
+      "et": "Laps nuttis, sest ta oli vihane ja üksildane.",
+      "en": "The child cried because he was angry and lonely.",
+      "words": [
+        {
+          "text": "Laps",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "Laps",
+              "meaning": "child"
+            }
+          ]
+        },
+        {
+          "text": "nuttis",
+          "base": "nutma",
+          "parts": [
+            {
+              "text": "nutt",
+              "meaning": "cry"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "sest",
+          "base": "sest",
+          "parts": [
+            {
+              "text": "sest",
+              "meaning": "because"
+            }
+          ]
+        },
+        {
+          "text": "ta",
+          "base": "tema",
+          "parts": [
+            {
+              "text": "ta",
+              "meaning": "he, she"
+            }
+          ]
+        },
+        {
+          "text": "oli",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "ol",
+              "meaning": "be"
+            },
+            {
+              "text": "i",
+              "meaning": "he, she, it (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vihane",
+          "base": "vihane",
+          "parts": [
+            {
+              "text": "vihane",
+              "meaning": "angry"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "üksildane",
+          "base": "üksildane",
+          "parts": [
+            {
+              "text": "üksildane",
+              "meaning": "lonely"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "conj-basic", "sest", "past"]
+    },
+    {
+      "id": "u07-l13-s20",
+      "et": "Kui mul on halb tuju, siis ma nutan.",
+      "en": "When I'm in a bad mood, I cry.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "if, when"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        },
+        {
+          "text": "tuju",
+          "base": "tuju",
+          "parts": [
+            {
+              "text": "tuju",
+              "meaning": "mood"
+            }
+          ]
+        },
+        {
+          "text": "siis",
+          "base": "siis",
+          "parts": [
+            {
+              "text": "siis",
+              "meaning": "then"
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "nutan",
+          "base": "nutma",
+          "parts": [
+            {
+              "text": "nuta",
+              "meaning": "cry"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "mul-on"]
+    },
+    {
+      "id": "u07-l13-s21",
+      "et": "Ema rahustas last, kes nuttis.",
+      "en": "Mother calmed the child who was crying.",
+      "words": [
+        {
+          "text": "Ema",
+          "base": "ema",
+          "parts": [
+            {
+              "text": "Ema",
+              "meaning": "mother"
+            }
+          ]
+        },
+        {
+          "text": "rahustas",
+          "base": "rahustama",
+          "parts": [
+            {
+              "text": "rahusta",
+              "meaning": "calm"
+            },
+            {
+              "text": "s",
+              "meaning": "she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        },
+        {
+          "text": "last",
+          "base": "laps",
+          "parts": [
+            {
+              "text": "last",
+              "meaning": "child",
+              "label": ["part"],
+              "note": "irregular: laps, last"
+            }
+          ]
+        },
+        {
+          "text": "kes",
+          "base": "kes",
+          "parts": [
+            {
+              "text": "kes",
+              "meaning": "who"
+            }
+          ]
+        },
+        {
+          "text": "nuttis",
+          "base": "nutma",
+          "parts": [
+            {
+              "text": "nutt",
+              "meaning": "cry"
+            },
+            {
+              "text": "is",
+              "meaning": "he, she (past)",
+              "label": ["3sg", "past"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["part-object", "past"]
+    },
+    {
+      "id": "u07-l13-s22",
+      "et": "Rahulik muusika rahustab närve ja parandab meeleolu.",
+      "en": "Calm music soothes the nerves and improves your mood.",
+      "words": [
+        {
+          "text": "Rahulik",
+          "base": "rahulik",
+          "parts": [
+            {
+              "text": "Rahulik",
+              "meaning": "calm"
+            }
+          ]
+        },
+        {
+          "text": "muusika",
+          "base": "muusika",
+          "parts": [
+            {
+              "text": "muusika",
+              "meaning": "music"
+            }
+          ]
+        },
+        {
+          "text": "rahustab",
+          "base": "rahustama",
+          "parts": [
+            {
+              "text": "rahusta",
+              "meaning": "calm, soothe"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "närve",
+          "base": "närv",
+          "parts": [
+            {
+              "text": "närv",
+              "meaning": "nerve"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "parandab",
+          "base": "parandama",
+          "parts": [
+            {
+              "text": "paranda",
+              "meaning": "improve"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "meeleolu",
+          "base": "meeleolu",
+          "parts": [
+            {
+              "text": "meele",
+              "meaning": "mind's"
+            },
+            {
+              "text": "olu",
+              "meaning": "state"
+            }
+          ],
+          "note": "meeleolu = mood"
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u07-l13-s23",
+      "et": "Soe vann rahustab ja aitab lõdvestuda.",
+      "en": "A warm bath calms you and helps you relax.",
+      "words": [
+        {
+          "text": "Soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "Soe",
+              "meaning": "warm"
+            }
+          ]
+        },
+        {
+          "text": "vann",
+          "base": "vann",
+          "parts": [
+            {
+              "text": "vann",
+              "meaning": "bath"
+            }
+          ]
+        },
+        {
+          "text": "rahustab",
+          "base": "rahustama",
+          "parts": [
+            {
+              "text": "rahusta",
+              "meaning": "calm, soothe"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "aitab",
+          "base": "aitama",
+          "parts": [
+            {
+              "text": "aita",
+              "meaning": "help"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "lõdvestuda",
+          "base": "lõdvestuma",
+          "parts": [
+            {
+              "text": "lõdvestu",
+              "meaning": "relax"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "da-inf"]
+    },
+    {
+      "id": "u07-l13-s24",
+      "et": "Saunas ma lõdvestun ja unustan pinge.",
+      "en": "In the sauna I relax and forget the tension.",
+      "words": [
+        {
+          "text": "Saunas",
+          "base": "saun",
+          "parts": [
+            {
+              "text": "Sauna",
+              "meaning": "sauna"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "lõdvestun",
+          "base": "lõdvestuma",
+          "parts": [
+            {
+              "text": "lõdvestu",
+              "meaning": "relax"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "unustan",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "pinge",
+          "base": "pinge",
+          "parts": [
+            {
+              "text": "pinge",
+              "meaning": "tension (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "present", "case-where", "total-object"]
+    },
+    {
+      "id": "u07-l13-s25",
+      "et": "Õhtul pärast tööd tuleb natuke lõdvestuda.",
+      "en": "In the evening after work you should relax a little.",
+      "words": [
+        {
+          "text": "Õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "Õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "pärast",
+              "meaning": "after"
+            }
+          ]
+        },
+        {
+          "text": "tööd",
+          "base": "töö",
+          "parts": [
+            {
+              "text": "töö",
+              "meaning": "work"
+            },
+            {
+              "text": "d",
+              "meaning": "(after pärast)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "natuke",
+          "base": "natuke",
+          "parts": [
+            {
+              "text": "natuke",
+              "meaning": "a little"
+            }
+          ]
+        },
+        {
+          "text": "lõdvestuda",
+          "base": "lõdvestuma",
+          "parts": [
+            {
+              "text": "lõdvestu",
+              "meaning": "relax"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "time-l", "enne-parast", "tuleb"]
+    }
+  ]
+}
