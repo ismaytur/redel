@@ -2,7 +2,15 @@
 
 import json
 
-from content_check.labels import ORDER, PATTERN_SIGNS, VERB_FORMS, form_features, matches
+from content_check.labels import (
+    ORDER,
+    PATTERN_SIGNS,
+    VERB_FORMS,
+    form_features,
+    grammar_name,
+    matches,
+    meaning_problem,
+)
 from content_check.load import SCHEMA_FILE
 from content_check.morph import Morph
 
@@ -79,3 +87,51 @@ def test_comparatives_superlatives_and_clitics_are_marked() -> None:
 
 def test_an_unknown_form_code_reads_as_nothing() -> None:
     assert form_features("xyz", "S", "") == []
+
+
+# How a part's meaning reads
+
+
+def test_a_part_with_a_case_or_the_plural_is_named_by_it() -> None:
+    assert grammar_name(["in"]) == "inessive"
+    assert grammar_name(["pl", "part"]) == "partitive plural"
+    assert grammar_name(["pl"]) == "plural"
+    assert grammar_name(["1sg"]) is None
+
+
+def test_a_meaning_in_the_one_style_passes() -> None:
+    for meaning, labels in [
+        ("in (inessive)", ["in"]),
+        ("coffee (partitive)", ["part"]),
+        ("jacket (genitive, whole object)", ["gen"]),
+        ("partitive (object)", ["part"]),
+        ("partitive plural (after palju)", ["pl", "part"]),
+        ("plural", ["pl"]),
+        ("you (plural, polite)", ["pl"]),
+        ("I", ["1sg"]),
+        ("he, she (past)", ["past", "3sg"]),
+    ]:
+        assert meaning_problem(meaning, labels) is None, meaning
+
+
+def test_every_other_spelling_of_a_case_is_refused() -> None:
+    for meaning, labels in [
+        ("(object)", ["part"]),
+        ("(object, plural)", ["pl", "part"]),
+        ("(plural, object)", ["pl", "part"]),
+        ("(object) (plural)", ["pl", "part"]),
+        ("in", ["in"]),
+        ("in (Inessive)", ["in"]),
+        ("in (inessive) (plural)", ["in", "pl"]),
+        ("in  (inessive)", ["in"]),
+        ("in (inessive, )", ["in"]),
+        ("partitive (partitive)", ["part"]),
+        ("(plural)", ["pl"]),
+    ]:
+        assert meaning_problem(meaning, labels), meaning
+
+
+def test_a_part_without_a_case_names_none() -> None:
+    assert meaning_problem("I (inessive)", ["1sg"]) == (
+        'names the case "inessive", but the part has no case label'
+    )

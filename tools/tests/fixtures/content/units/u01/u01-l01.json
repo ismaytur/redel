@@ -18,7 +18,7 @@
           "phrase": "tere hommikust",
           "parts": [
             { "text": "hommiku", "meaning": "morning" },
-            { "text": "st", "meaning": "from", "label": ["el"] }
+            { "text": "st", "meaning": "from (elative)", "label": ["el"] }
           ]
         },
         { "text": "Mina", "base": "mina", "parts": [{ "text": "Mina", "meaning": "I" }] },
@@ -81,7 +81,7 @@
           "name": true,
           "parts": [
             { "text": "Tallinna", "meaning": "Tallinn" },
-            { "text": "s", "meaning": "in", "label": ["in"] }
+            { "text": "s", "meaning": "in (inessive)", "label": ["in"] }
           ]
         }
       ],
@@ -110,7 +110,7 @@
           "base": "kool",
           "parts": [
             { "text": "kooli", "meaning": "school" },
-            { "text": "s", "meaning": "in", "label": ["in"] }
+            { "text": "s", "meaning": "in (inessive)", "label": ["in"] }
           ]
         },
         { "text": "ma", "base": "mina", "parts": [{ "text": "ma", "meaning": "I" }] },
@@ -125,7 +125,7 @@
         {
           "text": "koju",
           "base": "kodu",
-          "parts": [{ "text": "koju", "meaning": "to home", "label": ["ill"], "note": "irregular" }]
+          "parts": [{ "text": "koju", "meaning": "to home (illative)", "label": ["ill"], "note": "irregular" }]
         }
       ],
       "patterns": ["olema", "case-where"],

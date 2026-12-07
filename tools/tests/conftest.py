@@ -6,6 +6,7 @@ from typing import Any
 
 import pytest
 
+from content_check.forms import write
 from content_check.load import Problem, load
 from content_check.morph import Morph
 from content_check.rules import check
@@ -38,6 +39,10 @@ class Fixture:
 
     def sentence(self, number: int, change: Callable[[Json], None]) -> None:
         self.ladder(lambda d: change(d["sentences"][number - 1]))
+
+    def write_forms(self) -> None:
+        """Brings forms.json up to date, as ./redel content:forms does after a base changes."""
+        write(load(self.root), self.morph, self.root / "forms.json")
 
     def problems(self) -> list[Problem]:
         return check(load(self.root), self.morph)

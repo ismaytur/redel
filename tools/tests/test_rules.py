@@ -199,7 +199,9 @@ def test_the_base_is_one_of_vabamorfs_lemmas(fixture: Fixture) -> None:
 
 
 def test_a_label_vabamorf_does_not_read_is_refused(fixture: Fixture) -> None:
-    fixture.sentence(4, lambda s: word(s, "koolis")["parts"][1].update(label=["el"]))
+    fixture.sentence(
+        4, lambda s: word(s, "koolis")["parts"][1].update(label=["el"], meaning="from (elative)")
+    )
     [message] = only(fixture, "vabamorf-label")
     assert (
         "has parts labelled el, but Vabamorf reads it (base kool) only as: sg+in (sg in)" in message
@@ -219,7 +221,9 @@ def test_a_name_must_be_read_as_that_name(fixture: Fixture) -> None:
 
 
 def test_a_names_labels_are_checked_too(fixture: Fixture) -> None:
-    fixture.sentence(3, lambda s: word(s, "Tallinnas")["parts"][1].update(label=["ad"]))
+    fixture.sentence(
+        3, lambda s: word(s, "Tallinnas")["parts"][1].update(label=["ad"], meaning="at (adessive)")
+    )
     only(fixture, "vabamorf-label")
 
 
@@ -231,7 +235,8 @@ def test_a_label_on_the_stem_is_refused(fixture: Fixture) -> None:
     fixture.sentence(
         4,
         _koolis(
-            {"text": "kooli", "meaning": "school", "label": ["in"]}, {"text": "s", "meaning": "in"}
+            {"text": "kooli", "meaning": "school (inessive)", "label": ["in"]},
+            {"text": "s", "meaning": "in"},
         ),
     )
     [message] = only(fixture, "vabamorf-parts")
@@ -244,7 +249,8 @@ def test_a_word_cut_away_from_its_ending_is_refused(fixture: Fixture) -> None:
     fixture.sentence(
         4,
         _koolis(
-            {"text": "koo", "meaning": "school"}, {"text": "lis", "meaning": "in", "label": ["in"]}
+            {"text": "koo", "meaning": "school"},
+            {"text": "lis", "meaning": "in (inessive)", "label": ["in"]},
         ),
     )
     [message] = only(fixture, "vabamorf-parts")
@@ -252,7 +258,9 @@ def test_a_word_cut_away_from_its_ending_is_refused(fixture: Fixture) -> None:
 
 
 def test_a_regular_form_left_whole_without_a_note_is_refused(fixture: Fixture) -> None:
-    fixture.sentence(4, _koolis({"text": "koolis", "meaning": "in school", "label": ["in"]}))
+    fixture.sentence(
+        4, _koolis({"text": "koolis", "meaning": "in school (inessive)", "label": ["in"]})
+    )
     [message] = only(fixture, "vabamorf-parts")
     assert 'is one part, but Vabamorf reads a stem and the ending "s"' in message
 
@@ -265,7 +273,7 @@ def test_an_irregular_form_is_one_part_with_a_note(fixture: Fixture) -> None:
         lambda s: word(s, "koju").update(
             parts=[
                 {"text": "ko", "meaning": "home"},
-                {"text": "ju", "meaning": "to", "label": ["ill"]},
+                {"text": "ju", "meaning": "to (illative)", "label": ["ill"]},
             ]
         ),
     )
@@ -321,6 +329,7 @@ def test_a_fixed_phrase_of_a_later_unit_is_refused(fixture: Fixture) -> None:
         ]
 
     fixture.sentence(5, later)
+    fixture.write_forms()
     [message] = only(fixture, "phrase")
     assert 'uses the fixed phrase "tere tulemast" of unit u02; unit u01 comes before it' in message
 
@@ -348,10 +357,12 @@ def test_a_later_units_anchor_word_is_refused(fixture: Fixture) -> None:
         w.update(text="majas", base="maja")
         w["parts"] = [
             {"text": "maja", "meaning": "house"},
-            {"text": "s", "meaning": "in", "label": ["in"]},
+            {"text": "s", "meaning": "in (inessive)", "label": ["in"]},
         ]
 
     fixture.sentence(4, house)
+    fixture.edit("forms.json", lambda d: d["overrides"].pop("kool"))
+    fixture.write_forms()
     [message] = only(fixture, "later-anchor")
     assert 'has the base "maja", an anchor word of unit u02; unit u01 comes before it' in message
 
@@ -479,3 +490,13 @@ def test_a_broken_sounds_word_is_refused(
 
     _sounds(fixture, apply)
     assert any(says in message for message in only(fixture, "sounds"))
+
+
+# How a part's meaning reads
+
+
+def test_a_part_meaning_must_name_its_case_in_the_one_spelling(fixture: Fixture) -> None:
+    fixture.sentence(4, lambda s: word(s, "koolis")["parts"][1].update(meaning="(in)"))
+    [message] = only(fixture, "meaning")
+    assert 'word "koolis": its part "s" means "(in)"; with its labels it reads' in message
+    assert '"<English> (inessive)"' in message

@@ -20,8 +20,11 @@ SLOTS = {
 }
 # A plural-only noun (`jõulud`) may be overridden with its plural forms.
 PLURAL = ("pl n", "pl g", "pl p")
-# Parts of speech with key forms: nouns, adjectives, comparatives, superlatives, numerals.
-NOMINAL = frozenset("SACUNO")
+# Parts of speech with key forms, in the order one is chosen to synthesise with: numerals,
+# nouns, adjectives, comparatives, superlatives (`viis` is five before it is a way).
+NOMINAL = "NOSACU"
+# A numeral may also read as a pronoun (`üks`, `teine`).
+NUMERAL = frozenset("NO")
 
 KeyForms = tuple[str, str, str]
 
@@ -35,9 +38,19 @@ class Base:
     partofspeech: str
 
 
+def _kind(pos: set[str]) -> str | None:
+    """How a word with these readings (of its base) counts: as a verb, as a noun-like word, or
+    not at all (an adverb, a pronoun, a word that is also one of those: `siin`, `kõik`)."""
+    if pos == {"V"}:
+        return "verb"
+    if pos and (pos <= set(NOMINAL) or (pos <= NUMERAL | {"P"} and pos & NUMERAL)):
+        return "nominal"
+    return None
+
+
 def bases(content: Content, morph: Morph) -> dict[str, Base]:
-    """Every base of a word in the course (names left out) that is a verb, noun, adjective or
-    numeral in Vabamorf's reading of that word."""
+    """Every base with key forms: a word of the course has it (names left out), and Vabamorf
+    reads that word, with that base, only as a verb or only as a noun, adjective or numeral."""
     found: dict[str, set[str]] = {}
     for unit in content.units:
         for ladder in unit.ladders:
@@ -45,18 +58,16 @@ def bases(content: Content, morph: Morph) -> dict[str, Base]:
                 for word in sentence["words"]:
                     if word.get("name"):
                         continue
-                    pos = found.setdefault(word["base"], set())
-                    pos.update(
-                        r.partofspeech
-                        for r in morph.readings(word["text"])
-                        if r.lemma == word["base"]
-                    )
+                    base = word["base"]
+                    pos = {r.partofspeech for r in morph.readings(word["text"]) if r.lemma == base}
+                    if _kind(pos):
+                        found.setdefault(base, set()).update(pos)
     result = {}
     for lemma, pos in sorted(found.items()):
-        if "V" in pos:
+        if pos == {"V"}:
             result[lemma] = Base(lemma, "verb", "V")
-        elif pos & NOMINAL:
-            result[lemma] = Base(lemma, "nominal", min(pos & NOMINAL))
+        elif _kind(pos) == "nominal":
+            result[lemma] = Base(lemma, "nominal", next(p for p in NOMINAL if p in pos))
     return result
 
 
@@ -134,7 +145,11 @@ def _override_problem(lemma: str, forms: list[str], base: Base, morph: Morph) ->
 
 
 def check_forms(content: Content, morph: Morph) -> Iterator[Problem]:
-    if content.forms is None:
+    # Until every file loads and every word reads with its base, the bases aren't known; the
+    # other rules say what to fix first.
+    if content.forms is None or any(p.rule != "forms" for p in content.problems):
+        return
+    if _unread(content, morph):
         return
     file = content.name(content.forms.path)
 
@@ -151,15 +166,15 @@ def check_forms(content: Content, morph: Morph) -> Iterator[Problem]:
                 "forms-override",
             )
             continue
-        made = generated(base, morph)
         if "forms" not in override:
-            if made is not None:
+            if "note" not in override:
                 yield problem(
                     lemma,
-                    f"is overridden with no forms, but Vabamorf gives {', '.join(made)}",
+                    "is overridden with no forms and needs a note saying why",
                     "forms-override",
                 )
             continue
+        made = generated(base, morph)
         wrong = _override_problem(lemma, override["forms"], base, morph)
         if wrong:
             yield problem(lemma, wrong, "forms-override")
@@ -196,6 +211,19 @@ def check_forms(content: Content, morph: Morph) -> Iterator[Problem]:
                 f"has the key forms {now}, not {', '.join(want[lemma])}: run ./redel content:forms",
                 "forms-stale",
             )
+
+
+def _unread(content: Content, morph: Morph) -> set[str]:
+    """Bases of words Vabamorf doesn't read with that base."""
+    return {
+        word["base"]
+        for unit in content.units
+        for ladder in unit.ladders
+        for sentence in ladder.data["sentences"]
+        for word in sentence["words"]
+        if not word.get("name")
+        and not any(r.lemma == word["base"] for r in morph.readings(word["text"]))
+    }
 
 
 def write(content: Content, morph: Morph, path: Path) -> list[str]:
