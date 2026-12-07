@@ -4,8 +4,12 @@ import { fileURLToPath } from "node:url";
 import preact from "@preact/preset-vite";
 import type { Plugin } from "vite";
 import { defineConfig } from "vitest/config";
+import { contentModules } from "./plugins/content.ts";
+import { serviceWorker } from "./plugins/serviceWorker.ts";
 
-const audioDir = resolve(dirname(fileURLToPath(import.meta.url)), "../content/audio");
+const appDir = dirname(fileURLToPath(import.meta.url));
+const contentDir = resolve(appDir, "../content");
+const audioDir = join(contentDir, "audio");
 
 /** Serves content/audio/ at /audio/ in dev and copies it into the build. */
 function contentAudio(): Plugin {
@@ -41,7 +45,12 @@ function contentAudio(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [preact(), contentAudio()],
+  plugins: [
+    preact(),
+    contentModules(contentDir),
+    contentAudio(),
+    serviceWorker(resolve(appDir, "src/pwa/sw.ts")),
+  ],
   test: {
     environment: "jsdom",
     include: ["src/**/*.test.{ts,tsx}"],

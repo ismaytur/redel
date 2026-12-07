@@ -3,8 +3,8 @@ import {
   isRecognitionOnly,
   type CurriculumSentence,
   type PatternKind,
-} from "../srs/today";
-import { LadderFile, PatternsFile, SENTENCE_ID, type Pattern, type Sentence } from "./schema";
+} from "../srs/today.ts";
+import { LadderFile, PatternsFile, SENTENCE_ID, type Pattern, type Sentence } from "./schema.ts";
 
 /** The checked content, ready for the app: sentences by id, their curriculum order, the patterns. */
 export interface Curriculum {
@@ -15,7 +15,7 @@ export interface Curriculum {
 }
 
 /** Position of a sentence from its id: `u02-l03-s04` is unit 2, ladder 3, sentence 4. */
-function place(id: string): Pick<CurriculumSentence, "unit" | "ladder" | "position"> {
+export function placeOf(id: string): Pick<CurriculumSentence, "unit" | "ladder" | "position"> {
   const match = SENTENCE_ID.exec(id) && /^u(\d+)-l(\d+)-s(\d+)$/.exec(id);
   if (!match) throw new Error(`not a sentence id: ${id}`);
   return { unit: Number(match[1]), ladder: Number(match[2]), position: Number(match[3]) };
@@ -39,7 +39,7 @@ export function buildCurriculum(
       sentences.set(sentence.id, sentence);
       order.push({
         id: sentence.id,
-        ...place(sentence.id),
+        ...placeOf(sentence.id),
         recognitionOnly: isRecognitionOnly(sentence.patterns.map(kind)),
       });
     }
