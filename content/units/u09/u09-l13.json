@@ -1,0 +1,2291 @@
+{
+  "id": "u09-l13",
+  "sentences": [
+    {
+      "id": "u09-l13-s01",
+      "et": "Prügi tuleb panna alati prügikasti.",
+      "en": "Rubbish always has to be put in the bin.",
+      "words": [
+        {
+          "text": "Prügi",
+          "base": "prügi",
+          "parts": [
+            {
+              "text": "Prügi",
+              "meaning": "rubbish"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "panna",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "panna",
+              "meaning": "put",
+              "label": ["da"],
+              "note": "irregular: the da-form of panema"
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "prügikasti",
+          "base": "prügikast",
+          "parts": [
+            {
+              "text": "prügikasti",
+              "meaning": "into the bin",
+              "label": ["ill"],
+              "note": "irregular: short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "short-illative", "tuleb"]
+    },
+    {
+      "id": "u09-l13-s02",
+      "et": "Paberi, plastiku ja biojäätmete jaoks on oma prügikast.",
+      "en": "Paper, plastic and bio-waste each have their own bin.",
+      "words": [
+        {
+          "text": "Paberi",
+          "base": "paber",
+          "parts": [
+            {
+              "text": "Paberi",
+              "meaning": "paper",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "plastiku",
+          "base": "plastik",
+          "parts": [
+            {
+              "text": "plastiku",
+              "meaning": "plastic",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "biojäätmete",
+          "base": "biojäätmed",
+          "parts": [
+            {
+              "text": "biojäätme",
+              "meaning": "bio-waste"
+            },
+            {
+              "text": "te",
+              "meaning": "of (plural)",
+              "label": ["gen", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "jaoks",
+          "base": "jaoks",
+          "parts": [
+            {
+              "text": "jaoks",
+              "meaning": "for"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "prügikast",
+          "base": "prügikast",
+          "parts": [
+            {
+              "text": "prügikast",
+              "meaning": "bin"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "postpositions", "oma", "plural-cases"]
+    },
+    {
+      "id": "u09-l13-s03",
+      "et": "Meie peres sorteerivad kõik prügi taaskasutuseks.",
+      "en": "In our family everyone sorts the rubbish for recycling.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "peres",
+          "base": "pere",
+          "parts": [
+            {
+              "text": "pere",
+              "meaning": "family"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "sorteerivad",
+          "base": "sorteerima",
+          "parts": [
+            {
+              "text": "sorteeri",
+              "meaning": "sort"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "kõik",
+          "base": "kõik",
+          "parts": [
+            {
+              "text": "kõik",
+              "meaning": "everyone",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "prügi",
+          "base": "prügi",
+          "parts": [
+            {
+              "text": "prügi",
+              "meaning": "rubbish"
+            }
+          ]
+        },
+        {
+          "text": "taaskasutuseks",
+          "base": "taaskasutus",
+          "parts": [
+            {
+              "text": "taaskasutuse",
+              "meaning": "recycling"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["genitive-pron", "present", "case-where", "plural", "indefinite", "ks-for"]
+    },
+    {
+      "id": "u09-l13-s04",
+      "et": "Biojäätmed, näiteks vana toit, lähevad komposti.",
+      "en": "Bio-waste, for example old food, goes into the compost.",
+      "words": [
+        {
+          "text": "Biojäätmed",
+          "base": "biojäätmed",
+          "parts": [
+            {
+              "text": "Biojäätme",
+              "meaning": "bio-waste"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "näiteks",
+          "base": "näiteks",
+          "parts": [
+            {
+              "text": "näiteks",
+              "meaning": "for example"
+            }
+          ]
+        },
+        {
+          "text": "vana",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "vana",
+              "meaning": "old"
+            }
+          ]
+        },
+        {
+          "text": "toit",
+          "base": "toit",
+          "parts": [
+            {
+              "text": "toit",
+              "meaning": "food"
+            }
+          ]
+        },
+        {
+          "text": "lähevad",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "komposti",
+          "base": "kompost",
+          "parts": [
+            {
+              "text": "komposti",
+              "meaning": "into the compost",
+              "label": ["ill"],
+              "note": "irregular: short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "short-illative", "plural"]
+    },
+    {
+      "id": "u09-l13-s05",
+      "et": "Biojäätmed pannakse prügikasti või komposti.",
+      "en": "Bio-waste is put into a bin or into the compost.",
+      "words": [
+        {
+          "text": "Biojäätmed",
+          "base": "biojäätmed",
+          "parts": [
+            {
+              "text": "Biojäätme",
+              "meaning": "bio-waste"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "pannakse",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "pann",
+              "meaning": "put"
+            },
+            {
+              "text": "akse",
+              "meaning": "(people in general)",
+              "label": ["imps"]
+            }
+          ]
+        },
+        {
+          "text": "prügikasti",
+          "base": "prügikast",
+          "parts": [
+            {
+              "text": "prügikasti",
+              "meaning": "into the bin",
+              "label": ["ill"],
+              "note": "irregular: short form of into"
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "komposti",
+          "base": "kompost",
+          "parts": [
+            {
+              "text": "komposti",
+              "meaning": "into the compost",
+              "label": ["ill"],
+              "note": "irregular: short form of into"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "short-illative", "plural", "imp-present"]
+    },
+    {
+      "id": "u09-l13-s06",
+      "et": "Kompost on hea muld lilledele ja põõsastele.",
+      "en": "Compost is good soil for flowers and bushes.",
+      "words": [
+        {
+          "text": "Kompost",
+          "base": "kompost",
+          "parts": [
+            {
+              "text": "Kompost",
+              "meaning": "compost"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "muld",
+          "base": "muld",
+          "parts": [
+            {
+              "text": "muld",
+              "meaning": "soil"
+            }
+          ]
+        },
+        {
+          "text": "lilledele",
+          "base": "lill",
+          "parts": [
+            {
+              "text": "lille",
+              "meaning": "flower"
+            },
+            {
+              "text": "dele",
+              "meaning": "for (plural)",
+              "label": ["all", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "põõsastele",
+          "base": "põõsas",
+          "parts": [
+            {
+              "text": "põõsas",
+              "meaning": "bush"
+            },
+            {
+              "text": "tele",
+              "meaning": "for (plural)",
+              "label": ["all", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "plural-cases"]
+    },
+    {
+      "id": "u09-l13-s07",
+      "et": "Taaskasutus on hea meie keskkonnale.",
+      "en": "Recycling is good for our environment.",
+      "words": [
+        {
+          "text": "Taaskasutus",
+          "base": "taaskasutus",
+          "parts": [
+            {
+              "text": "Taaskasutus",
+              "meaning": "recycling"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "hea",
+          "base": "hea",
+          "parts": [
+            {
+              "text": "hea",
+              "meaning": "good"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "keskkonnale",
+          "base": "keskkond",
+          "parts": [
+            {
+              "text": "keskkonna",
+              "meaning": "environment"
+            },
+            {
+              "text": "le",
+              "meaning": "for",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-motion"]
+    },
+    {
+      "id": "u09-l13-s08",
+      "et": "Taaskasutuse jaoks tuleb prügi sorteerida.",
+      "en": "For recycling, the rubbish has to be sorted.",
+      "words": [
+        {
+          "text": "Taaskasutuse",
+          "base": "taaskasutus",
+          "parts": [
+            {
+              "text": "Taaskasutuse",
+              "meaning": "recycling",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "jaoks",
+          "base": "jaoks",
+          "parts": [
+            {
+              "text": "jaoks",
+              "meaning": "for"
+            }
+          ]
+        },
+        {
+          "text": "tuleb",
+          "base": "tulema",
+          "parts": [
+            {
+              "text": "tule",
+              "meaning": "one has to"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ],
+          "note": "tulema = come; tuleb + the da-form = one has to"
+        },
+        {
+          "text": "prügi",
+          "base": "prügi",
+          "parts": [
+            {
+              "text": "prügi",
+              "meaning": "rubbish"
+            }
+          ]
+        },
+        {
+          "text": "sorteerida",
+          "base": "sorteerima",
+          "parts": [
+            {
+              "text": "sorteeri",
+              "meaning": "sort"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "postpositions", "tuleb"]
+    },
+    {
+      "id": "u09-l13-s09",
+      "et": "Vanu riideid ja raamatuid saab taaskasutada.",
+      "en": "Old clothes and books can be reused.",
+      "words": [
+        {
+          "text": "Vanu",
+          "base": "vana",
+          "parts": [
+            {
+              "text": "Van",
+              "meaning": "old"
+            },
+            {
+              "text": "u",
+              "meaning": "(plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "riideid",
+          "base": "riie",
+          "parts": [
+            {
+              "text": "riide",
+              "meaning": "clothes"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["pl", "part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "raamatuid",
+          "base": "raamat",
+          "parts": [
+            {
+              "text": "raamatu",
+              "meaning": "book"
+            },
+            {
+              "text": "id",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "taaskasutada",
+          "base": "taaskasutama",
+          "parts": [
+            {
+              "text": "taaskasuta",
+              "meaning": "reuse"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "part-object", "plural", "part-plural", "saab-da"]
+    },
+    {
+      "id": "u09-l13-s10",
+      "et": "Ära raiska paberit, seda saab taaskasutada!",
+      "en": "Don't waste paper, it can be reused!",
+      "words": [
+        {
+          "text": "Ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "Ära",
+              "meaning": "don't",
+              "label": ["neg", "imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "raiska",
+          "base": "raiskama",
+          "parts": [
+            {
+              "text": "raiska",
+              "meaning": "waste",
+              "label": ["2sg", "imp"],
+              "note": "after ära: don't do it"
+            }
+          ]
+        },
+        {
+          "text": "paberit",
+          "base": "paber",
+          "parts": [
+            {
+              "text": "paberi",
+              "meaning": "paper"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "seda",
+          "base": "see",
+          "parts": [
+            {
+              "text": "seda",
+              "meaning": "this, that",
+              "label": ["part"],
+              "note": "partitive of see"
+            }
+          ]
+        },
+        {
+          "text": "saab",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can (it is possible)"
+            },
+            {
+              "text": "b",
+              "meaning": "(no person)",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "taaskasutada",
+          "base": "taaskasutama",
+          "parts": [
+            {
+              "text": "taaskasuta",
+              "meaning": "reuse"
+            },
+            {
+              "text": "da",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "neg-verb", "part-neg", "imperative", "saab-da"]
+    },
+    {
+      "id": "u09-l13-s11",
+      "et": "Kui me raiskame energiat, maksame rohkem raha.",
+      "en": "If we waste energy, we pay more money.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "raiskame",
+          "base": "raiskama",
+          "parts": [
+            {
+              "text": "raiska",
+              "meaning": "waste"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "energiat",
+          "base": "energia",
+          "parts": [
+            {
+              "text": "energia",
+              "meaning": "energy"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "maksame",
+          "base": "maksma",
+          "parts": [
+            {
+              "text": "maksa",
+              "meaning": "pay"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "raha",
+          "base": "raha",
+          "parts": [
+            {
+              "text": "raha",
+              "meaning": "money",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "conj-kui", "part-amount"]
+    },
+    {
+      "id": "u09-l13-s12",
+      "et": "Ära raiska elektrit ja vett!",
+      "en": "Don't waste electricity and water!",
+      "words": [
+        {
+          "text": "Ära",
+          "base": "ära",
+          "parts": [
+            {
+              "text": "Ära",
+              "meaning": "don't",
+              "label": ["neg", "imp", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "raiska",
+          "base": "raiskama",
+          "parts": [
+            {
+              "text": "raiska",
+              "meaning": "waste",
+              "label": ["2sg", "imp"],
+              "note": "after ära: don't do it"
+            }
+          ]
+        },
+        {
+          "text": "elektrit",
+          "base": "elekter",
+          "parts": [
+            {
+              "text": "elektri",
+              "meaning": "electricity"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "vett",
+          "base": "vesi",
+          "parts": [
+            {
+              "text": "ve",
+              "meaning": "water"
+            },
+            {
+              "text": "tt",
+              "meaning": "(some)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "neg-verb", "part-neg", "imperative"]
+    },
+    {
+      "id": "u09-l13-s13",
+      "et": "Kütus saastab õhku, kui see põleb.",
+      "en": "Fuel pollutes the air when it burns.",
+      "words": [
+        {
+          "text": "Kütus",
+          "base": "kütus",
+          "parts": [
+            {
+              "text": "Kütus",
+              "meaning": "fuel"
+            }
+          ]
+        },
+        {
+          "text": "saastab",
+          "base": "saastama",
+          "parts": [
+            {
+              "text": "saasta",
+              "meaning": "pollute"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "õhku",
+          "base": "õhk",
+          "parts": [
+            {
+              "text": "õhku",
+              "meaning": "air",
+              "label": ["part"],
+              "note": "irregular: the partitive of õhk"
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "põleb",
+          "base": "põlema",
+          "parts": [
+            {
+              "text": "põle",
+              "meaning": "burn, be on (a light)"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "part-object", "conj-kui"]
+    },
+    {
+      "id": "u09-l13-s14",
+      "et": "Mere reostus on halb kaladele ja kajakatele.",
+      "en": "Sea pollution is bad for fish and gulls.",
+      "words": [
+        {
+          "text": "Mere",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "Mere",
+              "meaning": "sea",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "reostus",
+          "base": "reostus",
+          "parts": [
+            {
+              "text": "reostus",
+              "meaning": "pollution"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "halb",
+          "base": "halb",
+          "parts": [
+            {
+              "text": "halb",
+              "meaning": "bad"
+            }
+          ]
+        },
+        {
+          "text": "kaladele",
+          "base": "kala",
+          "parts": [
+            {
+              "text": "kala",
+              "meaning": "fish"
+            },
+            {
+              "text": "dele",
+              "meaning": "for (plural)",
+              "label": ["all", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "kajakatele",
+          "base": "kajakas",
+          "parts": [
+            {
+              "text": "kajaka",
+              "meaning": "gull"
+            },
+            {
+              "text": "tele",
+              "meaning": "for (plural)",
+              "label": ["all", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-motion", "plural-cases"]
+    },
+    {
+      "id": "u09-l13-s15",
+      "et": "Kliimamuutuse pärast on talved Eestis soojemad ja lund on vähem.",
+      "en": "Because of climate change, winters in Estonia are warmer and there is less snow.",
+      "words": [
+        {
+          "text": "Kliimamuutuse",
+          "base": "kliimamuutus",
+          "parts": [
+            {
+              "text": "Kliimamuutuse",
+              "meaning": "climate change",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pärast",
+          "base": "pärast",
+          "parts": [
+            {
+              "text": "pärast",
+              "meaning": "because of"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "talved",
+          "base": "talv",
+          "parts": [
+            {
+              "text": "talve",
+              "meaning": "winter"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "Eestis",
+          "base": "Eesti",
+          "name": true,
+          "parts": [
+            {
+              "text": "Eesti",
+              "meaning": "Estonia"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "soojemad",
+          "base": "soojem",
+          "parts": [
+            {
+              "text": "soojema",
+              "meaning": "warmer"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["comp", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "lund",
+          "base": "lumi",
+          "parts": [
+            {
+              "text": "lund",
+              "meaning": "snow",
+              "label": ["part"],
+              "note": "irregular: the partitive of lumi"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "vähem",
+          "base": "vähem",
+          "parts": [
+            {
+              "text": "vähem",
+              "meaning": "less"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "olema",
+        "conj-basic",
+        "case-where",
+        "existential",
+        "postpositions",
+        "plural",
+        "comparison"
+      ]
+    },
+    {
+      "id": "u09-l13-s16",
+      "et": "Kliimamuutus ja reostus on meie aja suurimad probleemid.",
+      "en": "Climate change and pollution are the biggest problems of our time.",
+      "words": [
+        {
+          "text": "Kliimamuutus",
+          "base": "kliimamuutus",
+          "parts": [
+            {
+              "text": "Kliimamuutus",
+              "meaning": "climate change"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "reostus",
+          "base": "reostus",
+          "parts": [
+            {
+              "text": "reostus",
+              "meaning": "pollution"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "aja",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time, appointment",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "suurimad",
+          "base": "suurim",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "ima",
+              "meaning": "-est",
+              "label": ["super"]
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "probleemid",
+          "base": "probleem",
+          "parts": [
+            {
+              "text": "probleemi",
+              "meaning": "problem"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "conj-basic", "plural", "superlative-im"]
+    },
+    {
+      "id": "u09-l13-s17",
+      "et": "Keskkonnasõbralik inimene sõidab jalgrattaga või bussiga.",
+      "en": "An environmentally friendly person goes by bike or by bus.",
+      "words": [
+        {
+          "text": "Keskkonnasõbralik",
+          "base": "keskkonnasõbralik",
+          "parts": [
+            {
+              "text": "Keskkonnasõbralik",
+              "meaning": "environmentally friendly"
+            }
+          ]
+        },
+        {
+          "text": "inimene",
+          "base": "inimene",
+          "parts": [
+            {
+              "text": "inimene",
+              "meaning": "person"
+            }
+          ]
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "jalgrattaga",
+          "base": "jalgratas",
+          "parts": [
+            {
+              "text": "jalgratta",
+              "meaning": "bicycle"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        },
+        {
+          "text": "või",
+          "base": "või",
+          "parts": [
+            {
+              "text": "või",
+              "meaning": "or"
+            }
+          ]
+        },
+        {
+          "text": "bussiga",
+          "base": "buss",
+          "parts": [
+            {
+              "text": "bussi",
+              "meaning": "bus"
+            },
+            {
+              "text": "ga",
+              "meaning": "with",
+              "label": ["kom"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["compounds", "conj-basic", "present", "ga"]
+    },
+    {
+      "id": "u09-l13-s18",
+      "et": "Keskkonnasõbralik pood müüb ainult paberist kotte.",
+      "en": "An environmentally friendly shop sells only paper bags.",
+      "words": [
+        {
+          "text": "Keskkonnasõbralik",
+          "base": "keskkonnasõbralik",
+          "parts": [
+            {
+              "text": "Keskkonnasõbralik",
+              "meaning": "environmentally friendly"
+            }
+          ]
+        },
+        {
+          "text": "pood",
+          "base": "pood",
+          "parts": [
+            {
+              "text": "pood",
+              "meaning": "shop"
+            }
+          ]
+        },
+        {
+          "text": "müüb",
+          "base": "müüma",
+          "parts": [
+            {
+              "text": "müü",
+              "meaning": "sell"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "paberist",
+          "base": "paber",
+          "parts": [
+            {
+              "text": "paberi",
+              "meaning": "paper"
+            },
+            {
+              "text": "st",
+              "meaning": "(made) of",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "kotte",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "kott",
+              "meaning": "bag"
+            },
+            {
+              "text": "e",
+              "meaning": "(object, plural)",
+              "label": ["part", "pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object", "plural", "part-plural"]
+    },
+    {
+      "id": "u09-l13-s19",
+      "et": "Meie katusel on kaks päikesepaneeli.",
+      "en": "There are two solar panels on our roof.",
+      "words": [
+        {
+          "text": "Meie",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Meie",
+              "meaning": "our",
+              "label": ["pl", "gen"]
+            }
+          ]
+        },
+        {
+          "text": "katusel",
+          "base": "katus",
+          "parts": [
+            {
+              "text": "katuse",
+              "meaning": "roof"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "päikesepaneeli",
+          "base": "päikesepaneel",
+          "parts": [
+            {
+              "text": "päikesepaneeli",
+              "meaning": "solar panel",
+              "label": ["part"],
+              "note": "after a number"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron", "case-where", "numbers", "part-number"]
+    },
+    {
+      "id": "u09-l13-s20",
+      "et": "Päikesepaneel teeb päikese valgusest elektrit.",
+      "en": "A solar panel makes electricity from sunlight.",
+      "words": [
+        {
+          "text": "Päikesepaneel",
+          "base": "päikesepaneel",
+          "parts": [
+            {
+              "text": "Päikesepaneel",
+              "meaning": "solar panel"
+            }
+          ]
+        },
+        {
+          "text": "teeb",
+          "base": "tegema",
+          "parts": [
+            {
+              "text": "tee",
+              "meaning": "do, make"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "päikese",
+          "base": "päike",
+          "parts": [
+            {
+              "text": "päikese",
+              "meaning": "sun's",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "valgusest",
+          "base": "valgus",
+          "parts": [
+            {
+              "text": "valguse",
+              "meaning": "light"
+            },
+            {
+              "text": "st",
+              "meaning": "from",
+              "label": ["el"]
+            }
+          ]
+        },
+        {
+          "text": "elektrit",
+          "base": "elekter",
+          "parts": [
+            {
+              "text": "elektri",
+              "meaning": "electricity"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-motion", "part-object"]
+    },
+    {
+      "id": "u09-l13-s21",
+      "et": "Kui taevas on pilves, annavad päikesepaneelid vähe energiat.",
+      "en": "When the sky is cloudy, solar panels give little energy.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "taevas",
+          "base": "taevas",
+          "parts": [
+            {
+              "text": "taevas",
+              "meaning": "sky"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "pilves",
+          "base": "pilv",
+          "parts": [
+            {
+              "text": "pilve",
+              "meaning": "cloud"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"],
+              "note": "taevas on pilves = the sky is cloudy"
+            }
+          ]
+        },
+        {
+          "text": "annavad",
+          "base": "andma",
+          "parts": [
+            {
+              "text": "anna",
+              "meaning": "give"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "päikesepaneelid",
+          "base": "päikesepaneel",
+          "parts": [
+            {
+              "text": "päikesepaneeli",
+              "meaning": "solar panel"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "vähe",
+          "base": "vähe",
+          "parts": [
+            {
+              "text": "vähe",
+              "meaning": "little, few"
+            }
+          ]
+        },
+        {
+          "text": "energiat",
+          "base": "energia",
+          "parts": [
+            {
+              "text": "energia",
+              "meaning": "energy"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "present", "case-where", "plural", "conj-kui", "part-amount"]
+    },
+    {
+      "id": "u09-l13-s22",
+      "et": "Tuulik töötab, kui tuul puhub kolm meetrit sekundis.",
+      "en": "A wind turbine works when the wind blows at three metres a second.",
+      "words": [
+        {
+          "text": "Tuulik",
+          "base": "tuulik",
+          "parts": [
+            {
+              "text": "Tuulik",
+              "meaning": "wind turbine"
+            }
+          ]
+        },
+        {
+          "text": "töötab",
+          "base": "töötama",
+          "parts": [
+            {
+              "text": "tööta",
+              "meaning": "work"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "puhub",
+          "base": "puhuma",
+          "parts": [
+            {
+              "text": "puhu",
+              "meaning": "blow"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "kolm",
+          "base": "kolm",
+          "parts": [
+            {
+              "text": "kolm",
+              "meaning": "three"
+            }
+          ]
+        },
+        {
+          "text": "meetrit",
+          "base": "meeter",
+          "parts": [
+            {
+              "text": "meetri",
+              "meaning": "metre"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "sekundis",
+          "base": "sekund",
+          "parts": [
+            {
+              "text": "sekundi",
+              "meaning": "second"
+            },
+            {
+              "text": "s",
+              "meaning": "in, per",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "numbers", "part-number", "conj-kui"]
+    },
+    {
+      "id": "u09-l13-s23",
+      "et": "Tuulisel päeval saame tuulikutest palju energiat.",
+      "en": "On a windy day we get a lot of energy from wind turbines.",
+      "words": [
+        {
+          "text": "Tuulisel",
+          "base": "tuuline",
+          "parts": [
+            {
+              "text": "Tuulise",
+              "meaning": "windy"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "päeval",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "saame",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "get"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "tuulikutest",
+          "base": "tuulik",
+          "parts": [
+            {
+              "text": "tuuliku",
+              "meaning": "wind turbine"
+            },
+            {
+              "text": "test",
+              "meaning": "from (plural)",
+              "label": ["el", "pl"]
+            }
+          ]
+        },
+        {
+          "text": "palju",
+          "base": "palju",
+          "parts": [
+            {
+              "text": "palju",
+              "meaning": "much, a lot"
+            }
+          ]
+        },
+        {
+          "text": "energiat",
+          "base": "energia",
+          "parts": [
+            {
+              "text": "energia",
+              "meaning": "energy"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "case-where", "case-motion", "time-l", "part-amount", "plural-cases"]
+    },
+    {
+      "id": "u09-l13-s24",
+      "et": "Kui tuul tugevneb, annavad tuulikud rohkem elektrit.",
+      "en": "When the wind gets stronger, the wind turbines give more electricity.",
+      "words": [
+        {
+          "text": "Kui",
+          "base": "kui",
+          "parts": [
+            {
+              "text": "Kui",
+              "meaning": "when, if"
+            }
+          ]
+        },
+        {
+          "text": "tuul",
+          "base": "tuul",
+          "parts": [
+            {
+              "text": "tuul",
+              "meaning": "wind"
+            }
+          ]
+        },
+        {
+          "text": "tugevneb",
+          "base": "tugevnema",
+          "parts": [
+            {
+              "text": "tugevne",
+              "meaning": "get stronger"
+            },
+            {
+              "text": "b",
+              "meaning": "it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "annavad",
+          "base": "andma",
+          "parts": [
+            {
+              "text": "anna",
+              "meaning": "give"
+            },
+            {
+              "text": "vad",
+              "meaning": "they",
+              "label": ["3pl"]
+            }
+          ]
+        },
+        {
+          "text": "tuulikud",
+          "base": "tuulik",
+          "parts": [
+            {
+              "text": "tuuliku",
+              "meaning": "wind turbine"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "rohkem",
+          "base": "rohkem",
+          "parts": [
+            {
+              "text": "rohkem",
+              "meaning": "more"
+            }
+          ]
+        },
+        {
+          "text": "elektrit",
+          "base": "elekter",
+          "parts": [
+            {
+              "text": "elektri",
+              "meaning": "electricity"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["present", "plural", "conj-kui", "part-amount"]
+    },
+    {
+      "id": "u09-l13-s25",
+      "et": "Elektriauto ei vaja kütust ja sõidab vaikselt.",
+      "en": "An electric car doesn't need fuel and drives quietly.",
+      "words": [
+        {
+          "text": "Elektriauto",
+          "base": "elektriauto",
+          "parts": [
+            {
+              "text": "Elektriauto",
+              "meaning": "electric car"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vajama",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "need",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "kütust",
+          "base": "kütus",
+          "parts": [
+            {
+              "text": "kütus",
+              "meaning": "fuel"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "sõidab",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "ride, drive, travel"
+            },
+            {
+              "text": "b",
+              "meaning": "he, she, it",
+              "label": ["3sg"]
+            }
+          ]
+        },
+        {
+          "text": "vaikselt",
+          "base": "vaikselt",
+          "parts": [
+            {
+              "text": "vaikse",
+              "meaning": "quiet"
+            },
+            {
+              "text": "lt",
+              "meaning": "-ly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "present", "neg-verb", "part-neg"]
+    },
+    {
+      "id": "u09-l13-s26",
+      "et": "Elektriauto ei saasta õhku, see on keskkonnasõbralik.",
+      "en": "An electric car doesn't pollute the air, it's environmentally friendly.",
+      "words": [
+        {
+          "text": "Elektriauto",
+          "base": "elektriauto",
+          "parts": [
+            {
+              "text": "Elektriauto",
+              "meaning": "electric car"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saasta",
+          "base": "saastama",
+          "parts": [
+            {
+              "text": "saasta",
+              "meaning": "pollute",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "õhku",
+          "base": "õhk",
+          "parts": [
+            {
+              "text": "õhku",
+              "meaning": "air",
+              "label": ["part"],
+              "note": "irregular: the partitive of õhk"
+            }
+          ]
+        },
+        {
+          "text": "see",
+          "base": "see",
+          "parts": [
+            {
+              "text": "see",
+              "meaning": "this, it"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "keskkonnasõbralik",
+          "base": "keskkonnasõbralik",
+          "parts": [
+            {
+              "text": "keskkonnasõbralik",
+              "meaning": "environmentally friendly"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "neg-verb", "part-neg"]
+    }
+  ]
+}
