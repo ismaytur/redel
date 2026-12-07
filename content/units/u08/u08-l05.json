@@ -1,0 +1,1950 @@
+{
+  "id": "u08-l05",
+  "sentences": [
+    {
+      "id": "u08-l05-s01",
+      "et": "Me sõidame neljaks päevaks Pärnusse.",
+      "en": "We're going to Pärnu for four days.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "sõidame",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "go, travel"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "neljaks",
+          "base": "neli",
+          "parts": [
+            {
+              "text": "nelja",
+              "meaning": "four"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "päevaks",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "Pärnusse",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            },
+            {
+              "text": "sse",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "numbers", "ks-for"]
+    },
+    {
+      "id": "u08-l05-s02",
+      "et": "Pärnus on meri soe ja puhas.",
+      "en": "In Pärnu the sea is warm and clean.",
+      "words": [
+        {
+          "text": "Pärnus",
+          "base": "Pärnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Pärnu",
+              "meaning": "Pärnu"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "meri",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "meri",
+              "meaning": "sea"
+            }
+          ]
+        },
+        {
+          "text": "soe",
+          "base": "soe",
+          "parts": [
+            {
+              "text": "soe",
+              "meaning": "warm"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "puhas",
+          "base": "puhas",
+          "parts": [
+            {
+              "text": "puhas",
+              "meaning": "clean"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "case-where"]
+    },
+    {
+      "id": "u08-l05-s03",
+      "et": "Me sõidame neljaks päevaks mere äärde.",
+      "en": "We're going to the seaside for four days.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "sõidame",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "go, travel"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "neljaks",
+          "base": "neli",
+          "parts": [
+            {
+              "text": "nelja",
+              "meaning": "four"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "päevaks",
+          "base": "päev",
+          "parts": [
+            {
+              "text": "päeva",
+              "meaning": "day"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "mere",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "äärde",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "äär",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "de",
+              "meaning": "to",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "numbers", "postpositions", "ks-for"]
+    },
+    {
+      "id": "u08-l05-s04",
+      "et": "Tõnu suvila on Saaremaal mere ääres.",
+      "en": "Tõnu's summer house is on Saaremaa, by the sea.",
+      "words": [
+        {
+          "text": "Tõnu",
+          "base": "Tõnu",
+          "name": true,
+          "parts": [
+            {
+              "text": "Tõnu",
+              "meaning": "Tõnu"
+            }
+          ]
+        },
+        {
+          "text": "suvila",
+          "base": "suvila",
+          "parts": [
+            {
+              "text": "suvila",
+              "meaning": "summer house"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "Saaremaal",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            },
+            {
+              "text": "l",
+              "meaning": "on",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "mere",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ääres",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "ääre",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "s",
+              "meaning": "at, by",
+              "label": ["in"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "postpositions"]
+    },
+    {
+      "id": "u08-l05-s05",
+      "et": "Me läheme hommikul randa ujuma.",
+      "en": "In the morning we go to the beach to swim.",
+      "words": [
+        {
+          "text": "Me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "läheme",
+          "base": "minema",
+          "parts": [
+            {
+              "text": "lähe",
+              "meaning": "go",
+              "note": "from minema"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "hommikul",
+          "base": "hommik",
+          "parts": [
+            {
+              "text": "hommiku",
+              "meaning": "morning"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "randa",
+          "base": "rand",
+          "parts": [
+            {
+              "text": "randa",
+              "meaning": "to the beach",
+              "label": ["ill"],
+              "note": "short form of into"
+            }
+          ]
+        },
+        {
+          "text": "ujuma",
+          "base": "ujuma",
+          "parts": [
+            {
+              "text": "uju",
+              "meaning": "swim"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "time-l", "short-illative", "ma-inf"]
+    },
+    {
+      "id": "u08-l05-s06",
+      "et": "Rand on suvila lähedal, ainult viis minutit.",
+      "en": "The beach is near the summer house, only five minutes away.",
+      "words": [
+        {
+          "text": "Rand",
+          "base": "rand",
+          "parts": [
+            {
+              "text": "Rand",
+              "meaning": "beach"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suvila",
+          "base": "suvila",
+          "parts": [
+            {
+              "text": "suvila",
+              "meaning": "summer house"
+            }
+          ]
+        },
+        {
+          "text": "lähedal",
+          "base": "lähedal",
+          "parts": [
+            {
+              "text": "lähedal",
+              "meaning": "near"
+            }
+          ]
+        },
+        {
+          "text": "ainult",
+          "base": "ainult",
+          "parts": [
+            {
+              "text": "ainult",
+              "meaning": "only"
+            }
+          ]
+        },
+        {
+          "text": "viis",
+          "base": "viis",
+          "parts": [
+            {
+              "text": "viis",
+              "meaning": "five"
+            }
+          ]
+        },
+        {
+          "text": "minutit",
+          "base": "minut",
+          "parts": [
+            {
+              "text": "minuti",
+              "meaning": "minute"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "numbers", "part-number"]
+    },
+    {
+      "id": "u08-l05-s07",
+      "et": "Ma tahan puhkuse ajal mere ääres olla.",
+      "en": "During the holiday I want to be by the sea.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "tahan",
+          "base": "tahtma",
+          "parts": [
+            {
+              "text": "taha",
+              "meaning": "want"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "puhkuse",
+          "base": "puhkus",
+          "parts": [
+            {
+              "text": "puhkuse",
+              "meaning": "holiday",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ajal",
+          "base": "aeg",
+          "parts": [
+            {
+              "text": "aja",
+              "meaning": "time"
+            },
+            {
+              "text": "l",
+              "meaning": "in, at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "mere",
+          "base": "meri",
+          "parts": [
+            {
+              "text": "mere",
+              "meaning": "sea",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ääres",
+          "base": "äär",
+          "parts": [
+            {
+              "text": "ääre",
+              "meaning": "edge, side"
+            },
+            {
+              "text": "s",
+              "meaning": "at, by",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "olla",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "olla",
+              "meaning": "to be",
+              "label": ["da"],
+              "note": "irregular: the da-form of olema"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "olema", "present", "case-where", "postpositions", "da-inf"]
+    },
+    {
+      "id": "u08-l05-s08",
+      "et": "Mul on juulis kaks nädalat puhkust.",
+      "en": "I have two weeks' holiday in July.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "juulis",
+          "base": "juuli",
+          "parts": [
+            {
+              "text": "juuli",
+              "meaning": "July"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "kaks",
+          "base": "kaks",
+          "parts": [
+            {
+              "text": "kaks",
+              "meaning": "two"
+            }
+          ]
+        },
+        {
+          "text": "nädalat",
+          "base": "nädal",
+          "parts": [
+            {
+              "text": "nädala",
+              "meaning": "week"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "puhkust",
+          "base": "puhkus",
+          "parts": [
+            {
+              "text": "puhkus",
+              "meaning": "holiday"
+            },
+            {
+              "text": "t",
+              "meaning": "(after a number)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "mul-on", "numbers", "part-number", "dates"]
+    },
+    {
+      "id": "u08-l05-s09",
+      "et": "Puhkuseks sõidame me alati Saaremaale.",
+      "en": "For the holiday we always go to Saaremaa.",
+      "words": [
+        {
+          "text": "Puhkuseks",
+          "base": "puhkus",
+          "parts": [
+            {
+              "text": "Puhkuse",
+              "meaning": "holiday"
+            },
+            {
+              "text": "ks",
+              "meaning": "for",
+              "label": ["tr"]
+            }
+          ]
+        },
+        {
+          "text": "sõidame",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõida",
+              "meaning": "go, travel"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "alati",
+          "base": "alati",
+          "parts": [
+            {
+              "text": "alati",
+              "meaning": "always"
+            }
+          ]
+        },
+        {
+          "text": "Saaremaale",
+          "base": "Saaremaa",
+          "name": true,
+          "parts": [
+            {
+              "text": "Saaremaa",
+              "meaning": "Saaremaa"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "case-motion", "ks-for"]
+    },
+    {
+      "id": "u08-l05-s10",
+      "et": "Mul on suur kohver ja väike kott.",
+      "en": "I have a big suitcase and a small bag.",
+      "words": [
+        {
+          "text": "Mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "suur",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            }
+          ]
+        },
+        {
+          "text": "kohver",
+          "base": "kohver",
+          "parts": [
+            {
+              "text": "kohver",
+              "meaning": "suitcase"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "väike",
+          "base": "väike",
+          "parts": [
+            {
+              "text": "väike",
+              "meaning": "small, little"
+            }
+          ]
+        },
+        {
+          "text": "kott",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "kott",
+              "meaning": "bag"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "conj-basic", "mul-on"]
+    },
+    {
+      "id": "u08-l05-s11",
+      "et": "Täna õhtul pakin ma oma kohvri.",
+      "en": "This evening I'll pack my suitcase.",
+      "words": [
+        {
+          "text": "Täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "Täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "õhtul",
+          "base": "õhtu",
+          "parts": [
+            {
+              "text": "õhtu",
+              "meaning": "evening"
+            },
+            {
+              "text": "l",
+              "meaning": "in",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "pakin",
+          "base": "pakkima",
+          "parts": [
+            {
+              "text": "paki",
+              "meaning": "pack"
+            },
+            {
+              "text": "n",
+              "meaning": "I",
+              "label": ["1sg"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "kohvri",
+          "base": "kohver",
+          "parts": [
+            {
+              "text": "kohvri",
+              "meaning": "suitcase (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "present", "time-l", "oma", "total-object"]
+    },
+    {
+      "id": "u08-l05-s12",
+      "et": "Mida me peame kaasa võtma?",
+      "en": "What do we have to take with us?",
+      "words": [
+        {
+          "text": "Mida",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mi",
+              "meaning": "what"
+            },
+            {
+              "text": "da",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "me",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "peame",
+          "base": "pidama",
+          "parts": [
+            {
+              "text": "pea",
+              "meaning": "have to"
+            },
+            {
+              "text": "me",
+              "meaning": "we",
+              "label": ["1pl"]
+            }
+          ]
+        },
+        {
+          "text": "kaasa",
+          "base": "kaasa",
+          "parts": [
+            {
+              "text": "kaasa",
+              "meaning": "along (with someone)"
+            }
+          ]
+        },
+        {
+          "text": "võtma",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võt",
+              "meaning": "take"
+            },
+            {
+              "text": "ma",
+              "meaning": "to",
+              "label": ["ma"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "present", "q-cases", "ma-inf"]
+    },
+    {
+      "id": "u08-l05-s13",
+      "et": "Pane kohvrisse hambahari, hambapasta ja seep.",
+      "en": "Put a toothbrush, toothpaste and soap in the suitcase.",
+      "words": [
+        {
+          "text": "Pane",
+          "base": "panema",
+          "parts": [
+            {
+              "text": "Pane",
+              "meaning": "put",
+              "label": ["imp", "2sg"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "kohvrisse",
+          "base": "kohver",
+          "parts": [
+            {
+              "text": "kohvri",
+              "meaning": "suitcase"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        },
+        {
+          "text": "hambahari",
+          "base": "hambahari",
+          "parts": [
+            {
+              "text": "hamba",
+              "meaning": "tooth"
+            },
+            {
+              "text": "hari",
+              "meaning": "brush"
+            }
+          ]
+        },
+        {
+          "text": "hambapasta",
+          "base": "hambapasta",
+          "parts": [
+            {
+              "text": "hamba",
+              "meaning": "tooth"
+            },
+            {
+              "text": "pasta",
+              "meaning": "paste"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "seep",
+          "base": "seep",
+          "parts": [
+            {
+              "text": "seep",
+              "meaning": "soap"
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "case-motion", "total-object", "imperative"]
+    },
+    {
+      "id": "u08-l05-s14",
+      "et": "Hambapasta on kotis, hambaharja kõrval.",
+      "en": "The toothpaste is in the bag, next to the toothbrush.",
+      "words": [
+        {
+          "text": "Hambapasta",
+          "base": "hambapasta",
+          "parts": [
+            {
+              "text": "Hamba",
+              "meaning": "tooth"
+            },
+            {
+              "text": "pasta",
+              "meaning": "paste"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "kotis",
+          "base": "kott",
+          "parts": [
+            {
+              "text": "koti",
+              "meaning": "bag"
+            },
+            {
+              "text": "s",
+              "meaning": "in",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "hambaharja",
+          "base": "hambahari",
+          "parts": [
+            {
+              "text": "hambaharja",
+              "meaning": "toothbrush",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kõrval",
+          "base": "kõrval",
+          "parts": [
+            {
+              "text": "kõrval",
+              "meaning": "next to"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "postpositions"]
+    },
+    {
+      "id": "u08-l05-s15",
+      "et": "Kas sa võtsid šampooni ja hambaharja kaasa?",
+      "en": "Did you take the shampoo and the toothbrush with you?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "võtsid",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "võt",
+              "meaning": "take"
+            },
+            {
+              "text": "sid",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "šampooni",
+          "base": "šampoon",
+          "parts": [
+            {
+              "text": "šampooni",
+              "meaning": "shampoo (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "hambaharja",
+          "base": "hambahari",
+          "parts": [
+            {
+              "text": "hambaharja",
+              "meaning": "toothbrush (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kaasa",
+          "base": "kaasa",
+          "parts": [
+            {
+              "text": "kaasa",
+              "meaning": "along (with someone)"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "questions", "conj-basic", "past", "total-object"]
+    },
+    {
+      "id": "u08-l05-s16",
+      "et": "Ma unustasin seebi ja šampooni koju.",
+      "en": "I left the soap and the shampoo at home.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "unustasin",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "seebi",
+          "base": "seep",
+          "parts": [
+            {
+              "text": "seebi",
+              "meaning": "soap (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "šampooni",
+          "base": "šampoon",
+          "parts": [
+            {
+              "text": "šampooni",
+              "meaning": "shampoo (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "conj-basic", "short-illative", "past", "total-object"]
+    },
+    {
+      "id": "u08-l05-s17",
+      "et": "Ma unustasin oma passi koju!",
+      "en": "I left my passport at home!",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "unustasin",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "sin",
+              "meaning": "I (past)",
+              "label": ["past", "1sg"]
+            }
+          ]
+        },
+        {
+          "text": "oma",
+          "base": "oma",
+          "parts": [
+            {
+              "text": "oma",
+              "meaning": "own"
+            }
+          ]
+        },
+        {
+          "text": "passi",
+          "base": "pass",
+          "parts": [
+            {
+              "text": "passi",
+              "meaning": "passport (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "short-illative", "oma", "past", "total-object"]
+    },
+    {
+      "id": "u08-l05-s18",
+      "et": "Mille unustas mees koju? Passi.",
+      "en": "What did the man leave at home? His passport.",
+      "words": [
+        {
+          "text": "Mille",
+          "base": "mis",
+          "parts": [
+            {
+              "text": "Mille",
+              "meaning": "what (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "unustas",
+          "base": "unustama",
+          "parts": [
+            {
+              "text": "unusta",
+              "meaning": "forget"
+            },
+            {
+              "text": "s",
+              "meaning": "he, she (past)",
+              "label": ["past", "3sg"]
+            }
+          ]
+        },
+        {
+          "text": "mees",
+          "base": "mees",
+          "parts": [
+            {
+              "text": "mees",
+              "meaning": "man, husband"
+            }
+          ]
+        },
+        {
+          "text": "koju",
+          "base": "kodu",
+          "parts": [
+            {
+              "text": "koju",
+              "meaning": "to home",
+              "label": ["ill"],
+              "note": "irregular: kodu, koju"
+            }
+          ]
+        },
+        {
+          "text": "Passi",
+          "base": "pass",
+          "parts": [
+            {
+              "text": "Passi",
+              "meaning": "passport (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["short-illative", "q-cases", "past", "total-object"]
+    },
+    {
+      "id": "u08-l05-s19",
+      "et": "Ilma passita ma ei saa välismaale sõita.",
+      "en": "I can't travel abroad without a passport.",
+      "words": [
+        {
+          "text": "Ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "Ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "passita",
+          "base": "pass",
+          "parts": [
+            {
+              "text": "passi",
+              "meaning": "passport"
+            },
+            {
+              "text": "ta",
+              "meaning": "without",
+              "label": ["ab"]
+            }
+          ]
+        },
+        {
+          "text": "ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "saa",
+          "base": "saama",
+          "parts": [
+            {
+              "text": "saa",
+              "meaning": "can",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "välismaale",
+          "base": "välismaa",
+          "parts": [
+            {
+              "text": "välismaa",
+              "meaning": "abroad"
+            },
+            {
+              "text": "le",
+              "meaning": "to",
+              "label": ["all"]
+            }
+          ]
+        },
+        {
+          "text": "sõita",
+          "base": "sõitma",
+          "parts": [
+            {
+              "text": "sõit",
+              "meaning": "travel, go"
+            },
+            {
+              "text": "a",
+              "meaning": "to",
+              "label": ["da"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "case-motion", "neg-verb", "da-inf", "ta"]
+    },
+    {
+      "id": "u08-l05-s20",
+      "et": "Võta kaasa ka rätik ja prillid.",
+      "en": "Take a towel and your glasses too.",
+      "words": [
+        {
+          "text": "Võta",
+          "base": "võtma",
+          "parts": [
+            {
+              "text": "Võta",
+              "meaning": "take",
+              "label": ["2sg", "imp"],
+              "note": "you: do it"
+            }
+          ]
+        },
+        {
+          "text": "kaasa",
+          "base": "kaasa",
+          "parts": [
+            {
+              "text": "kaasa",
+              "meaning": "along (with someone)"
+            }
+          ]
+        },
+        {
+          "text": "ka",
+          "base": "ka",
+          "parts": [
+            {
+              "text": "ka",
+              "meaning": "also, too"
+            }
+          ]
+        },
+        {
+          "text": "rätik",
+          "base": "rätik",
+          "parts": [
+            {
+              "text": "rätik",
+              "meaning": "towel"
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "prillid",
+          "base": "prill",
+          "parts": [
+            {
+              "text": "prilli",
+              "meaning": "glasses"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural)",
+              "label": ["pl"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["conj-basic", "plural", "total-object", "imperative"]
+    },
+    {
+      "id": "u08-l05-s21",
+      "et": "Rannas on mul vaja suurt rätikut.",
+      "en": "On the beach I need a big towel.",
+      "words": [
+        {
+          "text": "Rannas",
+          "base": "rand",
+          "parts": [
+            {
+              "text": "Ranna",
+              "meaning": "beach"
+            },
+            {
+              "text": "s",
+              "meaning": "on, at",
+              "label": ["in"]
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "mul",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "mu",
+              "meaning": "I, me"
+            },
+            {
+              "text": "l",
+              "meaning": "at",
+              "label": ["ad"]
+            }
+          ]
+        },
+        {
+          "text": "vaja",
+          "base": "vaja",
+          "parts": [
+            {
+              "text": "vaja",
+              "meaning": "needed"
+            }
+          ]
+        },
+        {
+          "text": "suurt",
+          "base": "suur",
+          "parts": [
+            {
+              "text": "suur",
+              "meaning": "big"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        },
+        {
+          "text": "rätikut",
+          "base": "rätik",
+          "parts": [
+            {
+              "text": "rätiku",
+              "meaning": "towel"
+            },
+            {
+              "text": "t",
+              "meaning": "(object)",
+              "label": ["part"]
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "case-where", "part-object", "mul-on", "vaja"]
+    },
+    {
+      "id": "u08-l05-s22",
+      "et": "Ma ei näe ilma prillideta hästi.",
+      "en": "I can't see well without my glasses.",
+      "words": [
+        {
+          "text": "Ma",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Ma",
+              "meaning": "I"
+            }
+          ]
+        },
+        {
+          "text": "ei",
+          "base": "ei",
+          "parts": [
+            {
+              "text": "ei",
+              "meaning": "not"
+            }
+          ]
+        },
+        {
+          "text": "näe",
+          "base": "nägema",
+          "parts": [
+            {
+              "text": "näe",
+              "meaning": "see",
+              "label": ["neg"]
+            }
+          ]
+        },
+        {
+          "text": "ilma",
+          "base": "ilma",
+          "parts": [
+            {
+              "text": "ilma",
+              "meaning": "without (with -ta)"
+            }
+          ]
+        },
+        {
+          "text": "prillideta",
+          "base": "prill",
+          "parts": [
+            {
+              "text": "prilli",
+              "meaning": "glasses"
+            },
+            {
+              "text": "deta",
+              "meaning": "without (plural)",
+              "label": ["pl", "ab"]
+            }
+          ]
+        },
+        {
+          "text": "hästi",
+          "base": "hästi",
+          "parts": [
+            {
+              "text": "hästi",
+              "meaning": "well"
+            }
+          ]
+        }
+      ],
+      "patterns": ["pronouns", "neg-verb", "ta", "plural-cases"]
+    },
+    {
+      "id": "u08-l05-s23",
+      "et": "Kas sa pakkisid prillid ja rätiku kohvrisse?",
+      "en": "Did you pack your glasses and the towel in the suitcase?",
+      "words": [
+        {
+          "text": "Kas",
+          "base": "kas",
+          "parts": [
+            {
+              "text": "Kas",
+              "meaning": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "text": "sa",
+          "base": "sina",
+          "parts": [
+            {
+              "text": "sa",
+              "meaning": "you"
+            }
+          ]
+        },
+        {
+          "text": "pakkisid",
+          "base": "pakkima",
+          "parts": [
+            {
+              "text": "pakki",
+              "meaning": "pack"
+            },
+            {
+              "text": "sid",
+              "meaning": "you (past)",
+              "label": ["past", "2sg"]
+            }
+          ]
+        },
+        {
+          "text": "prillid",
+          "base": "prill",
+          "parts": [
+            {
+              "text": "prilli",
+              "meaning": "glasses"
+            },
+            {
+              "text": "d",
+              "meaning": "(plural, whole object)",
+              "label": ["pl"]
+            }
+          ]
+        },
+        {
+          "text": "ja",
+          "base": "ja",
+          "parts": [
+            {
+              "text": "ja",
+              "meaning": "and"
+            }
+          ]
+        },
+        {
+          "text": "rätiku",
+          "base": "rätik",
+          "parts": [
+            {
+              "text": "rätiku",
+              "meaning": "towel (whole object)",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "kohvrisse",
+          "base": "kohver",
+          "parts": [
+            {
+              "text": "kohvri",
+              "meaning": "suitcase"
+            },
+            {
+              "text": "sse",
+              "meaning": "into",
+              "label": ["ill"]
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        "pronouns",
+        "questions",
+        "conj-basic",
+        "case-motion",
+        "plural",
+        "past",
+        "total-object"
+      ]
+    },
+    {
+      "id": "u08-l05-s24",
+      "et": "Minu pagas on täna liiga raske.",
+      "en": "My luggage is too heavy today.",
+      "words": [
+        {
+          "text": "Minu",
+          "base": "mina",
+          "parts": [
+            {
+              "text": "Minu",
+              "meaning": "my",
+              "label": ["gen"]
+            }
+          ]
+        },
+        {
+          "text": "pagas",
+          "base": "pagas",
+          "parts": [
+            {
+              "text": "pagas",
+              "meaning": "luggage"
+            }
+          ]
+        },
+        {
+          "text": "on",
+          "base": "olema",
+          "parts": [
+            {
+              "text": "on",
+              "meaning": "is",
+              "label": ["3sg"],
+              "note": "irregular"
+            }
+          ]
+        },
+        {
+          "text": "täna",
+          "base": "täna",
+          "parts": [
+            {
+              "text": "täna",
+              "meaning": "today"
+            }
+          ]
+        },
+        {
+          "text": "liiga",
+          "base": "liiga",
+          "parts": [
+            {
+              "text": "liiga",
+              "meaning": "too"
+            }
+          ]
+        },
+        {
+          "text": "raske",
+          "base": "raske",
+          "parts": [
+            {
+              "text": "raske",
+              "meaning": "hard, difficult, heavy"
+            }
+          ]
+        }
+      ],
+      "patterns": ["olema", "genitive-pron"]
+    }
+  ]
+}
